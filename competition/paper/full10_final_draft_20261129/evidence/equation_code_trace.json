@@ -1,0 +1,163 @@
+{
+  "status": "MAPPED_AND_RESCORED",
+  "numerical_check": "qa/numeric_evidence_check.json",
+  "equation_bank": "evidence/equation_bank.docx",
+  "entries": [
+    {
+      "equations": [
+        1,
+        2
+      ],
+      "source": "competition/research/b_deep5h_20261126/src/q1_gain.py",
+      "source_sha256": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+      "functions": [
+        {
+          "name": "gain_methods",
+          "line": 34
+        }
+      ],
+      "meaning": "Log/gain decomposition; fixed I*=1 makes revised formula numerically identical to log1p."
+    },
+    {
+      "equations": [
+        3,
+        4
+      ],
+      "source": null,
+      "source_sha256": null,
+      "functions": [],
+      "meaning": "Bilinear weights are convex within the native cell; mathematical definition, no unmeasured interpolation truth."
+    },
+    {
+      "equations": [
+        5,
+        6
+      ],
+      "source": "competition/src/b/full10/feasibility.py",
+      "source_sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047",
+      "functions": [
+        {
+          "name": "oxygen_spline",
+          "line": 60
+        }
+      ],
+      "meaning": "Nonnegative B-spline coefficients, integrated design, Huber residual scale and second-difference penalty."
+    },
+    {
+      "equations": [
+        7,
+        8
+      ],
+      "source": "competition/src/b/full10/refinement_gas.py",
+      "source_sha256": "234310c6e869ee2b1a1ef8003c68cd7a8638a7d58ddeb1a2681deabd02b8f8f3",
+      "functions": [
+        {
+          "name": "positive_primitive",
+          "line": 19
+        }
+      ],
+      "meaning": "Positive spline-segment integration; derivative ratio uses chain rule where oxygen flow is positive."
+    },
+    {
+      "equations": [
+        9
+      ],
+      "source": "competition/research/b_paper_review_20261127/src/q2_thresholds.py",
+      "source_sha256": "bf7e965268db1aef8204acb91be5bee3b0566059dd07c14a9f79fc226f961162",
+      "functions": [
+        {
+          "name": "estimate",
+          "line": 12
+        }
+      ],
+      "meaning": "Source-only inverse-flow least-squares coefficient; constants in prepare_diagnostics_v4.py."
+    },
+    {
+      "equations": [
+        10
+      ],
+      "source": "competition/src/b/full10/transport_clock_study.py",
+      "source_sha256": "30b4a42052a515d5cf5bee499b66e5f3b7395004177efc1bb9e7e1beed4397d5",
+      "functions": [
+        {
+          "name": "generalized_inverse",
+          "line": 20
+        },
+        {
+          "name": "source_time",
+          "line": 39
+        }
+      ],
+      "meaning": "First-hit inverse; k=0 direct-time exception; valid history constraints."
+    },
+    {
+      "equations": [
+        11,
+        12,
+        13
+      ],
+      "source": "competition/src/b/full10/refinement_featurebank.py",
+      "source_sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d",
+      "functions": [
+        {
+          "name": "external93",
+          "line": 22
+        }
+      ],
+      "meaning": "Trailing median, brightness EMAs and running-peak drop; input ordering in fusion_v2.prepare."
+    },
+    {
+      "equations": [
+        14,
+        15
+      ],
+      "source": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "source_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+      "functions": [
+        {
+          "name": "source_curve",
+          "line": 43
+        },
+        {
+          "name": "reference",
+          "line": 56
+        }
+      ],
+      "meaning": "Source-only progress kernel and normalized exponential mismatch weights."
+    },
+    {
+      "equations": [
+        16,
+        17,
+        18
+      ],
+      "source": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "source_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+      "functions": [
+        {
+          "name": "score",
+          "line": 146
+        }
+      ],
+      "meaning": "Rescored predictions and native trapezoidal window integrals in iterations/verify_evidence.py."
+    },
+    {
+      "equations": [
+        19
+      ],
+      "source": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "source_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+      "functions": [
+        {
+          "name": "evaluate",
+          "line": 116
+        },
+        {
+          "name": "predict_heat",
+          "line": 174
+        }
+      ],
+      "meaning": "Fixed half-weight optical tree and reference, nonnegative branch; lead refits use replay_leads_v4.one_fold."
+    }
+  ]
+}

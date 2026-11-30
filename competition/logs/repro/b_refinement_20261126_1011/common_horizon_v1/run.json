@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "seconds": 61.08282099999997,
+  "warnings": [],
+  "source_run": "causal_coarse_v1",
+  "code_sha256": "ae173b3ea0a8e0769a4d35cc6f6eca93f9812deb80bfabc1f747330fbb013234",
+  "support": "All models/H use identical receiver targets v>=60s",
+  "interpretation": "Forecast error curve, not independent physical-delay identification"
+}

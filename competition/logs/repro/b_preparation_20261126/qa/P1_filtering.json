@@ -1,0 +1,28 @@
+{
+  "gate": "P1 causal-filter extension",
+  "status": "PASS",
+  "reviewer": "independent b_m1_review subagent",
+  "code_sha256": "cd069b40cb2ac00525bcda5919396aee478d0b042922af1a631378f48fa8dfed",
+  "original_algorithm_review_sha256": "e401a77387f09d06818cb960a44d67ce2cb4814830b567cba3545088cb07875f",
+  "independent_command": ".venv/Scripts/python.exe -X utf8 competition/src/b/prediction_refinements.py smoke --output qa_filtering_smoke_v1",
+  "exit_code": 0,
+  "checks": [
+    "EMA analytic step and per-heat initialization",
+    "Future mutation and truncated-prefix invariance for tau 0/5/15",
+    "Pure optical branches independent of oxygen and gas values",
+    "Same 686-dimensional representation and 4/8/12 component grid",
+    "Train-only scaling and inner heat folds",
+    "Three HGB information budgets named separately",
+    "Raw labels and 20s targets",
+    "Two metadata-only fixes inspected; v2 predictions byte-identical"
+  ],
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "boundaries": [
+    "Filter tau is not physical gas delay",
+    "Filter changes noise/memory/phase jointly",
+    "Extra oxygen information must be declared",
+    "Outer-best filter result is not unbiased selection-flow accuracy"
+  ]
+}

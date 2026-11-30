@@ -1,0 +1,318 @@
+{
+  "checked_at": "2026-11-17T22:58:03.063866+08:00",
+  "scope": "Read-only upstream skill inspection; no skill installation or execution yet.",
+  "sources": [
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ref": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+      "skills": [
+        {
+          "name": "scientific-critical-thinking",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "ref": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+          "path": "skills/scientific-critical-thinking",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/scientific-critical-thinking/SKILL.md",
+          "skill_md_sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "2a2fc151b5b13e4e11ece7410f21a14d5b25e30d",
+              "size": 13146
+            },
+            {
+              "path": "references/common_biases.md",
+              "git_blob_sha": "0acba93293aaf6df629cc00212c9e86a184efdb0",
+              "size": 12368
+            },
+            {
+              "path": "references/core_capabilities.md",
+              "git_blob_sha": "ca7fec36594abd20921d2aa2ae15e9363d3d58b1",
+              "size": 16975
+            },
+            {
+              "path": "references/evidence_hierarchy.md",
+              "git_blob_sha": "e4b4946886cee0b1e35b24309e162e0f9ca6f14b",
+              "size": 17435
+            },
+            {
+              "path": "references/experimental_design.md",
+              "git_blob_sha": "4be76ae49eb6339e6a72c8d3ee69338c4ea3e347",
+              "size": 18227
+            },
+            {
+              "path": "references/logical_fallacies.md",
+              "git_blob_sha": "336a0407f4397f8ad9b218fc4156ef3473d19f70",
+              "size": 18659
+            },
+            {
+              "path": "references/review_sources.md",
+              "git_blob_sha": "0241f4aa470f86473cd8be196edeff07a274b261",
+              "size": 7557
+            },
+            {
+              "path": "references/scientific_method.md",
+              "git_blob_sha": "4dee3644c01de3bec9250d19efa58a0a13cbee59",
+              "size": 7641
+            },
+            {
+              "path": "references/statistical_pitfalls.md",
+              "git_blob_sha": "1e78cb2d3c6873e7d8289009cc7c9fb772def542",
+              "size": 21151
+            }
+          ]
+        },
+        {
+          "name": "scientific-brainstorming",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "ref": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+          "path": "skills/scientific-brainstorming",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/scientific-brainstorming/SKILL.md",
+          "skill_md_sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "487a1a0e31c6bf270b3e80818798bab9b4ebc0b9",
+              "size": 14658
+            },
+            {
+              "path": "references/brainstorming_methods.md",
+              "git_blob_sha": "df9621cf92d9dd980c0c3b8282cf083d1b82fe9e",
+              "size": 12505
+            },
+            {
+              "path": "references/facilitation_workflows.md",
+              "git_blob_sha": "a36945c809b2a1a4fe3646da9078e8f6c54e232d",
+              "size": 10016
+            },
+            {
+              "path": "references/idea_evaluation.md",
+              "git_blob_sha": "c451c93900c9933b89d8fa5d11a3beb50333d9d3",
+              "size": 12165
+            },
+            {
+              "path": "references/responsible_ai.md",
+              "git_blob_sha": "0dd4c4e64a982e5f68fe0751268f20b9a30f97e8",
+              "size": 10584
+            },
+            {
+              "path": "references/sources.md",
+              "git_blob_sha": "0391482bca0607e520261e1d96ceee9a4c329029",
+              "size": 17660
+            },
+            {
+              "path": "scripts/_common.py",
+              "git_blob_sha": "dec0b1008ca40472841738fad3bb505d6382a8fb",
+              "size": 9933
+            },
+            {
+              "path": "scripts/evaluate_matrix.py",
+              "git_blob_sha": "2dae159650c70a90a084b0639fa36319bdf8af59",
+              "size": 20137
+            },
+            {
+              "path": "scripts/session_scaffold.py",
+              "git_blob_sha": "6da33f5b291bcf39de0c95cd7d6e67b74fc2cd9a",
+              "size": 7930
+            },
+            {
+              "path": "scripts/validate_register.py",
+              "git_blob_sha": "7d1f9dbf0c27f2b382780a7cbf02b4b5bbc7d1f0",
+              "size": 20872
+            }
+          ]
+        }
+      ],
+      "license": {
+        "path": "LICENSE.md",
+        "local_file": "setup_validation\\skill_supplements_20261117\\licenses\\K-Dense-AI__scientific-agent-skills.txt",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      }
+    },
+    {
+      "repo": "matlab/matlab-agentic-toolkit",
+      "ref": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "skills": [
+        {
+          "name": "matlab-solve-optimization",
+          "repo": "matlab/matlab-agentic-toolkit",
+          "ref": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+          "path": "skills-catalog/math-and-optimization/matlab-solve-optimization",
+          "url": "https://raw.githubusercontent.com/matlab/matlab-agentic-toolkit/b58be8124631cccb03a67aa79dcef1c9720243e2/skills-catalog/math-and-optimization/matlab-solve-optimization/SKILL.md",
+          "skill_md_sha256": "79b4d20ba4b7a13fc3584bbef0ed0ae001d951e2b210ead76cc46da041258d6c",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "e42d9cbe3f4aa340876fc58026e80bf4b74959f2",
+              "size": 13704
+            },
+            {
+              "path": "manifest.yaml",
+              "git_blob_sha": "d3d180e3fdac1b40e230395aa0d34c523d109ece",
+              "size": 515
+            },
+            {
+              "path": "references/classify.md",
+              "git_blob_sha": "beb7c4928134a269a82e051fe59b0e0a6f62c352",
+              "size": 3863
+            },
+            {
+              "path": "references/fcn2optimexpr-guide.md",
+              "git_blob_sha": "e2a8c48215b4c211ef23198163130ef9f94d0aca",
+              "size": 5072
+            },
+            {
+              "path": "references/improving-results.md",
+              "git_blob_sha": "97a7c72f84645506043e90537b4ee9f5c69d3d71",
+              "size": 13875
+            },
+            {
+              "path": "references/performance-levers.md",
+              "git_blob_sha": "a9d23e7f09ac9a269910248cfc67a5fb7794fc4a",
+              "size": 4191
+            },
+            {
+              "path": "references/problem-based-guide.md",
+              "git_blob_sha": "5bfbce4ebfd2c42b2445b3530a58a57e1da475b7",
+              "size": 5237
+            },
+            {
+              "path": "references/solver-tuning.md",
+              "git_blob_sha": "855de35de67ef0c7a5304a291db3ae06ef5ee61e",
+              "size": 9926
+            },
+            {
+              "path": "references/validation-checklist.md",
+              "git_blob_sha": "fb76cab4c99fc83539f1c12a542d51bb59ec3a73",
+              "size": 6622
+            }
+          ]
+        },
+        {
+          "name": "matlab-use-symbolic-math",
+          "repo": "matlab/matlab-agentic-toolkit",
+          "ref": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+          "path": "skills-catalog/math-and-optimization/matlab-use-symbolic-math",
+          "url": "https://raw.githubusercontent.com/matlab/matlab-agentic-toolkit/b58be8124631cccb03a67aa79dcef1c9720243e2/skills-catalog/math-and-optimization/matlab-use-symbolic-math/SKILL.md",
+          "skill_md_sha256": "1b7a33ab5888f384c4509ee01672772e5a57d7643e56cc7c20d00c50f88fc5a6",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "0f3a0d5e3c27f7104c6813de61a48108344943b6",
+              "size": 14854
+            },
+            {
+              "path": "manifest.yaml",
+              "git_blob_sha": "5e456cbdb428d4ce957e141b757abe831c9cf165",
+              "size": 523
+            },
+            {
+              "path": "references/control-systems.md",
+              "git_blob_sha": "2367947df3bf98f5bee8a57835a6b2040de2cbdb",
+              "size": 5213
+            },
+            {
+              "path": "references/extract-pde-coefficients.md",
+              "git_blob_sha": "c4fdb76806bd1c28be2d56cc9cb08570745895d8",
+              "size": 3308
+            },
+            {
+              "path": "references/matlabFunction-patterns.md",
+              "git_blob_sha": "7a6455306aa355141aa0e6ac6544dad208cc7d0e",
+              "size": 6602
+            },
+            {
+              "path": "references/ode-solving.md",
+              "git_blob_sha": "2f3aaec02ac556eca1a3928dba2e56ca757eb30d",
+              "size": 3306
+            },
+            {
+              "path": "references/plotting-and-display.md",
+              "git_blob_sha": "7ba87e80b47f22f445e195d4f3f53dc6a1873a2a",
+              "size": 3694
+            },
+            {
+              "path": "references/rewrite-combine-expressions.md",
+              "git_blob_sha": "b6bd652a12d523e5f2902f8779f5b3824dc2c221",
+              "size": 4785
+            },
+            {
+              "path": "references/simplification-and-polynomials.md",
+              "git_blob_sha": "5fce5dbf4ab2e74d4650da4c0fe9ba9463165714",
+              "size": 3228
+            },
+            {
+              "path": "references/symbolic-to-c-code.md",
+              "git_blob_sha": "558eda8179f8cc34420526539cf9827a8553cf1d",
+              "size": 3777
+            },
+            {
+              "path": "references/symmatrix-workflow.md",
+              "git_blob_sha": "83774614b3cb9b96c23d67badd7c0ea48ab94695",
+              "size": 3094
+            },
+            {
+              "path": "references/symunit-workflow.md",
+              "git_blob_sha": "a5af1e0a7309b69672594100d6e5044b22c3c33f",
+              "size": 3657
+            }
+          ]
+        },
+        {
+          "name": "matlab-read-documentation",
+          "repo": "matlab/matlab-agentic-toolkit",
+          "ref": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+          "path": "skills-catalog/matlab-core/matlab-read-documentation",
+          "url": "https://raw.githubusercontent.com/matlab/matlab-agentic-toolkit/b58be8124631cccb03a67aa79dcef1c9720243e2/skills-catalog/matlab-core/matlab-read-documentation/SKILL.md",
+          "skill_md_sha256": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "ca3407be2c6dcd2652d51b3ae22ae6332a09d4cd",
+              "size": 19188
+            },
+            {
+              "path": "manifest.yaml",
+              "git_blob_sha": "e76b50b4cee056249c5cf4068f7bac60402753ef",
+              "size": 541
+            },
+            {
+              "path": "scripts/DocUtilities.p",
+              "git_blob_sha": "3eb42a082c2d20e4d61e3a946d35121da8c89397",
+              "size": 4197
+            },
+            {
+              "path": "scripts/extract_page_slugs.p",
+              "git_blob_sha": "e65758ff71dc2a0f60d65880f7070044d839f3ba",
+              "size": 2900
+            },
+            {
+              "path": "scripts/fetch_doc_page.p",
+              "git_blob_sha": "d621a698bc2730020a961ac8b006fb16dc38403f",
+              "size": 3593
+            },
+            {
+              "path": "scripts/fetch_product_index.p",
+              "git_blob_sha": "d4d14789986d5c783e30174d0d8dda7cf2ac4d92",
+              "size": 3563
+            },
+            {
+              "path": "scripts/find_replacement.p",
+              "git_blob_sha": "fdff36c0afa16a5c39cd594f1c21c78e9f8b0059",
+              "size": 2839
+            },
+            {
+              "path": "scripts/get_local_function_list.p",
+              "git_blob_sha": "75122364de05e72da1cc71c2e43ad1a9c887cc74",
+              "size": 6612
+            }
+          ]
+        }
+      ],
+      "license": {
+        "path": "LICENSE.md",
+        "local_file": "setup_validation\\skill_supplements_20261117\\licenses\\matlab__matlab-agentic-toolkit.txt",
+        "sha256": "97de97afab4fd62d1b5a5701123ef138b149bf97a2a26ae8d2f00d0cda17895c"
+      }
+    }
+  ]
+}

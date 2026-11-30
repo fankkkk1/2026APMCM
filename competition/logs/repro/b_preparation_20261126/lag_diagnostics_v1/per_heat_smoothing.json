@@ -1,0 +1,308 @@
+[
+  {
+    "heat": "6B03205",
+    "flow_status": 3,
+    "flow_iterations": 2,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.2678390657420568,
+    "flow_max": 6.334871227908471,
+    "oxygen_fit_rmse_m3": 1.9794866968503855
+  },
+  {
+    "heat": "6B03206",
+    "flow_status": 3,
+    "flow_iterations": 4,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.7791074943583072,
+    "flow_max": 7.928297980556836,
+    "oxygen_fit_rmse_m3": 2.3500746967571082,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 5.9,
+        "iterations": 2,
+        "status": 3,
+        "coefficient_min": 0.002874729590221532
+      },
+      "raw_window_integral_m3": 9633.835,
+      "smooth_window_integral_m3": 9633.835184345136,
+      "smooth_rmse_to_recorded_flow": 0.06707249532798419
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 42.515,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 16980.5625,
+      "smooth_window_integral_m3": 16980.590969780686,
+      "smooth_rmse_to_recorded_flow": 0.12481966070179963
+    }
+  },
+  {
+    "heat": "6B03270",
+    "flow_status": 3,
+    "flow_iterations": 3,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.6956062407694947,
+    "flow_max": 6.825916595611465,
+    "oxygen_fit_rmse_m3": 2.151287293368362,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 9.340000000000002,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 10032.737500000001,
+      "smooth_window_integral_m3": 10032.787845253575,
+      "smooth_rmse_to_recorded_flow": 0.07076747514901684
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 45.54,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 23386.4175,
+      "smooth_window_integral_m3": 23386.438709106093,
+      "smooth_rmse_to_recorded_flow": 0.13330162584005667
+    }
+  },
+  {
+    "heat": "6B03271",
+    "flow_status": 3,
+    "flow_iterations": 3,
+    "flow_irls_hit_limit": false,
+    "flow_min": 0.725018297432293,
+    "flow_max": 6.984002914140754,
+    "oxygen_fit_rmse_m3": 2.2107896175320434,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 6.24,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 10539.060000000001,
+      "smooth_window_integral_m3": 10539.069274178923,
+      "smooth_rmse_to_recorded_flow": 0.06951171696522282
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 42.39,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 18606.532499999998,
+      "smooth_window_integral_m3": 18606.61360388388,
+      "smooth_rmse_to_recorded_flow": 0.13252394169928697
+    }
+  },
+  {
+    "heat": "6C02057",
+    "flow_status": 1,
+    "flow_iterations": 9,
+    "flow_irls_hit_limit": false,
+    "flow_min": 4.0529754171631796,
+    "flow_max": 14.879356150321364,
+    "oxygen_fit_rmse_m3": 6.167481636414448,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 1.6850000000000005,
+        "iterations": 13,
+        "status": 1,
+        "coefficient_min": -6.938893903907228e-18
+      },
+      "raw_window_integral_m3": 4843.07,
+      "smooth_window_integral_m3": 4850.580185634971,
+      "smooth_rmse_to_recorded_flow": 0.5578985291255765
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 29.2,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 11029.404999999999,
+      "smooth_window_integral_m3": 11044.799592958092,
+      "smooth_rmse_to_recorded_flow": 1.3014320562839166
+    }
+  },
+  {
+    "heat": "6C02058",
+    "flow_status": 3,
+    "flow_iterations": 8,
+    "flow_irls_hit_limit": false,
+    "flow_min": 2.0231879259517167,
+    "flow_max": 9.80314051880547,
+    "oxygen_fit_rmse_m3": 2.5070144655899576,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 4.415000000000001,
+        "iterations": 2,
+        "status": 3,
+        "coefficient_min": 0.03332090323360237
+      },
+      "raw_window_integral_m3": 8385.1025,
+      "smooth_window_integral_m3": 8385.10452851814,
+      "smooth_rmse_to_recorded_flow": 0.06032197957529551
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 34.075,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 20442.8625,
+      "smooth_window_integral_m3": 20442.859630220468,
+      "smooth_rmse_to_recorded_flow": 0.11248126914005459
+    }
+  },
+  {
+    "heat": "6C02059",
+    "flow_status": 1,
+    "flow_iterations": 7,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.1109001910264775,
+    "flow_max": 7.227607614946326,
+    "oxygen_fit_rmse_m3": 2.2314651378430295,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 5.09,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 9858.355,
+      "smooth_window_integral_m3": 9863.982030789892,
+      "smooth_rmse_to_recorded_flow": 0.33223794309483
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 36.42,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 20239.675000000003,
+      "smooth_window_integral_m3": 20256.46811355526,
+      "smooth_rmse_to_recorded_flow": 0.8960215589114481
+    }
+  },
+  {
+    "heat": "6C02060",
+    "flow_status": 3,
+    "flow_iterations": 3,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.9975136890701388,
+    "flow_max": 6.658217074994955,
+    "oxygen_fit_rmse_m3": 2.148162434442843,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 2.4800000000000004,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 9034.55,
+      "smooth_window_integral_m3": 9034.55863000897,
+      "smooth_rmse_to_recorded_flow": 0.048536530771602214
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 30.08,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": 0.0
+      },
+      "raw_window_integral_m3": 21374.015,
+      "smooth_window_integral_m3": 21374.01825262957,
+      "smooth_rmse_to_recorded_flow": 0.10027837106398407
+    }
+  },
+  {
+    "heat": "6C02107",
+    "flow_status": 3,
+    "flow_iterations": 3,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.721850890959639,
+    "flow_max": 6.338452016415191,
+    "oxygen_fit_rmse_m3": 2.0327144123626053,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 4.4,
+        "iterations": 2,
+        "status": 3,
+        "coefficient_min": 0.014057701251799563
+      },
+      "raw_window_integral_m3": 10989.26,
+      "smooth_window_integral_m3": 10989.260060849658,
+      "smooth_rmse_to_recorded_flow": 0.05230334469426081
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 29.509999999999998,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": -0.0
+      },
+      "raw_window_integral_m3": 21411.16,
+      "smooth_window_integral_m3": 21411.11719242342,
+      "smooth_rmse_to_recorded_flow": 0.10360248712529091
+    }
+  },
+  {
+    "heat": "6C02108",
+    "flow_status": 3,
+    "flow_iterations": 4,
+    "flow_irls_hit_limit": false,
+    "flow_min": 1.0583706349341264,
+    "flow_max": 7.427905207418785,
+    "oxygen_fit_rmse_m3": 2.05178401021327,
+    "co2": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 5.91,
+        "iterations": 2,
+        "status": 3,
+        "coefficient_min": 0.0038438717365731926
+      },
+      "raw_window_integral_m3": 10353.295000000002,
+      "smooth_window_integral_m3": 10353.29624183817,
+      "smooth_rmse_to_recorded_flow": 0.05226518547498169
+    },
+    "co": {
+      "fit": {
+        "scale": "per-heat IQR, numerical normalization not noise SD",
+        "scale_value": 30.440000000000005,
+        "iterations": 2,
+        "status": 1,
+        "coefficient_min": -0.0
+      },
+      "raw_window_integral_m3": 19304.11,
+      "smooth_window_integral_m3": 19304.12961562031,
+      "smooth_rmse_to_recorded_flow": 0.0967439180348622
+    }
+  }
+]

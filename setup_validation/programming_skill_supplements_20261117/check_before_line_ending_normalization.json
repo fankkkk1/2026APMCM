@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-11-17T23:13:56.609336+08:00",
+  "interpreter": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+  "group": "programming",
+  "scope": "Pinned file integrity, skill metadata, licenses, and Python CLI help.",
+  "skills": [
+    {
+      "name": "python-testing-patterns",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\python-testing-patterns",
+      "status": "PASS",
+      "version": "unspecified",
+      "repository": "wshobson/agents",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
+      "verified_file_count": 3,
+      "skill_md_sha256": "a1020718f31629c2a5b20731cad1804dbb81b18800495c5cebdf16e6cac9c175",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a1020718f31629c2a5b20731cad1804dbb81b18800495c5cebdf16e6cac9c175"
+        },
+        {
+          "path": "references/advanced-patterns.md",
+          "sha256": "f560ee8b3cffc0fe971e78269bed21dc74f541c2056eae58d34259d9e537176a"
+        },
+        {
+          "path": "references/details.md",
+          "sha256": "39411069cafe265c7000e9a605aa3c17448981756799f3981137ed2d9cc24c20"
+        }
+      ]
+    },
+    {
+      "name": "python-performance-optimization",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\python-performance-optimization",
+      "status": "PASS",
+      "version": "unspecified",
+      "repository": "wshobson/agents",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
+      "verified_file_count": 3,
+      "skill_md_sha256": "807aa725cc2b46b4d68a11a52e5b345be0449e80b7f4b60c32bfd2c35345afb5",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "807aa725cc2b46b4d68a11a52e5b345be0449e80b7f4b60c32bfd2c35345afb5"
+        },
+        {
+          "path": "references/advanced-patterns.md",
+          "sha256": "3109ef651c7591017505aeed1d171fbf9000ee522c1b4dac35f90192974b20f0"
+        },
+        {
+          "path": "references/details.md",
+          "sha256": "8643031fabcbaf555ae1b4e702f1b5159689a31a4b286280d4df2822c9731281"
+        }
+      ]
+    },
+    {
+      "name": "matlab-review-code",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-review-code",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-review-code\\SKILL.md"
+    },
+    {
+      "name": "matlab-debug-code",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-debug-code",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-debug-code\\SKILL.md"
+    },
+    {
+      "name": "matlab-write-tests",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-write-tests",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-write-tests\\SKILL.md"
+    },
+    {
+      "name": "matlab-optimize-performance",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-optimize-performance",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-optimize-performance\\SKILL.md"
+    }
+  ],
+  "helper_checks": [],
+  "matlab_mcp": "Not installed; native MATLAB -batch smoke tests are recorded separately.",
+  "status": "FAIL"
+}

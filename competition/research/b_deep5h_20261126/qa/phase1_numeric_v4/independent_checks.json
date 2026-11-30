@@ -1,0 +1,249 @@
+{
+  "scope": "First-batch numerical component only; total P2 is NOT signed.",
+  "execution_records": {
+    "studies": 10,
+    "actual_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_and_log_bindings": true
+  },
+  "prediction_studies": [
+    {
+      "study": "ablation_v1",
+      "prediction_rows": 1218144,
+      "per_heat_rows": 1920,
+      "macro_rows": 192,
+      "anchor_comparison_rows": 81534
+    },
+    {
+      "study": "residual_v1",
+      "prediction_rows": 446004,
+      "per_heat_rows": 720,
+      "macro_rows": 72,
+      "anchor_comparison_rows": 223002
+    },
+    {
+      "study": "gating_v1",
+      "prediction_rows": 148668,
+      "per_heat_rows": 240,
+      "macro_rows": 24,
+      "anchor_comparison_rows": 74334
+    },
+    {
+      "study": "feature_selection_v1",
+      "prediction_rows": 223002,
+      "per_heat_rows": 360,
+      "macro_rows": 36,
+      "anchor_comparison_rows": 223002
+    },
+    {
+      "study": "domains_v1",
+      "prediction_rows": 371670,
+      "per_heat_rows": 600,
+      "macro_rows": 120,
+      "anchor_comparison_rows": 0
+    }
+  ],
+  "selector_and_domain_records": {
+    "residual_choices": 90,
+    "gating_choices": 30,
+    "feature_choices": 90,
+    "fit_ledger_entries": 2204,
+    "domain_fits": 30,
+    "source_target_heat_counts": [
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "inner_losses_regenerated": false
+  },
+  "independent_final_model_probes": {
+    "residual": {
+      "held": "6B03206",
+      "H": 0.0,
+      "bank": "process2",
+      "alpha": [
+        0.5,
+        0.0
+      ],
+      "actual_refit": true
+    },
+    "gating": {
+      "held": "6B03205",
+      "H": 0.0,
+      "selected": [
+        {
+          "gas": "CO2",
+          "beta": 0.25,
+          "bandwidth": 0.5,
+          "unsupported_test_rows": 0,
+          "scale": [
+            0.055500030517578125,
+            0.6078886985778809,
+            0.15519354492425919,
+            0.13420366309583187
+          ],
+          "weight_sum_error": 4.440892098500626e-16,
+          "source_heats": [
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ]
+        },
+        {
+          "gas": "CO",
+          "beta": 0.25,
+          "bandwidth": "uniform",
+          "unsupported_test_rows": 0,
+          "scale": [
+            0.055500030517578125,
+            0.6078886985778809,
+            0.15519354492425919,
+            0.13420366309583187
+          ],
+          "weight_sum_error": 1.1102230246251565e-16,
+          "source_heats": [
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ]
+        }
+      ],
+      "actual_refit": true
+    }
+  },
+  "injection": {
+    "cases_reconstructed": 680,
+    "reference_windows": 40,
+    "saved_rule_output_replays": 120,
+    "single_point_macro_repair_recall_x4": 0.6828125,
+    "single_point_macro_repair_recall_x025": 0.263671875,
+    "five_frame_macro_repair_recall_range": [
+      0.00023437500000000005,
+      0.006562500000000001
+    ],
+    "meaning": "Artificial perturbation reference only; not real-noise detection/false-positive/clean-truth rates."
+  },
+  "spectral_block_rows_recomputed": 2880,
+  "tail_events": [
+    {
+      "heat": "6C02057",
+      "cut_s": 376.0,
+      "rows": 23,
+      "brightness_ratio": 1.1135280156089666
+    },
+    {
+      "heat": "6C02059",
+      "cut_s": 717.5,
+      "rows": 120,
+      "brightness_ratio": 0.31885680266433303
+    }
+  ],
+  "tail_pooled_sse": [
+    {
+      "model": "fusion93_process2",
+      "gas": "CO",
+      "phase": "declared_tail",
+      "n": 143,
+      "sse": 159202.41351246633,
+      "full_sse": 757237.4248598663,
+      "pooled_sse_fraction": 0.21024107933113342
+    },
+    {
+      "model": "fusion93_process2",
+      "gas": "CO2",
+      "phase": "declared_tail",
+      "n": 143,
+      "sse": 19714.759396595582,
+      "full_sse": 84698.51769381182,
+      "pooled_sse_fraction": 0.23276392472256885
+    },
+    {
+      "model": "optical93",
+      "gas": "CO",
+      "phase": "declared_tail",
+      "n": 143,
+      "sse": 151223.87042828221,
+      "full_sse": 2015278.6430820336,
+      "pooled_sse_fraction": 0.0750386905291719
+    },
+    {
+      "model": "optical93",
+      "gas": "CO2",
+      "phase": "declared_tail",
+      "n": 143,
+      "sse": 18371.20342974421,
+      "full_sse": 221116.40768074925,
+      "pooled_sse_fraction": 0.08308385443864842
+    },
+    {
+      "model": "oxygen",
+      "gas": "CO",
+      "phase": "declared_tail",
+      "n": 143,
+      "sse": 78198.59272135662,
+      "full_sse": 603256.2518340152,
+      "pooled_sse_fraction": 0.129627488291448
+    },
+    {
+      "model": "oxygen",
+      "gas": "CO2",
+      "phase": "declared_tail",
+      "n": 143,
+      "sse": 14492.388982842389,
+      "full_sse": 72793.46255979351,
+      "pooled_sse_fraction": 0.19908915544356953
+    }
+  ],
+  "oxygen_sensitivity": {
+    "raw_fits": 90,
+    "alternative_fits": 2,
+    "raw_curves_replayed": 3,
+    "solver_and_metric_rows_checked": 92,
+    "no_instantaneous_flow_truth": true
+  },
+  "structural": {
+    "equivalence_rows": 50,
+    "cap_constructed_examples": 6,
+    "flow_constructed_examples": 9,
+    "scope": "Algebra/constructed demonstrations, not empirical physical identification."
+  },
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "seconds": 139.68386639999517,
+  "timestamp_utc": "2026-11-26T11:37:38.686424+00:00",
+  "prediction_rows": 2407488,
+  "per_heat_metric_rows": 3840,
+  "macro_metric_rows": 444,
+  "limitations": [
+    "All first-batch numerical outputs checked as stated; no new all-study inner-fit replay. Saved trial selection arithmetic and source-set ledgers checked; one residual and one gating final prediction independently refit.",
+    "No first/second-batch scientific figure visual acceptance or final report acceptance.",
+    "No independent untouched-test status, clean-spectrum truth, physical flow/delay truth, or causal hardware-domain attribution."
+  ]
+}

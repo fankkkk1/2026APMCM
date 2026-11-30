@@ -1,0 +1,629 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>通知-APMCM亚太地区大学生数学建模竞赛</title>
+    <meta name="keywords"
+          content="APMCM,亚太地区大学生数学建模竞赛,亚太赛"/>
+    <meta name="description"
+          content="APMCM亚太地区大学生数学建模竞赛官方网站"/>
+    <meta http-equiv="Expires" content="0"/>
+    <meta http-equiv="Cache-Control" content="no-cache"/>
+    <meta http-equiv="Pragma" content="no-cache"/>
+    <meta name="viewport"
+          content="width=device-width,target-densitydpi=medium-dpi,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="renderer" content="webkit" /> 
+    <link rel="Shortcut Icon" href="https://www.apmcm.org/static/apmcm/img/favicon.ico?v=2026060301">
+    <link rel="Shortcut Icon" href="https://www.apmcm.org/static/favicon.ico?v=2026060301"  type="image/x-icon" />
+    <link rel="icon" href="https://www.apmcm.org/static/favicon.ico?v=2026060301"  type="image/x-icon"/>
+    <link rel="stylesheet" type="text/css" href="https://www.apmcm.org/static/apmcm/css/index-2.0.css?v=1794914153">
+                <link rel="stylesheet" type="text/css" href="https://www.apmcm.org/static/apmcm/js/layui-v2.4.5/layui/css/layui.css?v=2026060301">
+            <script>
+        window.WJ_STA_DOMAIN = "https://www.apmcm.org/static/";
+        window.WJ_IMG_DOMAIN = "http://www.apmcm.org/static/";
+        window.WJ_WEB_DOMAIN = "http://www.apmcm.org/";
+    </script>
+    <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?c14c3278023ce579ccb2d7f6a9980832";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script>
+
+</head>
+<body>
+<!--body-wrap-->
+<div class="body-wrap">
+    <div class="body-main main-wrap">
+        <div class="nav-box">
+            <div class="common-box nav-con">
+                <!-- logo的显示 -->
+                <a href="/index" class="yts-logo">
+                    <img src="https://www.apmcm.org/static/img/yataisai/apmcm_logo.png?v=2026060301" />
+                </a>
+
+                <div class="item  ">
+                    <a href="/index" class="item-link" title="首页">首页</a>
+                </div>
+                                                            <div class="item  js_item_nav">
+                            <a href="/list/aboutcontest"
+                               class="item-link" title="竞赛组织"  >
+                                竞赛组织                                                            <span class="jiantou-tip"></span>
+                                                        </a>
+                                                        <div class="item-sub-nav">                              
+                                                                            <a href="/list/introduction"
+                                           class="item-sub-link"
+                                           title="竞赛简介" >竞赛简介</a>
+                                                                            <a href="/list/regulation"
+                                           class="item-sub-link"
+                                           title="竞赛章程" >竞赛章程</a>
+                                                                            <a href="/list/organization"
+                                           class="item-sub-link"
+                                           title="组织机构" >组织机构</a>
+                                                                            <a href="/list/contact"
+                                           class="item-sub-link"
+                                           title="联系我们" >联系我们</a>
+                                                           
+                            </div>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="/list/information"
+                               class="item-link" title="资讯通知"  >
+                                资讯通知                                                        </a>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="/list/problem_prize"
+                               class="item-link" title="赛题评奖"  >
+                                赛题评奖                                                            <span class="jiantou-tip"></span>
+                                                        </a>
+                                                        <div class="item-sub-nav">                              
+                                                                            <a href="/list/problems"
+                                           class="item-sub-link"
+                                           title="竞赛题目" >竞赛题目</a>
+                                                                            <a href="/list/prize"
+                                           class="item-sub-link"
+                                           title="获奖名单" >获奖名单</a>
+                                                           
+                            </div>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="http://www.apmcm.org/cert"
+                               class="item-link" title="证书下载"  target="_blank">
+                                证书下载                                                            <span class="jiantou-tip"></span>
+                                                        </a>
+                                                        <div class="item-sub-nav">                              
+                                                                            <a href="http://www.apmcm.org/active/cert_index"
+                                           class="item-sub-link"
+                                           title="获奖证书下载" target="_blank">获奖证书下载</a>
+                                                                            <a href="http://www.apmcm.org/volunteer/cert_index"
+                                           class="item-sub-link"
+                                           title="志愿者证书下载" target="_blank">志愿者证书下载</a>
+                                                                            <a href="http://www.apmcm.org/certificate/verify"
+                                           class="item-sub-link"
+                                           title="获奖证书验证" target="_blank">获奖证书验证</a>
+                                                                            <a href="/list/outstanding_teachers"
+                                           class="item-sub-link"
+                                           title="优秀指导教师证书" >优秀指导教师证书</a>
+                                                                            <a href="/list/outstanding_organization"
+                                           class="item-sub-link"
+                                           title="优秀组织单位证书" >优秀组织单位证书</a>
+                                                           
+                            </div>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="https://www.saikr.com/act/4781"
+                               class="item-link" title="志愿者招募"  target="_blank">
+                                志愿者招募                                                        </a>
+                                                    </div>
+                                                    <!-- 如果是报名竞赛，样式与其他导航不同  summer  -->
+                <div class="item">
+                    <a target="_blank" href="https://www.saikr.com/vse/apmcm26" class="item-link enrolment-competition" title="报名竞赛">报名竞赛</a>
+                </div>
+                <!-- 中英文 summer -->
+                <div class="item lang-item">
+                    <img src="https://www.apmcm.org/static/img/earth_icon@3x.png?v=2026060301" class="switch-language" alt=""><a href="?language=en" class="lang-en" title="En">En</a>/<a href="?language=cn" class="lang-chinese" title="中文">中文</a>
+                </div>
+            </div>
+            <!-- mobile nav -->
+            <div class="m-nav-con" id="mNavCon">
+                <!-- logo的显示 -->
+                <a href="/index" class="yts-logo">
+                    <img src="https://www.apmcm.org/static/img/yataisai/apmcm_logo.png?v=2026060301" />
+                </a>
+                <a href="javascript:;" class="fr h-nu-btn" id="hNuBtn">
+                            <span class="h-nu-default-icon">
+                                <span class="h-line"></span>
+                                <span class="h-line"></span>  
+                                <span class="h-line"></span>
+                            </span>
+                    <i class="h-nu-close-icon"></i>
+                </a>
+                <div class="h-nu-box">
+                    <div class="h-nav-box">
+                        <a href="/" title="首页" class="item">
+                            首页                        </a>
+                                                                                    <a href="/list/aboutcontest"
+                                   title="竞赛组织" class="item">
+                                    竞赛组织                                </a>
+                                <div class="item-sub-nav">
+                                                                                                                        <a href="/list/introduction"
+                                               class="item-sub-link"
+                                               title="竞赛简介">竞赛简介</a>
+                                                                                    <a href="/list/regulation"
+                                               class="item-sub-link"
+                                               title="竞赛章程">竞赛章程</a>
+                                                                                    <a href="/list/organization"
+                                               class="item-sub-link"
+                                               title="组织机构">组织机构</a>
+                                                                                    <a href="/list/contact"
+                                               class="item-sub-link"
+                                               title="联系我们">联系我们</a>
+                                                                                                            </div>
+                                                            <a href="/list/information"
+                                   title="资讯通知" class="item">
+                                    资讯通知                                </a>
+                                <div class="item-sub-nav">
+                                                                    </div>
+                                                            <a href="/list/problem_prize"
+                                   title="赛题评奖" class="item">
+                                    赛题评奖                                </a>
+                                <div class="item-sub-nav">
+                                                                                                                        <a href="/list/problems"
+                                               class="item-sub-link"
+                                               title="竞赛题目">竞赛题目</a>
+                                                                                    <a href="/list/prize"
+                                               class="item-sub-link"
+                                               title="获奖名单">获奖名单</a>
+                                                                                                            </div>
+                                                            <a href="http://www.apmcm.org/cert"
+                                   title="证书下载" class="item">
+                                    证书下载                                </a>
+                                <div class="item-sub-nav">
+                                                                                                                        <a href="http://www.apmcm.org/active/cert_index"
+                                               class="item-sub-link"
+                                               title="获奖证书下载">获奖证书下载</a>
+                                                                                    <a href="http://www.apmcm.org/volunteer/cert_index"
+                                               class="item-sub-link"
+                                               title="志愿者证书下载">志愿者证书下载</a>
+                                                                                    <a href="http://www.apmcm.org/certificate/verify"
+                                               class="item-sub-link"
+                                               title="获奖证书验证">获奖证书验证</a>
+                                                                                    <a href="/list/outstanding_teachers"
+                                               class="item-sub-link"
+                                               title="优秀指导教师证书">优秀指导教师证书</a>
+                                                                                    <a href="/list/outstanding_organization"
+                                               class="item-sub-link"
+                                               title="优秀组织单位证书">优秀组织单位证书</a>
+                                                                                                            </div>
+                                                            <a href="https://www.saikr.com/act/4781"
+                                   title="志愿者招募" class="item">
+                                    志愿者招募                                </a>
+                                <div class="item-sub-nav">
+                                                                    </div>
+                                                                            <!-- 报名竞赛 summer -->
+                        <a href="https://www.saikr.com/vse/apmcm26" title="报名竞赛" class="item">
+                            报名竞赛 
+                        </a>
+                        <!-- 中英文 summer -->
+                        <a href="?language=en" title="En" class="item">
+                            En
+                        </a>
+                        <a href="?language=cn" title="中文" class="item">
+                            中文
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <div class="white-box"> 
+        <div class="index-box clearfix">
+             <!-- 通知 -->
+            <div class="fl index-left-con clearfix">
+                <div class="item ">
+                    <span class="dayingsai-title-bg fl">通知</span>
+                    <div class="item-title-box clearfix">
+                        <!-- <a href="#" class="fr item-link show" target="_blank">更多></a> -->
+                        <div class="fr">
+                            <div class="fl page-num">
+                                <span class="curr-page-color notice_current_page">1</span>/<span>8</span>
+                            </div>
+                            <!-- <div class="fr notice-page" id="jump" seo_name="notice"> -->
+                                <!-- 跳转 -->
+                            <!-- </div> -->
+                             <!-- 上一页  下一页 -->
+                             <div class="fr page-switch" seo_name="notice">
+                                <button class="page-up btn-disabled" disabled><</button><button class="page-down " 
+                                 >></button>
+                            </div>
+                        </div> 
+                    </div>
+                    <div class="item-con ">
+                        <div class="item-tab-con show"> 
+                            <ul class="item-ul item-ul-notice">
+                                                                <li>
+                                    <a href="/detail/2513" target="_blank" title="APMCM竞赛通知丨参赛规则" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛通知丨参赛规则                                        </span>
+                                        <span class="fr item-li-time">2026-10-20</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2512" target="_blank" title="2026年第十六届APMCM亚太地区大学生数学建模竞赛报名通知" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">2026年第十六届APMCM亚太地区大学生数学建模竞赛报名通知                                        </span>
+                                        <span class="fr item-li-time">2026-09-15</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2509" target="_blank" title="【高校组织单位招募】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">【高校组织单位招募】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）                                        </span>
+                                        <span class="fr item-li-time">2026-05-28</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2508" target="_blank" title="【报名通知】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">【报名通知】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）                                        </span>
+                                        <span class="fr item-li-time">2026-05-28</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2503" target="_blank" title="2025年第十五届亚太地区大学生数学建模竞赛（APMCM）最佳编程奖、最佳排版奖、最佳新媒体奖获奖名单公布" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">2025年第十五届亚太地区大学生数学建模竞赛（APMCM）最佳编程奖、最佳排版奖、最佳新媒体奖获奖名单公布                                        </span>
+                                        <span class="fr item-li-time">2026-03-03</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2502" target="_blank" title="“创新奖“、“最佳论文排版奖”、“最佳编程奖”和“最佳新媒体奖”申请方式通知" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">“创新奖“、“最佳论文排版奖”、“最佳编程奖”和“最佳新媒体奖”申请方式通知                                        </span>
+                                        <span class="fr item-li-time">2026-01-26</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2496" target="_blank" title="APMCM竞赛通知丨竞赛长期征题通知" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛通知丨竞赛长期征题通知                                        </span>
+                                        <span class="fr item-li-time">2025-10-15</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2495" target="_blank" title="APMCM竞赛通知丨高校组织单位招募" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛通知丨高校组织单位招募                                        </span>
+                                        <span class="fr item-li-time">2025-10-15</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2493" target="_blank" title="【报名通知中文版】2025年第十五届APMCM亚太地区大学生数学建模竞赛" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">【报名通知中文版】2025年第十五届APMCM亚太地区大学生数学建模竞赛                                        </span>
+                                        <span class="fr item-li-time">2025-10-10</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2491" target="_blank" title="2024年亚太地区大学生数学建模竞赛之五岳杯量子计算挑战赛金银铜奖答辩入围名单公布" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">2024年亚太地区大学生数学建模竞赛之五岳杯量子计算挑战赛金银铜奖答辩入围名单公布                                        </span>
+                                        <span class="fr item-li-time">2025-03-05</span>
+                                    </a>
+                                </li> 
+                                                            </ul> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 资讯 -->
+            <div class="fl index-left-con clearfix">
+                <div class="item ">
+                    <span class="dayingsai-title-bg fl">资讯</span>
+                    <div class="item-title-box clearfix">
+                        <!-- <a href="#" class="fr item-link show" target="_blank">更多></a> -->
+                        <div class="fr">
+                            <div class="fl page-num">
+                                <span class="curr-page-color news_current_page">1</span>/<span>3</span>
+                            </div>
+                            <!-- <div class="fr notice-page " id="jump-info" seo_name="news"> -->
+                                <!-- 跳转 -->
+                            <!-- </div> -->
+                             <!-- 上一页  下一页 -->
+                             <div class="fr page-switch" seo_name="news">
+                                <button class="page-up btn-disabled" disabled><</button><button class="page-down "  >></button>
+                            </div>
+                        </div> 
+                    </div>
+                    <div class="item-con ">
+                        <div class="item-tab-con show"> 
+                            <ul class="item-ul item-ul-news">
+                                                                <li>
+                                    <a href="/detail/2498" target="_blank" title="APMCM竞赛资讯丨竞赛专属课程领取" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛资讯丨竞赛专属课程领取                                        </span>
+                                        <span class="fr item-li-time">2025-10-15</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2497" target="_blank" title="APMCM竞赛资讯丨竞赛常见问题解答" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛资讯丨竞赛常见问题解答                                        </span>
+                                        <span class="fr item-li-time">2025-10-15</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2485" target="_blank" title="全国各大高校针对亚太赛的官方报道，持续更新中..." class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">全国各大高校针对亚太赛的官方报道，持续更新中...                                        </span>
+                                        <span class="fr item-li-time">2024-10-29</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2479" target="_blank" title="2024年第十四届亚太地区大学生数学建模竞赛（中文赛项）创新奖答辩入围名单公布" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">2024年第十四届亚太地区大学生数学建模竞赛（中文赛项）创新奖答辩入围名单公布                                        </span>
+                                        <span class="fr item-li-time">2024-09-06</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2446" target="_blank" title="最新！21年亚太赛C题成功命中美赛E题，助力同学成功拿到美赛特等奖！" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">最新！21年亚太赛C题成功命中美赛E题，助力同学成功拿到美赛特等奖！                                        </span>
+                                        <span class="fr item-li-time">2022-11-20</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2444" target="_blank" title="亚太赛周边T恤联名设计征稿活动票选结果出炉！" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">亚太赛周边T恤联名设计征稿活动票选结果出炉！                                        </span>
+                                        <span class="fr item-li-time">2022-11-18</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2443" target="_blank" title="亚太赛官方最新发布：亚太赛优秀论文集即将出版！" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">亚太赛官方最新发布：亚太赛优秀论文集即将出版！                                        </span>
+                                        <span class="fr item-li-time">2022-11-18</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2442" target="_blank" title="数模论文发表经验指导课程上线！上交大博士带你全流程梳理 附赠论文写作资料包！" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">数模论文发表经验指导课程上线！上交大博士带你全流程梳理 附赠论文写作资料包！                                        </span>
+                                        <span class="fr item-li-time">2022-11-18</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2441" target="_blank" title="大赛最新福利：参赛即可申请加入北京图象图形学学会会员 ，享受众多会员权益" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">大赛最新福利：参赛即可申请加入北京图象图形学学会会员 ，享受众多会员权益                                        </span>
+                                        <span class="fr item-li-time">2022-11-18</span>
+                                    </a>
+                                </li> 
+                                                                <li>
+                                    <a href="/detail/2440" target="_blank" title="人民日报、各省教育厅针对亚太赛的专项报道！权威赛事再一次荣登官方媒体！" class="clearfix">
+                                        <span class="fl item-li-title">
+                                            <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">人民日报、各省教育厅针对亚太赛的专项报道！权威赛事再一次荣登官方媒体！                                        </span>
+                                        <span class="fr item-li-time">2022-11-18</span>
+                                    </a>
+                                </li> 
+                                                            </ul> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+</div>
+
+    <div class="footer">
+        <div class="footer_element clearfix">
+            <div class="concert-us fl">
+                <div class="footer_title">报名咨询</div>
+                <div class="footer_content">联系人 : 林老师</div>
+                <div class="footer_content">联系电话 : 15600483352</div>
+                <div class="footer_content">QQ群 : 892280268</div>
+                <div class="footer_content">报名链接 : https://www.saikr.com/vse/apmcm26</div>
+            </div>
+            <div class="concert-us fl">
+                <div class="footer_title">竞赛合作</div>
+                <div class="footer_content">联系人 : 林老师</div>
+                <div class="footer_content">联系电话 : 15600483352</div>
+                <div class="footer_content">竞赛邮箱 : apmcm@mathor.com</div>
+                <div class="footer_content">竞赛官网 : http://www.apmcm.org</div>
+            </div>
+            <div class="code-one fr">
+                <div class="code_title">微信扫码关注公众号</div>
+                <div class="code_phone"><img src="https://www.apmcm.org/static/img/apmcm21.jpg?v=2026060301" class="code_img" />
+                </div>
+            </div>
+        </div>
+        <!-- 备案 -->
+        <div class="footer_line">
+            <div class="footer_copy">©2026 亚太地区大学生数学建模竞赛组委会 版权所有</div>
+            <div class="footer_copy">技术支持 : 校苑数模&nbsp;&nbsp;<a href="http://beian.miit.gov.cn" target="_blank" style="color: #fff;">京ICP备17056887号-1</a> </div>
+        
+    </div>
+
+    <!-- 图片弹窗 -->
+        <div class="pinchzomm" id="pinchzomm">
+            <div class="pinch-zoom-container">
+                <a href="javascript:void(0);" class="d-icon js-d-icon"></a>
+                <div class="bigbox"><img src="" id="bigimg"></div>
+                <p class="name" id="name"></p>
+            </div>
+        </div>
+    <!-- 图片弹窗 end-->
+</div>
+</body>
+
+</html>
+<script src="https://www.apmcm.org/static/js/jquery-1.10.2.min.js?v=2026060301"></script>
+<script src="https://www.apmcm.org/static/apmcm/js/layui-v2.4.5/layui/layui.js?v=2026060301"></script>
+<script>
+(function() {
+    $(function() {
+        /* 公共 */
+        var $hNuBtn = $('#hNuBtn'),
+            $mNavCon = $('#mNavCon');
+        $hNuBtn.off('click').on('click', function() {
+            $mNavCon.toggleClass('active');
+        });
+        var nowYear = new Date().getFullYear(),
+            $nowYear = $('#nowYear');
+        $nowYear.text(nowYear);
+        /* 图片滚动 */
+        /* var speed = 30;
+        var demo2 = document.getElementById("demo2");
+        var demo = document.getElementById("demo");
+        var demo1 = document.getElementById("demo1");
+        demo2.innerHTML = demo1.innerHTML
+
+        function Marquee() {
+            if (demo2.offsetWidth - demo.scrollLeft <= 0)
+                demo.scrollLeft -= demo1.offsetWidth
+            else {
+                demo.scrollLeft++
+            }
+        }
+        var MyMar = setInterval(Marquee, speed)
+        demo.onmouseover = function() {
+            clearInterval(MyMar)
+        }
+        demo.onmouseout = function() {
+            MyMar = setInterval(Marquee, speed)
+        }; */
+    });
+})();
+</script><script type="text/javascript">
+
+$(function() {
+    $('.page-down').click(function(){
+        var $down_button = $(this); //类型
+        var seo_name = $(this).parent().attr('seo_name'); //类型
+        var $button = $('.'+seo_name+'_current_page');
+        var current_page = parseInt($button.text()); //获取当前页码
+        var next_page = current_page + 1;
+
+        var url = '/ajax_news_notice/'+seo_name+'/'+next_page;
+        $.ajax({
+            url : url,
+            type : 'get',
+            data : {},
+            dataType : 'json',
+            success : function(r){
+                console.log(r);
+                if(r.code == 0){ //成功
+                    var rolesList = r.data.list; 
+                    var rolesListHtml = "";
+
+                    if(rolesList != undefined && rolesList.length > 0){
+                        for(i in rolesList){
+                            rolesListHtml += 
+                            '<ul class="item-ul"> ' +
+                                '<li>' +
+                                    '<a href="/detail/'+rolesList[i].id+'" target="_blank" title="'+rolesList[i].title+'" class="clearfix"><span class="fl item-li-title"><img src="/static/img/yataisai/notice_icon@2x.png" class="item-horn">'+rolesList[i].title+'</span><span class="fr item-li-time">'+fmtDate(parseInt(rolesList[i].publish_time))+'</span>' +
+                                    '</a>'+
+                                '</li>'+
+                            '</ul>'; 
+                        }
+                    }else{ 
+                        $(".item-ul-"+seo_name).hide(); //列表隐藏 
+                    }
+
+                    $(".item-ul-"+seo_name).empty();
+		            $(".item-ul-"+seo_name).append(rolesListHtml);
+
+                    //改变页码值，以及做第一页、最后一页的样式判断
+                    $button.text(r.data.page);
+                    if(r.data.page >= r.data.total_page) {
+                        $down_button.attr('disabled', 'disabled');
+                        $down_button.addClass("btn-disabled");
+                    }
+
+                    if(r.data.page > 1) {
+                        $down_button.siblings().removeAttr('disabled');
+                        $down_button.siblings().removeClass("btn-disabled");
+
+                    }
+                }
+            }
+        });
+    });
+
+    $('.page-up').click(function(){
+        var $up_button = $(this); //类型
+        var seo_name = $(this).parent().attr('seo_name'); //类型
+        var $button = $('.'+seo_name+'_current_page');
+        var current_page = parseInt($button.text()); //获取当前页码
+        var prev_page = current_page - 1;
+
+        var url = '/ajax_news_notice/'+seo_name+'/'+prev_page;
+        $.ajax({
+            url : url,
+            type : 'get',
+            data : {},
+            dataType : 'json',
+            success : function(r){
+                console.log(r);
+                if(r.code == 0){ //成功
+                    var rolesList = r.data.list; 
+                    var rolesListHtml = "";
+
+                    if(rolesList != undefined && rolesList.length > 0){
+                        for(i in rolesList){
+                            rolesListHtml += 
+                            '<ul class="item-ul"> ' +
+                                '<li>' +
+                                    '<a href="/detail/'+rolesList[i].id+'" target="_blank" title="'+rolesList[i].title+'" class="clearfix"><span class="fl item-li-title"><img src="/static/img/yataisai/notice_icon@2x.png" class="item-horn">'+rolesList[i].title+'</span><span class="fr item-li-time">'+fmtDate(parseInt(rolesList[i].publish_time))+'</span>' +
+                                    '</a>'+
+                                '</li>'+
+                            '</ul>'; 
+                        }
+                    }else{ 
+                        $(".item-ul-"+seo_name).hide(); //列表隐藏 
+                    }
+
+                    $(".item-ul-"+seo_name).empty();
+                    $(".item-ul-"+seo_name).append(rolesListHtml);
+
+                    //改变页码值，以及做第一页、最后一页的样式判断
+                    $button.text(r.data.page);
+                    if(r.data.page < r.data.total_page) {
+                        $up_button.siblings().removeAttr('disabled');
+                        $up_button.siblings().removeClass("btn-disabled");
+                    }
+
+                    if(r.data.page == 1) {
+                        $up_button.attr('disabled', 'disabled');
+                        $up_button.addClass("btn-disabled");
+                    }
+                }
+            }
+        });
+    });
+
+    function fmtDate(time){
+        var data = new Date(time*1000);
+        var year = data.getFullYear();  //获取年
+        var month = formatFunc(data.getMonth() + 1);    //获取月
+        var day = formatFunc(data.getDate()); //获取日
+        time = year + "-" + month + "-" + day;
+        return time;
+    }
+
+    function formatFunc(str) {    //格式化显示
+        return parseInt(str) > 9 ? str : '0' + str;
+    }
+   
+})
+
+</script>

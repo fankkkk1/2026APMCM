@@ -1,0 +1,27 @@
+{
+  "scope": "offline Q2 curve reconstruction, not online feature extraction or true flow validation",
+  "spacings_s": [
+    5,
+    10,
+    20
+  ],
+  "penalties": [
+    1e-05,
+    0.001,
+    0.1
+  ],
+  "heldout_center_fractions": [
+    0.05,
+    0.25,
+    0.5,
+    0.8
+  ],
+  "heldout_points_per_block": 10,
+  "common_blocks_for_candidates": true,
+  "metric": "mean of four block RMSE values in m3",
+  "scale_leakage_prevention": "replace hidden C by interpolation from retained observations before any numerical update-scale computation; hidden values used only for scoring",
+  "selection": "among candidates within 2% of minimum heldout RMSE prefer wider knot spacing then larger penalty",
+  "threshold_meaning": "2% is a declared parsimony rule, not statistical equivalence",
+  "runtime_warning_rule": "IRLS hitting iteration cap is recorded and excluded from accepted candidate selection",
+  "code_sha256": "f62c4fbc44091221d03da10d673b492e5d12824fad4ec5c33c603ee0bbea31bb"
+}

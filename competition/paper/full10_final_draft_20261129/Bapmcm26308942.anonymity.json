@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "before_sha256": "203db696adc7f655e29be26ae11ec11c035f4320cca9094ab1f13edbf2d3aa3b",
+  "after_sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+  "native_document_xml_unchanged": true,
+  "changes": [
+    {
+      "part": "[Content_Types].xml",
+      "edited_metadata_nodes": 2
+    },
+    {
+      "part": "_rels/.rels",
+      "edited_metadata_nodes": 1
+    },
+    {
+      "part": "word/_rels/document.xml.rels",
+      "edited_metadata_nodes": 1
+    },
+    {
+      "part": "word/settings.xml",
+      "edited_metadata_nodes": 4
+    },
+    {
+      "part": "docProps/core.xml",
+      "edited_metadata_nodes": 6
+    },
+    {
+      "part": "docProps/custom.xml",
+      "change": "removed unrelated inherited custom metadata"
+    },
+    {
+      "part": "customXml/itemProps1.xml",
+      "change": "removed unrelated inherited custom metadata"
+    },
+    {
+      "part": "customXml/item1.xml",
+      "change": "removed unrelated inherited custom metadata"
+    },
+    {
+      "part": "customXml/_rels/item1.xml.rels",
+      "change": "removed unrelated inherited custom metadata"
+    },
+    {
+      "part": "docProps/app.xml",
+      "edited_metadata_nodes": 2
+    }
+  ],
+  "scope": "Metadata only; no personal values copied into this report. Run after Word field update and before read-only PDF export."
+}

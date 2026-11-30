@@ -1,0 +1,31 @@
+{
+  "onset_mae_progress": 3.2136267097451814,
+  "onset_mae_constant": 7.066666666666667,
+  "all10_onset_k_fits": [
+    {
+      "threshold": 0.5,
+      "k": 103.5257196300079
+    },
+    {
+      "threshold": 1.0,
+      "k": 110.86898797861518
+    },
+    {
+      "threshold": 2.0,
+      "k": 118.59330709916573
+    },
+    {
+      "threshold": 3.0,
+      "k": 125.8638960107532
+    },
+    {
+      "threshold": 5.0,
+      "k": 143.4941217737221
+    }
+  ],
+  "clock_common_targets": 10785,
+  "labels": 13589,
+  "masked_labels": 13446,
+  "horizon_common_targets": 12389,
+  "script_sha256": "962c6a5ad9ca543fbfd27f2b45efee54467529757c499c33d24b29a5c8c5caa4"
+}

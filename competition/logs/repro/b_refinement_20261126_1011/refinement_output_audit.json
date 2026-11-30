@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "run": "causal_coarse_v1",
+      "oof_rows": 167380,
+      "per_heat_gas_records_checked": 504,
+      "oof_sha256": "7646e8e283a7f6ad8d31340e54a3dc481d0c59b1564a820b65baaade3bf25adc",
+      "status": "PASS"
+    },
+    {
+      "run": "common_horizon_v1",
+      "oof_rows": 264720,
+      "per_heat_gas_records_checked": 864,
+      "oof_sha256": "708214678462d94b44da734850a7683184b4ae4262c22e5037ce81648fccf9cc",
+      "status": "PASS"
+    },
+    {
+      "run": "featurebank93_v1",
+      "oof_rows": 72660,
+      "per_heat_gas_records_checked": 216,
+      "oof_sha256": "249f86cbff9446c37fe0fd51b1016ed4c95a5518e89a339f322bc32708216a49",
+      "status": "PASS"
+    }
+  ],
+  "nested_choices_checked": 72,
+  "onset_predictions_independently_reestimated": 405,
+  "input_hashes_checked": 10,
+  "scope": "Independent raw-array and numeric table replay; not a full independent model refit",
+  "code_sha256": "40c5b0cb0b2f8d467bb09556427173737bfaebb33d1ea9e92b2af9e023fd213a"
+}

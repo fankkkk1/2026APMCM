@@ -1,0 +1,225 @@
+{
+  "status": "PASS_NUMERIC_AND_RENDER_SOURCE",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewed_at_utc": "2026-11-26T13:55:30.734614+00:00",
+  "sections": 12,
+  "numeric_claim_checks": [
+    {
+      "section": "1",
+      "values": [
+        "0.0065",
+        "0.5384"
+      ],
+      "source": "gain_macro.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "2",
+      "values": [
+        "0.2881",
+        "0.3153",
+        "0.3274"
+      ],
+      "source": "lowrank_macro_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "3",
+      "values": [
+        "12.674",
+        "25.312"
+      ],
+      "source": "physical_curvature_heat_envelope.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "4",
+      "values": [
+        "3.214",
+        "7.067"
+      ],
+      "source": "early_flow_origin_sensitivity.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "5",
+      "values": [
+        "3.034",
+        "10.704",
+        "3.448",
+        "12.662"
+      ],
+      "source": "clock_macro_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "6",
+      "values": [
+        "2.243",
+        "6.152",
+        "3.762",
+        "11.265",
+        "2.439",
+        "6.886"
+      ],
+      "source": "ablation_v1 macro_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "6a",
+      "values": [
+        "3.116",
+        "8.157",
+        "2.243",
+        "6.152",
+        "2.314",
+        "6.566"
+      ],
+      "source": "time_baseline_v1 macro_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "7",
+      "values": [
+        "2.303",
+        "6.405",
+        "2.252",
+        "6.505"
+      ],
+      "source": "residual_v1 macro_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "8",
+      "values": [
+        "2.344",
+        "7.004",
+        "2.303",
+        "6.405"
+      ],
+      "source": "representation_macro.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "9",
+      "values": [
+        "6.581",
+        "33.457",
+        "2.487",
+        "8.140"
+      ],
+      "source": "domains_v1 macro_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "section": "10",
+      "values": [
+        "2.834",
+        "10.174",
+        "3.109",
+        "10.562"
+      ],
+      "source": "prelabel_all_scores_inherited.csv",
+      "status": "PASS"
+    }
+  ],
+  "bound": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\论文修订建议_中英对照.md",
+      "sha256": "a0b89626fcf1058be8954d6d1c4825838beffe7f73509ac0a1846d063fc105e5"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_macro.csv",
+      "sha256": "a029351ac9fda72bb945f69c9291efcb6d5feb1b6f39be2f0a33491743b6cfb4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\natural_gain_totals.csv",
+      "sha256": "f1f918e4427661dc5eef1abc1e1c7a5e73ecbc29efe180bbe57a9c58f4a368e6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_macro_metrics.csv",
+      "sha256": "d465c503e362051ca075dbad4a44023b02aac92cfe610caccf22c687ac596712"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\physical_curvature_heat_envelope.csv",
+      "sha256": "32ef0421af8d2185c56022577105842fe8e7746dad461133053b4a4045627834"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\early_flow_origin_sensitivity.csv",
+      "sha256": "b394c429597b1c6d7b21160bad1c28a776335e655fec5af453e6b634ec2ed603"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_macro_metrics.csv",
+      "sha256": "8132b23bcc6c15e187863ec76b65617697c42847f43db12bed4a222a18ef3cc9"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_responder_comparison.csv",
+      "sha256": "7add8fa29ccc6cfaaa01e5cd8989026f67db3da0c6af0fc3802ccd7c4edbb869"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\time_baseline_v1\\macro_metrics.csv",
+      "sha256": "3161a398e9f76d9bd4208e1767ee24d502217b7e39305e013e92ccc9fbf64698"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\residual_v1\\macro_metrics.csv",
+      "sha256": "eb606f55934d1e928dd40f9fb874a47b980643981edf8997f1b46eb2247a3add"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\domains_v1\\macro_metrics.csv",
+      "sha256": "b2428eba251d0879c9f942fc84c4b2e6b29fa9ad41bcb2787fd419b2a6128265"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\prelabel_all_scores_inherited.csv",
+      "sha256": "2eafdd73ca6eb592e32b14ac8512b509ced2a8187c8ed858d28150d4f45d4a2a"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\论文修订建议_中英对照_data_bindings.json",
+      "sha256": "9f3b2e7fd767f66b0f5574a51cd91a0c3d05cac641e6f953ec0ebbc29c5f3ee4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\replayed_onset_macro.csv",
+      "sha256": "40d566d009270e37cf85ac737ccbffb18054b2fcd206b6a3ab0c44c1548252cd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\render_final_notes_v3.json",
+      "sha256": "2de621f6f74b9fe2d08b2e0091aa076479f621b19096360399de2b9ab768c83e"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\reports\\B_manuscript_revision_notes_final_notes_v3.pdf",
+      "sha256": "746ffec2ae0ea12175e6ac35e478f7097098076dc54c4e57780905d4c439cb5a"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text_characters": 3386,
+      "preview": "competition\\research\\b_deep5h_20261126\\qa\\final_notes_v3\\page_01.png"
+    },
+    {
+      "page": 2,
+      "text_characters": 3827,
+      "preview": "competition\\research\\b_deep5h_20261126\\qa\\final_notes_v3\\page_02.png"
+    },
+    {
+      "page": 3,
+      "text_characters": 1754,
+      "preview": "competition\\research\\b_deep5h_20261126\\qa\\final_notes_v3\\page_03.png"
+    }
+  ],
+  "visual_acceptance": "Separate actual page viewing required",
+  "semantic_review": [
+    "Optical task retained; oxygen and time controls remain predictive comparisons rather than causal effects.",
+    "Nonnegative spline integral is fitted to C; no flow truth or physical confidence interval claimed.",
+    "Clock aligned model uses oxygen for alignment; state dimension686, response-specific preference, inner selection and common support explicit.",
+    "Nested residual limitations, mixed gas results and adverse transfer results preserved.",
+    "Historical prelabel evidence is one heat; new methods developmental. Formal manuscript/submission, human authorship declarations and later embedding outside acceptance."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_clock_standalone_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:54:07.381272+00:00",
+  "scope": "Standalone actual MATLAB clock-figure values, color, grayscale and final-width PDF150 review; final report embedding is accepted separately.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "evidence": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\clock_figure_v1\\data_export_checks.json",
+      "sha256": "bff4289d49dae22f07bb32e7fb483f6919f55ed955d872eca1efd0713fd41a93"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\clock_figure_v1\\native_objects.json",
+      "sha256": "26370675efcc9bd201175a741de00b73f9ad8e0ede06dde7df193c69c2082b16"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\clock_figure_v1\\native_pdf150.png",
+      "sha256": "9099717c063a02efa83f950926bcbc51349cd9665fa2f4e412e6004dcebcbd1d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\check_clock_figure.py",
+      "sha256": "bd082f2d21f7cdf623f85921ee423dd6586e48d2fbf98b8fa6c163e429f64bc3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\inspect_clock_figure.m",
+      "sha256": "37c254c3656827c26c956da322ae233260e613e463f26e3aa1a4cd448c58e435"
+    }
+  ],
+  "actual_checks": [
+    "Saved .fig read using MATLAB openfig; 24 heatmap values, ten bar values and twenty scatter values independently matched saved CSV inputs.",
+    "Color PNG, grayscale PNG and the 150dpi preview of the native 160.161mm PDF were each actually viewed. Text, axes, symbols, heatmap scale, zero reference, negative and positive changes are readable and unclipped.",
+    "The 1890 by 1831 PNG and 7.5pt searchable PDF text were measured; actual height155.222mm and width160.161mm reflect export-point rounding.",
+    "Circle/square and vertical offsets preserve gas identity in grayscale. Bar axis includes zero. Heatmap has embedded raster cells and is not described as universally vector."
+  ],
+  "qa_rework": [
+    "Initial PowerShell quoting failed to create the QA MATLAB script, and a missing-file MATLAB launch exited1. These were reviewer orchestration errors, affected no author artifact and were followed by the correctly saved script and actual successful MATLAB exit0."
+  ],
+  "figure_reviews": [
+    {
+      "figure_id": "result_q2_clock_profiles",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 155.22222222222223,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "manuscript_embedding": "PENDING_FINAL_REPORT_COMPONENT",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT_COMPONENT",
+      "scientific_scope": "24-cell fold-normalized excess-loss mean, ten near-optimum counts and twenty same-state paired RMSE changes. Near sets are descriptive, not physical confidence regions; positive unfavorable changes are retained."
+    }
+  ],
+  "remaining": [
+    "Final report embedding/caption component",
+    "Research addendum overall P2"
+  ]
+}

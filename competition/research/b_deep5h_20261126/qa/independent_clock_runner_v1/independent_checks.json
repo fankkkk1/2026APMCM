@@ -1,0 +1,54 @@
+{
+  "actual_minimal_CLI_exit_code": 0,
+  "real_controls": {
+    "rows": 1338,
+    "zero_state_equals_instantaneous_state": true,
+    "oxygen_and_zero_direct_fit_tolerance": 1e-12
+  },
+  "actual_pilot_import": {
+    "rows_after_budget_filter": 4672,
+    "receiver_rows": 1168,
+    "source_provenance_verified": true,
+    "rejected_field_corruptions": [
+      "prediction_raw:nan",
+      "prediction_raw:inf",
+      "prediction:-1.0",
+      "quality_keep:False",
+      "origin_time_s:-1.0",
+      "origin_C_m3:-1.0",
+      "horizon_s:1.0",
+      "truth:-999.0",
+      "gas:unknown",
+      "model:unknown",
+      "study:wrong"
+    ],
+    "missing_duplicate_rejected": true,
+    "unwanted688_not_in_filtered_rows": true
+  },
+  "mock_resume_evaluator": {
+    "scope": "Constant mock predictions on real receiving keys; orchestration only, not a scientific fit.",
+    "new_select_calls": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "pilot_fold_select_calls": 0,
+    "choice_fold_count": 10,
+    "prediction_rows": 64710,
+    "no_duplicate_keys": true,
+    "all_ten_fold_models_and_controls_covered": true,
+    "688_rows_excluded": true,
+    "source_corruption_guards": true
+  },
+  "status": "PASS",
+  "seconds": 29.28902129999915,
+  "timestamp_utc": "2026-11-26T12:22:37.571838+00:00",
+  "source_sha256": "198012fb8bd8609215f820bea3645619ae2e82913e7b639f3a0c428f1b1b47cb",
+  "scope": "New pilot reuse,zero/C controls,coverage and import guard logic only. Frozen ClockData remains covered by P1_deltaD. No real remaining-nine-fold scan or performance claim."
+}

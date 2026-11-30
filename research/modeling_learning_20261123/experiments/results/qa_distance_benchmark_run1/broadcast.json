@@ -1,0 +1,42 @@
+{
+  "method": "broadcast",
+  "status": "equivalent_on_saved_input",
+  "seconds_all": [
+    0.04248760000336915,
+    0.040012099998421036,
+    0.04285919999529142,
+    0.0433569999950123,
+    0.041925800003809854,
+    0.043002999998861924,
+    0.041330699998070486
+  ],
+  "seconds_min": 0.040012099998421036,
+  "seconds_median": 0.04248760000336915,
+  "timeit_gc": "disabled by timeit; same setup for every method",
+  "traced_peak_increment_bytes": 120001288,
+  "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+  "worker_memory_info": {
+    "rss": 39534592,
+    "vms": 666386432,
+    "num_page_faults": 274292,
+    "peak_wset": 159526912,
+    "wset": 39534592,
+    "peak_paged_pool": 217168,
+    "paged_pool": 217168,
+    "peak_nonpaged_pool": 21344,
+    "nonpaged_pool": 20936,
+    "pagefile": 666386432,
+    "peak_pagefile": 786677760,
+    "private": 666386432
+  },
+  "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+  "largest_delta_array_bytes": 57600000,
+  "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+  "max_abs_distance_difference": 0.0,
+  "indices_equal": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "psutil": "7.2.2"
+  }
+}

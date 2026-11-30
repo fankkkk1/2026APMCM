@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-26T09:47:18.813034+08:00",
+  "purpose": "Fixed comparison criteria before seeing another external model proposal; no external model result is assumed",
+  "blind_heat": "6B03205",
+  "label_source": "Original nine heat gas arrays; units m3/s; no smoothing of main evaluation labels",
+  "outer_validation": "Nine leave-one-heat-out folds",
+  "inner_validation": "Training heat groups only; per-fold preprocessing, lag and component selection isolated",
+  "horizons_s": [
+    0,
+    20
+  ],
+  "information_budgets": [
+    "optical only",
+    "current/past oxygen plus current relative time",
+    "optical plus declared current/past oxygen and time"
+  ],
+  "primary_outputs": [
+    "per-heat MAE and RMSE per gas",
+    "equal-heat macro mean and worst heat"
+  ],
+  "secondary_outputs": [
+    "observed target-window volume error in m3",
+    "per-heat absolute relative window-volume error when denominator nonzero",
+    "negative raw output fraction",
+    "transition-window error and measured inference latency when actually run"
+  ],
+  "comparison_support": "For a fixed horizon and input budget, align all compared methods to identical target times; disclose discarded starts/ends and do not compare lag candidates on different easier subsets",
+  "no_leakage": [
+    "No blind gas placeholder labels",
+    "No future spectrum, gas, oxygen, full-heat final duration or final oxygen as a feature",
+    "Causal filter state resets at heat start",
+    "Lag calibrated only on training heats",
+    "No random row split of a heat"
+  ],
+  "source_proxy": "Cannot validate physical source-gas truth using only shifted receiver labels; same receiver forward-consistency support required",
+  "ranking": "No single overall winner or post-hoc gas weights; present per-gas and pointwise/integral tradeoffs",
+  "development_boundary": "All nine labeled heats have been reused in structural development; within-study nesting does not recreate an untouched final test",
+  "holdout_blind": "No ground-truth accuracy claim is possible for Attachment 1 with current supplied labels"
+}

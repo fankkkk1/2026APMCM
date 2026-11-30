@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "proposal_count": 53,
+  "accepted_count": 46,
+  "boundary_proposals": 47,
+  "boundary_accepted": 40,
+  "reverted_count": 7,
+  "rule": "At native first/last 15 frames, veto iff both absolute-log1p context distances do not improve after the proposed temporal repair; ties retain the record.",
+  "donor_support": "Other same-grid heats only; target heat excluded; fixed ridge penalty .01; shared wavelength context acknowledged.",
+  "injected_nodes_per_method": 960,
+  "seed": 2026112707,
+  "elapsed_s": 77.10272850000001,
+  "code_sha256": "dd275056da12a21860d160e43e1e18f116dd0b052fd6e21592f7457affcf2ed3",
+  "unchanged_prediction_files": {
+    "results\\macro_metrics.csv": "a6a1fbdb421c9a70b014fb57d7aa2d960091653cd265156803697fa6c141214b",
+    "results\\window_macro.csv": "e9e8146a98306a745fe11d0adb0509edcf7cd86818a85499360f9d7c63dc7592",
+    "results\\predictions.csv": "24c0a185faf145cbcdae788e60c6925dfafaaa2a4bb972548c2f8bed4a2d2377"
+  },
+  "limitation": "The decision closes data processing. Paired perturbations test recovery of recorded values and do not identify unknown natural clean intensities."
+}

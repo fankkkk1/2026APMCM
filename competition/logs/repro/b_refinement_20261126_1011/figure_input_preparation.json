@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "figures": 3,
+  "plotting_backend": "MATLAB only",
+  "inputs": [
+    {
+      "path": "competition\\results\\b_refinement_20261126\\Q1_blocks.csv",
+      "sha256": "794a05330cf6838881d26bbeb8c1601201f97056abaf6823f8372e81422352af"
+    },
+    {
+      "path": "competition\\results\\b_refinement_20261126\\Q2_local_sensitivity.csv",
+      "sha256": "6c90ae7b341dfb7385c9c0f8de8271e4e03b72f3392b48518e50fc51560080a8"
+    },
+    {
+      "path": "competition\\results\\b_refinement_20261126\\Q2_onset.csv",
+      "sha256": "b8caf78bb3b695cbb6102309d54a26396417590dbd59f4bb39df854690a8f89a"
+    },
+    {
+      "path": "competition\\results\\b_refinement_20261126\\Q3_horizons.csv",
+      "sha256": "1d6899a172d5a42dd216e40395ea0f0909ab66d7939b2e07f76ad2f92efe8b93"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_nested.py",
+      "residual",
+      "--output",
+      "residual_v1",
+      "--horizons",
+      "0",
+      "20",
+      "60"
+    ],
+    "started_utc": "2026-11-26T10:16:21.142789+00:00",
+    "finished_utc": "2026-11-26T10:23:50.508032+00:00",
+    "seconds": 449.36492089999956,
+    "returncode": 0,
+    "source_sha256": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5",
+    "log": "competition/research/b_deep5h_20261126/logs/residual_v1.log",
+    "log_sha256": "ddf8786746c3b18eff539fbd17240b63140d19228f13d4c0b42c7b8730cdfbff"
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_nested.py",
+      "gating",
+      "--output",
+      "gating_v1",
+      "--horizons",
+      "0",
+      "20",
+      "60"
+    ],
+    "started_utc": "2026-11-26T10:23:50.511022+00:00",
+    "finished_utc": "2026-11-26T10:26:49.904144+00:00",
+    "seconds": 179.39282729999832,
+    "returncode": 0,
+    "source_sha256": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5",
+    "log": "competition/research/b_deep5h_20261126/logs/gating_v1.log",
+    "log_sha256": "2fc87cbe981edc0ced2af6d0bce9c3a8d205befdecf8bd299b9d58df2a4a7e93"
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "fixed",
+      "--output",
+      "ablation_v1"
+    ],
+    "started_utc": "2026-11-26T10:26:49.909127+00:00",
+    "finished_utc": "2026-11-26T10:31:17.173661+00:00",
+    "seconds": 267.26478119999956,
+    "returncode": 0,
+    "source_sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2",
+    "log": "competition/research/b_deep5h_20261126/logs/ablation_v1.log",
+    "log_sha256": "ce26b6c832811edc75cca47793c45305a64a34d2450ae711305f53fedf33d05f"
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "nested",
+      "--output",
+      "feature_selection_v1",
+      "--horizons",
+      "0",
+      "20",
+      "60"
+    ],
+    "started_utc": "2026-11-26T10:31:17.175703+00:00",
+    "finished_utc": "2026-11-26T10:39:59.340331+00:00",
+    "seconds": 522.1644672000039,
+    "returncode": 0,
+    "source_sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2",
+    "log": "competition/research/b_deep5h_20261126/logs/feature_selection_v1.log",
+    "log_sha256": "d1adf917872ec855b5d525942d1599648c8e4f4d6ae7c0a35ef3c530a46e0078"
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "domains",
+      "--output",
+      "domains_v1"
+    ],
+    "started_utc": "2026-11-26T10:39:59.343322+00:00",
+    "finished_utc": "2026-11-26T10:40:22.842304+00:00",
+    "seconds": 23.498530999997456,
+    "returncode": 0,
+    "source_sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2",
+    "log": "competition/research/b_deep5h_20261126/logs/domains_v1.log",
+    "log_sha256": "ad586cba7f2e151fbd810be5a31fcf934d95cb55a0e2ff26d73836fd6457cdad"
+  }
+]

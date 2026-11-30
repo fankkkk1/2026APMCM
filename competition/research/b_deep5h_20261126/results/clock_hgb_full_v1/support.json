@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "rows": 10785,
+  "same_keys_as_parent": true,
+  "counter_envelope_changes": {
+    "6B03205": 0,
+    "6B03206": 0,
+    "6B03270": 0,
+    "6B03271": 0,
+    "6C02057": 0,
+    "6C02058": 0,
+    "6C02059": 0,
+    "6C02060": 0,
+    "6C02107": 0,
+    "6C02108": 0
+  },
+  "support": [
+    {
+      "heat": "6B03205",
+      "n_receipts": 1168,
+      "first_receipt_s": 155.5,
+      "last_receipt_s": 739.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03206",
+      "n_receipts": 1002,
+      "first_receipt_s": 154.5,
+      "last_receipt_s": 655.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03270",
+      "n_receipts": 1102,
+      "first_receipt_s": 155.5,
+      "last_receipt_s": 706.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03271",
+      "n_receipts": 1110,
+      "first_receipt_s": 155.0,
+      "last_receipt_s": 709.5,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02057",
+      "n_receipts": 619,
+      "first_receipt_s": 78.0,
+      "last_receipt_s": 387.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02058",
+      "n_receipts": 1077,
+      "first_receipt_s": 133.0,
+      "last_receipt_s": 671.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02059",
+      "n_receipts": 1269,
+      "first_receipt_s": 143.0,
+      "last_receipt_s": 777.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02060",
+      "n_receipts": 1086,
+      "first_receipt_s": 143.5,
+      "last_receipt_s": 686.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02107",
+      "n_receipts": 1169,
+      "first_receipt_s": 145.0,
+      "last_receipt_s": 729.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02108",
+      "n_receipts": 1183,
+      "first_receipt_s": 139.0,
+      "last_receipt_s": 730.0,
+      "same_for_all_candidates": true
+    }
+  ],
+  "dimensions": [
+    686,
+    688
+  ],
+  "candidates": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      50.0
+    ],
+    [
+      0.0,
+      100.0
+    ],
+    [
+      0.0,
+      150.0
+    ],
+    [
+      0.0,
+      250.0
+    ],
+    [
+      0.0,
+      400.0
+    ],
+    [
+      10.0,
+      0.0
+    ],
+    [
+      10.0,
+      50.0
+    ],
+    [
+      10.0,
+      100.0
+    ],
+    [
+      10.0,
+      150.0
+    ],
+    [
+      10.0,
+      250.0
+    ],
+    [
+      10.0,
+      400.0
+    ],
+    [
+      20.0,
+      0.0
+    ],
+    [
+      20.0,
+      50.0
+    ],
+    [
+      20.0,
+      100.0
+    ],
+    [
+      20.0,
+      150.0
+    ],
+    [
+      20.0,
+      250.0
+    ],
+    [
+      20.0,
+      400.0
+    ],
+    [
+      30.0,
+      0.0
+    ],
+    [
+      30.0,
+      50.0
+    ],
+    [
+      30.0,
+      100.0
+    ],
+    [
+      30.0,
+      150.0
+    ],
+    [
+      30.0,
+      250.0
+    ],
+    [
+      30.0,
+      400.0
+    ]
+  ]
+}

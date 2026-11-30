@@ -1,0 +1,63 @@
+{
+  "run_id": "b_deep5h_clock_plot_20261126",
+  "command": "& 'E:/Program Files/MATLAB/R2026b/bin/matlab.exe' -batch \"addpath('C:/Users/DELL/Documents/ChatGPT/2026APMCM/competition/research/b_deep5h_20261126/src');plot_phase2('C:/Users/DELL/Documents/ChatGPT/2026APMCM','C:/Users/DELL/Documents/ChatGPT/2026APMCM/competition/research/b_deep5h_20261126','clock');\" -logfile 'competition/research/b_deep5h_20261126/logs/matlab_clock_final_v1.log'",
+  "seed": "Not applicable to deterministic plotting",
+  "inputs_sha256": {
+    "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+    "utils\\apply_publication_style.m": "0b829c059c69fdb6e7548bd056e35a6621c0602722e8fffb65f3c0f3b9fcdd51",
+    "utils\\export_publication_figure.m": "533f84a70ce6ef8a8e78ab813f5801dd4d4918421841582054801c9fd601b9b3",
+    "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+    "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+    "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7"
+  },
+  "parameters": {
+    "mode": "clock",
+    "width_mm": 160,
+    "height_mm": 155,
+    "dpi": 300
+  },
+  "outputs_sha256": {
+    "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.png": "4e9de8daccb27cb60e8066e0e6030043c93f69950686afbd81bfdee0e1156a10",
+    "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.svg": "d4c5dba91324b59f93b0e02ef9e5c2d5f52ddd82dd3b825db0701deb2d23b111",
+    "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.pdf": "7c95b549fc48debdd78526abd91ef3960282bf07c608b793cb765de054341339",
+    "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.fig": "fdc3ad90f02a1c53a1f84f535b94ffd71a11e336b4550ccb7b61fe577ddfa8cf",
+    "competition\\research\\b_deep5h_20261126\\figures\\_qa\\result_q2_clock_profiles_grayscale.png": "a3362596291649e652ef39ae9ad50aa6a18356dbef862f65d3d56aab734e8b34"
+  },
+  "started_at": "Exact process start timestamp was not separately measured",
+  "elapsed_seconds": "Not measured; completion-poll wall time is not substituted for process duration",
+  "dependency_lock": "requirements-modeling.lock.txt",
+  "validation_and_limitations": "Actual export command completed successfully; empty logs contain no printed text and are not the exit evidence. Data/color/grayscale/native-PDF and report acceptance are independently bound in QA receipts.",
+  "record_type": "actual_observed_MATLAB_execution_receipt",
+  "observed_terminal_completion": {
+    "session_id": 48599,
+    "exit_code": 0,
+    "evidence": "Actual terminal tools.write_stdin completion returned exit_code0; this receipt records that observed result without rerunning the export"
+  },
+  "console_logs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_clock_final_v1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty": true
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_clock_launch_v1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty": true
+    }
+  ],
+  "matlab_version": "R2026b",
+  "execution_environment": {
+    "path": "setup_validation\\environment_paths.json",
+    "sha256": "a85fe6671682ba8d4179d3eb2e00ff005b2fc8bbf93c0f9844471e6bc290d3cf",
+    "bytes": 1427
+  },
+  "recorded_at_utc": "2026-11-26T14:01:04.802143+00:00",
+  "template": {
+    "path": "competition\\logs\\repro\\run.template.json",
+    "sha256": "bdfea970cce704300e9e0a1dcfb5114882c55a3473397f98521ae05ca94f58e8",
+    "bytes": 305
+  },
+  "source_sha256": "a9f160dc2f7d9cdb3a72e0019825d4bf6f9e3327fc23b8544a05864f524e66e6"
+}

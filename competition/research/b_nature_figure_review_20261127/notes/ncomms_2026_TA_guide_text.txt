@@ -1,0 +1,523 @@
+PDF PAGE 1
+   Comment
+
+
+
+
+
+                                                                                                        https://doi.org/10.1038/s41467-026-73511-4
+  A guide to transient absorption spectroscopy
+   for porous crystalline materials in
+   photocatalysis
+
+
+
+      Alexander J. King, Liangji Chen, Andrew B. Maurer & Jier Huang                                 Check for updates
+
+      Transient absorption spectroscopy has become   timescales from sub-picoseconds to milliseconds or longer. Few
+     an increasingly accessible method for probing     techniques can resolve the transient intermediates involved across this
+                                                                    broad temporal window, yet understanding their evolution is essential
+      the fundamental mechanisms of photocatalytic    for uncovering the catalytic mechanisms to further accelerate the
+      reaction and has provided important mechan-     photocatalytic applications of MOFs and COFs16. Transient absorption
+                                                                          (TA) spectroscopy, which is a powerful technique that can capture
+        istic insights across a wide range of systems.                                                                            intermediate species with high temporal resolution, have demon-
+     However, recent studies on metal-organic fra-      strated to be highly effective in elucidating the photophysical pro-1234567890():,;                 1234567890():,;                                                                         cesses (e.g., excited state, charge transfer and separated state) that     mework and covalent-organic framework based
+                                                                     govern photocatalytic efﬁciency and deﬁne  overall  rate-limiting
+      photocatalysts employ transient absorption           steps17–19. This capability extends to the ﬁeld of MOF and COFs, as
+      primarily as a supplementary characterization     reﬂected by the growing number of studies utilizing TA spectroscopy
+                                                                            to probe the excited state (ES) and CS dynamics, providing key insight
+      technique rather than as a tool for gaining                                                                                 into the photocatalytic mechanism under working conditions17.
+      mechanistic insight. This perspective identiﬁes        Although these efforts have advanced the fundamental under-
+      recurring limitations in current practices and      standing of photophysical processes involved in photocatalysis, many
+                                                                            recent works have yet to take full advantage of TA spectroscopy.
+      outlines strategies for more deliberate applica-    Ultimately, limiting the ability to disentangle the rich ES evolution and
+      tion of transient absorption spectroscopy in      CS dynamics inherent to these materials. In many recent studies that
+      photocatalysis. By emphasizing clarity in data     use TA spectroscopy, this technique is used primarily as a supple-
+                                                                    mentary characterization tool that serves as either a check box to
+      presentation and interpretation, we aim to ele-    publish the paper or support the authors’ narrative rather than to
+      vate transient absorption spectroscopy from a     investigate the material’s photophysical characteristics in a sub-
+                                                                                   stantive way. In this comment, we highlight some recurring patterns
+      routine characterization tool to a powerful       we observed in recent literature that have limited the scientiﬁc impact
+     approach for elucidating mechanistic photo-       of femtosecond (fs) and nanosecond (ns) TA studies on MOF and COF
+      physics of framework materials that govern their   systems. Our aim is not to criticize the existing work, but to identify
+                                                                           these recurring themes, offer improved strategies on data presenta-
+      photocatalytic performance.                               tion and interpretation, and clarify how TA spectroscopy can be more
+                                                                                      effectively applied to these materials to advance the fundamental
+      Two forefront classes of crystalline porous materials, namely metal-   understanding of the photocatalytic mechanism.
+        organic frameworks (MOFs) and covalent-organic frameworks (COFs),
+        have successfully emerged over the past three decades and have rapidly  Working principles of transient absorption spectroscopy
+       become essential platforms for advancing research in environmental  TA spectra are differential absorbance measurements that track the
+        remediation and energy-related ﬁelds1–3. Their growing prominence is   sample’s absorption after excitation. The transient absorption signal,
+          largely attributed to their exceptional structural features, such as peri-   ΔA(λ, Δt), is measured as a function of probe wavelength (λ) and pump-
+        odic architectures, high surface area, tunable pore structures, and ver-   probe delay time (Δt), resulting in a time-resolved spectral map. Here,
+          satile chemical functionalities1,2,4–6, enabling broad applications in gas  ΔA is deﬁned as the difference in probe absorption measured with and
+         separation, catalysis, and energy storage and conversion7–11. In parti-   without photoexcitation from a pump pulse (Equation 1):
+          cular, their extended (often d-π/π-conjugated) networks facilitate efﬁ-
+         cient light harvesting and charge separation (CS), which positions them               ΔAðλ, ΔtÞ = Apump onðλ, ΔtÞ  Apump offðλ, ΔtÞ:              ð1Þ
+         at the forefront of emerging photocatalytic materials9,12–15. Indeed, MOF-
+       and COF-based materials already show promise across light-driven H₂       While the TA signal is deﬁned by this relationship, experimental
+        production via water splitting, CO₂ reduction, organic synthesis, H₂O₂   conﬁgurations can vary depending on the time delay (Δt) being pro-
+         generation, and pollutant degradation10,13,17.                           bed. Ultrafast processes occurring on the femtosecond to picosecond
+         A central challenge in these photocatalytic reactions lies in the   timescale typically require short laser pulses and are commonly
+        complexity  of  multielectron  redox  processes  that  often  span   accessed using optical delay lines within the pump–probe beam path.
+
+     nature communications                                                                       (2026)17:5280 |            1
+
+PDF PAGE 2
+Comment
+
+
+
+
+
+In contrast, longer timescales in the nanosecond to microsecond  GSB and SE  signals and  their  evolution.  In  addition,  spectro-
+regime are often measured using alternative approaches, such as   electrochemistry can help identify absorption signatures of oxidized
+electronically controlled probe delays or continuous-wave (CW) probe   or reduced species, which may manifest as PIA features in TA spectra.
+sources. Regardless of the temporal regime, TA spectra share several   Origins and the interpretation of the TA signal is provided wonderfully
+common spectral features that arise from transient species. In general,  by Zhao et al.18.
+TA spectra typically comprise three primary contributions: ground-
+state bleach (GSB), photo-induced absorption (PIA), and stimulated  Common limitations in current transient absorption prac-
+emission (SE) (Fig. 1). Photoexcitation depletes the ground state and   tices on MOFs/COFs
+generates photoinduced products that give rise to these competing   As described above, TA spectroscopy appears conceptually straight-
+transitions. GSB and SE appear as negative signals (ΔA < 0), whereas   forward. However, translating this into practice requires careful con-
+PIA appears as a positive signal (ΔA > 0). Speciﬁcally in molecular fra-   sideration of pulse characteristics, precise alignment of delay stages,
+meworks, whether the electronic structure should be viewed as a   synchronized detection systems, and sample handling. Advances in
+collection of uncoupled or weakly coupled chromophores or as an   ultrafast instruments have become increasingly accessible through
+extended organic semiconductor remains a debate in the community.   commercial plug-and-play systems (e.g., Ultrafast Systems, Light Con-
+As a result, the negative feature may represent a reduction in photo-   version, Clark-MXR Inc., Time Tech Spectra), reducing setup time and
+generated carrier populations or exciton formation rather than solely   cost. While increased accessibility is undoubtedly a major strength, it
+ground-state depletion of molecular species20–22. The positive PIA   also places greater responsibility on researchers to ensure careful
+typically arises from the absorption of photogenerated species formed   experimental design, rigorous analysis, and transparent reporting. This
+after photoexcitation, including ES as well as reduced or oxidized   responsibility becomes especially critical when studying structurally
+states generated through charge transfer. Additional positive features   complex materials such as MOFs and COFs, even more so when
+may result from excitation density-dependent processes such as multi-   attempting to correlate photophysical phenomena to photocatalytic
+exciton formation or exciton-exciton interactions. As illustrated in   activity (e.g., electron and hole transfer processes governing reactions
+Fig. 1a, these processes can be visualized using a simpliﬁed energy-   such as H2O2 production, H2 evolution, or CO2 reduction). In these
+level diagram, and the measured spectrum (Fig. 1b) reﬂects the con-   systems, structural inhomogeneity and strong scattering can sub-
+volution of their overlapping spectral signatures. As these features can   stantially attenuate TA signals, hindering the acquisition of high-quality
+be challenging to assign, reporting steady-state UV-vis absorption and   data and introducing optical artifacts that may be misinterpreted as
+emission spectra provides important reference points for identifying   genuine photophysical signal from the material. Such optical artifacts
+                                                                     often arise from factors such as delay-stage misalignment, uncorrected
+                                                            group velocity dispersion, solvent contributions, or thin-ﬁlm inter-
+                                                                     ference effects (e.g., Fabry-Pérot oscillations). Consequently, even with
+                                                              commercial plug-and-play systems require a deep understanding of the
+                                                                   instrument to ensure reliable interpretation of the transient signals. In
+                                                                                this section, we highlight recurring experimental and interpretative
+                                                                      challenges and discuss how these practices can limit the reliability and
+                                                                                   clarity of photophysical conclusions used to interpret the behavior of
+                                                  MOFs and COFs photocatalysts.
+                                                     A representative challenge in TA spectra of solid-state MOF/COF
+                                                                     photocatalysts is the difﬁculty in disentangling true PIA dynamics from
+                                                                     contributions arising from photoinduced refractive index changes. In
+                                                                  the transmission mode measurements, refractive index changes can
+                                                            produce derivative-like features or long-lived responses that resemble
+                                                                          PIA, thereby increasing the risk of mechanistic misassignment. This is
+                                                                        also highlighted in a recent perspective by Pasanen el al.23. Transient
+                                                                 responses in semiconductors and metallic ﬁlms are often dominated
+                                                          by the photoinduced change in the refractive index rather than the
+                                                                    “pure” absorption.
+                                                        An additional consideration involves understanding instrumental
+                                                                           limitations before drawing mechanistic conclusions from ultrafast
+                                                              measurements. For example, some reports claim relaxation lifetimes
+                                                                     of a few hundred or even < 100 femtoseconds, which approach or fall
+                                                            below the time resolution of most commercial instruments. Even when
+Fig. 1 | Fundamental transient absorption processes and their spectral sig-     an ultrafast laser’s fundamental pulse width is < 50 fs, nonlinear pro-
+natures. a Schematic illustration of the three main transient absorption processes.   cesses used to generate the pump and probe beams introduce tem-
+The blue arrow corresponds to the pump excitation, the green arrow indicates the   poral broadening, resulting in cross-correlation widths near 200 fs19.
+ground-state bleach (GSB) in the probe, red arrows represent photoinduced       Without carefully accounting for instrument response, short-lived
+absorption (PIA), and the cyan arrow denotes stimulated emission (SE). b Simulated   features may be misinterpreted as rapid CS, and failure to distinguish
+ΔA spectrum composed of three Gaussian features: GSB (green), ESA (red), and SE   trapped carriers from reactive CS states can obscure whether long-
+(cyan). The convolution of these signals yields the overall TA spectrum (black       lived species are capable of driving catalytic turnover or simply
+dashed line).                                                          represent nonproductive recombination pathways.
+
+nature communications                                                                      (2026)17:5280 |         2
+
+PDF PAGE 3
+Comment
+
+
+
+
+
+    Coherent artifacts at early times, particularly those occurring   singular value decomposition (SVD) and global analysis provide a
+within the instrument response function, may also conﬂate early-  means to separate these contributions and identify the underlying
+time dynamics in transient spectra. Contributions from the solvent,   photophysical processes, such that researchers can connect the pho-
+cross-phase modulation, or thin-ﬁlm interference effects can lead to   tophysics to photocatalytic processes. SVD is a mathematical techni-
+misinterpretation of the data. While these effects are often difﬁcult to  que that decomposes a dataset into  its orthogonal spectral and
+eliminate, several steps can be taken to mitigate their inﬂuence.   temporal components, weighted by their contribution to the overall
+Measurements of the solvent system or substrate alone can help   signal. In TA, SVD is commonly used to determine the number of sig-
+identify nonresonant responses; if performed under identical con-   niﬁcant components and to distinguish signal from noise26,27. While
+ditions as the sample, the resulting 2D surface can be subtracted  SVD provides insight into the number of signiﬁcant components pre-
+from the sample data. In solution, keeping the pump-probe polar-   sent in a dataset, it does not directly assign physical meaning to these
+ization angle at the magic angle suppresses anisotropic contribu-   contributions. To extract mechanistic information, global analysis
+tions, while power-dependent measurements can help distinguish   approaches such as decay-associated difference spectra (DADS) and
+nonlinear artifacts. In the event that these artifacts cannot be miti-   evolution-associated difference spectra (EADS) are employed, where
+gated experimentally, researchers may choose to exclude the early   kinetic models are applied in a simultaneous ﬁt across the full dataset.
+time region when plotting or ﬁtting kinetic traces. Considering these   In DADS, each lifetime is associated with a distinct spectral compo-
+factors is essential when assigning dynamics on MOF/COF materials.   nent, which may correspond to a speciﬁc species. In contrast, EADS
+Beyond these optical artifacts, the manner in which TA data are   assumes a sequential rate model, yielding spectra that represent the
+reported and visualized can strongly inﬂuences their interpretation.   apparent time evolution of intermediates along a deﬁned pathway. The
+One common trend is the exclusive use of TA heat maps, often pre-   application of these methods is often included in commercial soft-
+sented without supporting spectra or kinetic traces in the main text,   ware, but also can be accomplished through open-source options,
+with these critical components frequently relegated to the support-   including KiMoPack28, OPTIMUS29, and Glotaran30 most of which
+ing information. Without accompanying spectra or kinetics, heat   include or have tutorials for use available. More details of these ana-
+maps provide little more than a visual conﬁrmation that the mea-    lytic methods can be found in the works of Slavlov29 and van
+surement was performed, which can reduce TA spectroscopy to a   Grondelle31.
+routine “check-box” measurement rather than a tool for mechanistic
+insight. Nevertheless, these plots  still convey a general sense of  Recommendations for effective data representation
+spectral evolution and dynamics but offer limited quantitative   In this section, we offer recommendations for improving the clarity
+information due to pixel-to-pixel interpolation that smooths noise  and interpretability of TA data presentation. To give readers a clear
+and can mask subtle features in favor of a visually appealing image.   understanding of the data being presented, we encourage authors to
+Another issue when reporting only the heat map is the omission of    list relevant sample conditions in the ﬁgure caption, such as sample
+pre-excitation (pre-t0) baseline data. Without early-time points, it is   phase, solvent if appropriate, pump wavelength, and probe region. For
+difﬁcult to assess baseline stability, noise, or the origin of fast signal   example, “Panel b corresponds to transient absorption data collected
+features, which can lead to misinterpretation of pump scatter or  on the thin ﬁlm COF using a 355 nm pump and a probe white light
+cross-phase  modulation  as  meaningful  photophysical  events.   continuum generated with a sapphire crystal”. Visualization of TA data
+Including pre-t0 data in either wavelength-dependent kinetic traces   can directly inﬂuence how features of perceived and interpreted by the
+or time-dependent spectra (e.g., waterfall plots) is therefore essential   authors and the readers. Our aim is to encourage better practices that
+for evaluating the reliability of transient signals.                     support meaningful insight into ES dynamics. Examples of suboptimal
+     Limitations also arise in the reporting and analysis of kinetic tra-   visualization appear frequently in the literature, however, to clearly
+ces. In certain studies, transient kinetics are presented in a simpliﬁed   demonstrate best-practice approaches without referencing speciﬁc
+manner, with either the full spectral dynamics represented by a single   studies, we simulated a TA data set that includes representative fea-
+wavelength or multiple lifetimes condensed into one average or   tures of an excited state absorption (ESA), GSB, and the growth of a
+effective value. In systems as complex as MOFs and COFs, selecting a   low-amplitude GSB in order to illustrate how visualization choices
+single wavelength to represent ES dynamics can overlook processes   inﬂuence the interpretation of transient features and their relevance to
+such as CS and charge trapping, exciton delocalization or localization,   photocatalytic function.
+and energy transfer; while this approach may be appropriate when a      One very common example of poorly represented data in the
+single feature dominates and relaxes uniformly, it is rarely justiﬁed or   literature is represented in Fig. 2a, where the heatmap appears to be
+contextualized in the text. Similarly, multi-exponential ﬁts are some-   mostly a uniform green background and only the most intense fea-
+times applied without justiﬁcation of their physical basis. Even when   tures are distinguishable. The low-intensity feature in the data that
+multiple components are justiﬁed by rate-law behavior, the resulting   could be representative of a new ES species is clearly masked by the
+lifetimes are presented without further interpretation. While conden-   color scaling in this example. The corresponding scale bar is also
+sing multi-component dynamics into average- or half-lifetimes may   sparsely labeled with only two values, making the signal amplitude
+facilitate comparison across materials, it can also obscure mechanistic   challenging to ascertain. In contrast, panel b applies a more appro-
+details, and authors should exercise caution when reporting an aver-   priate color scaling that allows individuals with color vision deﬁ-
+age ES lifetime24. For guidance on proper data processing, analysis, and   ciencies to clearly interpret the data. The low intensity feature that
+modeling, we encourage readers to consult a 2012 review by Sliwa   forms at later times becomes more evident to the reader by the diffuse
+et al.25.                                                           purple feature. Panel b highlights that diverging colormaps are not
+   TA spectra are inherently multicomponent, with convoluted   always necessary to convey temporal and spectral structure effec-
+spectral and kinetic contributions that are not readily resolved by    tively. This example illustrates how visualization choices can obscure
+single-wavelength analysis or averaged lifetimes. Methods such as   subtle but  potentially mechanistically relevant spectral  features.
+
+nature communications                                                                      (2026)17:5280 |        3
+
+PDF PAGE 4
+Comment
+
+
+
+
+
+Fig. 2 | Simulated transient absorption data comparing conventional visuali-     consist of contrasting colors. In addition, pre-t0 data highlights no lingering singles,
+zation with improved representation. a Corresponds to typical TA data com-      the scalebar as multiple values. In some cases, the transient signal does not solely
+monly found in literature. In this representation data set, the background is         reﬂect changes in material absorption; in such instances, reporting the signal as
+dominated by green tones and hides a subtle feature, axes are difﬁcult to read, and    optical density may be more appropriate. c Corresponds to a representative time
+the use of the rainbow color scheme can limit accessibility for readers with color    evolved spectrum set, highlighting the data displayed in panels a and b; the inset
+vision deﬁciencies. In addition, the color scale is sparsely labeled, making this panel    displays the selected time delays for each spectrum. The ground state bleach (GSB),
+useful for qualitative information. b Corresponds to the same dataset with         photoinduced absorption (PIA), and time delays indicate are clearly labeled.
+improved representation. Here, the background corresponds to white tones, while   d Corresponds to the kinetics for the negative and positive features and clearly
+the minimum and maximum signal amplitudes (ΔO.D., change in optical density)    indicates the corresponding features the kinetics are plotted from.
+
+
+
+Adjusting color scaling or simplifying colormaps improves visibility      Even high-quality TA data can fall short if it is not presented in a
+without altering the underlying data.                           way that supports mechanistic interpretation. Simple choices such as
+    Heatmaps offer a convenient way to display the full TA dataset,   selecting an appropriate color gradient, including baseline data,
+but they are often less effective at conveying subtle spectral and   showing spectra at meaningful time delays, and plotting normalized
+temporal details. Panel c shows selected time-resolved spectra,   kinetics in either linear or log time can dramatically improve clarity and
+making it easier to track the evolution of both GSB and ESA features   interpretability. While we have only provided suggestions on how to
+over time. This view helps reveal spectral shifts, broadening, and the   represent data, our goal is to encourage more deliberate and trans-
+appearance or decay of features that are often obscured color maps,   parent presentation practices. By doing so, researchers can more
+especially when an inappropriate color gradient is used. Panel d   effectively communicate ES behavior and enable more meaningful
+displays the corresponding kinetic traces at selected wavelengths,   comparisons across MOF and COF systems.
+normalized to enable direct comparison of their temporal behavior.
+In this example, we retain the sign of the signal to preserve the dis-   Practical considerations for interpreting TA measurements
+tinction between GSB and PIA. These kinetic traces directly convey   Interpreting TA data in MOF and COF materials requires a compre-
+the distinct lifetimes and temporal evolution of different excited   hensive analysis of the spectral evolution of all transient features (e.g.,
+states, which are critical for interpreting the underlying photo-   GSB, PIA, SE). Such analysis provides critical mechanistic insight into
+physics. Although heatmaps provide an overview, the combination of   the identity of the intermediate species formed during photocatalytic
+selected  spectra and  kinetic  traces more  effectively supports   reactions and clariﬁes the associated reaction kinetics. Rather than
+mechanistic interpretation.                                             relying on lifetimes alone, interpretation should focus on how speciﬁc
+
+nature communications                                                                      (2026)17:5280 |        4
+
+PDF PAGE 5
+Comment
+
+
+
+
+
+spectral signatures reﬂect energetic processes and how those features   temporal evolution, quantitative kinetic analysis should follow, as it
+evolve over time. The following discussion presents a practical   can yield critical insights into catalytic reaction dynamics, CS efﬁ-
+approach to TA interpretation in MOFs and COFs photocatalysts, with   ciency, and the identiﬁcation of the rate-determining step. For exam-
+emphasis on connecting spectral features and their temporal evolu-   ple, a rapidly decaying bleach typically reﬂects ground state recovery
+tion to the underlying photophysical processes and material structure,   via recombination or nonradiative relaxation, whereas a persistent
+supported by representative examples.                              bleach may indicate trapped carriers or spatially separated charges
+      It isimportant to report the physical phase of the materialused for  due to the slow repopulation of the ground state35,47. In addition, the
+TA measurements (e.g., suspension or solid-state thin ﬁlm). While   persistence of a spectral feature, regardless of signal sign, should be
+suspensions can often be advantageous because solid-state artifacts   carefully evaluated in terms of whether the associated state can and
+such as thin-ﬁlm interference are minimized, framework materials are   does participate in redox chemistry in photocatalysis. Long-lived
+frequently difﬁcult to disperse sufﬁciently such that the particle size   states are often assumed to correlate with improved catalytic activity;
+does not obstruct the beam or produce signiﬁcant  scattering.   however, without establishing whether these states are energetically
+Researchers should also consider whether the dielectric response of   aligned and spatially accessible to either reactants, such as CO2 or
+the solvent contributes to the measured signal. For solid samples, ﬁlms   protons or free carriers, lifetime alone cannot serve as a means for
+should be sufﬁciently transparent and smooth to minimize scattering   justiﬁcation in catalytic performance. TA interpretation should there-
+effects. In solid-state measurements, the relative orientation of the   fore consider not only temporal evolution but also whether the
+pump and probe beams can selectively probe changes in the transition   observed species plausibly participates in the catalytic cycle.
+dipole moment, meaning that the measured signal may depend on       Given the complexity of photophysical processes underlying MOF
+sample orientation or polarization conditions. In addition, solid sam-  and COF photocatalysis, a systematic interpretive strategy is essential
+ples may be more susceptible to laser-induced damage or thermal   for relating transient signatures to catalytic function. To avoid treating
+accumulation since there is no solvent to dissipate heat from the  TA spectroscopy as a routine characterization step, we propose a
+excited region, requiring careful control of pump ﬂuence and repeti-   structured approach for disentangling complex spectra and identify-
+tion rate                                                             ing photoexcited intermediate states that are relevant to photo-
+    As discussed in the working principles of transient absorption   catalytic mechanisms. An effective strategy begins with elucidating the
+spectroscopy, a typical TA spectrum of MOFs/COFs consists of both   ES dynamics of the corresponding molecular building blocks (e.g.,
+negative and positive transient features. Negative signals are typically   organic linkers) and/or a molecular model (i.e., a single strut in MOFs/
+attributed to a GSB and/or SE, although a SE feature in solid-state or   COFs), provided that synthesis of the model complex is feasible. This
+framework systems is rare due to many nonradiative recombination   involves establishing the spectral positions of GSB, SE, and ESA fea-
+pathways32–34. The spectral shape of the GSB often mirrors the steady-   tures, along with their lifetimes and temporal evolution. Doing so helps
+state  absorption, although  deviations may  arise from  selective   identify transient signals that are intrinsic to the molecular unit and
+bleaching or redistribution of oscillator strength35,36. Narrow bleach   provides a reference point for interpreting the more complex spectra
+features often suggest localized transitions, whereas broadened or   of the extended framework. We note that care must be taken to ensure
+featureless signals may reﬂect exciton delocalization or structural   the precursor remains monomeric, as aggregation can introduce new
+disorder34,37,38. Structured bleach, such as vibronic shoulders, implies   spectral features and excited-state dynamics that differ from those of
+well-deﬁned transitions, while temporal shifting or ﬂattening may   the isolated chromophore. Interestingly, molecular aggregation stu-
+indicate carrier migration, spectral diffusion, or the emergence of new   dies may still provide insight into the extent of electronic coupling
+species36,39. These nuances are especially pronounced in frameworks   within the framework. In addition, solvent polarity and dielectric
+with strong coupling or heterogeneous environments, where the   environment may inﬂuence the resulting spectra, and these factors
+bleach feature is not a simple decay. In addition to negative signals,   should be considered when comparing monomer measurements to
+positive transient features require equally careful interpretation. The   framework materials.
+positive PIA features can arise when photoinduced products (e.g., ES,      Upon formation of MOFs or COFs, in most cases, the extended
+oxidized or reduced state) absorb additional photons to reach higher-   framework no longer behaves as a discrete molecular species. Instead,
+lying states but may also originate from photoinduced changes in the   additional processes such as charge transfer or delocalization may be
+refractive index23,40, surface plasmons41, or Stark effect42. In MOFs and   introduced and give rise to new transient signatures48. One method to
+COFs materials, these PIA signatures often reﬂect transitions from   assess these additional effects is to compare the vibronic structure and
+bound excitons43, charge-transfer states44, with their spectral shape/   bandwidth of the GSB in the molecular model with that in the extended
+position providing insight into the identity and dynamics of these   framework. Narrowing with increased vibronic resolution may indicate
+species.                                                                   localization on a single chromophore, whereas broadening or loss of
+    Not all relevant photocatalytic intermediates result in an obser-   vibronic structure suggests delocalization across multiple units, as we
+vable optical transition, making identiﬁcation challenging using TA   have observed in our previous studies34,49. ES lifetimes can differ sub-
+spectroscopy alone. Complementary techniques such as electron   stantially between an extended framework and its corresponding
+paramagnetic resonance45 (EPR) can identify paramagnetic radicals,  model complex, reﬂecting the introduction of additional pathways
+and time-resolved X-ray absorption spectroscopy46 (TR-XAS) can   such as CS, charge transport, and trapping that are not accessible in
+identify changes in a metal’s coordination environment. A simpler   isolated molecular units. Increased electronic connectivity can, in
+approach involves performing additional TA measurements under   certain systems, reduce geminate recombination and prolong the
+catalytic conditions (e.g., in the presence of electron or hole sca-   lifetime of long-lived species. For example, we have observed a sub-
+vengers) to isolate speciﬁc charge-transfer pathways.                      stantially longer ES lifetime in a zeolitic imidazolate framework (2.9 μs)
+     After establishing a mechanistic understanding of these transient  compared to its single-unit strut (3.7 ps)50,51. These examples illustrate
+species through careful analysis of their spectral characteristics and  how comparisons between molecular models and their extended
+
+nature communications                                                                      (2026)17:5280 |        5
+
+PDF PAGE 6
+Comment
+
+
+
+
+
+Table 1 | Common Pitfalls and Recommended Best Practices in TA Analysis
+
+ Pitfall                                             Best Practice                                      Impact
+
+ Reporting lifetimes comparable to or below the        Compare extracted kinetics to the instrument response    Prevents overinterpretation of ultrafast charge
+ instrument cross-correlation without validation           function and report cross-correlation width                separation or recombination
+
+ Assigning positive or derivative-like features solely       Evaluate possible refractive index contributions and      Reduces mis-assignment of transient species
+ to ESA                                                        verify spectral shape and ﬂuence dependence
+
+ Poor heatmap color scaling that obscures low-intensity   Use appropriate color gradients, clearly labeled scale     Improves visibility of subtle dynamics
+ features                                                   bars, and supplement with spectra and kinetics
+
+ Representing full spectral dynamics using a single       Present time-resolved spectra and normalized kinetics at    Preserves spectral context and avoids over-
+ probe wavelength                                      multiple wavelengths                                   simpliﬁed interpretations
+
+ Collapsing multi-exponential ﬁts into a single average    Interpret individual kinetic components and discuss their   Prevents masking of competing excited-state
+ lifetime                                                 physical basis                                      pathways
+
+ Oversimpliﬁcation of multicomponent data            Use SVD to determine the number of signiﬁcant com-     Resolves multicomponent dynamics
+                                                  ponents and apply global analysis with physically justi-
+                                              ﬁed kinetic models
+
+ Assuming long-lived signals directly imply improved     Evaluate energetic alignment and accessibility to reac-    Avoids misleading structure-function
+ catalytic performance                                    tants (e.g., CO₂, protons)                                   correlations
+
+ Interpreting framework spectra without molecular          First, characterize molecular models to deﬁne intrinsic     Distinguishes chromophore behavior from
+ reference systems                                         transient signals                                      framework-induced processes
+
+ Ignoring changes in bleach morphology or vibronic     Compare bandwidth and vibronic resolution between     Reveals localization, delocalization, and elec-
+ structure                                           molecular and extended systems                           tronic coupling effects
+
+ Assigning catalytic enhancement based solely on life-    Acceleration of excited-state decay or emergence of       Direct identiﬁcation of charge-separated
+ time changes without appropriate structural controls   new long-lived metal-associated absorption features       states responsible for catalytic turnover
+
+
+
+
+frameworks can disentangle overlapping signals, assign the origins of   (TEOA) are frequently used as hole scavengers. These examples
+key spectral features, and relate them to underlying photophysical   demonstrate that careful experimental design enables TA to provide
+processes relevant to photocatalytic function.                        mechanistic insight directly linked to photocatalytic performance.
+   A complementary strategy involves comparing frameworks with
+and without a catalytic center to identify and quantify CS dynamics  Summary
+and directly correlate them to photocatalysis. In one of our previous  MOFs and COFs have quickly emerged as promising materials for
+studies52, we incorporated a Co(bpy)Cl2 catalytic center into a   photocatalysis, owing to their extended networks that generate and
+Ru(bpy)3-functionalized UiO-67 framework and directly compared   separate excitons with remarkable efﬁciency. TA spectroscopy offers a
+their TA responses. While the Ru-only framework exhibited ES decay   unique opportunity to connect structural design with catalytic func-
+consistent with intrinsic recombination, incorporation of the Co   tion, yet in practice, it is often treated as a routine “checkbox” tech-
+moiety led to a pronounced acceleration of the Ru ESA decay. This   nique. As a  result, many studies lack substantial interpretation.
+reduction in ESA lifetime was assigned to ultrafast electron transfer   Meaningful analysis requires careful attention to time-evolved spectral
+from the Ru photosensitizer to the Co catalytic center, establishing   features, recognition of experimental  artifacts, transparent data
+CS as the initiating step for hydrogen evolution. In contrast, in our   representation, and rigorous evaluation of ES dynamics. Strategies
+studies of Re-functionalized COFs53, CS did not manifest solely as a   such as incorporating baseline stability, presenting spectra alongside
+reduction in lifetime but instead through the emergence of a new   kinetics, using appropriate color scaling, retaining signal sign to dis-
+long-lived feature upon incorporation of the Re center. In the   tinguish GSB from ESA, and comparing molecular precursors/models
+unmetallated framework, the  intrinsic ESA decayed completely   with extended frameworks can help disentangle overlapping signals
+within 500 ps, whereas the introduction of the Re site generated a  and clarify intermediate species, including CS, exciton migration, and
+new species persisting well beyond 14 μs, which we assigned to   trap-mediated recombination. Coupling these practices with careful
+having 3MLCT character. As a result of this long-lived intermediate   attention to experimental artifacts and transparent reporting ensures
+state, we concluded that the photocatalytic CO2 reduction to form   that TA spectroscopy is applied not as a routine measurement, but as a
+CO becomes observable with Re-f-COF, whereas the unmetallated   deliberate tool for mechanistic insight. To provide researchers with a
+framework exhibits no detectable activity. In both examples, direct   structured reference, we summarize common pitfalls and recom-
+comparison of frameworks with and without catalytic centers helps  mended practices in Table 1. As the photophysics of these frameworks
+identify CS states that are responsible for enhanced catalytic turn-   continue to evolve, rigorous use of TA will be essential for translating
+over. The use of electron, hole, or triplet scavengers can further  complex signals into clear narratives that guide the rational design of
+support these assignments by selectively perturbing charge-transfer   next-generation photocatalytic materials.
+pathways. For example, the loss of a long-lived feature in the pre-
+sence of a hole scavenger suggests involvement of a hole or CT state,   Alexander J. King, Liangji Chen    , Andrew B. Maurer &
+while electron scavengers probe electron involved dynamics, and   Jier Huang
+molecular oxygen can be used to probe triplet-states. Common   Department of Chemistry and Schiller Institute for Integrated Science
+electron scavengers include methyl viologen, silver nitrate, and  and Society, Boston College, Chestnut Hill, Massachusetts, USA.
+benzoquinone, whereas methanol, ethanol, and triethanolamine      e-mail: jier.huang@bc.edu
+
+nature communications                                                                      (2026)17:5280 |        6
+
+PDF PAGE 7
+Comment
+
+
+
+
+
+Received: 18 December 2025; Accepted: 13 May 2026;                          32.  Rödl, M. et al. Conﬁnement-driven aggregate formation of photoacids within porous
+                                                                                              metal–organic frameworks. ACS Omega 10, 4711–4721 (2025).
+                                                                                              33. Yang, S. et al. 2D Covalent organic frameworks as intrinsic photocatalysts for visible light-
+                                                                                                  driven CO2 reduction. J. Am. Chem. Soc. 140, 14614–14618 (2018).
+                                                                                            34. Nyakuchena, J. et al. Direct evidence of photoinduced charge transport mechanism in 2D
+References                                                                              conductive metal organic frameworks. J. Am. Chem. Soc. 142, 21050–21058 (2020).
+1.   The Chemistry and Applications of Metal-Organic Frameworks | Science. https://www.        35.  Pydzińska, K., Karolczak, J., Szafrański, M. & Ziółek, M. Differences in photoinduced optical
+                                                                                                         transients in perovskite absorbers for solar cells. 8, 6479–6487 (2018).    science.org/doi/10.1126/science.1230444 (2025).
+2.   Waller, P. J., Gándara, F. & Yaghi, O. M. Chemistry of covalent organic frameworks. Acc.      36. Sneyd, A. J., Beljonne, D. & Rao, A. A new frontier in exciton transport: transient delocali-
+    Chem. Res. 48, 3053–3063 (2015).                                                                    zation. J. Phys. Chem. Lett. 13, 6820–6830 (2022).
+3.   Jin, E. et al. Two-dimensional Sp2 carbon-conjugated covalent organic frameworks. Science    37.  Scholes, G. D. Limits of exciton delocalization in molecular aggregates. Faraday Discus. 221,
+                                                                                 265–280 (2019).
+    357, 673–676 (2017).
+                                                                                             38.  Sharif, M., Ma, X. & Ghadiri, E. Visualization and deconvolution of carrier kinetics within
+4.  Sharmin, E., Zafar, F., Sharmin, E. & Zafar, F. Introductory chapter:metal organic frameworks
+    (MOFs). In Metal-Organic Frameworks (2016).                                                     grains of Cu 2 ZnSnS 4−x Se x using ultrafast diffuse reﬂectance microscopy. J. Mater.
+                                                                               Chem. C 12, 12254–12265 (2024).5.  Kumar, S. et al. Green synthesis of metal–organic frameworks: a state-of-the-art review of
+     potential environmental and medical applications. Coord. Chem. Rev. 420, 213407           39. van Stokkum, I. H. M. et al. Vibronic dynamics resolved by global and target analysis of
+                                                                                                                 ultrafast transient absorption spectra. J. Chem. Phys. 155, 114113 (2021).     (2020).
+6.   El-Kaderi, H. M. et al. Designed synthesis of 3D covalent organic frameworks. Science 316,    40. Pasanen, H. P., Vivo, P., Canil, L., Abate, A. & Tkachenko, N. Refractive index change dom-
+                                                                                                         inates the transient absorption response of metal halide perovskite thin ﬁlms in the near
+    268–272 (2007).
+                                                                                                              infrared. Phys. Chem. Chem. Phys. 21, 14663–14670 (2019).7.   Jiang,C.et al.Recentadvances in metal–organic frameworksfor gas adsorption/separation.
+    Nanoscale Adv. 4, 2077–2089 (2022).                                                             41.  Catone, D. et al. Ultrafast optical spectroscopy of semiconducting and plasmonic nanos-
+                                                                                                      tructures and their hybrids. Nanotechnology 32, 025703 (2020).8.   Fan, H. et al. Covalent organic framework–covalent organic framework bilayer membranes
+     for highly selective gas separation. J. Am. Chem. Soc. 140, 10094–10098 (2018).             42.  Liu, T., Foo, Y., Zapien, J. A., Li, M. & Tsang, S.-W. A generalized stark effect electro-
+                                                                                          modulation model for extracting excitonic properties in organic semiconductors. Nat.
+9.  Shahnawaz Khan, M. et al. A review of metal–organic framework (MOF) materials as an
+                                                                          Commun. 10, 5089 (2019).
+     effective photocatalyst for degradation of organic pollutants. Nanoscale Adv. 5,
+    6318–6348 (2023).                                                                      43. Flanders, N. C. et al. Ultrafast exciton dynamics in two dimensional covalent organic fra-
+                                                                                meworks reveals size dependence to exciton diffusion. J. Am. Chem. Soc. 142,10.  Li, J. et al. Bulk COFs and COF nanosheets for electrochemical energy storage and con-
+     version. Chem. Soc. Rev. 49, 3565–3604 (2020).                                          14957–14965 (2020)
+                                                                                           44.  Arissa, A. et al. Charge transfer and recombination pathways through fullerene guests in
+11.   Ali Sandhu, Z. et al. Metal–Organic Frameworks for next-Generation Energy Storage Devi-
+                                                                                              porphyrin-based MOFs. J. Phys. Chem. C Nanomater. Interfaces 129, 8215–8227 (2025).
+     ces; a Systematic Review. Mater. Adv. 5, 30–50 (2024).
+                                                                                             45. Kultaeva, A. et al. Photoinduced spin centers in photocatalytic metal–organic framework
+12.  Yeo, C. I. et al. A review on the advancements in covalent organic frameworks for photo-
+                                                                                              UiO-66. Adv. Funct. Mater. 35, 2413297 (2025).
+     catalytic reduction of carbon dioxide. Coord. Chem. Rev. 521, 216167 (2024).
+13.  Patwardhan, S., Kocherzhenko, A. A., Grozema, F. C. & Siebbeles, L. D. A. Delocalization and    46. Wilkes, J. R. et al. Engineering through-bond to through-space photoinduced charge
+                                                                                                     transport mechanism in 2D metal organic frameworks via ligand aromatic core extension. J.
+     mobility of charge carriers in covalent organic frameworks. J. Phys. Chem. C 115,
+                                                                              Am. Chem. Soc. 148, 8322–8330 (2026).    11768–11772 (2011).
+                                                                                                 47.  Schneider, J. & Curti, M. Spectroscopic and kinetic characterization of photogenerated
+14.  Feng, X., Ding, X. & Jiang, D. Covalent organic frameworks. Chem. Soc. Rev. 41,
+                                                                                         charge carriers in photocatalysts. Photochem. Photobiol. Sci. 22, 195–217 (2023).    6010–6022 (2012).
+15.  Wan, S. et al. Covalent organic frameworks with high charge carrier mobility. Chem. Mater.    48. Yang, S. et al. Unravelling a long-lived ligand-to-metal cluster charge transfer state in
+                                                                               Ce–TCPP metal organic frameworks. Chem. Commun. 56, 13971–13974 (2020).
+    23, 4094–4097 (2011).
+16.  Freund, R. et al. The current status of MOF and COF applications. Angew. Chem. Int. Ed. 60,    49.  Streater, D. et al. Wavelength-dependent excitonic properties of covalent organic frame-
+                                                                                       works explored by theory and experiments. J. Phys. Chem. C 127, 12321–12332 (2023).    23975–24001 (2021).
+                                                                                         50. Hu, W., Pattengale, B. & Huang, J. Zeolitic imidazolate frameworks as intrinsic light har-
+17.  Wang, C.-Y. et al. Manipulation of interfacial charge dynamics for metal–organic frame-
+    works toward advanced photocatalytic applications. Nanoscale Adv 6, 1039–1058 (2024).         vesting and charge separation materials for photocatalysis. J. Chem. Phys. 154,
+                                                                                 240901 (2021).
+18.  Zhang, J., Zhu, B., Zhang, L. & Yu, J. Femtosecond transient absorption spectroscopy
+     investigation into the electron transfer mechanism in photocatalysis. Chem. Commun. 59,     51.  Pattengale, B. et al. Exceptionally long-lived charge separated state in zeolitic imidazolate
+                                                                                           framework: implication for photocatalytic applications. J. Am. Chem. Soc. 138,    688–699 (2023).
+19.  Couairon, A. & Mysyrowicz, A. Femtosecond ﬁlamentation in transparent media. Phys. Rep.       8072–8075 (2016).
+                                                                                                 52. Yang, S., Pattengale, B., Lee, S. & Huang, J. Real-time visualization of active species in a
+    441, 47–189 (2007).
+                                                                                                                single-site metal–organic framework photocatalyst. ACS Energy Lett 3, 532–539 (2018).20.  Afrin, S., Yang, X., Morris, A. J. & Grumstrup, E. M. Rapid exciton transport and structural
+    defects in individual porphyrinic metal organic framework microcrystals. J. Am. Chem. Soc.    53.  Streater, D. H. et al. Control over charge separation by imine structural isomerization in
+                                                                                                covalent organic frameworks with implications on CO2 photoreduction. J. Am. Chem. Soc.
+    146, 4309–4313 (2024).
+21.  Windischbacher, A. et al. Exciton coupling and conformational changes impacting the            146, 4489–4499 (2024).
+    excited state properties of metal organic frameworks. Molecules 25, 18 (2020).
+22.  di Nunzio, M. R., Caballero-Mancebo, E., Cohen, B. & Douhal, A. Photodynamical behaviour   Author contributions
+     of MOFs and related composites: relevance to emerging photon-based science and           A.J.K. conceived the perspective, developed the framework of the manuscript, wrote the
+     applications. J. Photochem. Photobiol. C Photochem. Rev. 44, 100355 (2020).               manuscript, simulated data, and prepared the ﬁgures. L.C. provided insight into applications of
+23. Pasanen, H.P., Khan, R., Odutola, J. A. & Tkachenko, N.V. Transient absorption spectroscopy    framework materials, A.B.M. provided insights into global analysis, J.H. contributed to the dis-
+     of ﬁlms: impact of refractive index. J. Phys. Chem. C 128, 6167–6179 (2024).                  cussion, revised the manuscript, and supervised the work.
+24.  Sillen, A. & Engelborghs, Y. The correct use of “average” ﬂuorescence parameters. Photo-
+    chem. Photobiol. 67, 475–486 (1998).
+25. Ruckebusch, C., Sliwa, M., Pernot, P., de Juan, A. & Tauler, R. Comprehensive data analysis  Competing interests
+     of femtosecond transient absorption spectra: a review. J. Photochem. Photobiol. C Photo-    The authors declare no competing interests.
+    chem. Rev. 13, 1–27 (2012).
+26. Schmidt, M., Rajagopal, S., Ren, Z. & Moffat, K. Application of singular value decomposition
+     to the analysis of time-resolved macromolecular X-ray data. Biophys. J. 84,             Additional information
+    2112–2129 (2003).                                                             Correspondence and requests for materials should be addressed to Jier Huang.
+27.  Golub, G. H. & Reinsch, C. Singular value decomposition and least squares solutions. In
+    Handbook Series Linear Algebra (1971).                                               Peer review information Nature Communications thanks the anonymous reviewer(s) for their
+28.  Müller, C. et al. Python package for kinetic modeling of the chemical mechanism. J. Phys.    contribution to the peer review of this work.
+    Chem. A 126, 4087–4099 (2022).
+29. Slavov, C., Hartmann, H. & Wachtveitl, J. Implementation and evaluation of data analysis     Reprints and permissions information is available at
+     strategies for time-resolved optical spectroscopy. Anal. Chem. 87, 2328–2336 (2015).        http://www.nature.com/reprints
+30. Snellenburg, J. J., Laptenok, S., Seger, R., Mullen, K. M. & Stokkum, I. H. M. van. Glotaran: a
+    java-based graphical user interface for the R package TIMP. J. Stat. Softw. 49, 1–22.           Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in pub-
+     (2012).                                                                                       lished maps and institutional afﬁliations.
+31.  van Stokkum, I. H. M., Larsen, D. S. & van Grondelle, R. Global and target analysis of time-
+    resolved spectra. Biochim. Biophys. Acta Bioenerg. 1657, 82–104 (2004).
+
+
+nature communications                                                                      (2026)17:5280 |         7
+
+PDF PAGE 8
+Comment
+
+
+
+
+
+Open Access This article is licensed under a Creative Commons Attribution 4.0 International
+License, which permits use, sharing, adaptation, distribution and reproduction in any medium or
+format, as long as you give appropriate credit to the original author(s) and the source, provide a
+link to the Creative Commons licence, and indicate if changes were made. The images or other
+third party material in this article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not included in the article’s
+Creative Commons licence and your intended use is not permitted by statutory regulation or
+exceeds the permitted use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+
+
+© The Author(s) 2026
+
+
+
+
+
+nature communications                                                                      (2026)17:5280 |        8

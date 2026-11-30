@@ -1,0 +1,10 @@
+First-batch MATLAB figures exported.
+[警告: 在为表创建变量名称之前，对文件中的列标题进行了修改，以使其成为有效的 MATLAB 标识符。原始列标题保存在 VariableDescriptions 属性中。
+将 'VariableNamingRule' 设置为 'preserve' 以使用原始列标题作为表变量名称。] 
+{错误使用 . (第 243 行)
+无法识别表变量名称 'case'。
+
+出错 plot_phase2 (第 17 行)
+   z=G(G.method==methods(i)&G.('case')==cases(j),:);assert(height(z)==10);
+                            ^^^^^^^^^^
+} 

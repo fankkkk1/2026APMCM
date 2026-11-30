@@ -1,0 +1,47 @@
+{
+  "status": "AUTHOR_PASS",
+  "mode": "minimal",
+  "elapsed_s": 9.971602099999927,
+  "code_sha256": "66b48da600bf8561261e90cfbee20271da7f0a4be5394f316860b579700ba4f9",
+  "cache_sha256": "a310c4559921de4e1c1f62f6f5b1bdea5dee28d82bd47a041cb00a6e54af8754",
+  "implementation_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+  "leads_and_starts": [
+    [
+      0,
+      60
+    ]
+  ],
+  "independent_unit": "heat",
+  "seed": 20261126,
+  "description": "Source-only selection per lead and cropped support; fixed 0.5 mixture; full-prefix features; target labels scoring only.",
+  "files": [
+    {
+      "name": "H00_start60.npz",
+      "sha256": "84a51d62defd8c63deae67a0417a2c94581844af8bd370d6857f1792de3ad391"
+    },
+    {
+      "name": "H00_start60_choices.json",
+      "sha256": "83a1433cdfe30df38e898932a5dde29575cfbc3c480c5f573a8b01a15c8cd860"
+    },
+    {
+      "name": "H00_start60_metrics.csv",
+      "sha256": "b2af802016233e981507b1839516e2a265a6c98bc3bbc909b5a2e324697a1444"
+    },
+    {
+      "name": "H00_start60_windows.csv",
+      "sha256": "7f60de896e197c828a479832737a92c2d8f202c277ee6362027fe25d1e959c8b"
+    },
+    {
+      "name": "macro_metrics.csv",
+      "sha256": "65aa200742050f252ecdc3846cd33098a4eef27bf905b1c053718e510e99366e"
+    },
+    {
+      "name": "minimal_checks.json",
+      "sha256": "affec45524aec5e85286d3ef5915ad95943d7fdacfeeb7aae1c5872eb681e149"
+    },
+    {
+      "name": "window_macro.csv",
+      "sha256": "dfb539139d81c770ac98d6756e4ba8dc207424377b5627c429d6ad6fead689dc"
+    }
+  ]
+}

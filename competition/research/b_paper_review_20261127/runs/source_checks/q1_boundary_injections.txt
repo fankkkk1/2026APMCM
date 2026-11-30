@@ -1,0 +1,55 @@
+matched screens complete 6B03205 elapsed seconds 114
+matched screens complete 6B03206 elapsed seconds 230
+matched screens complete 6B03270 elapsed seconds 345
+matched screens complete 6B03271 elapsed seconds 461
+matched screens complete 6C02057 elapsed seconds 576
+matched screens complete 6C02058 elapsed seconds 690
+matched screens complete 6C02059 elapsed seconds 803
+matched screens complete 6C02060 elapsed seconds 917
+matched screens complete 6C02107 elapsed seconds 1030
+matched screens complete 6C02108 elapsed seconds 1144
+HEAT EQUAL individual-channel recall rule                      edge  reflect   valid
+stage    length factor                         
+boundary 1      0.5     0.3875   0.4562  0.4844
+                1.5     0.1812   0.2219  0.1844
+                2.5     0.5312   0.6344  0.6438
+         3      0.5     0.3125   0.4031  0.4250
+                1.5     0.1083   0.1490  0.1604
+                2.5     0.4854   0.5479  0.5844
+         5      0.5     0.2088   0.2219  0.2600
+                1.5     0.0794   0.0775  0.1088
+                2.5     0.3538   0.3062  0.3925
+interior 1      0.5     0.3625   0.3625  0.3625
+                1.5     0.1021   0.1021  0.1021
+                2.5     0.4917   0.4917  0.4917
+         3      0.5     0.2465   0.2465  0.2465
+                1.5     0.0708   0.0708  0.0708
+                2.5     0.3965   0.3965  0.3965
+         5      0.5     0.1808   0.1808  0.1808
+                1.5     0.0417   0.0417  0.0417
+                2.5     0.3258   0.3258  0.3258
+HEAT EQUAL recovery RMSE / unprocessed RMSE rule                      edge  reflect   valid
+stage    length factor                         
+boundary 1      0.5     0.7672   0.6170  0.5947
+                1.5     0.8941   0.8333  0.8362
+                2.5     0.5962   0.4037  0.4074
+         3      0.5     0.8280   0.6631  0.6643
+                1.5     0.9390   0.8662  0.8333
+                2.5     0.6741   0.4736  0.4242
+         5      0.5     0.9086   0.8043  0.7645
+                1.5     0.9589   0.9414  0.8958
+                2.5     0.8209   0.6853  0.6101
+interior 1      0.5     0.6632   0.6632  0.6632
+                1.5     0.8803   0.8803  0.8803
+                2.5     0.5098   0.5098  0.5098
+         3      0.5     0.7892   0.7892  0.7892
+                1.5     0.9291   0.9291  0.9291
+                2.5     0.6164   0.6164  0.6164
+         5      0.5     0.7879   0.7879  0.7879
+                1.5     0.9473   0.9473  0.9473
+                2.5     0.6206   0.6206  0.6206
+off-injection new candidate counts rule      edge  reflect  valid
+stage                         
+boundary    10        0      0
+interior     0        0      0
+min/max injected nodes per matched case 16 80 heat count 10

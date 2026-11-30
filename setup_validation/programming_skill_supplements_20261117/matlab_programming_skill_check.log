@@ -1,0 +1,45 @@
+native_static_analysis: true
+exception_diagnostics: true
+正在运行 ProgrammingSkillSmokeTests
+...
+已完成 ProgrammingSkillSmokeTests
+__________
+
+parameterized_unit_tests: true
+=== SP Profile: installation_smoke ===
+[1/3] JIT warmup...
+  Warmup: 0.07s
+[2/3] Baseline (2 runs)...
+  Baseline (median): 0.060s
+[警告: Benchmark is 0.060s (<0.2s). Results will have high statistical noise.] 
+[> 位置：profile_function (第 56 行)
+位置: verify_programming_matlab_skills (第 71 行)] 
+[3/3] Profiled run...
+  Looping 34x to reach 2.0s minimum...
+
+--- Results: installation_smoke ---
+  Baseline:      0.060s
+  Profiled:      2.057s (34 reps, overhead: +1.6%)
+  TotalSamples:  206
+  Snapshots:     206
+  Implied time:  2.06s
+
+--- Top 3 Hotspots ---
+
+  Samples: 206  (Total timer ticks: 206)
+
+  Children   Self     Samples  Source
+  ........  ........  .......  ......
+             99.51%      205   verify_programming_matlab_skills:113
+            |
+             --- verify_programming_matlab_skills:113  (100%)
+
+              0.49%        1   linspace:38
+            |
+             --- linspace:38  (100%)
+                   verify_programming_matlab_skills:110
+
+
+Saved: C:\Users\DELL\Documents\ChatGPT\2026APMCM\setup_validation\artifacts\programming_skill_supplements\installation_smoke.mat
+performance_helper: true
+{"timestamp":"2026-11-17T23:14:08+08:00","matlab_version":"26.2.0.3386108 (R2026b)","backend":"Existing MATLAB -batch; no MCP connection","tests":[{"name":"native_static_analysis","passed":true,"details":{"expected_fixture_findings":1,"first_message":"赋给变量的值可能未使用。"},"error_identifier":"","error_message":""},{"name":"exception_diagnostics","passed":true,"details":{"identifier":"MATLAB:innerdim","stack_depth":1},"error_identifier":"","error_message":""},{"name":"parameterized_unit_tests","passed":true,"details":{"test_count":3,"passed_count":3},"error_identifier":"","error_message":""},{"name":"performance_helper","passed":true,"details":{"sampling_available":true,"samples":206,"snapshots":206,"baseline_seconds":0.0595567,"result_file":"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\programming_skill_supplements\\installation_smoke.mat","helper_path":"C:\\Users\\DELL\\.codex\\skills\\matlab-optimize-performance\\scripts\\profile_function.m"},"error_identifier":"","error_message":""}],"all_passed":true}

@@ -1,0 +1,84 @@
+{
+  "status": "PASS_completed",
+  "at_utc": "2026-11-24T12:39:20.676679+00:00",
+  "errors": [],
+  "checks": {
+    "archive_identity": true,
+    "source_counts": {
+      "all_entries": 21,
+      "pdf_files": 16,
+      "pdf_pages": 657,
+      "by_year": {
+        "2022": 5,
+        "2023": 3,
+        "2024": 4,
+        "2025": 4
+      }
+    },
+    "reading_locations": {
+      "papers": 16,
+      "selected_page_locations": 117,
+      "limits": "Page locations, not complete-page or full-paper reading proof"
+    },
+    "source_previews": {
+      "files": 10,
+      "scope": "Unmodified source render identity; visual observations recorded separately"
+    },
+    "synthetic_runs": {
+      "groups": 8,
+      "main_source_bound": "14f4ec8dc3fd1d9450dd8e4dfb8dd1d5868e06e5050464c94c5cc4d724ce732f",
+      "independent_values_match": true,
+      "scope": "Self-authored synthetic checks, not paper result reproduction"
+    },
+    "preservation": {
+      "AGENTS.md": {
+        "preserved": true,
+        "current_sha256": "519d444f8adb08bef6b3c40e5ec19ebfb772feae20d97974b970e32d98a5b1c2"
+      },
+      "README.md": {
+        "preserved": true,
+        "current_sha256": "23278ebdee912b7f42c4fa371a48f9137d184e43ba312c1c915a2d8f2cca3185"
+      },
+      "competition/写作规定.md": {
+        "preserved": true,
+        "current_sha256": "b68ee3616f9a5f4c29daff3d10040ccb3e3c40a9baf9ad44f0513c6893f197f5"
+      },
+      "competition/建模规定.md": {
+        "preserved": true,
+        "current_sha256": "92d962a619c5667029d216e884342cf7fe7fe663c64e5184bbf1229f264daea2"
+      },
+      "competition/代码与复现规定.md": {
+        "preserved": true,
+        "current_sha256": "fea080aef9c4ce54ecd5ccccae90b1d70b4dd85ee8f82a75af1b88fd4edf735c"
+      },
+      "competition/绘图规定.md": {
+        "preserved": true,
+        "current_sha256": "c81e22a7416550ae482b3f6d9cf416f64dea4479d03403c5c535fa2c42d310bf"
+      }
+    },
+    "mechanical": {
+      "python_syntax_files": 7,
+      "strict_json_files": 26,
+      "local_links": 58
+    },
+    "reviews": {
+      "inventory_review.json": {
+        "status": "PASS_WITH_SOURCE_LIMITATION",
+        "sha256": "7259b40fe589d2d85b0eae1c15123e460f77a788623696ca0e5f1f76221ad232"
+      },
+      "learning_review.json": {
+        "status": "PASS",
+        "sha256": "a31cf05b055fa28d8dfa5d68e34aa947813d3800734f5b3f526b0bfd09fb0c8b"
+      },
+      "final_review.json": {
+        "status": "PASS",
+        "sha256": "c14996b066e35a112f2fa54d757092338b3a4f06107cff0227da505728d80adb"
+      }
+    }
+  },
+  "limits": [
+    "Integrity checks do not establish scientific correctness, prize status, whole-paper reading, original-result reproduction or competition compliance.",
+    "The source completeness limitation is retained; no missing appendix content was fabricated.",
+    "Software actions reflect task commands; not an inventory-based certification of machine-wide changes."
+  ]
+}

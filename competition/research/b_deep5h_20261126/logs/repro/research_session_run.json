@@ -1,0 +1,66 @@
+{
+  "run_id": "b_deep5h_20261126",
+  "command": ".venv\\Scripts\\python.exe -B -X utf8 competition/research/b_deep5h_20261126/src/reproduce_research.py",
+  "python": ".venv/Scripts/python.exe",
+  "seed": 2026112617,
+  "inputs_sha256": {
+    "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+    "competition\\data\\derived\\B_2026\\heat_6B03206.npz": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511",
+    "competition\\data\\derived\\B_2026\\heat_6B03270.npz": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c",
+    "competition\\data\\derived\\B_2026\\heat_6B03271.npz": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed",
+    "competition\\data\\derived\\B_2026\\heat_6C02057.npz": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62",
+    "competition\\data\\derived\\B_2026\\heat_6C02058.npz": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f",
+    "competition\\data\\derived\\B_2026\\heat_6C02059.npz": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77",
+    "competition\\data\\derived\\B_2026\\heat_6C02060.npz": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1",
+    "competition\\data\\derived\\B_2026\\heat_6C02107.npz": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138",
+    "competition\\data\\derived\\B_2026\\heat_6C02108.npz": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+  },
+  "parameters": {
+    "core_completed_studies": 22,
+    "heats": 10,
+    "full_H0_targets": 13589,
+    "common_H0_targets": 12389,
+    "clock_targets": 10785,
+    "native_scientific_figures": 15,
+    "embedded_report_figures": 13,
+    "report_pages": 15,
+    "revision_note_pages": 3,
+    "HGB_random_state": 20261126,
+    "no_software_installation": true
+  },
+  "outputs_sha256": {
+    "五小时深化研究报告.md": "635b054b89b74da62d22c384641c6e72885f6154b74748187fb6d2ee32048f54",
+    "论文修订建议_中英对照.md": "a0b89626fcf1058be8954d6d1c4825838beffe7f73509ac0a1846d063fc105e5",
+    "results/reports/B_deep_research_report_final_v2.pdf": "41a6aadd4e4f76a9843b76e57568ac4f5de85f346ac914edb3ecd85c4ae65bd6",
+    "results/reports/B_manuscript_revision_notes_final_notes_v3.pdf": "746ffec2ae0ea12175e6ac35e478f7097098076dc54c4e57780905d4c439cb5a",
+    "results/复现清单.json": "d7985049f79575fc96b024a65b1f13084f9f023c53ab2462d882526dee3471e3",
+    "logs/repro/figure_records_index.json": "8dd6b9493e80856ab5eafae52b647bdc0d8d21d7fa71685494f43bd7b3803976"
+  },
+  "started_at": "2026-11-26T17:32:30+08:00",
+  "elapsed_seconds": 16706.749577,
+  "dependency_lock": "requirements-modeling.lock.txt",
+  "validation_and_limitations": "All declared numerical research and independent components accepted. New research freeze and its final read-only hash verification follow this session record. The ten heats remain developmental; latent saturated peaks, true instantaneous oxygen flow and pure physical transport delay lack new independent ground truth. The 688-column clock has only a timing pilot; no full 688 study, new oxygen-progress-horizon study, new filter simulation or new industrial data collection is claimed.",
+  "record_type": "research_session_summary",
+  "recorded_at_utc": "2026-11-26T14:10:56.749577+00:00",
+  "elapsed_definition": "Observed research-session wall time to this record, including computation, interpretation, writing and independent review; not summed processor or per-study time",
+  "independent_P2": {
+    "path": "competition\\research\\b_deep5h_20261126\\qa\\P2.json",
+    "sha256": "ecfccda0fbb299a0891e677667892a1fecf1d2b2af963f7a048de43bbb7a14c5",
+    "status": "PASS",
+    "scope": "Research addendum; no claim of final competition-manuscript or submission acceptance"
+  },
+  "actual_saved_prediction_audit": {
+    "path": "competition/research/b_deep5h_20261126/qa/evidence_replay_final_v1/checks.json",
+    "sha256": "8528b0968b5c84808eb43ba960471f03376b1504fdf62588364c9d9c28743d9e",
+    "status": "PASS_AUDIT",
+    "actual_exit_code": 0,
+    "saved_prediction_rows_rescored": 4312970,
+    "all_estimators_refit_by_this_audit": false
+  },
+  "protected_previous_delivery": {
+    "manifest": "competition/results/b_full10_20261126/delivery_manifest.json",
+    "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee",
+    "artifact_count_checked": 462
+  },
+  "template_sha256": "bdfea970cce704300e9e0a1dcfb5114882c55a3473397f98521ae05ca94f58e8"
+}

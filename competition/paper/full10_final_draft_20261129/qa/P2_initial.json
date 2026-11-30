@@ -1,0 +1,32 @@
+{
+  "gate": "P2",
+  "status": "PASS",
+  "reviewer": "independent revision_evidence_review agent",
+  "scope": "Scientific computation/evidence at initial final snapshot, not final PDF. Subsequent figure text/closure changes require incremental review.",
+  "snapshot_sha256": "d39bb2f5a720fe24a9819cfa21aeb28a726276f7c48782d775ca8c67096f7310",
+  "evidence": [
+    "8 prediction NPZ/80 arrays bitwise equal V4; independent metrics max difference 5.68e-14",
+    "7 validation tables/40 NPZ/5040 arrays; maximum array difference 4.51e-10;720 gaps and rank supports match",
+    "40 counter gaps/360 candidate sets checked; independent linear baseline difference8.88e-16",
+    "10 repaired matrices equal;53 proposals/46 adopted/14805 cap nodes retained",
+    "Raw workbook report27871039cells;independent A5 2047headers and6153cells spot-check unchanged",
+    "25MATLAB FIG/851scientific properties equal;409figure bindings,72sources9279lines",
+    "19native OMML;only11,13,17equivalent changes"
+  ],
+  "findings": [
+    {
+      "priority": "P2",
+      "description": "Progress plot x-axis m3 superscript formatting; being corrected in MATLAB."
+    },
+    {
+      "priority": "P2",
+      "description": "Inherited final-manuscript PNG wording to be updated against actual embedding."
+    }
+  ],
+  "input_hashes": {
+    "final_replay_comparison.json": "b2a070101892eb559449429ab6a047eb2bda934e1fbdc4f74ae1078ace4c7aa8",
+    "scientific_source_closure.json": "5cd1d7730dda192506d34ffb4c320a0e28a926a0b8c50f263640a05e8e1ac66b",
+    "figure_bindings.json": "4d61d405642e40fcb28479e1682b725cbbaca19793476c58f5f3f4d4c8559b6a",
+    "final_equation_bank.docx": "7c3f6dd24a1fc95375b1bec63effef1c536c0383686d24de691bc6d515fca28d"
+  }
+}

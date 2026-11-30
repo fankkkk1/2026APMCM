@@ -1,0 +1,16 @@
+{
+  "status": "REVIEWED_PENDING_W2",
+  "log_sha256": "3d5a7f1793856922cbf331e1cc3b8b1dad5865636e424c98b25aa895a740d2fd",
+  "successful_run_returncode": 0,
+  "warning_ids": [
+    "MATLAB:print:ContentTypeImageSuggested"
+  ],
+  "disposition": "Only the retained vector-content warning remains. Two actual layout defects corrected in native MATLAB. SourceForm/font/pixel and finalsize checks must be rerun after manuscript export.",
+  "retained_failed_attempts": [
+    "snapshots/raw_legend_attempt_01",
+    "snapshots/raw_legend_attempt_02"
+  ],
+  "source_raw": "src/refine_raw_legend_final.m",
+  "source_oof": "src/refine_oof_spacing_final.m",
+  "geometry_note": "The raw optical figure is a layout revision: three axes retain their limits, scales and directions, while their physical plot-box sizes/aspect ratios change slightly after removal from tiledlayout. Numerical arrays are unchanged; no claim of identical physical axis geometry is made."
+}

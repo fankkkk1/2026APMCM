@@ -1,0 +1,25 @@
+{
+  "gate": "P1 progress-clock implementation",
+  "status": "PASS",
+  "reviewer": "independent b_m1_review subagent",
+  "code_sha256": "7676e1979739b275eef5cf2ad56b7ea7598043399c9c11d98788175497ede899",
+  "independent_command": ".venv/Scripts/python.exe -X utf8 competition/src/b/transport_clock_study.py smoke --output qa_clock_smoke_v1",
+  "exit_code": 0,
+  "checks": [
+    "Plateau inverse and post-plateau brackets correct",
+    "Constant-flow 30s analytic limit, missing history",
+    "Future mutation and independently truncated-prefix clock/mask consistency",
+    "No optical bracket later than receipt clock",
+    "10,763 common receipt samples across nine heats",
+    "True receiver targets, raw/positive outputs and MAE reproduced",
+    "Nine outer and three inner heat sets disjoint; no blind target use"
+  ],
+  "P0": [],
+  "P1": [],
+  "boundaries": [
+    "Receiver consistency only, not true source flow or actual future-arrival prediction",
+    "Requires current/past oxygen; extra input declared",
+    "Compare only same target clock and support",
+    "Smoke does not calibrate nine-heat parameters"
+  ]
+}

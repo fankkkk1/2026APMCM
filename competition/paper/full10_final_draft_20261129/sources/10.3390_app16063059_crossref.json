@@ -1,0 +1,512 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        24
+      ]
+    ],
+    "date-time": "2026-03-24T09:24:56Z",
+    "timestamp": 1774344296253,
+    "version": "3.50.1"
+  },
+  "reference-count": 27,
+  "publisher": "MDPI AG",
+  "issue": "6",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            22
+          ]
+        ],
+        "date-time": "2026-03-22T00:00:00Z",
+        "timestamp": 1774137600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Project of Yanzhao Iron and Steel Laboratory",
+      "award": [
+        "YZISL2024036"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "YZISL2024036"
+          ]
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Applied Sciences"
+  ],
+  "abstract": "<jats:p>Accurate endpoint control in basic oxygen furnace (BOF) steelmaking is essential for reducing production costs and improving steel quality. To overcome the limited mechanism support and poor transparency of purely data-driven models, this study proposes a physics-aware and interpretable framework for cumulative decarburization prediction based on real industrial data. Historical multi-heat data from the same converter were integrated, and an averaged full-spectrum cross-correlation method was used to estimate and correct the transport delay of off-gas signals, thereby constructing a heat-wise large-sample dataset. Key elemental features with clear physical significance were then extracted from high-dimensional flame spectra by incorporating their underlying radiation mechanisms. On this basis, a Stacking-based ensemble model was developed for cumulative decarburization prediction, and SHAP was introduced to interpret the model decision logic. Results show that the proposed framework outperforms conventional single models and purely data-driven dimensionality reduction methods. SHAP analysis further indicates that model decisions are mainly dominated by four core elemental spectral features, namely Fe, C, O, and Mn. Overall, the proposed method combines predictive performance, physical constraints, and interpretability, and provides a new solution for auxiliary soft sensing and decision support in BOF endpoint control.</jats:p>",
+  "DOI": "10.3390/app16063059",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        23
+      ]
+    ],
+    "date-time": "2026-03-23T09:48:42Z",
+    "timestamp": 1774259322000
+  },
+  "page": "3059",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+    "A Physics-Aware and Interpretable Framework for Predicting Cumulative Decarburization in Basic Oxygen Furnace (BOF) Steelmaking"
+  ],
+  "prefix": "10.3390",
+  "volume": "16",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0003-8638-4243",
+      "authenticated-orcid": false,
+      "given": "Jiazhe",
+      "family": "An",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yuxin",
+      "family": "Tan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yicheng",
+      "family": "Zhao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Xuezhi",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Metallurgy and Energy, North China University of Science and Technology, Tangshan 063210, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yang",
+      "family": "Han",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Metallurgy and Energy, North China University of Science and Technology, Tangshan 063210, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Aimin",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Science, North China University of Science and Technology, Tangshan 063210, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "1968",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        22
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref_1",
+      "unstructured": "(2026, February 25). World Steel in Figures 2025. Available online: https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf."
+    },
+    {
+      "key": "ref_2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Lv, M., Chen, S., Yang, L., and Wei, G. (2022). Research Progress on Injection Technology in Converter Steelmaking Process. Metals, 12.",
+      "DOI": "10.3390/met12111918"
+    },
+    {
+      "key": "ref_3",
+      "doi-asserted-by": "crossref",
+      "first-page": "540",
+      "DOI": "10.2355/isijinternational1966.24.540",
+      "article-title": "Fully Automatic Blowing Technique for Basic Oxygen Steelmaking Furnace",
+      "volume": "24",
+      "author": "Iida",
+      "year": "1984",
+      "journal-title": "Trans. Iron Steel Inst. Jpn."
+    },
+    {
+      "key": "ref_4",
+      "doi-asserted-by": "crossref",
+      "first-page": "415",
+      "DOI": "10.1016/j.neucom.2013.08.003",
+      "article-title": "Hybrid Intelligent Control of BOF Oxygen Volume and Coolant Addition",
+      "volume": "123",
+      "author": "Han",
+      "year": "2014",
+      "journal-title": "Neurocomputing"
+    },
+    {
+      "key": "ref_5",
+      "first-page": "1",
+      "article-title": "Present Status and Prospect of BOF Steelmaking Process Control",
+      "volume": "25",
+      "author": "Li",
+      "year": "2013",
+      "journal-title": "J. Iron Steel Res."
+    },
+    {
+      "key": "ref_6",
+      "doi-asserted-by": "crossref",
+      "first-page": "653",
+      "DOI": "10.1515/htmp-2020-0098",
+      "article-title": "A Review of End-Point Carbon Prediction for BOF Steelmaking Process",
+      "volume": "39",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "High Temp. Mater. Process."
+    },
+    {
+      "key": "ref_7",
+      "doi-asserted-by": "crossref",
+      "first-page": "5241",
+      "DOI": "10.1016/j.ijleo.2014.05.004",
+      "article-title": "Basic Oxygen Furnace Steelmaking End-Point Prediction Based on Computer Vision and General Regression Neural Network",
+      "volume": "125",
+      "author": "Liu",
+      "year": "2014",
+      "journal-title": "Optik"
+    },
+    {
+      "key": "ref_8",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gao, X., Dong, B., Wu, Y., and Han, Y. (2024). Dynamic Prediction of Flue Gas Information Driven by Converter Mouth Flame Spectral Information. Ironmak. Steelmak., 53.",
+      "DOI": "10.1177/03019233241273473"
+    },
+    {
+      "key": "ref_9",
+      "unstructured": "Schlueter, J., Odenthal, H.-J., Uebber, N., Bloom, H., and Morik, K. (2013, January 6–9). A Novel Data-Driven Prediction Model for BOF Endpoint. Proceedings of the Iron & Steel Technology Conference, Pittsburgh, PA, USA."
+    },
+    {
+      "key": "ref_10",
+      "first-page": "2923",
+      "article-title": "End-Point Prediction of 260 Tons Basic Oxygen Furnace (BOF) Steelmaking Based on WNPSVR and WOA",
+      "volume": "41",
+      "author": "Liu",
+      "year": "2021",
+      "journal-title": "J. Intell. Fuzzy Syst."
+    },
+    {
+      "key": "ref_11",
+      "doi-asserted-by": "crossref",
+      "first-page": "1632",
+      "DOI": "10.1007/s11663-020-01853-5",
+      "article-title": "Using Machine Learning for Robust Target Prediction in a Basic Oxygen Furnace System",
+      "volume": "51",
+      "author": "Bae",
+      "year": "2020",
+      "journal-title": "Metall. Mater. Trans. B"
+    },
+    {
+      "key": "ref_12",
+      "doi-asserted-by": "crossref",
+      "first-page": "4687",
+      "DOI": "10.1016/j.eswa.2015.01.030",
+      "article-title": "Modeling of Steelmaking Process with Effective Machine Learning Techniques",
+      "volume": "42",
+      "author": "Laha",
+      "year": "2015",
+      "journal-title": "Expert Syst. Appl."
+    },
+    {
+      "key": "ref_13",
+      "doi-asserted-by": "crossref",
+      "first-page": "104679",
+      "DOI": "10.1016/j.chemolab.2022.104679",
+      "article-title": "Just-in-Time Updating Soft Sensor Model of Endpoint Carbon Content and Temperature in BOF Steelmaking Based on Deep Residual Supervised Autoencoder",
+      "volume": "231",
+      "author": "Yang",
+      "year": "2022",
+      "journal-title": "Chemom. Intell. Lab. Syst."
+    },
+    {
+      "key": "ref_14",
+      "doi-asserted-by": "crossref",
+      "first-page": "152",
+      "DOI": "10.1016/j.ifacol.2021.08.234",
+      "article-title": "Multi-Channel Graph Convolutional Network Based End-Point Element Composition Prediction of Converter Steelmaking",
+      "volume": "54",
+      "author": "Chang",
+      "year": "2021",
+      "journal-title": "IFAC-PapersOnLine"
+    },
+    {
+      "key": "ref_15",
+      "doi-asserted-by": "crossref",
+      "first-page": "109564",
+      "DOI": "10.1016/j.engappai.2024.109564",
+      "article-title": "Dynamic Flame Feature-Driven Prediction Model for Basic Oxygen Furnace Steelmaking Endpoint Carbon Content Based on Three-Dimensional Multi-Layer Complex Networks",
+      "volume": "139",
+      "author": "Liu",
+      "year": "2025",
+      "journal-title": "Eng. Appl. Artif. Intell."
+    },
+    {
+      "key": "ref_16",
+      "doi-asserted-by": "crossref",
+      "first-page": "4539",
+      "DOI": "10.1016/j.ijleo.2015.08.073",
+      "article-title": "Applying Flame Spectral Analysis and Multi-Class Classification Algorithm on the BOS Endpoint Carbon Content Prediction",
+      "volume": "126",
+      "author": "Shao",
+      "year": "2015",
+      "journal-title": "Optik"
+    },
+    {
+      "key": "ref_17",
+      "first-page": "100356",
+      "article-title": "Industrial Cyber-Physical System Driven Intelligent Prediction Model for Converter End Carbon Content in Steelmaking Plants",
+      "volume": "28",
+      "author": "Zhang",
+      "year": "2022",
+      "journal-title": "J. Ind. Inf. Integr."
+    },
+    {
+      "key": "ref_18",
+      "doi-asserted-by": "crossref",
+      "first-page": "105276",
+      "DOI": "10.1016/j.earscirev.2025.105276",
+      "article-title": "Physics-Aware Machine Learning Revolutionizes Scientific Paradigm for Process-Based Modeling in Hydrology",
+      "volume": "271",
+      "author": "Xu",
+      "year": "2025",
+      "journal-title": "Earth-Sci. Rev."
+    },
+    {
+      "key": "ref_19",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Wang, R., and Yu, R. (2025). Physics-Guided Deep Learning for Dynamical Systems: A Survey. ACM Comput. Surv., 58.",
+      "DOI": "10.1145/3766887"
+    },
+    {
+      "key": "ref_20",
+      "doi-asserted-by": "crossref",
+      "first-page": "14409",
+      "DOI": "10.1038/s41598-023-41751-9",
+      "article-title": "Research on prediction model of converter temperature and carbon content based on spectral feature extraction",
+      "volume": "13",
+      "author": "Zhao",
+      "year": "2023",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "ref_21",
+      "doi-asserted-by": "crossref",
+      "first-page": "116648",
+      "DOI": "10.1016/j.trac.2022.116648",
+      "article-title": "Recent advances of chemometric calibration methods in modern spectroscopy: Algorithms, strategy, and related issues",
+      "volume": "153",
+      "author": "Wang",
+      "year": "2022",
+      "journal-title": "TrAC Trends Anal. Chem."
+    },
+    {
+      "key": "ref_22",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1023/A:1010933404324",
+      "article-title": "Random Forests",
+      "volume": "45",
+      "author": "Breiman",
+      "year": "2001",
+      "journal-title": "Mach. Learn."
+    },
+    {
+      "key": "ref_23",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1007/s10994-006-6226-1",
+      "article-title": "Extremely Randomized Trees",
+      "volume": "63",
+      "author": "Geurts",
+      "year": "2006",
+      "journal-title": "Mach. Learn."
+    },
+    {
+      "key": "ref_24",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Chen, T., and Guestrin, C. (2016, January 13–17). XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), San Francisco, CA, USA.",
+      "DOI": "10.1145/2939672.2939785"
+    },
+    {
+      "key": "ref_25",
+      "unstructured": "Prokhorenkova, L., Gusev, G., Vorobev, A., Dorogush, A.V., and Gulin, A. (2018, January 3–8). CatBoost: Unbiased Boosting with Categorical Features. Proceedings of the 32nd Conference on Neural Information Processing Systems (NeurIPS 2018), Advances in Neural Information Processing Systems, Montreal, QC, Canada."
+    },
+    {
+      "key": "ref_26",
+      "doi-asserted-by": "crossref",
+      "first-page": "241",
+      "DOI": "10.1016/S0893-6080(05)80023-1",
+      "article-title": "Stacked Generalization",
+      "volume": "5",
+      "author": "Wolpert",
+      "year": "1992",
+      "journal-title": "Neural Netw."
+    },
+    {
+      "key": "ref_27",
+      "unstructured": "Lundberg, S.M., and Lee, S.-I. (2017, January 4–9). A Unified Approach to Interpreting Model Predictions. Proceedings of the NIPS’17: Proceedings of the 31st International Conference on Neural Information Processing Systems, Advances in Neural Information Processing Systems (NeurIPS), Long Beach, CA, USA."
+    }
+  ],
+  "container-title": [
+    "Applied Sciences"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.mdpi.com/2076-3417/16/6/3059/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        24
+      ]
+    ],
+    "date-time": "2026-03-24T05:53:15Z",
+    "timestamp": 1774331595000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.mdpi.com/2076-3417/16/6/3059"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        22
+      ]
+    ]
+  },
+  "references-count": 27,
+  "journal-issue": {
+    "issue": "6",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "app16063059"
+  ],
+  "URL": "https://doi.org/10.3390/app16063059",
+  "relation": {},
+  "ISSN": [
+    "2076-3417"
+  ],
+  "issn-type": [
+    {
+      "value": "2076-3417",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        22
+      ]
+    ]
+  }
+}

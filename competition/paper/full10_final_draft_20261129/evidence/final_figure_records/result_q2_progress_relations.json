@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_FINAL_20261129_result_q2_progress_relations",
+  "question_ids": [
+    "q2"
+  ],
+  "figure_kind": "relationship",
+  "research_question": "How do instantaneous flows and integrated volumes depend on oxygen progress?",
+  "supported_claim": "Gas flow and accumulated receiver-window volume versus fitted oxygen progress for all ten heats. Curves remain time-parametric at plateaus. The high cumulative correlations describe common progress and do not validate a carbon–oxygen balance.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "CO2 flow",
+      "evidence_description": "CO2 flow",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "CO flow",
+      "evidence_description": "CO flow",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "CO2 window volume",
+      "evidence_description": "CO2 window volume",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "CO window volume",
+      "evidence_description": "CO window volume",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\continuous_signals.csv",
+      "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c",
+      "source_reference": "Competition observations or independently checked saved numerical results",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded scale"
+      }
+    },
+    {
+      "source_id": "saved_figure",
+      "path": "competition/figures/full10_fourth_paper_20261128/result_q2_progress_relations.fig",
+      "sha256": "f795af0cf88f4c4e50df7fcd002b031d2c0be1f7e547859034f0c9d63448e0f5",
+      "source_reference": "MATLAB native FIG; original numerical plotting objects retained",
+      "variables_and_units": {}
+    },
+    {
+      "source_id": "final_native_fig",
+      "path": "competition/figures/full10_sixth_paper_20261128/result_q2_progress_relations.fig",
+      "sha256": "b278090f4a5a5f240945786b59f3f2e81f61dddabd591bab7af1bd6faa64eec7",
+      "source_reference": "Accepted native MATLAB figure, numerical plotting arrays unchanged",
+      "variables_and_units": {}
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "final_matlab_label_export",
+      "inputs": [
+        "final_native_fig"
+      ],
+      "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+      "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+      "parameters": {
+        "numerical_refit": false,
+        "physical_width_cm": 14.6
+      },
+      "exclusions_and_counts": "No numerical observations or plotted arrays added/removed"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+    "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+    "inputs": [
+      {
+        "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\continuous_signals.csv",
+        "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c"
+      },
+      {
+        "path": "competition/figures/full10_fourth_paper_20261128/result_q2_progress_relations.fig",
+        "sha256": "f795af0cf88f4c4e50df7fcd002b031d2c0be1f7e547859034f0c9d63448e0f5"
+      }
+    ],
+    "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+    "target_width_mm": 146,
+    "target_height_mm": 103.06070612141225,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.8,
+    "run_record_sha256": "1ed5939afbe82c0c9e0da0624e4b54a98b712cd9d275f76a54502fcc7d53f5c6",
+    "continuation_log": {
+      "path": "competition/paper/iterations_v5_v6_20261128/matlab_resume.log",
+      "sha256": "e0f293e74b8cc2eb1441108b3be47c4d05dbde88ba0ca6920c9b366d258bbbf6"
+    },
+    "actual_action": "Text/unit labels re-exported, arrays unchanged"
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.png",
+      "sha256": "df7e020e5d1feffffab5556721c6f51b0b73fb8694f01532b0d2984e5f867a16",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.svg",
+      "sha256": "df3c5e0705802b40c6e16834cead87aaa23759b2332c65a6af55f95beabbd0a3",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.pdf",
+      "sha256": "62f32007eabb2f473839690137a1ba263de4492da80a36f70a89f8c02d8a6c01",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.fig",
+      "sha256": "25cebf8188113088d2a54ac5aae270e022385b6f581f9b3f56b650f870a244c6",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Gas flow and accumulated receiver-window volume versus fitted oxygen progress for all ten heats. Curves remain time-parametric at plateaus. The high cumulative correlations describe common progress and do not validate a carbon–oxygen balance.",
+    "uncertainty_definition": "No confidence bands or independent-repeat error bars are introduced",
+    "sample_size_and_replication_unit": "Ten heats; paired interventions/windows do not add independent heats.",
+    "statistical_method": "The quantities, aggregation and validation scope are specified by this caption and its bound numerical results; no confidence interval is added in drawing."
+  },
+  "manuscript_claims": [
+    "Figure 9 plots instantaneous gas flow and integrated volume against fitted oxygen progress, keeping time as the underlying parameter. The CO₂-flow Pearson correlation with oxygen ranges from −0.199 to 0.249 across heats; the CO-flow range is 0.537–0.930. CO₂ flow is generally nonmonotone and cannot be summarized by a universal positive linear dependence. In contrast, correlations with accumulated CO₂ and CO volumes are 0.992–0.999 and 0.958–0.985. Both quantities accumulate as the process proceeds, so a high correlation is not independent evidence of a causal response or material balance."
+  ],
+  "conditions_and_limitations": [
+    "Q1 is a recorded-domain representation with capped-node markers",
+    "Gas values retain problem-defined m3/s units",
+    "H0 is analyzer-readout soft sensing, not independently verified furnace-state recovery",
+    "DOCX uses original MATLAB PNGs; the actual final PDF mode is recorded in manuscript_embedding, preserving original MATLAB content without scientific redrawing."
+  ],
+  "reviews": {
+    "data_consistency": "PASS_INDEPENDENT_P2",
+    "automated_precheck": "PASS",
+    "final_size_visual": "PASS_W2_AND_PAGE_REVIEW",
+    "manuscript_embedding": "PASS",
+    "records": [
+      {
+        "path": "qa/P2.json",
+        "sha256": "6dd1c17debccbd0730f8e7da8161f386438932b83a76100dd22d93e39603e2fa"
+      },
+      {
+        "path": "qa/W2.json",
+        "sha256": "b5db6a67a9dca8ea68509527673611c4da237c587174a4ec2277e661e88dc3ae"
+      },
+      {
+        "path": "qa/final_visual_review.json",
+        "sha256": "29db2d6894d73d999a37ce25c7cdeaa205acf93f9f5fd7354c6fa0d1f60bb915"
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "manuscript_embedding": {
+    "number": 9,
+    "id": "result_q2_progress_relations",
+    "page": 15,
+    "mode": "matlab_pdf_form",
+    "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.pdf",
+    "source_sha256": "62f32007eabb2f473839690137a1ba263de4492da80a36f70a89f8c02d8a6c01",
+    "source_streams": [
+      "609a8d9dd8c7958673167376a5ffb7ae16f801a3c942048c0bbe12d0df3416ff"
+    ],
+    "source_fonts": [
+      {
+        "name": "ArialMT",
+        "format": "ttf",
+        "bytes": 16368,
+        "sha256": "bea17248db2d5ccd86b1b40c49feed551ebfe9df78ba4c684139e67d951a949a"
+      },
+      {
+        "name": "mwb_cmsy10",
+        "format": "ttf",
+        "bytes": 1188,
+        "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+      }
+    ],
+    "source_raster_components": 0,
+    "source_vector_paths": 91,
+    "bbox": [
+      90.7249984741211,
+      74.19998168945312,
+      504.5249938964844,
+      366.1999816894531
+    ],
+    "proportional_scale": 0.9965870307167235,
+    "source_page_size": [
+      414.0,
+      293.0
+    ],
+    "copied_forms": [
+      {
+        "xref": 23255,
+        "name": "fzFrm0",
+        "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+      },
+      {
+        "xref": 23254,
+        "name": "fullpage",
+        "sha256": "609a8d9dd8c7958673167376a5ffb7ae16f801a3c942048c0bbe12d0df3416ff"
+      }
+    ],
+    "keep_proportion": true,
+    "source_labels_searchable": true,
+    "source_form_exact_after_save": true,
+    "pdf_sha256": "312074043fbf90fe31bff2824cea986de676eaf47112f967331c6151333ea5c0",
+    "docx_png_source": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.png",
+    "docx_sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+    "status": "PASS"
+  },
+  "upstream_preparation": {
+    "path": "competition/paper/full10_first_draft_20261127/figure_inputs/preparation.json",
+    "sha256": "eae3e40ff9dfa16e8301e938606bb16685d01d784952ea63504ba280830d56c8",
+    "input_source_list": "sources in the bound preparation record",
+    "script": "competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py",
+    "script_sha256": "ba595f61433b8a56e2b2527ecf442af7d69cb258fe85ba5f949901b7f9bafcf2",
+    "role": "The current sources are plot-ready outputs. This upstream record binds the actual raw/result inputs used to prepare them; it is not claimed that the preparation script reads its own outputs."
+  },
+  "inheritance": {
+    "record_path": "competition/logs/repro/B_PAPER27_result_q2_progress_relations.json",
+    "record_sha256": "71017522002bf25e24d3043a570e37b376d1225ef1faa3e3a1af0c46adce16d5",
+    "export_sha256": "dca5c78c97a5f6764ddf0e63abff2859c03e9c6cf9b5ff23f53be71d91a6c38d",
+    "action": "Byte-identical MATLAB exports copied to third-draft directory; original plotting/preparation provenance retained."
+  },
+  "format_limitations": {
+    "disposition": "qa/final_figure_format_disposition.json",
+    "disposition_sha256": "e33293144221c22e50bfdb1fbb2eb73150dc11340c419daabce9e364bcc8daa4",
+    "note": "The final PDF uses17originalMATLABPDF Forms and5exact400DPI MATLABPNGs; the DOCX uses22originalPNGs. SourceFIG,inputs and MATLABdrawing code are retained."
+  },
+  "reviewed_base_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/figure_records/result_q2_progress_relations.json",
+    "sha256": "ca5fa8436cb08e363d775d4bdda7932d0b1657b08bc92149223fd0ad15b900c9"
+  },
+  "record_version": "delivery_review_metadata",
+  "inheritance_v4": {
+    "record": "competition/paper/full10_third_draft_20261128/evidence/final_figure_records/result_q2_progress_relations.json",
+    "sha256": "1be3410023256237b3273b7163072e67ffff38cfc0ce286f7cbd86fa41e9c121",
+    "image_unchanged": true,
+    "scope": "Historical V4 image acceptance; final export/text labels and actual embedding are bound by current records."
+  },
+  "auxiliary_format_limitations": {
+    "note": "Some SVG text is exported as glyph outlines. SVG is retained as an auxiliary export; actual PDF/PNG content and fonts are checked separately."
+  },
+  "parent_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/final_figure_records/result_q2_progress_relations.json",
+    "sha256": "704c76b27a2ac184de2a81f8cb58d66d26cc9904e0f49563d11e6e5570ca4b79"
+  },
+  "processing_note": "MATLAB typography-only export of native FIG",
+  "inherited_transformations": [
+    {
+      "step_id": "paper_input",
+      "inputs": [
+        "s1"
+      ],
+      "script": "competition/paper/full10_first_draft_20261127/executed_sources/full_v2/plot_paper_figures.m",
+      "script_sha256": "de7a09d6cf904d413018f6cba05db71f5018d70f492fe629647fcbb09916dfc1",
+      "run_record": "competition/paper/full10_first_draft_20261127/logs/matlab_full_v2.log",
+      "operation": "Plot-ready data selection, coordinate/display transforms and ratios exactly as implemented in the actual MATLAB drawing source. No model is refitted in drawing.",
+      "parameters": {
+        "panels": [
+          "CO2 flow",
+          "CO flow",
+          "CO2 window volume",
+          "CO window volume"
+        ]
+      },
+      "random_seed": null,
+      "output_path": "competition/figures/full10_paper_20261127/result_q2_progress_relations.png",
+      "output_sha256": "dca5c78c97a5f6764ddf0e63abff2859c03e9c6cf9b5ff23f53be71d91a6c38d"
+    }
+  ],
+  "accepted_pre_export_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/figure_records/result_q2_progress_relations.json",
+    "sha256": "63c60060506faa529ea7829bc6b149ddd2419b5785660292ba085a0df531e929"
+  },
+  "inherited_accepted_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/final_figure_records/result_q2_progress_relations.json",
+    "sha256": "fd2e767d6966105a977f8214e56e2bd6dc1c65420dc28893be50ca136b9f7c99"
+  },
+  "parent_transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1",
+        "saved_figure"
+      ],
+      "script": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "script_sha256": "5f7cd4ba5419ec12a6660318eefbc027a137b2867bc763b702bea121bd2ee093",
+      "run_record": "competition/paper/iterations_v5_v6_20261128/matlab_resume.log",
+      "parameters": {
+        "generation": 6,
+        "width_cm": 14.6,
+        "refitting": false
+      },
+      "exclusions_and_counts": "No numerical observations excluded or added; original primary predictions are fixed.",
+      "output_path": "competition/figures/full10_sixth_paper_20261128/result_q2_progress_relations.png",
+      "output_sha256": "d2e41fa57beab7aea819f9dda2b841056a748e3b41b5e3888f6295ef91236b3d"
+    }
+  ],
+  "historical_format_metadata": {
+    "scope": "Historical delivery descriptions, superseded for this final PDF by the current fields.",
+    "conditions_and_limitations": [
+      "Q1 is a recorded-domain representation with capped-node markers",
+      "Gas values retain problem-defined m3/s units",
+      "H0 is analyzer-readout soft sensing, not independently verified furnace-state recovery",
+      "Auxiliary vector-PDF font warnings and any160→146mm placement are explicitly assessed in the bound warning-disposition record; final manuscript embeds unchanged MATLAB PNG pixels."
+    ],
+    "format_limitations": {
+      "raw_generic_audit": "competition/paper/full10_third_draft_20261128/qa/figure_audit.json",
+      "disposition": "competition/paper/full10_third_draft_20261128/qa/figure_audit_disposition.json",
+      "note": "Some auxiliary SVG labels are vector outlines, and some dense surfaces contain raster content; native editable FIG and all plotting inputs remain available. Individual figure PDFs are auxiliary; manuscript embeds verified MATLAB PNG pixels."
+    },
+    "auxiliary_format_limitations": {
+      "disposition": "qa/final_figure_format_disposition.json",
+      "note": "Verified MATLAB PNG pixels are embedded. Some SVG glyphs are outlines; auxiliary single-figure PDFs may have font warnings. Native FIG/source/input retained."
+    },
+    "inheritance_v4": {
+      "record": "competition/paper/full10_third_draft_20261128/evidence/final_figure_records/result_q2_progress_relations.json",
+      "sha256": "1be3410023256237b3273b7163072e67ffff38cfc0ce286f7cbd86fa41e9c121",
+      "image_unchanged": true,
+      "scope": "Historical V4 image acceptance; final export/text labels and actual embedding are bound by current records."
+    }
+  },
+  "accepted_utc": "2026-11-29T06:39:22.904158+00:00",
+  "format_disposition": "The DOCX uses original MATLAB PNGs. The final PDF uses source MATLAB PDF Forms where suitable and exact PNGs for dense/raster-component figures. Auxiliary SVG outlines are retained as source exports, not treated as editable text."
+}

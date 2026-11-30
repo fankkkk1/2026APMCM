@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-11-26T13:49:54.676921+00:00",
+  "source_sha256": "15725f03cee47c303744f0c1f578fdb23476bb63c5b48996d7bbdcb3ab5c5134",
+  "output_sha256": "a0b89626fcf1058be8954d6d1c4825838beffe7f73509ac0a1846d063fc105e5",
+  "summary": "phase2_summary_v3",
+  "evidence": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_macro.csv",
+      "sha256": "a029351ac9fda72bb945f69c9291efcb6d5feb1b6f39be2f0a33491743b6cfb4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\natural_gain_totals.csv",
+      "sha256": "f1f918e4427661dc5eef1abc1e1c7a5e73ecbc29efe180bbe57a9c58f4a368e6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_macro_metrics.csv",
+      "sha256": "d465c503e362051ca075dbad4a44023b02aac92cfe610caccf22c687ac596712"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\time_baseline_v1\\macro_metrics.csv",
+      "sha256": "3161a398e9f76d9bd4208e1767ee24d502217b7e39305e013e92ccc9fbf64698"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\residual_v1\\macro_metrics.csv",
+      "sha256": "eb606f55934d1e928dd40f9fb874a47b980643981edf8997f1b46eb2247a3add"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\domains_v1\\macro_metrics.csv",
+      "sha256": "b2428eba251d0879c9f942fc84c4b2e6b29fa9ad41bcb2787fd419b2a6128265"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\replayed_onset_macro.csv",
+      "sha256": "40d566d009270e37cf85ac737ccbffb18054b2fcd206b6a3ab0c44c1548252cd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_responder_comparison.csv",
+      "sha256": "7add8fa29ccc6cfaaa01e5cd8989026f67db3da0c6af0fc3802ccd7c4edbb869"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_macro_metrics.csv",
+      "sha256": "8132b23bcc6c15e187863ec76b65617697c42847f43db12bed4a222a18ef3cc9"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\physical_curvature_heat_envelope.csv",
+      "sha256": "32ef0421af8d2185c56022577105842fe8e7746dad461133053b4a4045627834"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\prelabel_all_scores_inherited.csv",
+      "sha256": "2eafdd73ca6eb592e32b14ac8512b509ced2a8187c8ed858d28150d4f45d4a2a"
+    }
+  ],
+  "human_verification": "Not recorded; revision draft"
+}

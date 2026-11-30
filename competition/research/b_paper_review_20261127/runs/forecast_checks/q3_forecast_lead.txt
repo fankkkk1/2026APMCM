@@ -1,0 +1,50 @@
+completed lead 0 seconds, elapsed 19
+completed lead 10 seconds, elapsed 196
+completed lead 20 seconds, elapsed 375
+completed lead 30 seconds, elapsed 551
+completed lead 40 seconds, elapsed 729
+completed lead 50 seconds, elapsed 906
+completed lead 60 seconds, elapsed 1070
+anchor points for selected and spectrum-only                   CO2       CO    vol2    vol1
+H  model                                      
+0  contrasts6  3.8049  11.6582  0.0929  0.1508
+   oxygen      2.3034   6.4049  0.0785  0.0894
+   selected    2.2435   6.3873  0.0583  0.0967
+5  contrasts6  3.6645  11.6777  0.0859  0.1508
+   oxygen      2.4139   6.6262  0.0810  0.0887
+   selected    2.2396   6.4733  0.0565  0.0897
+10 contrasts6  3.5140  11.5806  0.0798  0.1506
+   oxygen      2.4752   6.7798  0.0825  0.0893
+   selected    2.2760   6.5119  0.0585  0.0905
+15 contrasts6  3.4551  11.7059  0.0784  0.1502
+   oxygen      2.5153   6.8877  0.0832  0.0893
+   selected    2.3997   6.6938  0.0621  0.0920
+20 contrasts6  3.3210  11.7441  0.0750  0.1539
+   oxygen      2.5688   7.0195  0.0839  0.0894
+   selected    2.4653   6.8799  0.0628  0.0888
+25 contrasts6  3.2039  11.6355  0.0750  0.1549
+   oxygen      2.5940   7.1111  0.0841  0.0895
+   selected    2.4942   7.0336  0.0625  0.0866
+30 contrasts6  3.0641  11.5608  0.0654  0.1551
+   oxygen      2.6207   7.2057  0.0841  0.0893
+   selected    2.5096   7.1359  0.0610  0.0849
+40 contrasts6  2.9867  11.5318  0.0631  0.1482
+   oxygen      2.6643   7.3766  0.0835  0.0898
+   selected    2.5564   7.3943  0.0638  0.0861
+50 contrasts6  3.1157  11.6855  0.0714  0.1437
+   oxygen      2.7077   7.5022  0.0820  0.0889
+   selected    2.5674   7.6854  0.0648  0.0915
+60 contrasts6  3.3289  11.3655  0.0759  0.1384
+   oxygen      2.7512   7.5788  0.0806  0.0899
+   selected    2.6827   7.9744  0.0660  0.0916
+profile oxygen CO2 min H/value 0 2.3034 within 2pct H [0, 1, 2]
+profile oxygen CO min H/value 0 6.4049 within 2pct H [0, 1, 2, 3]
+profile contrasts6 CO2 min H/value 38 2.9581 within 2pct H [35, 36, 37, 38, 39, 40, 41, 42, 43]
+profile contrasts6 CO min H/value 60 11.3655 within 2pct H [10, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 55, 56, 57, 58, 59, 60]
+profile C_brightness5 CO2 min H/value 5 2.2514 within 2pct H [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+profile C_brightness5 CO min H/value 0 6.3914 within 2pct H [0, 1, 2, 3, 5]
+profile fusion_brightness6 CO2 min H/value 0 2.2532 within 2pct H [0, 1, 2, 3, 5, 6, 8]
+profile fusion_brightness6 CO min H/value 0 6.5266 within 2pct H [0, 1, 2, 3, 5, 7, 10]
+profile selected CO2 min H/value 8 2.2369 within 2pct H [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+profile selected CO min H/value 0 6.3873 within 2pct H [0, 1, 2, 3, 5, 10]
+Cross-check against all 18 previously frozen values passed. profiles are descriptive, no physical lag inference.

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py", line 355, in <module>
+    raise SystemExit(main(sys.argv[1:]))
+                     ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py", line 328, in main
+    repo_root = _prepare_repo(source, args.method, tmp_dir)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py", line 237, in _prepare_repo
+    return _download_repo_zip(source.owner, source.repo, source.ref, tmp_dir)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py", line 91, in _download_repo_zip
+    _safe_extract_zip(zip_file, dest_dir)
+  File "C:\Users\DELL\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py", line 115, in _safe_extract_zip
+    zip_file.extractall(dest_dir)
+  File "C:\Users\DELL\AppData\Local\Programs\MathModeling\Python\cpython-3.12.16-windows-x86_64-none\Lib\zipfile\__init__.py", line 1796, in extractall
+    self._extract_member(zipinfo, path, pwd)
+  File "C:\Users\DELL\AppData\Local\Programs\MathModeling\Python\cpython-3.12.16-windows-x86_64-none\Lib\zipfile\__init__.py", line 1863, in _extract_member
+    open(targetpath, "wb") as target:
+    ^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\DELL\\AppData\\Local\\Temp\\codex\\skill-install-2rm1pf2k\\matlab-agentic-toolkit-b58be8124631cccb03a67aa79dcef1c9720243e2\\skills-catalog\\ai-and-statistics\\matlab-use-machine-learning-apps\\scripts\\+mlearnapp\\+internal\\+appcontroller\\AutoDismissConfirmDialogController.p'

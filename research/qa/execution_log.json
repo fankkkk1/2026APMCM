@@ -1,0 +1,40 @@
+{
+  "scope": "pre-contest research only; no new software installed; no downloaded repository code executed",
+  "skill_entries_read": [
+    "math-modeling/SKILL.md",
+    "math-modeling/使用指南.md",
+    "math-modeling/references/roles/建模手/SKILL.md",
+    "math-modeling/references/roles/建模手/references/工作流程.md",
+    "math-modeling/references/roles/建模手/references/前置合同.md",
+    "math-modeling/references/roles/建模手/references/建模设计理论.md",
+    "math-modeling/references/roles/建模手/references/质检清单.md",
+    "math-modeling/references/Subagent调度.md",
+    "math-modeling/references/交付与截止时间协议.md",
+    "math-modeling/tools/pdf/SKILL.md",
+    "math-modeling/tools/paper_search/SKILL.md",
+    "math-modeling/tools/xlsx/SKILL.md"
+  ],
+  "commands": [
+    {
+      "command": ".venv\\Scripts\\python.exe research\\collect_sources.py",
+      "exit_code": 0,
+      "result": "download and PDF extraction manifest saved; image-only papers explicitly handled by rendered-page reading"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe research\\extend_evidence.py",
+      "exit_code": 0,
+      "result": "official APMCM final award lists obtained and handbook excerpts provenance recorded"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe <skill-root>\\tools\\paper_search\\scripts\\hybrid_scholar.py --query \"model validation uncertainty mathematical modelling\" --limit 4 --json",
+      "exit_code": 0,
+      "result": "HTTP503 in output and no usable records from either engine; not used as supporting evidence"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe research\\verify_research.py",
+      "exit_code": 0,
+      "result": "latest author check PASS; 95 checks; 12 reviewed samples, 9 official award matches, 3 unverified award labels"
+    }
+  ],
+  "initial_author_check": "Range reference S05–S07 was not expanded by checker; checker was corrected to recognize inclusive sample ranges, then all 95 checks passed. No missing sample claim was concealed."
+}

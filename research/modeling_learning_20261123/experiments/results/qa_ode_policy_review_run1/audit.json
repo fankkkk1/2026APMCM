@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "not_competition_evidence": true,
+  "ode": {
+    "independent_both_language_runs_match_original": true,
+    "event_counts": [
+      0,
+      0,
+      0,
+      6
+    ],
+    "expected_roots": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "explicit_dense_output_requested_points": 1001,
+    "explicit_dense_output_accepted_mesh_points": 2,
+    "explicit_dense_output_nfev": 7,
+    "step_setting_scope": "0.1s applies only to this known-frequency example"
+  },
+  "writing_examples": {
+    "sections": 8,
+    "SP": 3,
+    "EEV": 4,
+    "relative_reduction_exact": "1/4",
+    "WS": 2,
+    "integer_optimum": 1,
+    "parameter_performance_and_caption_values_match_saved_evidence": true
+  },
+  "source_index": {
+    "retrieval_entries": 72,
+    "fetched_payload_hashes_verified": 62,
+    "failed": 10,
+    "scoped_note_records": 58,
+    "same_payload_groups": [
+      [
+        "M23",
+        "M24"
+      ]
+    ],
+    "same_study_deepening": {
+      "D01": "M31",
+      "D02": "M30"
+    },
+    "excluded_content_checked": [
+      "F01",
+      "H02",
+      "M02",
+      "M06",
+      "H01"
+    ],
+    "reading_scope_verification_limit": "Checks recorded scope/count consistency; does not certify full reading or independent studies."
+  },
+  "policy_semantic_review": {
+    "conditional_method_applicability": true,
+    "no_all_methods_per_task_requirement": true,
+    "installation_MATLAB_AI_record_arrangements_preserved": true,
+    "official_competition_requirements_not_replaced": true
+  },
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "duration_certification": false,
+  "sha256": {
+    "research\\modeling_learning_20261123\\experiments\\ode_event_checks.py": "f88d24512717c4119f89e63732550a058f490da8ce83c5dbbf1e61ba41202837",
+    "research\\modeling_learning_20261123\\experiments\\run_ode_event_checks.m": "349282b56d17e2ffd997fbfe6e76e4f6fb1b28a7f5eb248a5e6c620182d4e11a",
+    "research\\modeling_learning_20261123\\积分输出与事件定位学习.md": "4f0e052c1acff7ead32c31dbf2f301bbda8bf0731272cc2ecd6462224c6d2b24",
+    "research\\modeling_learning_20261123\\证据到正文的写作练习.md": "e2530cf9a2c0a441f2ff7dd48362309af144adf154ca0f627b44c8a016efb91f",
+    "competition\\建模规定.md": "e2ddcd6bd279c5338fb151f6e3a55630711b31391922a62800481ea314dffd77",
+    "competition\\代码与复现规定.md": "05a42229142e2ff5e972de6cdf714b2f0d0d3ad085e29f3c9f82fa229425eae2",
+    "competition\\写作规定.md": "9adacf441878df9bf91aee1bc73d3ce95c229a7542aab1cd52e5fcf2466a0c26",
+    "AGENTS.md": "519d444f8adb08bef6b3c40e5ec19ebfb772feae20d97974b970e32d98a5b1c2",
+    "research\\modeling_learning_20261123\\all_sources_index.json": "ab79cec870c1edba958f6fa6add77ec1009f82e9f37bb24457db05c869083bac",
+    "research\\modeling_learning_20261123\\全部来源索引.md": "57a86af80add72e55e459d34500ecf214c10d6f9cf242df45b6d903c8d04bc83",
+    "research\\modeling_learning_20261123\\extended_reading_notes.json": "862eabf6cd9e42e8b7a6799b2d823cbf618a4c4899e1b1ed9f17eef75a8da689",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_ode_events_run1\\python_results.json": "3d89dd4157e52be0025d35029b3ddfde7bd0118889817b1879f369b40f134055",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_ode_events_run1\\matlab_results.json": "45cc9f120bc4d4fe2cdd33a94e7620ee708932eed4123728067bccdbd797a506"
+  }
+}

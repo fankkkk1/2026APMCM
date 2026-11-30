@@ -1,0 +1,621 @@
+{
+  "status": "PASS",
+  "docx_sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+  "pdf_sha256": "312074043fbf90fe31bff2824cea986de676eaf47112f967331c6151333ea5c0",
+  "pages": 286,
+  "numbered_formula_text_and_structures_match_bank": true,
+  "math_normalizations": "Word merges text runs, normalizes Unicode minus to a math hyphen-minus, and stores ell as script-style l; these equivalent encodings are compared explicitly.",
+  "equation_references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "citation_first_occurrence_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "body_pt": 11,
+  "source_code_pt": 8,
+  "docx_figure_pixels": [
+    {
+      "number": 1,
+      "pixels_exact": true,
+      "shape": [
+        1416,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 2,
+      "pixels_exact": true,
+      "shape": [
+        1545,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 3,
+      "pixels_exact": true,
+      "shape": [
+        1438,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 4,
+      "pixels_exact": true,
+      "shape": [
+        2470,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 5,
+      "pixels_exact": true,
+      "shape": [
+        2470,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 6,
+      "pixels_exact": true,
+      "shape": [
+        1762,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 7,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 8,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 9,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 10,
+      "pixels_exact": true,
+      "shape": [
+        1323,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 11,
+      "pixels_exact": true,
+      "shape": [
+        1762,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 12,
+      "pixels_exact": true,
+      "shape": [
+        1575,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 13,
+      "pixels_exact": true,
+      "shape": [
+        1860,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 14,
+      "pixels_exact": true,
+      "shape": [
+        1733,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 15,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 16,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 17,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 18,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 19,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 20,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 21,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    },
+    {
+      "number": 22,
+      "pixels_exact": true,
+      "shape": [
+        1623,
+        2300,
+        3
+      ],
+      "width_cm": 14.6
+    }
+  ],
+  "fonts": [
+    {
+      "name": "BCDEEE+TimesNewRomanPSMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 118892,
+      "sha256": "1752cd8dd6b976759441b9092c4c5a43b9c3382f69896bb789dca1cdc3519bf9"
+    },
+    {
+      "name": "BCDFEE+TimesNewRomanPSMT",
+      "format": "ttf",
+      "kind": "TrueType",
+      "bytes": 118892,
+      "sha256": "1752cd8dd6b976759441b9092c4c5a43b9c3382f69896bb789dca1cdc3519bf9"
+    },
+    {
+      "name": "BCDGEE+TimesNewRomanPS-BoldMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 94744,
+      "sha256": "c90faa0c9b9d36784129545a8eb84fd0b5e3c6b86ba57d394b5e85bd85c403cf"
+    },
+    {
+      "name": "BCDHEE+DengXian",
+      "format": "ttf",
+      "kind": "TrueType",
+      "bytes": 195260,
+      "sha256": "67df17983a55ed8a2d1d8cf9d5a2e0589f1ce6b47f597e4992493cc93bcb9a61"
+    },
+    {
+      "name": "BCDIEE+TimesNewRomanPS-BoldMT",
+      "format": "ttf",
+      "kind": "TrueType",
+      "bytes": 94744,
+      "sha256": "c90faa0c9b9d36784129545a8eb84fd0b5e3c6b86ba57d394b5e85bd85c403cf"
+    },
+    {
+      "name": "Arial-BoldMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 13452,
+      "sha256": "88013f31ba4fea3d92ccbfa23c0876f6f2ab07056b070bf3d42c2e0d5094b5ad"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 17680,
+      "sha256": "54ff57d859d0dd1b824b9a0b2d359daef1765e93e40c7e649392868bbbfd2efd"
+    },
+    {
+      "name": "Tahoma",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 5832,
+      "sha256": "763b27c9bffcaf96e1b3ccd033365b346787e26bf336273ce545ac50e56169be"
+    },
+    {
+      "name": "BCDJEE+CambriaMath",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 151256,
+      "sha256": "f8718878a0d8fed2eb74e8f566114a0a068e5fc874532b769563e3bdbf4fbee8"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 17836,
+      "sha256": "469d071072852d0ca37ab8131e73e3f459e0fef6b7b7c96bfc5a98a4d52c8eeb"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16336,
+      "sha256": "0563361eeaada8ad93245f7c871e95d6d82995cdcfa95e5e6f7d87b41b166bec"
+    },
+    {
+      "name": "mwb_cmsy10",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 1188,
+      "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16148,
+      "sha256": "2c03056fc3f17f47196ba2689f9070735b2755abf09c52d35633733c71adbc87"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16368,
+      "sha256": "bea17248db2d5ccd86b1b40c49feed551ebfe9df78ba4c684139e67d951a949a"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16956,
+      "sha256": "b6315d4bc1f504b0b35820ee1cce7295ef3a1de394749ca32991b76b4820d409"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16924,
+      "sha256": "aa9228ed33bfb2c0d8c0e02d3ab2cc8e9d7424983e49e6fb5f099dfe7ccf1f50"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16180,
+      "sha256": "8c8b2d7c64c05db90188b500a60a36d2787d36ad05db6a13d6c47832b5ee56a9"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 17000,
+      "sha256": "4a0068d35ca5c12904b5e59641e1b550b74cb581980f57db48a592befd9249f5"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16268,
+      "sha256": "94ceff70089c32db40a7022655b93a1635ba7c5eb9a542b6e5ace63ffa6638aa"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16472,
+      "sha256": "2df29539722feca8101f24471e1d7ac0b260eff88a37d27e933134854bfca46a"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16336,
+      "sha256": "36742cd609fe6484a5bb43181d3e0f81ee0d5b61f50f91f2059776e20017ed1c"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16284,
+      "sha256": "f0c64b528e59e98700ed57927fcff3a850f5beefafeb09b48f67a1930dc08990"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16472,
+      "sha256": "3a21d2c6f42ce860b7fa6bb5be5c029d8df4a54e89aca45a29cba24eef81b8a7"
+    },
+    {
+      "name": "mwb_cmsy10",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 1188,
+      "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16156,
+      "sha256": "528b4bb07bc84a375e6cef1b2b771999f0a4033b92f7b529df0fcb3e5974ec1c"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16148,
+      "sha256": "030201a19ca3f3049e7e9fcd5c72ce8c1dc504fb3c7105be583b774edb87950d"
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 16284,
+      "sha256": "5706de559aa28eaae05aa6d43ca9e069a0c093c1b8ef0f0aedc35b64c905bda4"
+    },
+    {
+      "name": "BCDKEE+Consolas",
+      "format": "ttf",
+      "kind": "TrueType",
+      "bytes": 73380,
+      "sha256": "d7abe66ffb6b850bde89312213ba833138875b39ed2d504e3b8f304bdd473b3b"
+    },
+    {
+      "name": "BCDLEE+SimSun",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 209052,
+      "sha256": "84a3da07732802299b33b0924569fb48350728283cdc729b7f85e1e6a49708d1"
+    },
+    {
+      "name": "BCDMEE+Consolas",
+      "format": "ttf",
+      "kind": "Type0",
+      "bytes": 73380,
+      "sha256": "d7abe66ffb6b850bde89312213ba833138875b39ed2d504e3b8f304bdd473b3b"
+    }
+  ],
+  "toc_destinations": [
+    {
+      "heading": "1 Introduction",
+      "page": 3,
+      "toc_matches": true
+    },
+    {
+      "heading": "2 Data, Assumptions and Notation",
+      "page": 3,
+      "toc_matches": true
+    },
+    {
+      "heading": "2.1 Observation windows and measurement conventions",
+      "page": 3,
+      "toc_matches": true
+    },
+    {
+      "heading": "2.2 Information budgets and symbols",
+      "page": 5,
+      "toc_matches": true
+    },
+    {
+      "heading": "3 Question 1: Conservative Spectral Reconstruction",
+      "page": 5,
+      "toc_matches": true
+    },
+    {
+      "heading": "3.1 Separate coherent gain from isolated candidates",
+      "page": 5,
+      "toc_matches": true
+    },
+    {
+      "heading": "3.2 Native-grid continuous surface and capped regions",
+      "page": 7,
+      "toc_matches": true
+    },
+    {
+      "heading": "3.3 Matched temporal and wavelength block validation",
+      "page": 9,
+      "toc_matches": true
+    },
+    {
+      "heading": "4 Question 2: Continuous Oxygen and Gas Signals",
+      "page": 11,
+      "toc_matches": true
+    },
+    {
+      "heading": "4.1 Nonnegative flow fitted through its integral",
+      "page": 11,
+      "toc_matches": true
+    },
+    {
+      "heading": "4.2 Gas reconstruction and exact positive-part integration",
+      "page": 12,
+      "toc_matches": true
+    },
+    {
+      "heading": "4.3 Oxygen progress and gas relationships",
+      "page": 14,
+      "toc_matches": true
+    },
+    {
+      "heading": "4.4 Receiver crossing times under different flow regimes",
+      "page": 15,
+      "toc_matches": true
+    },
+    {
+      "heading": "4.5 Later oxygen-progress clock and identifiability",
+      "page": 16,
+      "toc_matches": true
+    },
+    {
+      "heading": "5 Question 3: Causal Gas Soft Sensing and Heat Fusion",
+      "page": 18,
+      "toc_matches": true
+    },
+    {
+      "heading": "5.1 Raw-prefix optical features and input choices",
+      "page": 18,
+      "toc_matches": true
+    },
+    {
+      "heading": "5.2 Progress-matched reference and whole-heat validation",
+      "page": 19,
+      "toc_matches": true
+    },
+    {
+      "heading": "5.3 Complete-support errors and short-window volumes",
+      "page": 20,
+      "toc_matches": true
+    },
+    {
+      "heading": "5.4 Forecast lead and native-grid group transfer",
+      "page": 23,
+      "toc_matches": true
+    },
+    {
+      "heading": "5.5 Historical model fusion and new-heat inference",
+      "page": 24,
+      "toc_matches": true
+    },
+    {
+      "heading": "6 Discussion and Conclusions",
+      "page": 24,
+      "toc_matches": true
+    },
+    {
+      "heading": "References",
+      "page": 25,
+      "toc_matches": true
+    },
+    {
+      "heading": "Appendix A Additional Heat Reconstructions and Totals",
+      "page": 26,
+      "toc_matches": true
+    },
+    {
+      "heading": "A.1 Fitted branches and scoring sensitivity",
+      "page": 31,
+      "toc_matches": true
+    },
+    {
+      "heading": "A.2 Delivered oxygen settings and onset baselines",
+      "page": 32,
+      "toc_matches": true
+    },
+    {
+      "heading": "Appendix B Software and Complete Computational Source",
+      "page": 34,
+      "toc_matches": true
+    },
+    {
+      "heading": "B.1 Software and execution",
+      "page": 34,
+      "toc_matches": true
+    },
+    {
+      "heading": "B.2 Complete source listings",
+      "page": 35,
+      "toc_matches": true
+    }
+  ],
+  "appendix_b_start_page": 34,
+  "scope": "Structural and source identity audit. Final-size visual and scientific acceptance remain separate."
+}

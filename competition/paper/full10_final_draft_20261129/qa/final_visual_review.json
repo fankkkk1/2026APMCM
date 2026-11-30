@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "312074043fbf90fe31bff2824cea986de676eaf47112f967331c6151333ea5c0",
+  "docx_sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+  "reviewed_utc": "2026-11-29T06:25:09.708883+00:00",
+  "actual_rendered_pages": 286,
+  "all_render_hashes_verified": true,
+  "main_and_appendixA_figures_reviewed": 22,
+  "review_scope": [
+    "Primary agent visually reviewed manuscriptpages1\u201335 through complete proofing iterations, then actual finalchangedpages6/7/8/22/23/24/25 and appendedcodepages284\u2013286.",
+    "IndependentW2 reviewed actual manuscript and affectedfinalpages with representativecodepages; all286pages have mechanical text,geometry,header,noempty/nooutsidechecks.",
+    "Source identity checks coverevery74fullsource section inDOCXandPDF; contact sheets are for layout, not a claim of readingeverycodepage visually."
+  ],
+  "corrections_closed": [
+    "Fig2legendsoutsidedata",
+    "Fig13xlabel/titlegap",
+    "p7/p8orphan",
+    "p24/p25conclusionorphan"
+  ],
+  "evidence": [
+    "qa/W2.json",
+    "qa/final_document_identity.json",
+    "qa/render_manifest_final.json",
+    "qa/visual_review_ledger.json"
+  ],
+  "format_limits": [
+    "Densefigures and lowDPI sourcecolorbar components use native400DPI MATLABPNG;17eligiblefiguresuseexactsourcePDFForms.",
+    "AuxiliarySVGoutlinesretainedwithnativeFIG/source/input;noallvectorclaim."
+  ],
+  "unresolved_issues": []
+}

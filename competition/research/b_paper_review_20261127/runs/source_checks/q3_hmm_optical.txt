@@ -1,0 +1,57 @@
+donors complete 0 5 elapsed 5
+donors complete 0 10 elapsed 10
+donors complete 60 5 elapsed 15
+donors complete 60 10 elapsed 19
+forward-only spectral/oxygen alignment to archive; no target-gas/terminal length used in recursion
+                  CO2       CO    vol2    vol1
+tag   mode                                    
+6B>6C C        3.1736   9.0999  0.0736  0.0965
+      Copt     3.5092   9.0755  0.0625  0.0750
+      clock    3.7578  11.1329  0.1157  0.1466
+      optical  4.2485  12.9574  0.0992  0.1338
+6C>6B C        2.5022   8.1207  0.0625  0.1034
+      Copt     2.7137   8.2718  0.0621  0.1048
+      clock    3.4216  12.7753  0.1093  0.1079
+      optical  2.7070   9.6017  0.0511  0.1326
+full  C        2.3626   6.4850  0.0738  0.0932
+      Copt     2.4288   6.5894  0.0733  0.0963
+      clock    3.1298   8.7686  0.0824  0.1313
+      optical  2.8068   8.0473  0.0722  0.1300
+per heat optical and fused  tag    held    mode    CO2      CO   vol2   vol1
+full 6B03205 optical 3.5971 13.2828 0.1470 0.2343
+full 6B03205    Copt 3.2846 11.8860 0.1331 0.1915
+full 6B03206 optical 2.0053  4.5241 0.0392 0.0445
+full 6B03206    Copt 2.3778  5.5284 0.0691 0.0800
+full 6B03270 optical 2.2647  8.6314 0.0198 0.1880
+full 6B03270    Copt 2.0124  7.7806 0.0073 0.1743
+full 6B03271 optical 1.3993  4.7990 0.0011 0.0477
+full 6B03271    Copt 1.5886  4.7496 0.0598 0.1046
+full 6C02057 optical 7.6153 19.7451 0.1310 0.3816
+full 6C02057    Copt 4.7305  9.3789 0.0708 0.0206
+full 6C02058 optical 2.8354  7.5258 0.1021 0.1329
+full 6C02058    Copt 1.7710  2.6657 0.1016 0.0236
+full 6C02059 optical 3.8996  9.0020 0.0980 0.0756
+full 6C02059    Copt 3.6797  8.4496 0.1017 0.1046
+full 6C02060 optical 1.3830  4.7061 0.0771 0.1037
+full 6C02060    Copt 1.4724  5.3600 0.0623 0.1012
+full 6C02107 optical 2.0478  4.1715 0.1018 0.0270
+full 6C02107    Copt 1.8271  3.5276 0.0899 0.0385
+full 6C02108 optical 1.0205  4.0855 0.0052 0.0646
+full 6C02108    Copt 1.5438  6.5669 0.0376 0.1243
+choices tag    mode     choice          mix   
+6B>6C  C        (C, 2.4)        equal      1
+       Copt     (Copt, 0.6)     recent     1
+       clock    (clock, 1.0)    equal      1
+       optical  (optical, 1.2)  recent     1
+6C>6B  C        (C, 0.6)        recent     1
+       Copt     (Copt, 0.6)     equal      1
+       clock    (clock, 1.0)    equal      1
+       optical  (optical, 1.2)  recent     1
+full   C        (C, 0.6)        equal      6
+                                recent     4
+       Copt     (Copt, 0.6)     equal      3
+                                recent     7
+       clock    (clock, 1.0)    equal     10
+       optical  (optical, 1.2)  recent     8
+                (optical, 2.4)  equal      1
+                                recent     1

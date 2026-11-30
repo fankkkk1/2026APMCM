@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER_Q1_surfaces_1",
+  "question_ids": [
+    "Q1"
+  ],
+  "figure_kind": "reconstruction",
+  "research_question": "How do native-grid spectra evolve in heats1–5?",
+  "supported_claim": "Descriptive paper display; interpretation and limits in caption",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "heat-specific reconstruction",
+      "evidence_description": "Native-grid surface for attachment 1",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "heat-specific reconstruction",
+      "evidence_description": "Native-grid surface for attachment 2",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "heat-specific reconstruction",
+      "evidence_description": "Native-grid surface for attachment 3",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "heat-specific reconstruction",
+      "evidence_description": "Native-grid surface for attachment 4",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "e",
+      "evidence_role": "heat-specific reconstruction",
+      "evidence_description": "Native-grid surface for attachment 5",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/first_draft_20261126/figure_inputs/surfaces.mat",
+      "sha256": "5542796ef4fdc8c65328c5280b142608c71a30972aee34b6bccb82ec0e2df0ad",
+      "source_reference": "Original study data or frozen experimental outputs",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded instrument scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_display",
+      "script": "competition/src/b/paper_figure_data.py",
+      "script_sha256": "1a62df589f20555d07abaaa9853ce7704a3a39259e2825f100beffd2bb54309e",
+      "parameters": {
+        "Q1_display_strides": [
+          5,
+          8
+        ],
+        "Q2_all_original_times": true,
+        "blind_candidates": "three full-training row-weighted H0"
+      },
+      "run_record": "competition/paper/first_draft_20261126/figure_data_run.json"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": "competition/src/b/plot_first_paper.m",
+    "script_sha256": "1862403ada1eaa3a643ddd1e846e1e50efda897952874c2a863f2ba93d73e007",
+    "inputs": [
+      "competition/paper/first_draft_20261126/figure_inputs/surfaces.mat"
+    ],
+    "run_record": "competition/paper/first_draft_20261126/matlab_figures_v3.log",
+    "target_width_mm": 160,
+    "target_height_mm": 150,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.png",
+      "sha256": "70efc992f2a0eb8a33dd54dbba5e33aaa4e665d8920577b5677838ef274145a2",
+      "pixels": [
+        1890,
+        1772
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.svg",
+      "sha256": "894ed3a41c229be17305d5fc04a464d4a933fe16e49a1965dfb418b046256439"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.pdf",
+      "sha256": "c78e9980f9f48b9b7d950f349549e2a51d512ab812c03cc65537581c19daa6e8"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.fig",
+      "sha256": "590feb5b5fd5e97879c12045d313ef02b75bb1341197ab2630e5e0e32fadffed"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/first_draft_20261126/_qa/Q1_surfaces_1_grayscale.png",
+      "sha256": "da9f903f079de58a07680836e11afd07ac56f39fab5e7726d9f9549391eb2e4b"
+    }
+  ],
+  "caption": {
+    "text": "Native-grid continuous spectral representations for attachments 1–5. Height and color encode log₁₀(1 + I/Iref), with a common range 0–5. Magenta points show sampled recorded-cap locations. Display nodes retain every fifth frame and eighth channel, plus endpoints; the full repaired arrays define the reconstruction. No above-cap peak estimate is plotted.",
+    "uncertainty_definition": "None; no calibrated intervals",
+    "sample_size_and_replication_unit": "Ten heat-specific surfaces, nine labeled heats or one blind heat as applicable",
+    "statistical_method": null
+  },
+  "manuscript_claims": [
+    {
+      "figure_number": 2,
+      "manuscript": "manuscript_v1.docx",
+      "embedded_width_cm": 16
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 clean-signal and cap peak truth unavailable",
+    "Q2 time axis is the receiving sensor clock",
+    "Blind model spread is not a prediction interval"
+  ],
+  "reviews": {
+    "data_consistency": "PASS for saved data selection; Q1 cleaning independently checked in qa/P1_figure_data.json",
+    "automated_precheck": "PASS at MATLAB export; dense-surface vector-output performance warning recorded separately",
+    "final_size_visual": "PENDING",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final embedded-page visual acceptance pending"
+  ]
+}

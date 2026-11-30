@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "created_at": "2026-11-29T16:39:15.517609+08:00",
+  "purpose": "Chinese review translation of the sealed final English paper",
+  "deliverables": [
+    {
+      "name": "最终论文_中文审查版_完整.docx",
+      "sha256": "4a65689d5e0bff1b1c7bc1265efb9463accd0ab54a2ac6fb0c37aef61c761af6",
+      "bytes": 9599070
+    },
+    {
+      "name": "最终论文_中文审查版_完整.pdf",
+      "sha256": "5f89844ca79fabab3843a0acd48784557e4597e24d2fa8dd4df78ec31814cb3c",
+      "bytes": 15823151
+    },
+    {
+      "name": "最终论文_中文审查版_便读.docx",
+      "sha256": "da6cbcf73d23956ef2fc07d8ef061a22cc533e19fdb54d70aadd302647fa3109",
+      "bytes": 9313313
+    },
+    {
+      "name": "最终论文_中文审查版_便读.pdf",
+      "sha256": "52b8d0730b66a25816bff551905af6a18fa7f1fd6f433d8ff4c8faf16eb6d727",
+      "bytes": 12335091
+    }
+  ],
+  "reading_pdf_pages": 34,
+  "full_pdf_pages": 286,
+  "source_listing_first_page": 35,
+  "checks": {
+    "translation_identity.json": {
+      "status": "PASS",
+      "sha256": "2a05ddf25c094dc440325296fc1049f06b4cc2bb9839f33f583d1ae1bd281689"
+    },
+    "pdf_identity.json": {
+      "status": "PASS",
+      "sha256": "7d69950c8f6aba2197d8e076fa56d9e6b7cc6876ec5bbcf8ca95b2f8339a2d9e"
+    },
+    "reading_identity.json": {
+      "status": "PASS",
+      "sha256": "4bbea71bf7d69daf0164c0fbe21155a0086d3080e23ed2d3702bc8c568927fc9"
+    },
+    "native_page_pixel_fidelity.json": {
+      "status": "PASS",
+      "sha256": "0d233e7b3d7de7ef10d6bb76b0cbc51f4877b8cd79e3cd76a8bf57ad2342a93b"
+    }
+  },
+  "independent_review": {
+    "status": "PASS",
+    "reviewer": "/root/revision_evidence_review",
+    "record": "qa/independent_W2_review.md",
+    "record_sha256": "2000c6fa7a8dfb989886cef887031368a1f8c72177d995bb88c63cb87ba4a449"
+  },
+  "source_english_files_unchanged": true,
+  "unresolved_issues": [],
+  "scope_note": "Original figure labels, bibliographic metadata and executable source remain in their original language. Scientific prose, table text, captions and appendix explanation are translated."
+}

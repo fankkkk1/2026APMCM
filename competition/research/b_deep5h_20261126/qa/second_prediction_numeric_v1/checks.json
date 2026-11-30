@@ -1,0 +1,27 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "seconds": 21.170837999998184,
+  "counts": [
+    {
+      "study": "representation_v1",
+      "prediction_rows": 1189344,
+      "per_heat_rows": 1920,
+      "macro_rows": 192,
+      "matched_curve_rows": 446004
+    },
+    {
+      "study": "wavelength_jitter_v1",
+      "prediction_rows": 495560,
+      "per_heat_rows": 800,
+      "macro_rows": 80,
+      "matched_curve_rows": 99112
+    }
+  ],
+  "selection_records": 60,
+  "fit_ledger_entries": 1428,
+  "jitter_fit_records": 40,
+  "independent_jitter_probe": "6B03205,contrast6,all5deltas,bothgases,directsklearn150iterationrefit",
+  "inner_loss_refits_all_regenerated": false,
+  "scope": "Raw representation/jitter numerical component only; no partial summary or figure/report accepted."
+}

@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-17T19:52:01.057856+08:00",
+  "reviewer": "primary agent visual inspection",
+  "status": "PASS",
+  "images": [
+    "setup_validation/artifacts/roles/matlab_plot.png",
+    "setup_validation/artifacts/roles/_qa/matlab_plot_grayscale.png",
+    "setup_validation/artifacts/roles/role_smoke_preview.png"
+  ],
+  "observations": [
+    "Chinese characters render legibly with Windows font fallback; no missing-glyph boxes observed.",
+    "Axes, labels, grayscale curve, equation, embedded figure and Word PDF fit the page.",
+    "Synthetic one-page fixture only; no competition paper layout approval."
+  ],
+  "font_warning_disposition": "Preferred helper font was not detected; actual SVG uses Microsoft YaHei UI and all Chinese labels were visually checked. No font installation performed."
+}

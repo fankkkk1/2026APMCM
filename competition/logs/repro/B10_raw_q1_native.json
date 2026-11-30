@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B10_raw_q1_native",
+  "question_ids": [
+    "Q1"
+  ],
+  "figure_kind": "raw",
+  "research_question": "How do spectra and capped wavelengths vary?",
+  "supported_claim": "Descriptive evidence with conditions in final report",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "native coordinates",
+      "evidence_description": "Median spectra in two native grids",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "prepare"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "recorded cap",
+      "evidence_description": "Fraction capped at each native wavelength for heat6",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "prepare"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/results/b_full10_20261126/figure_inputs/spectral_examples.mat",
+      "sha256": "58a229e89e36f182d550486cca1b7f1b5ae8e2c3fc5dcf0908536c0ca8613753",
+      "source_reference": "Current full-ten-heat study or gas-independent inherited experiment",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "prepare",
+      "script": "competition/src/b/full10/replay_figure_preparation.py",
+      "script_sha256": "88292f8c157e755c34be22bad30ee088fef735bb5faf181995a7fe438bd9df14",
+      "parameters": {
+        "current_heat_count": 10,
+        "no_final_test_claim": true
+      },
+      "run_record": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay.json",
+      "operation": "posthoc_preparation_replay_validation",
+      "historical_execution_sha256": "18f1cc2a461454324957611ea8777760da4112431c9175f10a0d9804a4dedd06",
+      "historical_source_status": "Not retained as an exact source snapshot. This receipt verifies current reproducibility and saved data; it does not relabel the current source as that historical execution.",
+      "preparation_source": {
+        "path": "competition/src/b/full10/prepare_figures.py",
+        "sha256": "1fe9a30af2bbf0103a51ee5cc04d191f02c5de6d8e080984637a5a9fd9135f58"
+      },
+      "run_record_sha256": "2544628acd5bb277c1a0c9b8510cada73719fa4b47e165585cd7a632707c34ee",
+      "binding_scope": "Actual current-source isolated preparation replay, six saved MAT/CSV inputs exact by variables/columns. Does not claim historical source restoration or a new MATLAB rendering."
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/src/b/full10/plot_full10.m",
+    "script_sha256": "0807f9463239cdd2e0cc05975bfa8e94117ce66bf085783675fa80cf9f00c127",
+    "inputs": [
+      "competition/results/b_full10_20261126/figure_inputs/spectral_examples.mat"
+    ],
+    "run_record": "competition/logs/repro/b_full10_20261126/matlab_base.log",
+    "target_width_mm": 160,
+    "target_height_mm": 90,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/b_full10_20261126/raw_q1_native.png",
+      "sha256": "d33c1728018bb6f14b95f00cec824954c1b29fe3182f8520140a25db4d8648fa",
+      "pixels": [
+        1890,
+        1063
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/b_full10_20261126/raw_q1_native.svg",
+      "sha256": "6211cb628f87cb1bc3294ddf271d76efd646ffe6603160196e5e5047395e8314"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/b_full10_20261126/raw_q1_native.pdf",
+      "sha256": "4b7bda0e5cfd8cee069a8a487b7779188dd4ba16b881e38f3e40b5d76bf5018a"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/b_full10_20261126/raw_q1_native.fig",
+      "sha256": "43be69da83777d8797365d7605f9c6855adcd3355f75770a04e8c5460601d1c6"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/b_full10_20261126/_qa/raw_q1_native_grayscale.png",
+      "sha256": "7a77a64e6fce9ba2f7805d479978856857460f6add5d77ad565fb566f501cc11"
+    }
+  ],
+  "caption": {
+    "text": "图2：原始波长轴上的中位光谱及附件6逐波长封顶比例。封顶位置不仅是单一窄线带。",
+    "uncertainty_definition": "No uncertainty intervals unless explicitly stated; sensitivity sets are not CIs.",
+    "sample_size_and_replication_unit": "Ten complete labeled heats; sampling rows are not heat replications.",
+    "statistical_method": null
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Q1 input fields identical to preceding checked data",
+    "Gas units follow problem statement m3/s",
+    "Time alignment does not identify a unique pure transport delay"
+  ],
+  "reviews": {
+    "data_consistency": "PASS; numerical validation and report table replay saved under this run QA.",
+    "automated_precheck": "PASS for paired formats, density and SVG native text nodes.",
+    "final_size_visual": "PASS: independent final PDF pages and standalone SVG checks, native FIG text verification.",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "Present in final26-page technical report",
+    "records": [
+      {
+        "scope": "Final26-page report and changed axis headroom",
+        "path": "competition/logs/repro/b_full10_20261126/qa/P2_visual_v4.json",
+        "sha256": "181132e45acce3fff882a6bc8e0f0a9ae0e941aeac95e2b6c7a9c35a69d5a725"
+      },
+      {
+        "scope": "Actual SVG visibility, vector content, native FIG editability and outline limitation",
+        "path": "competition/logs/repro/b_full10_20261126/qa/svg_outline_applicability.json",
+        "sha256": "03a17f401a046a165376ecd28cfc792919e691c0e6980bed3686176295309aa6"
+      }
+    ]
+  },
+  "unresolved_issues": []
+}

@@ -1,0 +1,21 @@
+            study     protocol              model  horizon_s     evaluation gas     rmse      mae        r2  worst_rmse  volume_error  heats    n
+integrated_lowdim minimal_180s      C_brightness5          0           full  CO 7.532253 5.833773 -1.316578   21.973826      1.341362      4 1444
+integrated_lowdim minimal_180s      C_brightness5          0           full CO2 3.724835 3.379454  0.763995    4.592519      0.087909      4 1444
+integrated_lowdim minimal_180s      C_brightness5          0 quality_masked  CO 7.532253 5.833773 -1.316578   21.973826      1.341362      4 1444
+integrated_lowdim minimal_180s      C_brightness5          0 quality_masked CO2 3.724835 3.379454  0.763995    4.592519      0.087909      4 1444
+integrated_lowdim minimal_180s         contrasts6          0           full  CO 9.703305 7.628621 -4.386512   23.875457      1.929870      4 1444
+integrated_lowdim minimal_180s         contrasts6          0           full CO2 6.324761 5.424666  0.266971    8.753162      0.224529      4 1444
+integrated_lowdim minimal_180s         contrasts6          0 quality_masked  CO 9.703305 7.628621 -4.386512   23.875457      1.929870      4 1444
+integrated_lowdim minimal_180s         contrasts6          0 quality_masked CO2 6.324761 5.424666  0.266971    8.753162      0.224529      4 1444
+integrated_lowdim minimal_180s fusion_brightness6          0           full  CO 7.515599 5.821514 -1.292493   21.984657      1.332315      4 1444
+integrated_lowdim minimal_180s fusion_brightness6          0           full CO2 3.689600 3.321670  0.768446    4.569415      0.090977      4 1444
+integrated_lowdim minimal_180s fusion_brightness6          0 quality_masked  CO 7.515599 5.821514 -1.292493   21.984657      1.332315      4 1444
+integrated_lowdim minimal_180s fusion_brightness6          0 quality_masked CO2 3.689600 3.321670  0.768446    4.569415      0.090977      4 1444
+integrated_lowdim minimal_180s             oxygen          0           full  CO 7.528676 5.862443 -1.683066   21.553754      1.453329      4 1444
+integrated_lowdim minimal_180s             oxygen          0           full CO2 3.617420 3.253120  0.774234    4.549088      0.082916      4 1444
+integrated_lowdim minimal_180s             oxygen          0 quality_masked  CO 7.528676 5.862443 -1.683066   21.553754      1.453329      4 1444
+integrated_lowdim minimal_180s             oxygen          0 quality_masked CO2 3.617420 3.253120  0.774234    4.549088      0.082916      4 1444
+integrated_lowdim minimal_180s    selected_fusion          0           full  CO 7.532256 5.833781 -1.316589   21.973826      1.341369      4 1444
+integrated_lowdim minimal_180s    selected_fusion          0           full CO2 3.698078 3.338769  0.767082    4.592519      0.092067      4 1444
+integrated_lowdim minimal_180s    selected_fusion          0 quality_masked  CO 7.532256 5.833781 -1.316589   21.973826      1.341369      4 1444
+integrated_lowdim minimal_180s    selected_fusion          0 quality_masked CO2 3.698078 3.338769  0.767082    4.592519      0.092067      4 1444

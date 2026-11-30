@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER28_V3_process_q3_horizons",
+  "question_ids": [
+    "q3"
+  ],
+  "figure_kind": "process",
+  "research_question": "CO2 fixed companion errors at three tested leads; CO fixed companion errors at three tested leads",
+  "supported_claim": "Fixed companion controls on 12,389 common receiver targets. Only H=0, 20 and 60 s are tested, using causal origin features. Oxygen, contrast-six and fusion-six controls differ from the optical fusion in Figures 12 and 13; connecting segments guide the eye and do not locate an optimal lead.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "CO2 fixed companion errors at three tested leads",
+      "evidence_description": "CO2 fixed companion errors at three tested leads",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "CO fixed companion errors at three tested leads",
+      "evidence_description": "CO fixed companion errors at three tested leads",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/full10_third_draft_20261128/figure_inputs/horizon_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1"
+      ],
+      "script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_full/plot_figures_v3.m",
+      "script_sha256": "b8ba897efddb482d16abdf10236e5487af742285860bd518dca3435116921d1d",
+      "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_full.log",
+      "run_record_sha256": "c4a60112e8fa6b8eacb24c9dfaf55d8832b8fe79e16a3c3fd09a8e37d092aaf9",
+      "random_seed": null,
+      "parameters": {
+        "panels": [
+          "CO2 fixed companion errors at three tested leads",
+          "CO fixed companion errors at three tested leads"
+        ],
+        "model_refit": false
+      },
+      "exclusions_and_counts": "All ten heats retained in primary comparisons; only the explicitly labeled A1/A5 example panels select two heats. No statistical interval added.",
+      "output_path": "competition/figures/full10_third_paper_20261128/process_q3_horizons.png",
+      "output_sha256": "806d4fc0cbdbc01705da3785e78204af2950c0a603b145369a7baa9161fbe777"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+    "script_sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+    "inputs": [
+      "competition/paper/full10_third_draft_20261128/figure_inputs/horizon_metrics.csv"
+    ],
+    "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_full.log",
+    "target_width_mm": 146,
+    "target_height_mm": 77,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5,
+    "run_record_sha256": "c4a60112e8fa6b8eacb24c9dfaf55d8832b8fe79e16a3c3fd09a8e37d092aaf9",
+    "actual_executed_script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_full/plot_figures_v3.m",
+    "actual_executed_script_sha256": "b8ba897efddb482d16abdf10236e5487af742285860bd518dca3435116921d1d",
+    "revision_scope": "Two final local corrections change only count labels and example-axis positions/ticks; frozen input and metric arrays are unchanged."
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_third_paper_20261128/process_q3_horizons.png",
+      "sha256": "806d4fc0cbdbc01705da3785e78204af2950c0a603b145369a7baa9161fbe777",
+      "width_mm": 146.05029210058422,
+      "height_mm": 77.0256540513081,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_third_paper_20261128/process_q3_horizons.svg",
+      "sha256": "7597295e971df864ef0be12337a0fa5fc62ef5a0573cd3bee0943360a4cd2d16",
+      "width_mm": 146.05029210058422,
+      "height_mm": 77.0256540513081,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_third_paper_20261128/process_q3_horizons.pdf",
+      "sha256": "6bebf22737360d6e8f26448fe1615386dcf92b0fd1fe965533b91f1c6cbee698",
+      "width_mm": 146.05029210058422,
+      "height_mm": 77.0256540513081,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_third_paper_20261128/process_q3_horizons.fig",
+      "sha256": "2daf9248ab4da8cccdae8b48070c0fe596569f5d170e430df1d853c3a22a56d1",
+      "width_mm": 146.05029210058422,
+      "height_mm": 77.0256540513081,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Fixed companion controls on 12,389 common receiver targets. Only H=0, 20 and 60 s are tested, using causal origin features. Oxygen, contrast-six and fusion-six controls differ from the optical fusion in Figures 12 and 13; connecting segments guide the eye and do not locate an optimal lead.",
+    "uncertainty_definition": "No confidence interval; near-optima are discrete objective diagnostics.",
+    "sample_size_and_replication_unit": "Heat is the transfer and equal-weight aggregation unit; sampled frames are correlated.",
+    "statistical_method": "Frozen paired comparisons and native-coordinate visualization as stated in caption and MATLAB source."
+  },
+  "manuscript_claims": [
+    {
+      "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+      "figure_number": 14,
+      "actual_pdf_pages": [
+        23
+      ],
+      "claim": "Fixed companion controls on 12,389 common receiver targets. Only H=0, 20 and 60 s are tested, using causal origin features. Oxygen, contrast-six and fusion-six controls differ from the optical fusion in Figures 12 and 13; connecting segments guide the eye and do not locate an optimal lead."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Developmental reuse of ten heats; no independent external test or invented confidence interval.",
+    "Recorded-domain spectra do not infer uncapped peak heights.",
+    "Clock and lead diagnostics retain their explicitly different companion-model identities."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_P2",
+    "automated_precheck": "PASS_WITH_DOCUMENTED_WARNINGS",
+    "final_size_visual": "PENDING_FINAL_PAGE_REVIEW",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING_EXPORT",
+    "records": [
+      {
+        "checked_at_utc": "2026-11-28T01:25:09.718236+00:00",
+        "method": "Actual PNG/PDF checker; automatic format checks do not establish visual/scientific correctness.",
+        "evidence": "competition/paper/full10_third_draft_20261128/qa/figure_format_checks.json"
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation": {
+    "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_preparation.json",
+    "sha256": "81cf31bf3525e65aa20d7523e2a42189125dc56ec037f77bce270bdafeeec4dc",
+    "script": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+    "script_sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+    "upstream_saved_preparation": "competition/paper/full10_third_draft_20261128/figure_inputs/preparation.json",
+    "role": "Plot-ready arrays and their bound original/result sources. The drawing itself does not fit a model."
+  },
+  "manuscript_embedding": {
+    "width_mm": 146,
+    "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+    "pdf": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.pdf",
+    "pdf_sha256": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+    "actual_pdf_pages": [
+      23
+    ],
+    "source_png_sha256": "806d4fc0cbdbc01705da3785e78204af2950c0a603b145369a7baa9161fbe777",
+    "lossless_pixel_report": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.fidelity.json"
+  }
+}

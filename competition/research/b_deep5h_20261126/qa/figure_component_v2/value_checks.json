@@ -1,0 +1,84 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "figures": 14,
+  "native_data_objects_matched": 146,
+  "raw_profile_rows_checked": 20,
+  "raw_flare_heat": "6B03270",
+  "raw_flare_time_s": 691.0,
+  "checks": [
+    {
+      "figure": "raw_q1_coherent_change",
+      "native_data_objects": 4,
+      "status": "PASS"
+    },
+    {
+      "figure": "raw_q3_band_boundaries",
+      "native_data_objects": 4,
+      "status": "PASS"
+    },
+    {
+      "figure": "result_q1_gap_scale",
+      "native_data_objects": 24,
+      "status": "PASS"
+    },
+    {
+      "figure": "raw_q2_tail_events",
+      "native_data_objects": 8,
+      "status": "PASS"
+    },
+    {
+      "figure": "process_q2_regularization",
+      "native_data_objects": 4,
+      "status": "PASS"
+    },
+    {
+      "figure": "process_q3_residual_change",
+      "native_data_objects": 2,
+      "status": "PASS"
+    },
+    {
+      "figure": "result_q3_information_blocks",
+      "native_data_objects": 2,
+      "status": "PASS"
+    },
+    {
+      "figure": "result_q3_cross_domain",
+      "native_data_objects": 4,
+      "status": "PASS"
+    },
+    {
+      "figure": "process_q1_gain_stress",
+      "native_data_objects": 2,
+      "status": "PASS"
+    },
+    {
+      "figure": "result_q1_lowrank_blocks",
+      "native_data_objects": 72,
+      "status": "PASS"
+    },
+    {
+      "figure": "result_q2_curvature_limits",
+      "native_data_objects": 8,
+      "status": "PASS"
+    },
+    {
+      "figure": "process_q3_representation_controls",
+      "native_data_objects": 4,
+      "status": "PASS"
+    },
+    {
+      "figure": "result_q3_axis_jitter",
+      "native_data_objects": 8,
+      "status": "PASS"
+    },
+    {
+      "figure": "flow_overall_model",
+      "native_data_objects": 0,
+      "status": "PASS_SCHEMATIC",
+      "annotation_text_nodes": 14,
+      "scope": "Three parallelQ1/Q2/Q3 branches; no centeredQ1repair-to-onlineQ3link; visual arrow direction checked separately"
+    }
+  ],
+  "scope": "All native saved-series data matched to supplied/recomputed inputs. Scientific claims still require captions and finalreport. Native reopen may recalculate auto limits; actualPNG/PDF inspected separately."
+}

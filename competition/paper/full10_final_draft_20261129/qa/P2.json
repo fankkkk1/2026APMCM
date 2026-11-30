@@ -1,0 +1,36 @@
+{
+  "gate": "P2",
+  "status": "PASS",
+  "reviewer": "independent revision_evidence_review agent",
+  "scope": "Initial full scientific evidence plus supplemental replays and corrected progress label. Excludes final manuscript W2.",
+  "initial_receipt": "qa/P2_initial.json",
+  "supplemental_snapshot_sha256": "1547e7d0e4caa1747710aafe441143694ce5f23beecde0e3e138a876d297ab4e",
+  "authoritative_sha256": {
+    "evidence/scientific_source_closure.json": "f3347277d1aa2f4fb24e3f2b066ef7503eee37ddc970e8433d3daac78213b06a",
+    "evidence/figure_bindings.json": "e738ee5b190dc9eb3e2287c0d6e893d18fc31fc69b8d64fc88da4f580bd3347e",
+    "evidence/final_replay_comparison.json": "b2a070101892eb559449429ab6a047eb2bda934e1fbdc4f74ae1078ace4c7aa8",
+    "evidence/supplemental_replay_comparison.json": "d30734c21570119a7227c5c5d4bd2517a8abc493549e478837d20106d8753690",
+    "evidence/final_equation_bank.docx": "7c3f6dd24a1fc95375b1bec63effef1c536c0383686d24de691bc6d515fca28d"
+  },
+  "evidence": [
+    "11 supplemental result tables byte-identical;20gasNPZ/100arrays equal",
+    "Independent gas integral maxdiff5.09e-11;80relations maxdiff3.33e-16;120slopes maxdiff7.99e-15",
+    "Curvature160selections/960candidates/support equal;unequal24vs9budget retained",
+    "Boundary320uniquepositions/960pairedinterventions independent macro check",
+    "Progress4xlabels nowm\u00b3;40objects/120dataattributes unchanged",
+    "72sources9282lines and25figures409hashbindings verified"
+  ],
+  "findings": [],
+  "remaining_scope": "W2 must verify actual PDF embedding and update inherited figure-record language.",
+  "local_layout_review": {
+    "status": "PASS",
+    "reviewer": "independent revision_evidence_review agent",
+    "source_files": 74,
+    "source_lines": 9400,
+    "data_objects": 25,
+    "data_properties": 76,
+    "axes": 11,
+    "scope": "Two scientific figure layouts; arrays/axislimits/scales/directions unchanged; raw physical axisheight+7% is layout change, recorded.",
+    "log_sha256": "3d5a7f1793856922cbf331e1cc3b8b1dad5865636e424c98b25aa895a740d2fd"
+  }
+}

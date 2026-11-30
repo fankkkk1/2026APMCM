@@ -1,0 +1,3326 @@
+{
+  "sha": "9c38766de795f3e6b63d2c1c2d4afeb7a588a2ba",
+  "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/9c38766de795f3e6b63d2c1c2d4afeb7a588a2ba",
+  "tree": [
+    {
+      "path": ".0checker",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb0482371ac63edfbac84d89e51704effe197fcd",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/bb0482371ac63edfbac84d89e51704effe197fcd"
+    },
+    {
+      "path": ".0checker/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0671df17d20e7d076d125932f89eb5c7c8e3dfff",
+      "size": 8829,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0671df17d20e7d076d125932f89eb5c7c8e3dfff"
+    },
+    {
+      "path": ".0checker/checker.agent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcab86109993f07914e2ae104902813c0d7b3186",
+      "size": 396,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fcab86109993f07914e2ae104902813c0d7b3186"
+    },
+    {
+      "path": ".0mathcoder",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "89f52d59c7b50203def392cc6fc2724dd62879ca",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/89f52d59c7b50203def392cc6fc2724dd62879ca"
+    },
+    {
+      "path": ".0mathcoder/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ee126547dec70da30debc2bfb646af64833d75a",
+      "size": 12208,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6ee126547dec70da30debc2bfb646af64833d75a"
+    },
+    {
+      "path": ".0mathcoder/mathcoder.agent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88c455530139ceb39910aaccf19c7481352543be",
+      "size": 457,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/88c455530139ceb39910aaccf19c7481352543be"
+    },
+    {
+      "path": ".0mathcoder/template_main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f723448640c43cd1b432ddf43d641c9b9587b514",
+      "size": 6395,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f723448640c43cd1b432ddf43d641c9b9587b514"
+    },
+    {
+      "path": ".0modeler",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "601209185e9e3943bf1d756f464058bd55799a14",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/601209185e9e3943bf1d756f464058bd55799a14"
+    },
+    {
+      "path": ".0modeler/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30f326a17bd68ea898db1a921d26c86d56e4f0b8",
+      "size": 5930,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/30f326a17bd68ea898db1a921d26c86d56e4f0b8"
+    },
+    {
+      "path": ".0modeler/modeler.agent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00c99834013107c0db8f3d1bf24ad197bf7c070e",
+      "size": 573,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/00c99834013107c0db8f3d1bf24ad197bf7c070e"
+    },
+    {
+      "path": ".0paperwriter",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5f12a54bf5a5705730a05fd1649e25195af5182a",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/5f12a54bf5a5705730a05fd1649e25195af5182a"
+    },
+    {
+      "path": ".0paperwriter/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cd170dad7e268f188898d2458cf158a640c543a",
+      "size": 12291,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5cd170dad7e268f188898d2458cf158a640c543a"
+    },
+    {
+      "path": ".0paperwriter/paperwriter.agent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a9d401c27be8195df0eda3012cfe97d4efcf16f",
+      "size": 380,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1a9d401c27be8195df0eda3012cfe97d4efcf16f"
+    },
+    {
+      "path": ".0paperwriter/template_paper.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e46a36be8e299529751117ab61509a6bdaf556ff",
+      "size": 15758,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e46a36be8e299529751117ab61509a6bdaf556ff"
+    },
+    {
+      "path": ".0prompter",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "819452f76a73ab9d7fceec822834db1a25f427f9",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/819452f76a73ab9d7fceec822834db1a25f427f9"
+    },
+    {
+      "path": ".0prompter/prompter.agent.example.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5552f833c26d23ebf4251d4cc641726ec6903317",
+      "size": 450,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5552f833c26d23ebf4251d4cc641726ec6903317"
+    },
+    {
+      "path": ".0prompter/prompter.agent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b827ce346b21304a9fe6f459e3087f8d7bfe0669",
+      "size": 748,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b827ce346b21304a9fe6f459e3087f8d7bfe0669"
+    },
+    {
+      "path": ".0prompter/prompter.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5181f3a23a5d8942f3f6b57234d45e5d546e9704",
+      "size": 5390,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5181f3a23a5d8942f3f6b57234d45e5d546e9704"
+    },
+    {
+      "path": ".claude",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "112077a943df695e392378055c585b6cb6e9541c",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/112077a943df695e392378055c585b6cb6e9541c"
+    },
+    {
+      "path": ".claude/agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3420de9d1167ee8bf041e14ab6f16102a19631bb",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/3420de9d1167ee8bf041e14ab6f16102a19631bb"
+    },
+    {
+      "path": ".claude/agents/checker.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef33ae432276687736d9643c1ec54bc6ae36163",
+      "size": 7615,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8ef33ae432276687736d9643c1ec54bc6ae36163"
+    },
+    {
+      "path": ".claude/agents/mathcoder.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbedca2e74c015096445f87873d3232ab22efc56",
+      "size": 8768,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bbedca2e74c015096445f87873d3232ab22efc56"
+    },
+    {
+      "path": ".claude/agents/modeler.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bde401a1c016620746a961d7e30c0d38a1f261c",
+      "size": 12319,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6bde401a1c016620746a961d7e30c0d38a1f261c"
+    },
+    {
+      "path": ".claude/agents/paperwriter.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3324a4e25f08a446a3f898bc93741b0972fbacdb",
+      "size": 7817,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3324a4e25f08a446a3f898bc93741b0972fbacdb"
+    },
+    {
+      "path": ".claude/agents/project-coordinator.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "525f0a3347260faaecdcf65e70f47b552ee49184",
+      "size": 3298,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/525f0a3347260faaecdcf65e70f47b552ee49184"
+    },
+    {
+      "path": ".claude/agents/prompter.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b359abc79aca80534b062c2294d6c6dae536459",
+      "size": 6339,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3b359abc79aca80534b062c2294d6c6dae536459"
+    },
+    {
+      "path": ".claude/settings.local.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f7e42afd693fc930b6fff2b1cbd3923eaa558e5",
+      "size": 224,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2f7e42afd693fc930b6fff2b1cbd3923eaa558e5"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "becd2a2b74d29857b60f976fb3b6c2da352c8e13",
+      "size": 351,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/becd2a2b74d29857b60f976fb3b6c2da352c8e13"
+    },
+    {
+      "path": ".python-version",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4fba2183587225f216eeada4c78dfab6b2e65f5",
+      "size": 5,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e4fba2183587225f216eeada4c78dfab6b2e65f5"
+    },
+    {
+      "path": "2025",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab1b9f1bbae327eb1fa6121598c1bcf55ce8295a",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/ab1b9f1bbae327eb1fa6121598c1bcf55ce8295a"
+    },
+    {
+      "path": "2025/Model_Deep_Check_Report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b739ebb27a5d600109dcf4e3dbb816fef4c35f3c",
+      "size": 8262,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b739ebb27a5d600109dcf4e3dbb816fef4c35f3c"
+    },
+    {
+      "path": "2025/Model_Deep_Verification_Report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9078f4beb243d792f7f924d33509d585657d0618",
+      "size": 8086,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9078f4beb243d792f7f924d33509d585657d0618"
+    },
+    {
+      "path": "2025/Project_Validation_Report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f8328b8e3a5b95b25479cade196277b469df5bf",
+      "size": 4749,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5f8328b8e3a5b95b25479cade196277b469df5bf"
+    },
+    {
+      "path": "2025/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2c73db5b0b11097150bf863dd34a49532712274",
+      "size": 8038,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b2c73db5b0b11097150bf863dd34a49532712274"
+    },
+    {
+      "path": "2025/URGENT_FIX_ACTIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f1b6a24fb0da97ea812288b20df755b943ee040",
+      "size": 5101,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0f1b6a24fb0da97ea812288b20df755b943ee040"
+    },
+    {
+      "path": "2025/code_review_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2730a0bbd86784aa7e184c846d88d8873e07cd27",
+      "size": 3785,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2730a0bbd86784aa7e184c846d88d8873e07cd27"
+    },
+    {
+      "path": "2025/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f0c471c5e4db43e2e52f6de9ca82544d67cd754",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/2f0c471c5e4db43e2e52f6de9ca82544d67cd754"
+    },
+    {
+      "path": "2025/data/external",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f8be5d4a3ed64ee367825f527f82bc61720f5869",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/f8be5d4a3ed64ee367825f527f82bc61720f5869"
+    },
+    {
+      "path": "2025/data/external/china_imports_soybeans.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4ff7447f0d2e28f8f595ed4f269a4f89773a7a9",
+      "size": 1183,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b4ff7447f0d2e28f8f595ed4f269a4f89773a7a9"
+    },
+    {
+      "path": "2025/data/external/china_imports_soybeans_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d428d10054703571b8eb4c110573fd826e5fb86",
+      "size": 1007,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8d428d10054703571b8eb4c110573fd826e5fb86"
+    },
+    {
+      "path": "2025/data/external/china_soybean_tariffs_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6309b06898bec989128f23490df35d45bb24227a",
+      "size": 540,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6309b06898bec989128f23490df35d45bb24227a"
+    },
+    {
+      "path": "2025/data/external/failed_downloads.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fa24f46ee94a4e9e00d3b49404a85cd1f91b512",
+      "size": 5523,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1fa24f46ee94a4e9e00d3b49404a85cd1f91b512"
+    },
+    {
+      "path": "2025/data/external/hs_autos.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcbcc57ec3bce89acda893fe17ab83397e4893a9",
+      "size": 473,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bcbcc57ec3bce89acda893fe17ab83397e4893a9"
+    },
+    {
+      "path": "2025/data/external/hs_semiconductors_segmented.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91662a6f11ac7b4d8345512f62e5e52825cda505",
+      "size": 580,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/91662a6f11ac7b4d8345512f62e5e52825cda505"
+    },
+    {
+      "path": "2025/data/external/hs_soybeans.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26c08978734e36c22992f23f83fa1a344712b886",
+      "size": 216,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/26c08978734e36c22992f23f83fa1a344712b886"
+    },
+    {
+      "path": "2025/data/external/hs_to_sector.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a3ea0ea13cb9ba284107b9c08a8352599ad8e1d",
+      "size": 2021,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4a3ea0ea13cb9ba284107b9c08a8352599ad8e1d"
+    },
+    {
+      "path": "2025/data/external/q1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "117083cf84ab8a49ac3079ba59e43b2ec553bdca",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/117083cf84ab8a49ac3079ba59e43b2ec553bdca"
+    },
+    {
+      "path": "2025/data/external/q1/data_update_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69ff98d7abae45bc0a70247673674f1a9bb4d734",
+      "size": 2373,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/69ff98d7abae45bc0a70247673674f1a9bb4d734"
+    },
+    {
+      "path": "2025/data/external/q1/q1_0.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c2c437e051d081fd1e2b6a96b9c2e0759af4333",
+      "size": 461,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1c2c437e051d081fd1e2b6a96b9c2e0759af4333"
+    },
+    {
+      "path": "2025/data/external/q1/q1_0_unified_units.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "076bd648afc9847369aa8959fbdd963e21560647",
+      "size": 1559,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/076bd648afc9847369aa8959fbdd963e21560647"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6d05202b8788e66b8519676233674a9e070ca1d",
+      "size": 28693,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d6d05202b8788e66b8519676233674a9e070ca1d"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_accuracy_validation_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a679bfac156c690fe56167d08fe9097a4eba6ae1",
+      "size": 2443,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a679bfac156c690fe56167d08fe9097a4eba6ae1"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_backup.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25cf81bc6302ef196a1f808efb58e9b1e138ba50",
+      "size": 28284,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/25cf81bc6302ef196a1f808efb58e9b1e138ba50"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_backup_20251121_203714.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b078b38ee2cb333f6cb1917cbb147019a213f06",
+      "size": 25470,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3b078b38ee2cb333f6cb1917cbb147019a213f06"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd195333a69a2010c6b958131a41048acb578b52",
+      "size": 28282,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bd195333a69a2010c6b958131a41048acb578b52"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_normalized_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dee8e3c85a899a1b604ad366fbeadad5f50f2de",
+      "size": 2176,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4dee8e3c85a899a1b604ad366fbeadad5f50f2de"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_standardized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16c574f866157ab379995a69ef3528a7af03b89f",
+      "size": 28000,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/16c574f866157ab379995a69ef3528a7af03b89f"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_standardized_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99119974d5afd38707a2609db6f834664f69731c",
+      "size": 1779,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/99119974d5afd38707a2609db6f834664f69731c"
+    },
+    {
+      "path": "2025/data/external/q1/q1_1_supplemented_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36584824257092150911802b4962c3e248fd51bd",
+      "size": 939,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/36584824257092150911802b4962c3e248fd51bd"
+    },
+    {
+      "path": "2025/data/external/q1/q1_tariffs.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6309b06898bec989128f23490df35d45bb24227a",
+      "size": 540,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6309b06898bec989128f23490df35d45bb24227a"
+    },
+    {
+      "path": "2025/data/external/q1/q1_unified_data.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45d99e4606f4599714ce3406912ae8a192d03b01",
+      "size": 3671,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/45d99e4606f4599714ce3406912ae8a192d03b01"
+    },
+    {
+      "path": "2025/data/external/q1_china_imports_soybeans_wits_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbc2e02a566e51b15a4302974265c64f35c12f59",
+      "size": 1187,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/cbc2e02a566e51b15a4302974265c64f35c12f59"
+    },
+    {
+      "path": "2025/data/external/q1_soybean_imports_comtrade_monthly.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7bffd870d7c7ba4802ec9a07b6204b2326d8c3e",
+      "size": 23892,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b7bffd870d7c7ba4802ec9a07b6204b2326d8c3e"
+    },
+    {
+      "path": "2025/data/external/q2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9c348a48bc7f73bfcbf6ef9a3271fea49d1cbb90",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/9c348a48bc7f73bfcbf6ef9a3271fea49d1cbb90"
+    },
+    {
+      "path": "2025/data/external/q2/q2_0_japan_brand_sales.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e745c3ed2608a88d7ab15555f57bde2761a6061",
+      "size": 2373,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7e745c3ed2608a88d7ab15555f57bde2761a6061"
+    },
+    {
+      "path": "2025/data/external/q2/q2_0_us_auto_sales_by_brand.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e9c4b6077a18e7c84af4ed43cabb37a30554f4e",
+      "size": 5515,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3e9c4b6077a18e7c84af4ed43cabb37a30554f4e"
+    },
+    {
+      "path": "2025/data/external/q2/q2_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54ecf1f25e2eee287e3740c866cc896a731c38dd",
+      "size": 10444,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/54ecf1f25e2eee287e3740c866cc896a731c38dd"
+    },
+    {
+      "path": "2025/data/external/q2/q2_1_industry_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5689f8f88b92ee723b2e64cf35d5a3ff8f1b6770",
+      "size": 334,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5689f8f88b92ee723b2e64cf35d5a3ff8f1b6770"
+    },
+    {
+      "path": "2025/data/external/q2/q2_brand_origin_mapping.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff0aad9d933cf55e80bcfa54aa2f12cf25350382",
+      "size": 1489,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ff0aad9d933cf55e80bcfa54aa2f12cf25350382"
+    },
+    {
+      "path": "2025/data/external/q2/q2_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6d47871d128220a18d9b34116bfd9f601b9643a",
+      "size": 284,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c6d47871d128220a18d9b34116bfd9f601b9643a"
+    },
+    {
+      "path": "2025/data/external/q2/q2_motor_vehicle_retail_sales.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd93760262da1c2629901bce68653288088109ef",
+      "size": 416,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fd93760262da1c2629901bce68653288088109ef"
+    },
+    {
+      "path": "2025/data/external/q2/q2_official_indicators_2015_2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fd7fbaff23ad311253bef3cda6cb92c4ac28725",
+      "size": 233,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8fd7fbaff23ad311253bef3cda6cb92c4ac28725"
+    },
+    {
+      "path": "2025/data/external/q2/q2_sales_by_brand.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30c2a3c52a52430e49ab1b93d14002160ac0b0ee",
+      "size": 1328,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/30c2a3c52a52430e49ab1b93d14002160ac0b0ee"
+    },
+    {
+      "path": "2025/data/external/q2/q2_sales_by_brand_complete.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e9c4b6077a18e7c84af4ed43cabb37a30554f4e",
+      "size": 5515,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3e9c4b6077a18e7c84af4ed43cabb37a30554f4e"
+    },
+    {
+      "path": "2025/data/external/q2/q2_total_light_vehicle_sales.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d546c70d5b7f649602ff8f64ee26d61998a166c",
+      "size": 333,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5d546c70d5b7f649602ff8f64ee26d61998a166c"
+    },
+    {
+      "path": "2025/data/external/q3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "922885a8b9f56807cd8bdc61cdc6c7669da95316",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/922885a8b9f56807cd8bdc61cdc6c7669da95316"
+    },
+    {
+      "path": "2025/data/external/q3/q3_0_us_semiconductor_output.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c4f8a8c86dd16306038836da081cd9c530095af",
+      "size": 865,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1c4f8a8c86dd16306038836da081cd9c530095af"
+    },
+    {
+      "path": "2025/data/external/q3/q3_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "438b46e21183aa873af6079e08b27ce70df764f9",
+      "size": 1278,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/438b46e21183aa873af6079e08b27ce70df764f9"
+    },
+    {
+      "path": "2025/data/external/q3/q3_1_chip_policies.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c81674021621768a8e185777b0196f4820cb4e2d",
+      "size": 380,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c81674021621768a8e185777b0196f4820cb4e2d"
+    },
+    {
+      "path": "2025/data/external/q3/q3_2_supply_chain_segments.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5f4a657ac0e0384b682692194c33d3d6678b745",
+      "size": 1126,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e5f4a657ac0e0384b682692194c33d3d6678b745"
+    },
+    {
+      "path": "2025/data/external/q3/q3_output.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb0c9218da58dd05f4ab6695dee19f8910989bec",
+      "size": 379,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bb0c9218da58dd05f4ab6695dee19f8910989bec"
+    },
+    {
+      "path": "2025/data/external/q3/q3_output_by_segment.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb0c9218da58dd05f4ab6695dee19f8910989bec",
+      "size": 379,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bb0c9218da58dd05f4ab6695dee19f8910989bec"
+    },
+    {
+      "path": "2025/data/external/q3/q3_output_index_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b24ef3c41644079a17ca121c7012e989a31059d",
+      "size": 485,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2b24ef3c41644079a17ca121c7012e989a31059d"
+    },
+    {
+      "path": "2025/data/external/q3/q3_policies.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "202390514cb2344e8d65df08ec91a8213ed84120",
+      "size": 87,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/202390514cb2344e8d65df08ec91a8213ed84120"
+    },
+    {
+      "path": "2025/data/external/q3/q3_q3_policy_overall_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99783402a2c18763819d7e08459a69540de308e8",
+      "size": 534,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/99783402a2c18763819d7e08459a69540de308e8"
+    },
+    {
+      "path": "2025/data/external/q3/q3_security_metrics.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97d24ba93f9d6cce095b360f902a592b21f8b3e3",
+      "size": 665,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/97d24ba93f9d6cce095b360f902a592b21f8b3e3"
+    },
+    {
+      "path": "2025/data/external/q3/q3_segmented.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91662a6f11ac7b4d8345512f62e5e52825cda505",
+      "size": 580,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/91662a6f11ac7b4d8345512f62e5e52825cda505"
+    },
+    {
+      "path": "2025/data/external/q3/q3_trade_charges.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7094601ffec058dacafae7b9ebb32ff3b44bd0d",
+      "size": 42481,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f7094601ffec058dacafae7b9ebb32ff3b44bd0d"
+    },
+    {
+      "path": "2025/data/external/q3_us_semiconductor_policy_overall_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69bf7504758d49f907c4f53bc9b5bf0023723d1",
+      "size": 524,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e69bf7504758d49f907c4f53bc9b5bf0023723d1"
+    },
+    {
+      "path": "2025/data/external/q4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ec1b2069ecab6f810374ee281f9c438366d5709b",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/ec1b2069ecab6f810374ee281f9c438366d5709b"
+    },
+    {
+      "path": "2025/data/external/q4/q4_0_tariff_revenue_panel.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e51c122b4ce480743c8c89f2b18bf87325e4b79",
+      "size": 859,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0e51c122b4ce480743c8c89f2b18bf87325e4b79"
+    },
+    {
+      "path": "2025/data/external/q4/q4_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d97ee8e65ce9af210898cadffcc6868885aad98",
+      "size": 2206,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2d97ee8e65ce9af210898cadffcc6868885aad98"
+    },
+    {
+      "path": "2025/data/external/q4/q4_1_tariff_scenarios.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c081298bf88c81eff682d2417591fce77c0b5268",
+      "size": 840,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c081298bf88c81eff682d2417591fce77c0b5268"
+    },
+    {
+      "path": "2025/data/external/q4/q4_avg_tariff_by_year.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebf090575ddecf943009c42c76902d5209400f60",
+      "size": 148,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ebf090575ddecf943009c42c76902d5209400f60"
+    },
+    {
+      "path": "2025/data/external/q4/q4_tariff_mean_china_2015_2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "121939919ba459e35d97420fed66cc6b9e704be9",
+      "size": 1630,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/121939919ba459e35d97420fed66cc6b9e704be9"
+    },
+    {
+      "path": "2025/data/external/q4/q4_us_tariff_revenue_gemini3_scenario.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "206f50a0349a09d7059d02d6985c2b48846b9915",
+      "size": 957,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/206f50a0349a09d7059d02d6985c2b48846b9915"
+    },
+    {
+      "path": "2025/data/external/q4/q4_us_tariff_revenue_grok4_scenario.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c9df51dd190173d397b4f5f3155ee5ba9a3c37f",
+      "size": 400,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3c9df51dd190173d397b4f5f3155ee5ba9a3c37f"
+    },
+    {
+      "path": "2025/data/external/q4_avg_tariff_by_year.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebf090575ddecf943009c42c76902d5209400f60",
+      "size": 148,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ebf090575ddecf943009c42c76902d5209400f60"
+    },
+    {
+      "path": "2025/data/external/q4_us_tariff_revenue_gemini3_scenario.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee59c03c6e613885708b902a0ee09df11426e95b",
+      "size": 961,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ee59c03c6e613885708b902a0ee09df11426e95b"
+    },
+    {
+      "path": "2025/data/external/q4_us_tariff_revenue_grok4_scenario.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "690466c6c4a861255fafb8f00d828654c1ae6293",
+      "size": 405,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/690466c6c4a861255fafb8f00d828654c1ae6293"
+    },
+    {
+      "path": "2025/data/external/q5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "337cadb445b8eb9f30a938161375179a279b596b",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/337cadb445b8eb9f30a938161375179a279b596b"
+    },
+    {
+      "path": "2025/data/external/q5/q5_0_macro_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0769e3a15d41870da77d3b68e5c180d479362edc",
+      "size": 897,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0769e3a15d41870da77d3b68e5c180d479362edc"
+    },
+    {
+      "path": "2025/data/external/q5/q5_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "081b59d8a26c7ad2b964505387a389eb23c43785",
+      "size": 2892,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/081b59d8a26c7ad2b964505387a389eb23c43785"
+    },
+    {
+      "path": "2025/data/external/q5/q5_1_financial_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf53d5dfbf9c90a9422aa5cafa2c66326df4f06",
+      "size": 306,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/baf53d5dfbf9c90a9422aa5cafa2c66326df4f06"
+    },
+    {
+      "path": "2025/data/external/q5/q5_2_reshoring_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "306532db672a7cb236e63edde7ecf240bd9594cf",
+      "size": 269,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/306532db672a7cb236e63edde7ecf240bd9594cf"
+    },
+    {
+      "path": "2025/data/external/q5/q5_3_retaliation_index.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68bdfd0a41c7d15bed5169b5b4b0e030486197a8",
+      "size": 101,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/68bdfd0a41c7d15bed5169b5b4b0e030486197a8"
+    },
+    {
+      "path": "2025/data/external/q5/q5_4_integrated_panel.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bc6593a8bf0a27a8106b3634f75e24e9f4af38e",
+      "size": 437,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7bc6593a8bf0a27a8106b3634f75e24e9f4af38e"
+    },
+    {
+      "path": "2025/data/external/q5/q5_cpi.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7a05324edcc7004248a08af40baa2fafed8c966",
+      "size": 354,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d7a05324edcc7004248a08af40baa2fafed8c966"
+    },
+    {
+      "path": "2025/data/external/q5/q5_federal_funds_rate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92af864c103624bffe4c175e538b52ef62aa7a43",
+      "size": 324,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/92af864c103624bffe4c175e538b52ef62aa7a43"
+    },
+    {
+      "path": "2025/data/external/q5/q5_financial.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf53d5dfbf9c90a9422aa5cafa2c66326df4f06",
+      "size": 306,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/baf53d5dfbf9c90a9422aa5cafa2c66326df4f06"
+    },
+    {
+      "path": "2025/data/external/q5/q5_industrial_production.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e56e017a905c07018cf73e7c978c8494ab7e95c",
+      "size": 339,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7e56e017a905c07018cf73e7c978c8494ab7e95c"
+    },
+    {
+      "path": "2025/data/external/q5/q5_macro_consolidated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e2664c92cb125b4731a5b1e3c780eb20582c858",
+      "size": 607,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9e2664c92cb125b4731a5b1e3c780eb20582c858"
+    },
+    {
+      "path": "2025/data/external/q5/q5_q5_financial_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af54187183dfa416520213dc02daf09627e57f37",
+      "size": 261,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/af54187183dfa416520213dc02daf09627e57f37"
+    },
+    {
+      "path": "2025/data/external/q5/q5_q5_reshoring_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64837e0f05a83f9317c10ed9e4b7b026a73beeed",
+      "size": 260,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/64837e0f05a83f9317c10ed9e4b7b026a73beeed"
+    },
+    {
+      "path": "2025/data/external/q5/q5_real_gdp.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0f17fdcafdd19039ba3ce75fd0be1e024dad8f",
+      "size": 344,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6b0f17fdcafdd19039ba3ce75fd0be1e024dad8f"
+    },
+    {
+      "path": "2025/data/external/q5/q5_reshoring.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "306532db672a7cb236e63edde7ecf240bd9594cf",
+      "size": 269,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/306532db672a7cb236e63edde7ecf240bd9594cf"
+    },
+    {
+      "path": "2025/data/external/q5/q5_retaliation.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68bdfd0a41c7d15bed5169b5b4b0e030486197a8",
+      "size": 101,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/68bdfd0a41c7d15bed5169b5b4b0e030486197a8"
+    },
+    {
+      "path": "2025/data/external/q5/q5_sp500_index.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9e73598ae195382c0b80111e82da0ab1f44985a",
+      "size": 319,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c9e73598ae195382c0b80111e82da0ab1f44985a"
+    },
+    {
+      "path": "2025/data/external/q5/q5_tariff_indices_calibrated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17e66abebed1ee4613bd6d4cebb979f7a008c094",
+      "size": 461,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/17e66abebed1ee4613bd6d4cebb979f7a008c094"
+    },
+    {
+      "path": "2025/data/external/q5/q5_tariff_indices_policy.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190869f28c55139edcea540d7b1bc5af2df4622d",
+      "size": 304,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/190869f28c55139edcea540d7b1bc5af2df4622d"
+    },
+    {
+      "path": "2025/data/external/q5/q5_treasury_10y_yield.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a73240b974708840c796b7be09f7a5d33648311",
+      "size": 296,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7a73240b974708840c796b7be09f7a5d33648311"
+    },
+    {
+      "path": "2025/data/external/q5/q5_unemployment_rate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efb2fd6d815c936625f5b30c032a2ca798a8f976",
+      "size": 296,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/efb2fd6d815c936625f5b30c032a2ca798a8f976"
+    },
+    {
+      "path": "2025/data/external/q5/q5_us_macro_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "038d804c3bfcf9f192768a8ed1b736f1b1ca081f",
+      "size": 622,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/038d804c3bfcf9f192768a8ed1b736f1b1ca081f"
+    },
+    {
+      "path": "2025/data/external/q5/q5_us_macro_reshoring_from_gemini3_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e53262be3c0f7036d295a76ecaae330302ca6925",
+      "size": 812,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e53262be3c0f7036d295a76ecaae330302ca6925"
+    },
+    {
+      "path": "2025/data/external/q5_retaliation_index_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5b29f141b6be395acf6f0ea91dc95a344a09ea1",
+      "size": 93,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e5b29f141b6be395acf6f0ea91dc95a344a09ea1"
+    },
+    {
+      "path": "2025/data/external/q5_us_financial_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af54187183dfa416520213dc02daf09627e57f37",
+      "size": 261,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/af54187183dfa416520213dc02daf09627e57f37"
+    },
+    {
+      "path": "2025/data/external/q5_us_macro_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64f5d297dec91352c5b66f2c38ddcd4637601482",
+      "size": 624,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/64f5d297dec91352c5b66f2c38ddcd4637601482"
+    },
+    {
+      "path": "2025/data/external/q5_us_macro_reshoring_from_gemini3_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5b659dbd8a9e16c9ec8dbe46ee742945f61a3aa",
+      "size": 813,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f5b659dbd8a9e16c9ec8dbe46ee742945f61a3aa"
+    },
+    {
+      "path": "2025/data/external/q5_us_reshoring_from_grok4_candidate.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64837e0f05a83f9317c10ed9e4b7b026a73beeed",
+      "size": 260,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/64837e0f05a83f9317c10ed9e4b7b026a73beeed"
+    },
+    {
+      "path": "2025/data/external/retaliation_index.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68bdfd0a41c7d15bed5169b5b4b0e030486197a8",
+      "size": 101,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/68bdfd0a41c7d15bed5169b5b4b0e030486197a8"
+    },
+    {
+      "path": "2025/data/external/us_auto_brand_origin_mapping.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93c6baabbffdfeb31fefff2594bb1e047f3a5d22",
+      "size": 1488,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/93c6baabbffdfeb31fefff2594bb1e047f3a5d22"
+    },
+    {
+      "path": "2025/data/external/us_auto_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6d47871d128220a18d9b34116bfd9f601b9643a",
+      "size": 284,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c6d47871d128220a18d9b34116bfd9f601b9643a"
+    },
+    {
+      "path": "2025/data/external/us_auto_official_indicators_2015_2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e21473359a9678d34a6fbbfdb569f603a219f800",
+      "size": 232,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e21473359a9678d34a6fbbfdb569f603a219f800"
+    },
+    {
+      "path": "2025/data/external/us_auto_sales_by_brand.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48606f6aaa77f03b921961e66f74d7f5d131e9e7",
+      "size": 1367,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/48606f6aaa77f03b921961e66f74d7f5d131e9e7"
+    },
+    {
+      "path": "2025/data/external/us_auto_sales_by_brand_complete.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1af89c529bf1de2a1b2eeafa37afc7fa28896c6b",
+      "size": 5514,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1af89c529bf1de2a1b2eeafa37afc7fa28896c6b"
+    },
+    {
+      "path": "2025/data/external/us_chip_policies.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "202390514cb2344e8d65df08ec91a8213ed84120",
+      "size": 87,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/202390514cb2344e8d65df08ec91a8213ed84120"
+    },
+    {
+      "path": "2025/data/external/us_cpi_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7a05324edcc7004248a08af40baa2fafed8c966",
+      "size": 354,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d7a05324edcc7004248a08af40baa2fafed8c966"
+    },
+    {
+      "path": "2025/data/external/us_federal_funds_rate_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92af864c103624bffe4c175e538b52ef62aa7a43",
+      "size": 324,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/92af864c103624bffe4c175e538b52ef62aa7a43"
+    },
+    {
+      "path": "2025/data/external/us_financial.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf53d5dfbf9c90a9422aa5cafa2c66326df4f06",
+      "size": 306,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/baf53d5dfbf9c90a9422aa5cafa2c66326df4f06"
+    },
+    {
+      "path": "2025/data/external/us_industrial_production_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e56e017a905c07018cf73e7c978c8494ab7e95c",
+      "size": 339,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7e56e017a905c07018cf73e7c978c8494ab7e95c"
+    },
+    {
+      "path": "2025/data/external/us_macro.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76637b80af15d9eb0208df01e2a9d8d9d9e1691b",
+      "size": 291,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/76637b80af15d9eb0208df01e2a9d8d9d9e1691b"
+    },
+    {
+      "path": "2025/data/external/us_macro_consolidated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e2664c92cb125b4731a5b1e3c780eb20582c858",
+      "size": 607,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9e2664c92cb125b4731a5b1e3c780eb20582c858"
+    },
+    {
+      "path": "2025/data/external/us_motor_vehicle_retail_sales_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd93760262da1c2629901bce68653288088109ef",
+      "size": 416,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fd93760262da1c2629901bce68653288088109ef"
+    },
+    {
+      "path": "2025/data/external/us_real_gdp_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0f17fdcafdd19039ba3ce75fd0be1e024dad8f",
+      "size": 344,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6b0f17fdcafdd19039ba3ce75fd0be1e024dad8f"
+    },
+    {
+      "path": "2025/data/external/us_reshoring.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "306532db672a7cb236e63edde7ecf240bd9594cf",
+      "size": 269,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/306532db672a7cb236e63edde7ecf240bd9594cf"
+    },
+    {
+      "path": "2025/data/external/us_semiconductor_output.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80a8092ce10603276bb8882a2068458e6fa640d5",
+      "size": 407,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/80a8092ce10603276bb8882a2068458e6fa640d5"
+    },
+    {
+      "path": "2025/data/external/us_semiconductor_output_index_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b24ef3c41644079a17ca121c7012e989a31059d",
+      "size": 485,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2b24ef3c41644079a17ca121c7012e989a31059d"
+    },
+    {
+      "path": "2025/data/external/us_sp500_index_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9e73598ae195382c0b80111e82da0ab1f44985a",
+      "size": 319,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c9e73598ae195382c0b80111e82da0ab1f44985a"
+    },
+    {
+      "path": "2025/data/external/us_total_light_vehicle_sales_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d546c70d5b7f649602ff8f64ee26d61998a166c",
+      "size": 333,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5d546c70d5b7f649602ff8f64ee26d61998a166c"
+    },
+    {
+      "path": "2025/data/external/us_treasury_10y_yield_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a73240b974708840c796b7be09f7a5d33648311",
+      "size": 296,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7a73240b974708840c796b7be09f7a5d33648311"
+    },
+    {
+      "path": "2025/data/external/us_unemployment_rate_official.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efb2fd6d815c936625f5b30c032a2ca798a8f976",
+      "size": 296,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/efb2fd6d815c936625f5b30c032a2ca798a8f976"
+    },
+    {
+      "path": "2025/data/external/wb_tariff_mean_china_2015_2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "121939919ba459e35d97420fed66cc6b9e704be9",
+      "size": 1630,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/121939919ba459e35d97420fed66cc6b9e704be9"
+    },
+    {
+      "path": "2025/data/external/web_data_summary.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9128373f11904dd0635e6117b5b697419d01048",
+      "size": 2175,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c9128373f11904dd0635e6117b5b697419d01048"
+    },
+    {
+      "path": "2025/data/processed",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "248848cebb98d9b710c948f58ae521504d77bff0",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/248848cebb98d9b710c948f58ae521504d77bff0"
+    },
+    {
+      "path": "2025/data/processed/q1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "10e6c54c16bb6b0bebee1cfedd56b39eeb043b30",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/10e6c54c16bb6b0bebee1cfedd56b39eeb043b30"
+    },
+    {
+      "path": "2025/data/processed/q1/q1_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd195333a69a2010c6b958131a41048acb578b52",
+      "size": 28282,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bd195333a69a2010c6b958131a41048acb578b52"
+    },
+    {
+      "path": "2025/data/processed/q2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1cb58a102503afad04411fd4f2362f5d22f3271",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/b1cb58a102503afad04411fd4f2362f5d22f3271"
+    },
+    {
+      "path": "2025/data/processed/q2/q2_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54ecf1f25e2eee287e3740c866cc896a731c38dd",
+      "size": 10444,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/54ecf1f25e2eee287e3740c866cc896a731c38dd"
+    },
+    {
+      "path": "2025/data/processed/q3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "11233318717ebad25108d1f022f31554f4105500",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/11233318717ebad25108d1f022f31554f4105500"
+    },
+    {
+      "path": "2025/data/processed/q3/q3_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "438b46e21183aa873af6079e08b27ce70df764f9",
+      "size": 1278,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/438b46e21183aa873af6079e08b27ce70df764f9"
+    },
+    {
+      "path": "2025/data/processed/q4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d5c6985507db8285b7729944a162e8aa417f70a2",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/d5c6985507db8285b7729944a162e8aa417f70a2"
+    },
+    {
+      "path": "2025/data/processed/q4/q4_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d97ee8e65ce9af210898cadffcc6868885aad98",
+      "size": 2206,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2d97ee8e65ce9af210898cadffcc6868885aad98"
+    },
+    {
+      "path": "2025/data/processed/q5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9fb63c94995ecda9f6c4fc55d1ed43afe69644d5",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/9fb63c94995ecda9f6c4fc55d1ed43afe69644d5"
+    },
+    {
+      "path": "2025/data/processed/q5/q5_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "081b59d8a26c7ad2b964505387a389eb23c43785",
+      "size": 2892,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/081b59d8a26c7ad2b964505387a389eb23c43785"
+    },
+    {
+      "path": "2025/data/raw",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7af83c760578ea4c9fa9cb97c780c7a87b8990b1",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/7af83c760578ea4c9fa9cb97c780c7a87b8990b1"
+    },
+    {
+      "path": "2025/data/raw/china_soybeans_official_2015_2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f2bbfd5d3232cc410a181c56a1887388fa4cfd9",
+      "size": 918,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5f2bbfd5d3232cc410a181c56a1887388fa4cfd9"
+    },
+    {
+      "path": "2025/data/supplementary",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "716d868c10677e61261fc73027f223852f124440",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/716d868c10677e61261fc73027f223852f124440"
+    },
+    {
+      "path": "2025/data/supplementary/tariff_supplement_q1_1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cdbe116b48ccc9910989e3ef44bb1addb2764ed",
+      "size": 2838,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2cdbe116b48ccc9910989e3ef44bb1addb2764ed"
+    },
+    {
+      "path": "2025/data_integrity_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a00bce490e83e039406ad22ea7811fcc01db822",
+      "size": 2454,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8a00bce490e83e039406ad22ea7811fcc01db822"
+    },
+    {
+      "path": "2025/figures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1867a5896c9c934ddedfe26b58a78fa6621170ec",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/1867a5896c9c934ddedfe26b58a78fa6621170ec"
+    },
+    {
+      "path": "2025/figures/q1_import_values_scenarios.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "629bf83b0d53a2bfd2c9ddf6f36ab98d2ee05a8e",
+      "size": 16966,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/629bf83b0d53a2bfd2c9ddf6f36ab98d2ee05a8e"
+    },
+    {
+      "path": "2025/figures/q1_shares_before_after.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "912ac5e3b34abea879726c287ed62dcb13b44c73",
+      "size": 18268,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/912ac5e3b34abea879726c287ed62dcb13b44c73"
+    },
+    {
+      "path": "2025/figures/q2_import_structure.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be30949f191a0f1f70e4d2ecacc1ce40b0cf9bca",
+      "size": 17534,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/be30949f191a0f1f70e4d2ecacc1ce40b0cf9bca"
+    },
+    {
+      "path": "2025/figures/q2_industry_impact.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16f999ad22e9666221c84e8e0df9bd1ef02b3061",
+      "size": 16203,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/16f999ad22e9666221c84e8e0df9bd1ef02b3061"
+    },
+    {
+      "path": "2025/figures/q3_efficiency_security_tradeoff.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aff5605f3a338cab35f642d40d95a303db9056ef",
+      "size": 19167,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/aff5605f3a338cab35f642d40d95a303db9056ef"
+    },
+    {
+      "path": "2025/figures/q4_laffer_curve.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e2a51ec1be8b178f2e9db52d49ba7b7ea4a1188",
+      "size": 18656,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3e2a51ec1be8b178f2e9db52d49ba7b7ea4a1188"
+    },
+    {
+      "path": "2025/figures/q4_revenue_time_path.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fccc061a8f2a1dedc971a37a256f124c32327b8",
+      "size": 18369,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4fccc061a8f2a1dedc971a37a256f124c32327b8"
+    },
+    {
+      "path": "2025/figures/q5_impulse_response.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa16202c371b299db5d09f9c30218a12f6fa612c",
+      "size": 18260,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fa16202c371b299db5d09f9c30218a12f6fa612c"
+    },
+    {
+      "path": "2025/figures/q5_time_series_overview.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d92487b6e8841ac929fdfc3019df8f491396349e",
+      "size": 23144,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d92487b6e8841ac929fdfc3019df8f491396349e"
+    },
+    {
+      "path": "2025/paper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a1c0bfff5a59feecacff0d6c6d3c296e0df5d16",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/5a1c0bfff5a59feecacff0d6c6d3c296e0df5d16"
+    },
+    {
+      "path": "2025/paper/APMCM_2025C_method_data_code_cn.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdfe03b81cebaa02ace2fb6f58d9361c9c1de254",
+      "size": 29565,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bdfe03b81cebaa02ace2fb6f58d9361c9c1de254"
+    },
+    {
+      "path": "2025/paper/APMCM_2025C_paper_cn.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61d0805bd2fe2503a70ab515855cdf6852163bb1",
+      "size": 28809,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/61d0805bd2fe2503a70ab515855cdf6852163bb1"
+    },
+    {
+      "path": "2025/problems",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "28b56d6d15c996ef5662fb27471d8ed5ba9d4e35",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/28b56d6d15c996ef5662fb27471d8ed5ba9d4e35"
+    },
+    {
+      "path": "2025/problems/2025 APMCM Problem C.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b2c37c7e05863f2580b39c994fbc52f794dd6b3",
+      "size": 9360,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4b2c37c7e05863f2580b39c994fbc52f794dd6b3"
+    },
+    {
+      "path": "2025/problems/2025 APMCM Problem C.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d58f9752bb95f987f1e783daba3498d01f66824",
+      "size": 199440,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5d58f9752bb95f987f1e783daba3498d01f66824"
+    },
+    {
+      "path": "2025/problems/Tariff Data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "435db3ce1cb88e23a9de7fbece29d355ac0b03ca",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/435db3ce1cb88e23a9de7fbece29d355ac0b03ca"
+    },
+    {
+      "path": "2025/problems/Tariff Data/DataWeb-Query-Export__FAS_Value.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5456cee00c7789057cc79f1b8a6430e540acb842",
+      "size": 2509486,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5456cee00c7789057cc79f1b8a6430e540acb842"
+    },
+    {
+      "path": "2025/problems/Tariff Data/DataWeb-Query-Export__Query_Parameters.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90f6203e2d87a7baa9cf844de5ca064e6f267777",
+      "size": 977,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/90f6203e2d87a7baa9cf844de5ca064e6f267777"
+    },
+    {
+      "path": "2025/problems/Tariff Data/DataWeb-Query-Import__General_Import_Charges.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "482e988344701ba372454e44b6755644f61c130b",
+      "size": 2088163,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/482e988344701ba372454e44b6755644f61c130b"
+    },
+    {
+      "path": "2025/problems/Tariff Data/DataWeb-Query-Import__Query_Parameters.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ddb633f4bcf199cb4fc40b7e36313afcc5d263a",
+      "size": 992,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5ddb633f4bcf199cb4fc40b7e36313afcc5d263a"
+    },
+    {
+      "path": "2025/problems/Tariff Data/convert_xlsx_to_csv.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3476b21e009907399e0f4d4c84c7c79ceaf5999a",
+      "size": 2912,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3476b21e009907399e0f4d4c84c7c79ceaf5999a"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2015",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e0aa93785533465babe983e1ef0458cbd659c9be",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/e0aa93785533465babe983e1ef0458cbd659c9be"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2015/tariff_database_2015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "846e3a82b5b645aba7c477029f9cc1bc81deac73",
+      "size": 4998475,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/846e3a82b5b645aba7c477029f9cc1bc81deac73"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2016",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "35af39988427ed7260b5111c8de4a7c4ac6570c4",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/35af39988427ed7260b5111c8de4a7c4ac6570c4"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2016/tariff_database_2016.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08d62449c42db641925307979dd349c3ba3d8d25",
+      "size": 4974044,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/08d62449c42db641925307979dd349c3ba3d8d25"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2017",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd8ee5a04e3981ce361defbd52d13add5382036e",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/bd8ee5a04e3981ce361defbd52d13add5382036e"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2017/tariff_database_2017.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1f6d632e264b17f9be28a0bff0077cf23643e9e",
+      "size": 4828106,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b1f6d632e264b17f9be28a0bff0077cf23643e9e"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2018",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "65c2b001e47fbce63fd4510a292ca58a176ce391",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/65c2b001e47fbce63fd4510a292ca58a176ce391"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2018/tariff_database_2018.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2822e738fb6ebfdd20c662ba934f6d166a547925",
+      "size": 4970790,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2822e738fb6ebfdd20c662ba934f6d166a547925"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2019",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "20ee8a3fd4eced8944778e90b2a39df602ae6c74",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/20ee8a3fd4eced8944778e90b2a39df602ae6c74"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2019/2019_Tariff_Database_v11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d145d909b1da81746dbab11b1e71f777c9e03db",
+      "size": 5404356,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6d145d909b1da81746dbab11b1e71f777c9e03db"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2020",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "72618f09ee3940dd8326dc90f71512c1319f56f3",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/72618f09ee3940dd8326dc90f71512c1319f56f3"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2020/tariff_database_202010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ed390fac64013361f18b894f128100c38534d03",
+      "size": 8966461,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2ed390fac64013361f18b894f128100c38534d03"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2021",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c6375d2d5d1248715de1823e57683d5a913d38f",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/6c6375d2d5d1248715de1823e57683d5a913d38f"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2021/tariff database_202106.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "406baf7338a79b3116eb3b169f762b0e00e4f464",
+      "size": 5046485,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/406baf7338a79b3116eb3b169f762b0e00e4f464"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2022",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "23a5458fa561a1359dfb4167b54bc8020a9f1935",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/23a5458fa561a1359dfb4167b54bc8020a9f1935"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2022/tariff database_202207.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9c7ccc8629f7115677b60a7a642eb0b2690a852",
+      "size": 5336235,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d9c7ccc8629f7115677b60a7a642eb0b2690a852"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2023",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9306863fee6f9cf1948569c7f023c7e79713a330",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/9306863fee6f9cf1948569c7f023c7e79713a330"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2023/tariff database_202307.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab29035e7b81b8f36a08452f940be22c2b5d3ee0",
+      "size": 5011948,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ab29035e7b81b8f36a08452f940be22c2b5d3ee0"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2024",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77648afd3e7154cd72582bb6d8ac8e0d028f1265",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/77648afd3e7154cd72582bb6d8ac8e0d028f1265"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2024/tariff_database_202405.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "898cc116020c982be0abb0c07601da0097c2bec1",
+      "size": 4958805,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/898cc116020c982be0abb0c07601da0097c2bec1"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2025",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bae6966d14324d3e23ff8b0a5a848f235186c2cd",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/bae6966d14324d3e23ff8b0a5a848f235186c2cd"
+    },
+    {
+      "path": "2025/problems/Tariff Data/tariff_data_2025/tariff_database_2025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "566d367838f4d1396768a9cb75f4a79bca814ecd",
+      "size": 4995418,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/566d367838f4d1396768a9cb75f4a79bca814ecd"
+    },
+    {
+      "path": "2025/problems/Tariff Data/td-codes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49974b63048b5412f3d0b864b7d1f3f2bc12369e",
+      "size": 5261,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/49974b63048b5412f3d0b864b7d1f3f2bc12369e"
+    },
+    {
+      "path": "2025/problems/Tariff Data/td-codes.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e62fa5a36026dbf8acba9413353e6ef7aacf314",
+      "size": 148929,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0e62fa5a36026dbf8acba9413353e6ef7aacf314"
+    },
+    {
+      "path": "2025/problems/Tariff Data/td-fields.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2950f0606bb439ba68c55b73f8b30c548286d75a",
+      "size": 50878,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2950f0606bb439ba68c55b73f8b30c548286d75a"
+    },
+    {
+      "path": "2025/problems/Tariff Data/td-fields.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d2ab72134435119ba9a9a80bc700c4ca0659dd8",
+      "size": 170932,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1d2ab72134435119ba9a9a80bc700c4ca0659dd8"
+    },
+    {
+      "path": "2025/project_document",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "592672090c7c074d85267c81777413795e55ba53",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/592672090c7c074d85267c81777413795e55ba53"
+    },
+    {
+      "path": "2025/project_document/data_processed_completeness_report_20251121.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c0afe8783145273fb9641eff8b48398586272a4",
+      "size": 21590,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9c0afe8783145273fb9641eff8b48398586272a4"
+    },
+    {
+      "path": "2025/project_document/data_rationality_and_requirements_analysis_20251121.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1387b0cf9bcff429314268fa993355ff7370c64d",
+      "size": 16490,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1387b0cf9bcff429314268fa993355ff7370c64d"
+    },
+    {
+      "path": "2025/project_document/project_status_overview_20251121.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fe977ab07ce26b80136220b80b5a20752b7c849",
+      "size": 15941,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6fe977ab07ce26b80136220b80b5a20752b7c849"
+    },
+    {
+      "path": "2025/project_document/q2_analysis_paper.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7012e09784c04abf21547d28728c442d343d7676",
+      "size": 5979,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7012e09784c04abf21547d28728c442d343d7676"
+    },
+    {
+      "path": "2025/project_document/q2_appendix_tables.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "967a39cfa854e7526b59ba426a55fb4cde2db114",
+      "size": 4622,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/967a39cfa854e7526b59ba426a55fb4cde2db114"
+    },
+    {
+      "path": "2025/project_document/q6_dataset_documentation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e42723e000cb9f5ef123f2624c8f47e66c773952",
+      "size": 5510,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e42723e000cb9f5ef123f2624c8f47e66c773952"
+    },
+    {
+      "path": "2025/q1_comprehensive_analysis_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bdc595c7d9bddc5ed3d8de21c581a5fb4695f46",
+      "size": 6754,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7bdc595c7d9bddc5ed3d8de21c581a5fb4695f46"
+    },
+    {
+      "path": "2025/q1_improved_implementation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1048a2b3ad86a0c4129c94251afff8c49aa29d12",
+      "size": 24440,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1048a2b3ad86a0c4129c94251afff8c49aa29d12"
+    },
+    {
+      "path": "2025/results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2aa4a8ffc5ae10da3d3715c6f92424600b7b39fb",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/2aa4a8ffc5ae10da3d3715c6f92424600b7b39fb"
+    },
+    {
+      "path": "2025/results/docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "abe9881f335d02a35c16631d3703124e2124c652",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/abe9881f335d02a35c16631d3703124e2124c652"
+    },
+    {
+      "path": "2025/results/docs/q1_soybeans_doc_zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "347e178ebfb2ec7f814510bb5e7879a5fd705b84",
+      "size": 15975,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/347e178ebfb2ec7f814510bb5e7879a5fd705b84"
+    },
+    {
+      "path": "2025/results/q1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bde21a6e0040515278ae70d6db38868dbbcccefe",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/bde21a6e0040515278ae70d6db38868dbbcccefe"
+    },
+    {
+      "path": "2025/results/q1/LSTM",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ffca8335b38a7b46201127ef3cff8f21eb72b22c",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/ffca8335b38a7b46201127ef3cff8f21eb72b22c"
+    },
+    {
+      "path": "2025/results/q1/LSTM/lstm_model.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518fd53664fa061e67897f5e0fb672ec2ea57c10",
+      "size": 1827871,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/518fd53664fa061e67897f5e0fb672ec2ea57c10"
+    },
+    {
+      "path": "2025/results/q1/LSTM/q1_lstm_history.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ddc3e6f86026c0e731955b5ced527c6f23a10d1",
+      "size": 8182,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0ddc3e6f86026c0e731955b5ced527c6f23a10d1"
+    },
+    {
+      "path": "2025/results/q1/LSTM/q1_lstm_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54670e46c3683ede16bcfc602f2f0d96e153979a",
+      "size": 1819,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/54670e46c3683ede16bcfc602f2f0d96e153979a"
+    },
+    {
+      "path": "2025/results/q1/LSTM/q1_lstm_residuals.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28cdcd2462764f16344bfb9779ec60a7fac27044",
+      "size": 196,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/28cdcd2462764f16344bfb9779ec60a7fac27044"
+    },
+    {
+      "path": "2025/results/q1/LSTM/q1_lstm_summary.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f049fe59eeb9add93841fa4876849906c30e87f",
+      "size": 1515,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5f049fe59eeb9add93841fa4876849906c30e87f"
+    },
+    {
+      "path": "2025/results/q1/LSTM/scaler_features.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88f413e5a0b3e5568f954c516122464b044ef9b7",
+      "size": 1262,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/88f413e5a0b3e5568f954c516122464b044ef9b7"
+    },
+    {
+      "path": "2025/results/q1/LSTM/scaler_targets.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a685169e25f19139344c56004af8a4621e1bf9",
+      "size": 562,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/98a685169e25f19139344c56004af8a4621e1bf9"
+    },
+    {
+      "path": "2025/results/q1/SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1f1e990788d7130e551f55015b15d3177553f9c",
+      "size": 585,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b1f1e990788d7130e551f55015b15d3177553f9c"
+    },
+    {
+      "path": "2025/results/q1/q1_lstm_history.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af1a2538a7f3ec2ccc2b38803e654e3ff3c3965c",
+      "size": 4461,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/af1a2538a7f3ec2ccc2b38803e654e3ff3c3965c"
+    },
+    {
+      "path": "2025/results/q1/q1_lstm_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe5a8133dd72f25ee7b5dd3200122960e64ee3e5",
+      "size": 1902,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fe5a8133dd72f25ee7b5dd3200122960e64ee3e5"
+    },
+    {
+      "path": "2025/results/q1/q1_lstm_residuals.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7156faae31f22844e241b306aab5bfefc03c0e5",
+      "size": 223,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a7156faae31f22844e241b306aab5bfefc03c0e5"
+    },
+    {
+      "path": "2025/results/q1/q1_lstm_summary.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "907b0c3e1206c0021deec1eeb14a1e74185a48a3",
+      "size": 1543,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/907b0c3e1206c0021deec1eeb14a1e74185a48a3"
+    },
+    {
+      "path": "2025/results/q1/q1_scenario_exports.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5756ff9a54e334dcc07a7d240cfb0cbda21ec8fc",
+      "size": 1266,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5756ff9a54e334dcc07a7d240cfb0cbda21ec8fc"
+    },
+    {
+      "path": "2025/results/q1_lstm_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72f13620de46a770b9d6ee11bd5480bb89258dae",
+      "size": 1875,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/72f13620de46a770b9d6ee11bd5480bb89258dae"
+    },
+    {
+      "path": "2025/results/q1_lstm_summary.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d775cc27cfb55a9aa58d8b5b9e10f81938f599f",
+      "size": 1542,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3d775cc27cfb55a9aa58d8b5b9e10f81938f599f"
+    },
+    {
+      "path": "2025/results/q1_scenario_exports.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a261a28e99e041f3cc54f185ed4d6de1b4702240",
+      "size": 941,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a261a28e99e041f3cc54f185ed4d6de1b4702240"
+    },
+    {
+      "path": "2025/results/q2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aeb974a8eb08c4edc3b887f55404ed6d0c1e57d0",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/aeb974a8eb08c4edc3b887f55404ed6d0c1e57d0"
+    },
+    {
+      "path": "2025/results/q2/SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf88737ad12675405dce3611338e53f4363f55c1",
+      "size": 1250,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/cf88737ad12675405dce3611338e53f4363f55c1"
+    },
+    {
+      "path": "2025/results/q2/econometric",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fbd1fa465b3eeff4821cb8161dc3cf824f074fe5",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/fbd1fa465b3eeff4821cb8161dc3cf824f074fe5"
+    },
+    {
+      "path": "2025/results/q2/econometric/scenario_imports.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72eaf93d0e68df9b43aff8eaa77f2e867d51c301",
+      "size": 339,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/72eaf93d0e68df9b43aff8eaa77f2e867d51c301"
+    },
+    {
+      "path": "2025/results/q2/econometric/scenario_industry.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d30134b518aacf57abff2ac7ee9c171a48f11f0",
+      "size": 371,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8d30134b518aacf57abff2ac7ee9c171a48f11f0"
+    },
+    {
+      "path": "2025/results/q2/marl",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2c227942121a72330dadbd12f04b1652517a450",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/a2c227942121a72330dadbd12f04b1652517a450"
+    },
+    {
+      "path": "2025/results/q2/marl/analysis_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a3309a6896957e659b01f26cb07c4f0386ba500",
+      "size": 897,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2a3309a6896957e659b01f26cb07c4f0386ba500"
+    },
+    {
+      "path": "2025/results/q2/marl/drl_jp_actor.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f999d256831f1481cff35d923e37ac79f9118a82",
+      "size": 72442,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f999d256831f1481cff35d923e37ac79f9118a82"
+    },
+    {
+      "path": "2025/results/q2/marl/drl_training_curve.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "724a00134b1e89a27d3433d29ae4fc7565b4b50f",
+      "size": 35992,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/724a00134b1e89a27d3433d29ae4fc7565b4b50f"
+    },
+    {
+      "path": "2025/results/q2/marl/drl_us_actor.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebdbb8e12620b8331db33ab796213b58329681bd",
+      "size": 72442,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ebdbb8e12620b8331db33ab796213b58329681bd"
+    },
+    {
+      "path": "2025/results/q2/marl/payoff_matrix.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6b1485c6a1a734b51030bd59ec71125bbf96527",
+      "size": 219,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a6b1485c6a1a734b51030bd59ec71125bbf96527"
+    },
+    {
+      "path": "2025/results/q2/marl/sac_jp_actor.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7182010c72617c172c88b58bb16a136cdf70de90",
+      "size": 73532,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7182010c72617c172c88b58bb16a136cdf70de90"
+    },
+    {
+      "path": "2025/results/q2/marl/sac_us_actor.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d63462782d3e55b9c7a80574642313fd05ddf70e",
+      "size": 73532,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d63462782d3e55b9c7a80574642313fd05ddf70e"
+    },
+    {
+      "path": "2025/results/q2/marl/selfplay_history.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2a1454fe135e35bc25a4de1addadc9abbc93672",
+      "size": 756,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a2a1454fe135e35bc25a4de1addadc9abbc93672"
+    },
+    {
+      "path": "2025/results/q2/transformer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "551895218b5963ca85be9dcb1a05e051497ff247",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/551895218b5963ca85be9dcb1a05e051497ff247"
+    },
+    {
+      "path": "2025/results/q2/transformer/analysis_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4add8500761de8a1ec998b130764726ba6a34a82",
+      "size": 311,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4add8500761de8a1ec998b130764726ba6a34a82"
+    },
+    {
+      "path": "2025/results/q2/transformer/predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49a28bfe235e9815e85b438165f7a25966964c11",
+      "size": 247,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/49a28bfe235e9815e85b438165f7a25966964c11"
+    },
+    {
+      "path": "2025/results/q2_scenario_imports.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72eaf93d0e68df9b43aff8eaa77f2e867d51c301",
+      "size": 339,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/72eaf93d0e68df9b43aff8eaa77f2e867d51c301"
+    },
+    {
+      "path": "2025/results/q2_scenario_industry.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d30134b518aacf57abff2ac7ee9c171a48f11f0",
+      "size": 371,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8d30134b518aacf57abff2ac7ee9c171a48f11f0"
+    },
+    {
+      "path": "2025/results/q3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "645d4f7fc4cb71fa52c3ae6f33264d522f95e047",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/645d4f7fc4cb71fa52c3ae6f33264d522f95e047"
+    },
+    {
+      "path": "2025/results/q3/SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37521172a4d2b6567fe93f294451075843a1153b",
+      "size": 984,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/37521172a4d2b6567fe93f294451075843a1153b"
+    },
+    {
+      "path": "2025/results/q3/gnn",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6aaf40625dddd185871d10837e5481161faf3e22",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/6aaf40625dddd185871d10837e5481161faf3e22"
+    },
+    {
+      "path": "2025/results/q3/gnn/analysis_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92258e79ea8cf79c08bda72083d9dec94f3b4129",
+      "size": 1546,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/92258e79ea8cf79c08bda72083d9dec94f3b4129"
+    },
+    {
+      "path": "2025/results/q3/gnn/disruption_scenarios.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8d1cefe8930a1494bb86b586ef8874fb0bc6dbb",
+      "size": 662,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a8d1cefe8930a1494bb86b586ef8874fb0bc6dbb"
+    },
+    {
+      "path": "2025/results/q3/ml",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9cba2bb1df19e9062b89690733ae21237a863d20",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/9cba2bb1df19e9062b89690733ae21237a863d20"
+    },
+    {
+      "path": "2025/results/q3/ml/risk_forecasting.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "2025/results/q3/ml/trade_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "2025/results/q3_policy_scenarios.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99fded8b4227debf9449c002948dde59d981bc7d",
+      "size": 1015,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/99fded8b4227debf9449c002948dde59d981bc7d"
+    },
+    {
+      "path": "2025/results/q3_security_metrics.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97d24ba93f9d6cce095b360f902a592b21f8b3e3",
+      "size": 665,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/97d24ba93f9d6cce095b360f902a592b21f8b3e3"
+    },
+    {
+      "path": "2025/results/q4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1485ac9a4d4ba69c4c4c4feec303bd28718621e6",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/1485ac9a4d4ba69c4c4c4feec303bd28718621e6"
+    },
+    {
+      "path": "2025/results/q4/SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ab92836930d559268794bb464ca0e7f610b713d",
+      "size": 973,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2ab92836930d559268794bb464ca0e7f610b713d"
+    },
+    {
+      "path": "2025/results/q4/econometric",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "045e1bdd2564d20cd858107a67d74801ff1d5e67",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/045e1bdd2564d20cd858107a67d74801ff1d5e67"
+    },
+    {
+      "path": "2025/results/q4/econometric/revenue_scenarios.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2059df503e599108f1ae87eca34c4c5ad29b6cf7",
+      "size": 633,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2059df503e599108f1ae87eca34c4c5ad29b6cf7"
+    },
+    {
+      "path": "2025/results/q4/ml",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "23f9591e5be64f970e3e61c3c18a742fc720e9ce",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/23f9591e5be64f970e3e61c3c18a742fc720e9ce"
+    },
+    {
+      "path": "2025/results/q4/ml/combined_forecasts.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f65bc8f5233185364b0e2d77f6021e341ccb284",
+      "size": 839,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2f65bc8f5233185364b0e2d77f6021e341ccb284"
+    },
+    {
+      "path": "2025/results/q4/ml/ml_revenue_forecasts.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a24c5851a34317622af2ca9da0aaeb20c9f4e180",
+      "size": 455,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a24c5851a34317622af2ca9da0aaeb20c9f4e180"
+    },
+    {
+      "path": "2025/results/q4/ml/model_comparison.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6e2a93575047ade55baff2342de882c8452c6ff",
+      "size": 218,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f6e2a93575047ade55baff2342de882c8452c6ff"
+    },
+    {
+      "path": "2025/results/q4_revenue_scenarios.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2059df503e599108f1ae87eca34c4c5ad29b6cf7",
+      "size": 633,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2059df503e599108f1ae87eca34c4c5ad29b6cf7"
+    },
+    {
+      "path": "2025/results/q5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5542399f58f88f240331508f63d1e900d064e51e",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/5542399f58f88f240331508f63d1e900d064e51e"
+    },
+    {
+      "path": "2025/results/q5/SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09b37403ad9994891bf91cf4e4d3b330e5fcfbe2",
+      "size": 1126,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/09b37403ad9994891bf91cf4e4d3b330e5fcfbe2"
+    },
+    {
+      "path": "2025/results/q5/econometric",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2cd32c39a00de83d41722b2b39a55ffded13cb7a",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/2cd32c39a00de83d41722b2b39a55ffded13cb7a"
+    },
+    {
+      "path": "2025/results/q5/econometric/regressions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2ef71655c3041f7934ae881e64ae744614f106d",
+      "size": 858,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e2ef71655c3041f7934ae881e64ae744614f106d"
+    },
+    {
+      "path": "2025/results/q5/econometric/regressions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d3ae071429b54020164839cf967da1b9e0a24e1",
+      "size": 1000,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2d3ae071429b54020164839cf967da1b9e0a24e1"
+    },
+    {
+      "path": "2025/results/q5/econometric/reshoring_effects.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f5d27c5b353fc7be19491a0d474ef4da860fa00",
+      "size": 182,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5f5d27c5b353fc7be19491a0d474ef4da860fa00"
+    },
+    {
+      "path": "2025/results/q5/econometric/reshoring_effects.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc406b07ab5e5d92ca32e6467c4747d2534b8bcc",
+      "size": 254,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/dc406b07ab5e5d92ca32e6467c4747d2534b8bcc"
+    },
+    {
+      "path": "2025/results/q5/econometric/var_results.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f02f189edeeee6df25eb25e0d658586c7e328a09",
+      "size": 1059,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f02f189edeeee6df25eb25e0d658586c7e328a09"
+    },
+    {
+      "path": "2025/results/q5/econometric/var_results.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86680b949d2a60f6921914e17fe4789551d49dc3",
+      "size": 1459,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/86680b949d2a60f6921914e17fe4789551d49dc3"
+    },
+    {
+      "path": "2025/results/q5/ml",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b245944ed03a6e23315abea7c5e941a37b45cc64",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/b245944ed03a6e23315abea7c5e941a37b45cc64"
+    },
+    {
+      "path": "2025/results/q5/ml/feature_importance.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "670db67b9fe5d7b4603d268d847358d9ef9f4fb3",
+      "size": 1399,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/670db67b9fe5d7b4603d268d847358d9ef9f4fb3"
+    },
+    {
+      "path": "2025/results/q5/ml/feature_importance.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "697c4126b14c6748154c86c556ae00fac4b92ceb",
+      "size": 1588,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/697c4126b14c6748154c86c556ae00fac4b92ceb"
+    },
+    {
+      "path": "2025/results/q5/ml/model_comparison.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b60d2ff0a22eb69b29704c22e837b98c38f8586",
+      "size": 666,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7b60d2ff0a22eb69b29704c22e837b98c38f8586"
+    },
+    {
+      "path": "2025/results/q5/ml/model_comparison.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98ed83264cc06978129ee67894944397539bd51a",
+      "size": 909,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/98ed83264cc06978129ee67894944397539bd51a"
+    },
+    {
+      "path": "2025/results/q5/ml/reshoring_ml_models.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8409bdcbc3c519a8a5ecd1d6ae6881bf68d52587",
+      "size": 2383,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8409bdcbc3c519a8a5ecd1d6ae6881bf68d52587"
+    },
+    {
+      "path": "2025/results/q5/ml/reshoring_ml_models.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8d3c6f1e974fd176ff26380326894236e7a1809",
+      "size": 3045,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e8d3c6f1e974fd176ff26380326894236e7a1809"
+    },
+    {
+      "path": "2025/results/q5/ml/var_lstm_hybrid.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb53bf9e681383534715e06610e99726bb28cbba",
+      "size": 180,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fb53bf9e681383534715e06610e99726bb28cbba"
+    },
+    {
+      "path": "2025/results/q5/ml/var_lstm_hybrid.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f931ed8c261afcf91ffb2712eb8134694f61f854",
+      "size": 270,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f931ed8c261afcf91ffb2712eb8134694f61f854"
+    },
+    {
+      "path": "2025/results/q5/ml/var_lstm_model.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9635deaad28bacbb5e7e5af6f82df687e7b5caac",
+      "size": 51759,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9635deaad28bacbb5e7e5af6f82df687e7b5caac"
+    },
+    {
+      "path": "2025/results/validation_report_20251121.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f2eea70e479f8efe680cb23855658e70ccd390f",
+      "size": 5301,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4f2eea70e479f8efe680cb23855658e70ccd390f"
+    },
+    {
+      "path": "2025/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f2b97347a0584a009000f369b615917585f473d6",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/f2b97347a0584a009000f369b615917585f473d6"
+    },
+    {
+      "path": "2025/scripts/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "966c2232ddb063a4333cd7e315217ec9b06de624",
+      "size": 5331,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/966c2232ddb063a4333cd7e315217ec9b06de624"
+    },
+    {
+      "path": "2025/scripts/README_customs_data_fetcher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17d8547396b850484fce726180df560430565a60",
+      "size": 3641,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/17d8547396b850484fce726180df560430565a60"
+    },
+    {
+      "path": "2025/scripts/USAGE_GUIDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2f59a818c2bc2fb53a861b7f9e0c1e85e0adbb0",
+      "size": 7064,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a2f59a818c2bc2fb53a861b7f9e0c1e85e0adbb0"
+    },
+    {
+      "path": "2025/scripts/add_tariff_rates.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2e594bdfa2c630edc6cd43637c47f5470aca6ec",
+      "size": 3643,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f2e594bdfa2c630edc6cd43637c47f5470aca6ec"
+    },
+    {
+      "path": "2025/scripts/advanced_analysis_example.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e70160669897837e3fc4a1fb351f78392366a028",
+      "size": 16450,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e70160669897837e3fc4a1fb351f78392366a028"
+    },
+    {
+      "path": "2025/scripts/audit_processed_csvs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1b1e3510cb9b6a3137b97136d23eb2fa87e0797",
+      "size": 3107,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c1b1e3510cb9b6a3137b97136d23eb2fa87e0797"
+    },
+    {
+      "path": "2025/scripts/audit_q345_processed_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79e7674e0e8fa3c0cb4aaf28cd2cac0ae09fc1df",
+      "size": 21433,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/79e7674e0e8fa3c0cb4aaf28cd2cac0ae09fc1df"
+    },
+    {
+      "path": "2025/scripts/china_customs_soybean_fetcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49f6ce44a8f26c3419afc2eaaf97ee23943e499b",
+      "size": 18490,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/49f6ce44a8f26c3419afc2eaaf97ee23943e499b"
+    },
+    {
+      "path": "2025/scripts/data_integrity_check.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43345f6c1811325d079180e33dfd675c378575bc",
+      "size": 10930,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/43345f6c1811325d079180e33dfd675c378575bc"
+    },
+    {
+      "path": "2025/scripts/demo_simulation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b023a1faaec1a6b4b621ada63c126c3ce2ad3e1",
+      "size": 10883,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7b023a1faaec1a6b4b621ada63c126c3ce2ad3e1"
+    },
+    {
+      "path": "2025/scripts/demo_soybean_import_data.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14371070fa28d7e6c0f25ffa74fd12e16368b40d",
+      "size": 2482,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/14371070fa28d7e6c0f25ffa74fd12e16368b40d"
+    },
+    {
+      "path": "2025/scripts/enhanced_data_validator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30bc02e5cb41b7138b0ec4531d9005568924a32d",
+      "size": 28821,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/30bc02e5cb41b7138b0ec4531d9005568924a32d"
+    },
+    {
+      "path": "2025/scripts/export_q3_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e616757513675e78455944b7c4cf16bdfa3f659",
+      "size": 934,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0e616757513675e78455944b7c4cf16bdfa3f659"
+    },
+    {
+      "path": "2025/scripts/extract_problem_files.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf129d5f9a11edff367cf0eb34257dc63fe4778a",
+      "size": 2695,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/cf129d5f9a11edff367cf0eb34257dc63fe4778a"
+    },
+    {
+      "path": "2025/scripts/fetch_q1_monthly.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36e3780957e0137c6b5fa113252706dc756ae917",
+      "size": 602,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/36e3780957e0137c6b5fa113252706dc756ae917"
+    },
+    {
+      "path": "2025/scripts/generate_processed_q345.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa7918b536e2547f3c3a480b7bed6ea70895c27d",
+      "size": 20136,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fa7918b536e2547f3c3a480b7bed6ea70895c27d"
+    },
+    {
+      "path": "2025/scripts/make_q5_tariff_indices.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92f6c7c005aa357d2b14ed2aff76370a02b5ff59",
+      "size": 2207,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/92f6c7c005aa357d2b14ed2aff76370a02b5ff59"
+    },
+    {
+      "path": "2025/scripts/merge_q1_processed.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b27f16ac3ba8b05f09442d4fb320c7b32f4a9343",
+      "size": 1157,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b27f16ac3ba8b05f09442d4fb320c7b32f4a9343"
+    },
+    {
+      "path": "2025/scripts/normalize_data_format.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffb3a7722e36be3902094e5fac88e5e75dcf96dc",
+      "size": 9476,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ffb3a7722e36be3902094e5fac88e5e75dcf96dc"
+    },
+    {
+      "path": "2025/scripts/preprocess_china_soybeans_official.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9099bccb1b903d0ff73bb461460aab71f6f102b7",
+      "size": 11338,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9099bccb1b903d0ff73bb461460aab71f6f102b7"
+    },
+    {
+      "path": "2025/scripts/q2_web_data_modeling.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "480b303c8800660fd3f5805953ba1b23d2a8bd83",
+      "size": 6751,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/480b303c8800660fd3f5805953ba1b23d2a8bd83"
+    },
+    {
+      "path": "2025/scripts/q2_web_data_modeling_simple.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e79fbb036daa3a00a25f40984d9f85091670de4",
+      "size": 5630,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9e79fbb036daa3a00a25f40984d9f85091670de4"
+    },
+    {
+      "path": "2025/scripts/q2_web_data_visualization.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d198175c8bad043e960191d4f5c073ccd10e2282",
+      "size": 6410,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d198175c8bad043e960191d4f5c073ccd10e2282"
+    },
+    {
+      "path": "2025/scripts/quick_start_example.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b7b863bc0ee6162472b5ad96cb0b59f4a88f89d",
+      "size": 7390,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7b7b863bc0ee6162472b5ad96cb0b59f4a88f89d"
+    },
+    {
+      "path": "2025/scripts/simple_customs_soybean_fetcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01f6ce79952f9efd8033aa207d69275ec45b7cb7",
+      "size": 17256,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/01f6ce79952f9efd8033aa207d69275ec45b7cb7"
+    },
+    {
+      "path": "2025/scripts/simple_test_customs_fetcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b433ea70117d2de07916a8f1cd9f882e12f59ca7",
+      "size": 9062,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b433ea70117d2de07916a8f1cd9f882e12f59ca7"
+    },
+    {
+      "path": "2025/scripts/ssl_customs_soybean_fetcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a846099f88ecab95d6e302f5c9fa951fc15fd83a",
+      "size": 17502,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a846099f88ecab95d6e302f5c9fa951fc15fd83a"
+    },
+    {
+      "path": "2025/scripts/standardize_units.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aeccc6db9c3861a422a7f5173c55deac3be7219d",
+      "size": 5776,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/aeccc6db9c3861a422a7f5173c55deac3be7219d"
+    },
+    {
+      "path": "2025/scripts/tariff_data_supplement.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d00965c6481f016228cbf216a13b9673fc6f5a5b",
+      "size": 7532,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/d00965c6481f016228cbf216a13b9673fc6f5a5b"
+    },
+    {
+      "path": "2025/scripts/test_customs_soybean_fetcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c276472fa4e8cb89125de4f4d6feb8939a18b82e",
+      "size": 6932,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c276472fa4e8cb89125de4f4d6feb8939a18b82e"
+    },
+    {
+      "path": "2025/scripts/validate_accuracy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbff5910396e96e6b152da81e6144fb9cb45c7e1",
+      "size": 12747,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/fbff5910396e96e6b152da81e6144fb9cb45c7e1"
+    },
+    {
+      "path": "2025/scripts/validate_q1_unified_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31f96a890b6fcc96171ed73c0d74e54e52115930",
+      "size": 6446,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/31f96a890b6fcc96171ed73c0d74e54e52115930"
+    },
+    {
+      "path": "2025/scripts/validate_tariff_supplement.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bc847c8573600b263b1609417f2784d84f8e8c6",
+      "size": 2530,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/1bc847c8573600b263b1609417f2784d84f8e8c6"
+    },
+    {
+      "path": "2025/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd31246865df28d451238d7dea44bd1a71daf30d",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/dd31246865df28d451238d7dea44bd1a71daf30d"
+    },
+    {
+      "path": "2025/src/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "2025/src/analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8"
+    },
+    {
+      "path": "2025/src/analysis/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "2025/src/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8185b1c769ebba1d7b061b0129e0d3f9d6befa4",
+      "size": 7523,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e8185b1c769ebba1d7b061b0129e0d3f9d6befa4"
+    },
+    {
+      "path": "2025/src/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d549ac1396dfcca4aed3f8fdf56a1335f93deb88",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/d549ac1396dfcca4aed3f8fdf56a1335f93deb88"
+    },
+    {
+      "path": "2025/src/models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30f84862e9d00fdc21ee9bca87ac2f897b0c0ad4",
+      "size": 614,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/30f84862e9d00fdc21ee9bca87ac2f897b0c0ad4"
+    },
+    {
+      "path": "2025/src/models/q1_soybeans.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c20c0bf98986bf921049cc537bccc2feecf6547",
+      "size": 50949,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0c20c0bf98986bf921049cc537bccc2feecf6547"
+    },
+    {
+      "path": "2025/src/models/q2_autos.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a604a6555f73a3ca2a018b339131a1cef204ef7",
+      "size": 44221,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2a604a6555f73a3ca2a018b339131a1cef204ef7"
+    },
+    {
+      "path": "2025/src/models/q2_marl_drl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88b02f384bec2761f8a61e89e957f6f97d1bd86e",
+      "size": 15779,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/88b02f384bec2761f8a61e89e957f6f97d1bd86e"
+    },
+    {
+      "path": "2025/src/models/q2_marl_env.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2ad3fc50f6da6f6fc6dee39b5b29db6adcdeaa3",
+      "size": 8705,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a2ad3fc50f6da6f6fc6dee39b5b29db6adcdeaa3"
+    },
+    {
+      "path": "2025/src/models/q3_gnn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a0b49800642576c3d2e5e4434c806dfb23cbc47",
+      "size": 5428,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0a0b49800642576c3d2e5e4434c806dfb23cbc47"
+    },
+    {
+      "path": "2025/src/models/q3_gnn_tri.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f04364257bcd102547f178ae61ff9d6bba62bd6",
+      "size": 10906,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0f04364257bcd102547f178ae61ff9d6bba62bd6"
+    },
+    {
+      "path": "2025/src/models/q3_semiconductors.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "310c8bfa1885c63d78608fb5b07573c09d76b075",
+      "size": 43816,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/310c8bfa1885c63d78608fb5b07573c09d76b075"
+    },
+    {
+      "path": "2025/src/models/q4_tariff_revenue.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46d319c53f70c3c696c1d7cbb0aecbc0969ea9f5",
+      "size": 33611,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/46d319c53f70c3c696c1d7cbb0aecbc0969ea9f5"
+    },
+    {
+      "path": "2025/src/models/q5_macro_finance.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c11ea81c46a2f719e7b634cc948b5288a4d1a4e2",
+      "size": 32600,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c11ea81c46a2f719e7b634cc948b5288a4d1a4e2"
+    },
+    {
+      "path": "2025/src/models/q5_transformer_torch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2745b0034f77e8e359d76f224ef0d3f826933a36",
+      "size": 9164,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2745b0034f77e8e359d76f224ef0d3f826933a36"
+    },
+    {
+      "path": "2025/src/models/run_models.ps1",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92a54a627198013aa3f9889a7c3cd4d62610de92",
+      "size": 6237,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/92a54a627198013aa3f9889a7c3cd4d62610de92"
+    },
+    {
+      "path": "2025/src/preprocessing",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "87b3c53a646a0301d82744b8683bba564d227a4f",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/87b3c53a646a0301d82744b8683bba564d227a4f"
+    },
+    {
+      "path": "2025/src/preprocessing/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "2025/src/preprocessing/integrate_ml_datasets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26be0a4a3cf5b1f457c32bd487dbaba72694088a",
+      "size": 9256,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/26be0a4a3cf5b1f457c32bd487dbaba72694088a"
+    },
+    {
+      "path": "2025/src/preprocessing/prepare_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "969ea5365164f85c07675a93d6357c89962be13a",
+      "size": 10437,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/969ea5365164f85c07675a93d6357c89962be13a"
+    },
+    {
+      "path": "2025/src/utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "190e9eb572e479f49bf23e8974ab9e6fe3c59c03",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/190e9eb572e479f49bf23e8974ab9e6fe3c59c03"
+    },
+    {
+      "path": "2025/src/utils/README_DATA_TOOLS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "447d362ca6ed6001ab41b9b1b8b8eb8a76923641",
+      "size": 9286,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/447d362ca6ed6001ab41b9b1b8b8eb8a76923641"
+    },
+    {
+      "path": "2025/src/utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40f41c96bec0015c4335732296d4e469844928af",
+      "size": 1564,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/40f41c96bec0015c4335732296d4e469844928af"
+    },
+    {
+      "path": "2025/src/utils/china_soybeans_manual.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6855e4ef600f89295c15895a0e9fe7c58f8ecc6",
+      "size": 12334,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a6855e4ef600f89295c15895a0e9fe7c58f8ecc6"
+    },
+    {
+      "path": "2025/src/utils/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69693da5b0a2cf7667998e589d7f6778dbe87e93",
+      "size": 2796,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/69693da5b0a2cf7667998e589d7f6778dbe87e93"
+    },
+    {
+      "path": "2025/src/utils/data_consolidate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7f72d762fd8bcafa1149ae690ac1ef56ceb4eab",
+      "size": 9703,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/b7f72d762fd8bcafa1149ae690ac1ef56ceb4eab"
+    },
+    {
+      "path": "2025/src/utils/data_exporter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a94f25b26fc351d3ffcee2d467a31ab094a3d8e8",
+      "size": 13302,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a94f25b26fc351d3ffcee2d467a31ab094a3d8e8"
+    },
+    {
+      "path": "2025/src/utils/data_fetch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87608d3e24e83a99f258587488987822a5cbc460",
+      "size": 20466,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/87608d3e24e83a99f258587488987822a5cbc460"
+    },
+    {
+      "path": "2025/src/utils/data_loader.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "447e581411b1f16ec9ca1f600fea9b443b4fc18c",
+      "size": 16965,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/447e581411b1f16ec9ca1f600fea9b443b4fc18c"
+    },
+    {
+      "path": "2025/src/utils/external_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed409d156aefc6191aa65961d3c02e54edbb2730",
+      "size": 17162,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ed409d156aefc6191aa65961d3c02e54edbb2730"
+    },
+    {
+      "path": "2025/src/utils/generate_q6_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "462c5d08337ada05ecd5e9f9284f5ff58d43251d",
+      "size": 11176,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/462c5d08337ada05ecd5e9f9284f5ff58d43251d"
+    },
+    {
+      "path": "2025/src/utils/mapping.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "090c854a299646a6d5e96a3b6c4cd916dbe1ff3e",
+      "size": 9122,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/090c854a299646a6d5e96a3b6c4cd916dbe1ff3e"
+    },
+    {
+      "path": "2025/src/utils/worldbank_wits.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afdbd8af3586a1cc6a4b8d8a547e00ab1ac7da66",
+      "size": 11443,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/afdbd8af3586a1cc6a4b8d8a547e00ab1ac7da66"
+    },
+    {
+      "path": "2025/src/visualization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7a04a6c7007455b32dc264567ae8366d739c4b77",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/7a04a6c7007455b32dc264567ae8366d739c4b77"
+    },
+    {
+      "path": "2025/src/visualization/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "2025/src/visualization/run_all_visualizations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a1c80dc21d333d1d14669d11aca8630748b11a",
+      "size": 3179,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/48a1c80dc21d333d1d14669d11aca8630748b11a"
+    },
+    {
+      "path": "2025/src/visualization/viz_template.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e585914dbe33d0257c6e1a5f8741f091f74645e",
+      "size": 15963,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2e585914dbe33d0257c6e1a5f8741f091f74645e"
+    },
+    {
+      "path": "2025/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "caf7d522e0e16c83b90c722cce40c5c9d8f71862",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/caf7d522e0e16c83b90c722cce40c5c9d8f71862"
+    },
+    {
+      "path": "2025/tests/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "2025/tests/test_installation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5370d8dbbd43df2032171026f2f5448147e948eb",
+      "size": 4774,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/5370d8dbbd43df2032171026f2f5448147e948eb"
+    },
+    {
+      "path": "2025/tests/test_uncomtrade.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9662a038cc78346c790578d0760c29af3777f97",
+      "size": 5881,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a9662a038cc78346c790578d0760c29af3777f97"
+    },
+    {
+      "path": "MODEL_UPGRADE_GUIDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a836611641ca7ad26980ba60b79abc0441a24f5",
+      "size": 11845,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6a836611641ca7ad26980ba60b79abc0441a24f5"
+    },
+    {
+      "path": "PROJECT_STRUCTURE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "269d114937934a692bdb1318aa4df2c8ce29814c",
+      "size": 9294,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/269d114937934a692bdb1318aa4df2c8ce29814c"
+    },
+    {
+      "path": "QUICKSTART.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "299baeda3fffed847cdd51237176357e1b5bff10",
+      "size": 6488,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/299baeda3fffed847cdd51237176357e1b5bff10"
+    },
+    {
+      "path": "README_UPGRADE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cb55e754cd095862a2b713a597b6e1ace077a7c",
+      "size": 7994,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/8cb55e754cd095862a2b713a597b6e1ace077a7c"
+    },
+    {
+      "path": "UPGRADE_SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99e032dd573259e6c81c887bf4ad161c272a4102",
+      "size": 12579,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/99e032dd573259e6c81c887bf4ad161c272a4102"
+    },
+    {
+      "path": "WORKFLOW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b5b9a0008422897d7baabb534c162cf1a0e2626",
+      "size": 13110,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/3b5b9a0008422897d7baabb534c162cf1a0e2626"
+    },
+    {
+      "path": "project_document",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "67aef1ae8e1deee7ddff40035df756df07914f46",
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/trees/67aef1ae8e1deee7ddff40035df756df07914f46"
+    },
+    {
+      "path": "project_document/202511201242数据筛选和搜集.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddf0d4f19f178dd167d70044a9c9ad43b8c24078",
+      "size": 4098,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ddf0d4f19f178dd167d70044a9c9ad43b8c24078"
+    },
+    {
+      "path": "project_document/202511201946data_availability_assessment_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41ccd85361eab7bf6eaf0b1701843c2712bd92e7",
+      "size": 9983,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/41ccd85361eab7bf6eaf0b1701843c2712bd92e7"
+    },
+    {
+      "path": "project_document/202511202254checker数据可用性的分析.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dd40ca78787cfd6d5715b91b8fc6c08f542c605",
+      "size": 47505,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2dd40ca78787cfd6d5715b91b8fc6c08f542c605"
+    },
+    {
+      "path": "project_document/202511202300对当前的csv文件进行评分.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a9d1f7a1f8f22861c2c3cb82c73422abf20f20e",
+      "size": 6427,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9a9d1f7a1f8f22861c2c3cb82c73422abf20f20e"
+    },
+    {
+      "path": "project_document/20251120题目中文.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f5f87cd73d1e9812e379eb69fb78e2fde775e18",
+      "size": 5258,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/4f5f87cd73d1e9812e379eb69fb78e2fde775e18"
+    },
+    {
+      "path": "project_document/202511211030q2_analysis_paper.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7012e09784c04abf21547d28728c442d343d7676",
+      "size": 5979,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/7012e09784c04abf21547d28728c442d343d7676"
+    },
+    {
+      "path": "project_document/202511211030q2_appendix_tables.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "967a39cfa854e7526b59ba426a55fb4cde2db114",
+      "size": 4622,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/967a39cfa854e7526b59ba426a55fb4cde2db114"
+    },
+    {
+      "path": "project_document/20251121_comprehensive_project_analysis.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c1e1446473aec2b332b3b41eca67f5c0e689fb8",
+      "size": 12376,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/0c1e1446473aec2b332b3b41eca67f5c0e689fb8"
+    },
+    {
+      "path": "project_document/20251121_processed_data_completeness.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "691e901c5a7e8c1a0fa5e9c993cfc3c3376986bc",
+      "size": 20478,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/691e901c5a7e8c1a0fa5e9c993cfc3c3376986bc"
+    },
+    {
+      "path": "project_document/20251121_processed_data_completeness_detailed.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bbdb015ffce82fc2c0e3fc0afdd0022f1f4fa4c",
+      "size": 9067,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9bbdb015ffce82fc2c0e3fc0afdd0022f1f4fa4c"
+    },
+    {
+      "path": "project_document/20251121_project_status_analysis.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60d733cf0f68206f27a1b87cac7f9fcbcbdd87e7",
+      "size": 37802,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/60d733cf0f68206f27a1b87cac7f9fcbcbdd87e7"
+    },
+    {
+      "path": "project_document/20251121_q2_data_sources_goodcarbadcar.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30df5a00d7eda7a0fb94305f1a5ad372755af74d",
+      "size": 8422,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/30df5a00d7eda7a0fb94305f1a5ad372755af74d"
+    },
+    {
+      "path": "project_document/2025_data_online_sources_SPEC.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8f2cd4afe47c67897ffe70bfc63b32337362fb5",
+      "size": 13490,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a8f2cd4afe47c67897ffe70bfc63b32337362fb5"
+    },
+    {
+      "path": "project_document/Deep_Learning_Integration_Overview.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "381e577769ca95dff3a00b97e9fc66deccaa0525",
+      "size": 10627,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/381e577769ca95dff3a00b97e9fc66deccaa0525"
+    },
+    {
+      "path": "project_document/Model_Code_Verification_Report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7932a1f73dbc7060e8c60dd90838e933b740574",
+      "size": 6618,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f7932a1f73dbc7060e8c60dd90838e933b740574"
+    },
+    {
+      "path": "project_document/Model_Upgrade_Progress.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18b7d1f47ce70169d771aa5a24aa2e4d7fb3ca2b",
+      "size": 6127,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/18b7d1f47ce70169d771aa5a24aa2e4d7fb3ca2b"
+    },
+    {
+      "path": "project_document/Q1_LSTM_Technical_Guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "450e97b491dfe47a81322937d01b4ee39183fe91",
+      "size": 13722,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/450e97b491dfe47a81322937d01b4ee39183fe91"
+    },
+    {
+      "path": "project_document/Q2_MARL_Technical_Guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd9c9a936597b6829b072058852affc71453155b",
+      "size": 22469,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/bd9c9a936597b6829b072058852affc71453155b"
+    },
+    {
+      "path": "project_document/Q3_GNN_Technical_Guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8264ee0a5965bc150b5877b15b12d6ed8aaa29a",
+      "size": 24480,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/f8264ee0a5965bc150b5877b15b12d6ed8aaa29a"
+    },
+    {
+      "path": "project_document/Q4_DRL_Technical_Guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a93f1a0d6a6f9a8075382511e01e7a82aabdea6f",
+      "size": 22999,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/a93f1a0d6a6f9a8075382511e01e7a82aabdea6f"
+    },
+    {
+      "path": "project_document/Q5_Transformer_Technical_Guide_Part2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13359763054f4dcf52e3744d7f6f4ee58b3f8866",
+      "size": 9824,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/13359763054f4dcf52e3744d7f6f4ee58b3f8866"
+    },
+    {
+      "path": "project_document/Quick_Start_Guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "660e364744278a3870158dc170c51c44fa6e2298",
+      "size": 5218,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/660e364744278a3870158dc170c51c44fa6e2298"
+    },
+    {
+      "path": "project_document/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abfd830417bd7f80191f4075f28c14d4ab53120b",
+      "size": 9875,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/abfd830417bd7f80191f4075f28c14d4ab53120b"
+    },
+    {
+      "path": "project_document/data_crawler_fixes_summary.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "622d37ea5bba8b84f3e06d45585757b045e077d0",
+      "size": 11225,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/622d37ea5bba8b84f3e06d45585757b045e077d0"
+    },
+    {
+      "path": "project_document/data_plan_status_20251120_1242.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63d9e4fd4e6babe921604cac982323e368f78f6e",
+      "size": 15929,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/63d9e4fd4e6babe921604cac982323e368f78f6e"
+    },
+    {
+      "path": "project_document/data_quality_report_20251120.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff0d38171616fdd04e458361aee06cd7fb44e580",
+      "size": 13359,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/ff0d38171616fdd04e458361aee06cd7fb44e580"
+    },
+    {
+      "path": "project_document/data_requirements_status_20251120_2014.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fb223971b391a5fa44eb5aa9e7ffb9a99a69879",
+      "size": 14760,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/2fb223971b391a5fa44eb5aa9e7ffb9a99a69879"
+    },
+    {
+      "path": "project_document/data_sources_usage_20251120.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d48380c10482ca99d2e3c04d1e3965cfe943d25",
+      "size": 5436,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/9d48380c10482ca99d2e3c04d1e3965cfe943d25"
+    },
+    {
+      "path": "project_document/processed_data_overview.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9cb7341c14dbdfcc42770eed590fa8c581ec716",
+      "size": 12434,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/e9cb7341c14dbdfcc42770eed590fa8c581ec716"
+    },
+    {
+      "path": "project_document/q345_processed_data_audit_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feade9262eeb1e0251292ba0c3445bbe0b67aca3",
+      "size": 5980,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/feade9262eeb1e0251292ba0c3445bbe0b67aca3"
+    },
+    {
+      "path": "project_document/q345_processed_data_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e5dea21a0562fd98ae51f70a56d1250c9282851",
+      "size": 10314,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/6e5dea21a0562fd98ae51f70a56d1250c9282851"
+    },
+    {
+      "path": "project_document/适用性评估报告.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "000ffc52215011957ec083eb39ae7eed5945d96c",
+      "size": 9072,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/000ffc52215011957ec083eb39ae7eed5945d96c"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c83f159bc581a2880d2dad10dd26c9224145ec55",
+      "size": 1404,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/c83f159bc581a2880d2dad10dd26c9224145ec55"
+    },
+    {
+      "path": "uv.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc419ad50b7594acd5fa30006de4284e554518ad",
+      "size": 394384,
+      "url": "https://api.github.com/repos/twj0/2025apmcm/git/blobs/dc419ad50b7594acd5fa30006de4284e554518ad"
+    }
+  ],
+  "truncated": false
+}

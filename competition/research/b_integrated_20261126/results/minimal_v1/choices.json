@@ -1,0 +1,318 @@
+[
+  {
+    "held": "6B03205",
+    "selected": "C_brightness5",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "source_rows": 1083,
+    "trials": [
+      {
+        "model": "C_brightness5",
+        "rmse_CO2_CO": [
+          3.7158618427488874,
+          9.849632675324058
+        ],
+        "relative_CO2_CO": [
+          1.0539146934928931,
+          0.985505431450017
+        ],
+        "J": 1.019710062471455,
+        "dimension": 5
+      },
+      {
+        "model": "fusion_brightness6",
+        "rmse_CO2_CO": [
+          3.808947681404059,
+          9.849584544327575
+        ],
+        "relative_CO2_CO": [
+          1.0803162491121459,
+          0.9855006157010426
+        ],
+        "J": 1.0329084324065942,
+        "dimension": 6
+      }
+    ],
+    "baseline_rmse_CO2_CO": [
+      3.5257709809830495,
+      9.99449862070457
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      }
+    ],
+    "sample_weight": null,
+    "clipped_loss": true
+  },
+  {
+    "held": "6B03206",
+    "selected": "fusion_brightness6",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "source_rows": 1083,
+    "trials": [
+      {
+        "model": "C_brightness5",
+        "rmse_CO2_CO": [
+          4.101683130921644,
+          9.627697743902806
+        ],
+        "relative_CO2_CO": [
+          1.083205115517993,
+          0.9880563213832894
+        ],
+        "J": 1.035630718450641,
+        "dimension": 5
+      },
+      {
+        "model": "fusion_brightness6",
+        "rmse_CO2_CO": [
+          4.04998869572287,
+          9.645270873394088
+        ],
+        "relative_CO2_CO": [
+          1.0695532377732238,
+          0.9898597890598005
+        ],
+        "J": 1.0297065134165122,
+        "dimension": 6
+      }
+    ],
+    "baseline_rmse_CO2_CO": [
+      3.7866172086532317,
+      9.744077878499807
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      }
+    ],
+    "sample_weight": null,
+    "clipped_loss": true
+  },
+  {
+    "held": "6C02057",
+    "selected": "C_brightness5",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "source_rows": 1083,
+    "trials": [
+      {
+        "model": "C_brightness5",
+        "rmse_CO2_CO": [
+          3.750699740624563,
+          1.5557769173685927
+        ],
+        "relative_CO2_CO": [
+          1.0505282368175157,
+          1.0957763485637402
+        ],
+        "J": 1.073152292690628,
+        "dimension": 5
+      },
+      {
+        "model": "fusion_brightness6",
+        "rmse_CO2_CO": [
+          3.7955259463059363,
+          1.5605056347132462
+        ],
+        "relative_CO2_CO": [
+          1.0630835459795953,
+          1.09910691387003
+        ],
+        "J": 1.0810952299248127,
+        "dimension": 6
+      }
+    ],
+    "baseline_rmse_CO2_CO": [
+      3.570298835552467,
+      1.419794212028564
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      }
+    ],
+    "sample_weight": null,
+    "clipped_loss": true
+  },
+  {
+    "held": "6C02059",
+    "selected": "C_brightness5",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "source_rows": 1083,
+    "trials": [
+      {
+        "model": "C_brightness5",
+        "rmse_CO2_CO": [
+          3.9929267787070946,
+          10.051620514007064
+        ],
+        "relative_CO2_CO": [
+          1.058585931195794,
+          1.010878840419736
+        ],
+        "J": 1.0347323858077648,
+        "dimension": 5
+      },
+      {
+        "model": "fusion_brightness6",
+        "rmse_CO2_CO": [
+          3.9953051991754642,
+          10.052161583945903
+        ],
+        "relative_CO2_CO": [
+          1.0592164868222358,
+          1.0109332551433716
+        ],
+        "J": 1.0350748709828037,
+        "dimension": 6
+      }
+    ],
+    "baseline_rmse_CO2_CO": [
+      3.7719439310860925,
+      9.943447337203578
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ],
+        "training_rows": 722,
+        "validation_rows": 361
+      }
+    ],
+    "sample_weight": null,
+    "clipped_loss": true
+  }
+]

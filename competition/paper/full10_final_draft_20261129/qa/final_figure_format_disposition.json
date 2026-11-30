@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "312074043fbf90fe31bff2824cea986de676eaf47112f967331c6151333ea5c0",
+  "docx_sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+  "matlab_pdf_forms": 17,
+  "matlab_pngs": 5,
+  "source_forms_exact_after_save": true,
+  "all_source_font_files_exact_after_save": true,
+  "all_22_docx_pngs_exact_pixels": true,
+  "word_geometry_text_links_unchanged": true,
+  "actual_pdf_font_file_count": 30,
+  "notes": [
+    "The final PDF embeds17originalMATLABPDF Forms and5exactMATLABPNG figures. The editable DOCX embeds22originalPNG figures.",
+    "Low-resolution sourcePDF raster components in dense figures and the clock colorbar are avoided by using native400DPI MATLABPNGs.",
+    "Auxiliary SVG glyph outlines remain export limitations; nativeFIG/MATLABsource and inputs are retained.",
+    "Vector export performance warnings are retained and evaluated against actual content/geometry/font and visual evidence. No all-vector or journal acceptance claim."
+  ],
+  "per_figure_modes": [
+    {
+      "id": "flow_overall_model",
+      "number": 1,
+      "mode": "matlab_pdf_form",
+      "page": 3
+    },
+    {
+      "id": "raw_q1_coherent_change",
+      "number": 2,
+      "mode": "png",
+      "page": 6
+    },
+    {
+      "id": "process_q1_gain_stress",
+      "number": 3,
+      "mode": "png",
+      "page": 7
+    },
+    {
+      "id": "result_q1_surfaces_1",
+      "number": 4,
+      "mode": "png",
+      "page": 8
+    },
+    {
+      "id": "result_q1_surfaces_2",
+      "number": 5,
+      "mode": "png",
+      "page": 9
+    },
+    {
+      "id": "result_q1_lowrank_blocks",
+      "number": 6,
+      "mode": "matlab_pdf_form",
+      "page": 11
+    },
+    {
+      "id": "result_q2_six_6B03270",
+      "number": 7,
+      "mode": "matlab_pdf_form",
+      "page": 13
+    },
+    {
+      "id": "result_q2_six_6C02057",
+      "number": 8,
+      "mode": "matlab_pdf_form",
+      "page": 14
+    },
+    {
+      "id": "result_q2_progress_relations",
+      "number": 9,
+      "mode": "matlab_pdf_form",
+      "page": 15
+    },
+    {
+      "id": "result_q2_onset",
+      "number": 10,
+      "mode": "matlab_pdf_form",
+      "page": 16
+    },
+    {
+      "id": "result_q2_clock_profiles",
+      "number": 11,
+      "mode": "png",
+      "page": 18
+    },
+    {
+      "id": "result_q3_lowdim_comparison",
+      "number": 12,
+      "mode": "matlab_pdf_form",
+      "page": 21
+    },
+    {
+      "id": "result_q3_oof_examples",
+      "number": 13,
+      "mode": "matlab_pdf_form",
+      "page": 22
+    },
+    {
+      "id": "process_q3_horizons",
+      "number": 14,
+      "mode": "matlab_pdf_form",
+      "page": 23
+    },
+    {
+      "id": "result_q2_six_6B03205",
+      "number": 15,
+      "mode": "matlab_pdf_form",
+      "page": 27
+    },
+    {
+      "id": "result_q2_six_6B03206",
+      "number": 16,
+      "mode": "matlab_pdf_form",
+      "page": 28
+    },
+    {
+      "id": "result_q2_six_6B03271",
+      "number": 17,
+      "mode": "matlab_pdf_form",
+      "page": 28
+    },
+    {
+      "id": "result_q2_six_6C02058",
+      "number": 18,
+      "mode": "matlab_pdf_form",
+      "page": 29
+    },
+    {
+      "id": "result_q2_six_6C02059",
+      "number": 19,
+      "mode": "matlab_pdf_form",
+      "page": 29
+    },
+    {
+      "id": "result_q2_six_6C02060",
+      "number": 20,
+      "mode": "matlab_pdf_form",
+      "page": 30
+    },
+    {
+      "id": "result_q2_six_6C02107",
+      "number": 21,
+      "mode": "matlab_pdf_form",
+      "page": 30
+    },
+    {
+      "id": "result_q2_six_6C02108",
+      "number": 22,
+      "mode": "matlab_pdf_form",
+      "page": 31
+    }
+  ]
+}

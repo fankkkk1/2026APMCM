@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "input_cache_sha256": "a310c4559921de4e1c1f62f6f5b1bdea5dee28d82bd47a041cb00a6e54af8754",
+  "implementation_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+  "heats": [
+    {
+      "heat": "6B03205",
+      "frames": 1479,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        739,
+        1478
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6B03206",
+      "frames": 1311,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        655,
+        1310
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6B03270",
+      "frames": 1413,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        706,
+        1412
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6B03271",
+      "frames": 1420,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        710,
+        1419
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6C02057",
+      "frames": 775,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        387,
+        774
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6C02058",
+      "frames": 1343,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        671,
+        1342
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6C02059",
+      "frames": 1555,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        777,
+        1554
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6C02060",
+      "frames": 1373,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        686,
+        1372
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6C02107",
+      "frames": 1459,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        729,
+        1458
+      ],
+      "future_mutation_prefix_equal": true
+    },
+    {
+      "heat": "6C02108",
+      "frames": 1461,
+      "all_93_features_match_cache": true,
+      "labels_times_counter_match_cache": true,
+      "prefix_lengths": [
+        1,
+        5,
+        21,
+        101,
+        730,
+        1460
+      ],
+      "future_mutation_prefix_equal": true
+    }
+  ],
+  "elapsed_s": 2.8931257000003825,
+  "scope": "All cached features, labels and timestamps recomputed from current raw-derived arrays. Prefix and future mutation are implementation checks, not independent predictive validation."
+}

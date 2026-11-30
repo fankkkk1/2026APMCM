@@ -1,0 +1,27 @@
+{
+  "verified_utc": "2026-11-27T15:51:59.378076+00:00",
+  "installed_release": "R2026b",
+  "sources": [
+    {
+      "id": "M1",
+      "function": "imagesc",
+      "url": "https://www.mathworks.com/help/matlab/ref/imagesc.html",
+      "web_reference": "turn286675search0",
+      "verified_detail": "Long x/y vectors use first and last values for image placement."
+    },
+    {
+      "id": "M2",
+      "function": "pcolor",
+      "url": "https://www.mathworks.com/help/matlab/ref/pcolor.html",
+      "web_reference": "turn286675search5",
+      "verified_detail": "Default face coloring does not represent last row/column colors as separate image pixels; verify node/face mapping."
+    },
+    {
+      "id": "M3",
+      "function": "exportgraphics",
+      "url": "https://www.mathworks.com/help/matlab/ref/exportgraphics.html",
+      "web_reference": "turn286675search3",
+      "verified_detail": "Physical dimensions, vector/image content selection and font handling; resolution is not proof of vector output."
+    }
+  ]
+}

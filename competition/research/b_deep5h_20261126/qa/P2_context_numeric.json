@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_measurement_and_inherited_context_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:08:09.053126+00:00",
+  "checks": {
+    "path": "competition/research/b_deep5h_20261126/qa/domain_context_numeric_v2/checks.json",
+    "sha256": "3dea929c066784f2fa5a4178fdf672b65b25c0fe64b8b7c52300a0c0c83989d5"
+  },
+  "bound_input_manifest": {
+    "path": "competition/research/b_deep5h_20261126/qa/domain_context_numeric_v2/input_hashes.json",
+    "sha256": "f9860c5b56ab7cdca3fe99c362d5f2a908d26def31da86cb8aa4b98d2cfcbe73"
+  },
+  "bound_input_files": 36,
+  "independent_script": {
+    "path": "competition/research/b_deep5h_20261126/qa/check_domain_context.py",
+    "sha256": "080370e8ace6559336fda2339db4edcf5e58216d0b30c93df4c7c417b5ec1aba"
+  },
+  "actual_exit_code": 0,
+  "actual_seconds": 1.6816719000053126,
+  "postreview_clarification_addendum": {
+    "current_file": {
+      "path": "competition/research/b_deep5h_20261126/机理与评价口径澄清.md",
+      "sha256": "5b9956f55bdf1597d9d505c8100fe3c54d7c80404370c800908efae13647df6c"
+    },
+    "original_hash": "fb538bbfa5f150c82ff024be8cfa55c49e683fe0303ef8f7f61bda27f2e55fd8",
+    "actual_change": "Section4explicitlydefinesqa=dCa/dtandusesitintheprogressintegral,excludingarbitrarysmoothingreplacement.",
+    "difference_reversal_matches_original_hash": true,
+    "status": "PASS_CONDITIONAL"
+  },
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "scope": "Measurement-domain/context and clarification component only; no new figures, final report, fullD or overallP2 accepted.",
+  "confirmed_measurement": {
+    "heats": 10,
+    "wavelength_rows": 20470,
+    "unique_axes": 2,
+    "axis_ranges": [
+      {
+        "first": 340.535,
+        "last": 1027.963,
+        "step_min": 0.2849999999998545,
+        "step_max": 0.37700000000000955
+      },
+      {
+        "first": 339.39,
+        "last": 1023.303,
+        "step_min": 0.28499999999996817,
+        "step_max": 0.37400000000002365
+      }
+    ],
+    "cap_nodes": 14805,
+    "broad_frame_threshold_channels": 205,
+    "broad_frames": 25,
+    "capped_nodes_in_broad_frames": 12767,
+    "broad_share_of_all_cap_nodes": 0.8623438027693346,
+    "scope": "Exact supplied nonuniform axes and recorded cap values; no calibration/hardware/censoring-cause proof"
+  },
+  "confirmed_onset": {
+    "actual_independent_event_rows": 150,
+    "actual_independent_prediction_rows": 450,
+    "macro_rows": 45,
+    "early_flow_origins": [
+      5,
+      10,
+      15
+    ],
+    "thresholds": [
+      0.5,
+      1,
+      2,
+      3,
+      5
+    ],
+    "models": [
+      "constant",
+      "progress",
+      "offset_progress"
+    ],
+    "independent_fit_method": "Closed-form1D and enumerated2D nonnegative least-squares candidates; centered-covariance early slopes. Raw target onset is firstCO2threshold crossing.",
+    "source_fits": "Each prediction trained on the other nine heats only",
+    "scope": "Fixed-origin developmental onset prediction, not physical transport identification"
+  },
+  "confirmed_inherited": {
+    "byte_identical_copies": 4,
+    "local_trend_pairs": 20,
+    "maximum_tau_change_s": 70.0,
+    "gain_sign_changed_pairs": 7,
+    "saturation_budget_rows": 18,
+    "saturation_cases": 6,
+    "saturation_budgets": [
+      20,
+      100,
+      300
+    ],
+    "saturation_actual_reruns_in_this_QA": 0,
+    "all300_not_converged": true,
+    "natural_model_peak_growth": [
+      {
+        "heat": "6C02057",
+        "peak20": 103024.47664342483,
+        "peak100": 185332.62606119635,
+        "peak300": 393480.3050778425,
+        "converged300": false,
+        "quantity": "Inherited model maximum, not observed/verified latent true peak"
+      },
+      {
+        "heat": "6C02058",
+        "peak20": 147680.25874524857,
+        "peak100": 1557825.7211279,
+        "peak300": 2584169.4955694624,
+        "converged300": false,
+        "quantity": "Inherited model maximum, not observed/verified latent true peak"
+      }
+    ],
+    "misnamed_field": "clipped_only_relative_l2 is reconstruction error on artificially censored target nodes, not a clipped-only baseline. Natural truth is unknown/NA.",
+    "scope": "Copied frozen FOPDT, saturation budget and prelabel tables; no new FOPDT/saturation replication claimed"
+  },
+  "conditional_derivations": [
+    {
+      "section": 1,
+      "status": "PASS_CONDITIONAL",
+      "basis": "min(M+A,M)=M for all A>=0; finite isolated samples allow continuous nonnegative local tents of arbitrary height. Node lower bound does not imply interpolation-surface lower bound."
+    },
+    {
+      "section": 2,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Missing factor rows are unconstrained by observed rows; if observed rank>r exact preservation is infeasible. Linear W distributes across the retained-row SVD factor product; clipping/observed-node restoration can raise complete rank."
+    },
+    {
+      "section": 3,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Nonnegative B-spline basis and coefficients imply q>=0. A triangular pulse of area dC and peakA has width2*dC/A; asA grows its support fits inside an observation interval without changing cumulative endpoints."
+    },
+    {
+      "section": 4,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Inverse progress identity integrates q=dCa/dt; constant positive q gives delay=tau0+k/q. Requires the same cumulative curve/derivative, available history and stated generalized inverse; raw-counter clock is not automatically identical to a smoothed-q clock."
+    },
+    {
+      "section": 5,
+      "status": "PASS_CONDITIONAL",
+      "basis": "For kprime=k+delta and Fprime(z)=F(z+delta), substitution yields identical output on common feasible support. Translation-closed free response assumption and optical-model non-extension are explicit."
+    },
+    {
+      "section": 6,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Transfer ratio phase is -w*tau-atan(w*Tg)+atan(w*Tf). Advancing target byH adds+w*H, yielding low-frequencyH=tau+Tg-Tf; no nonlinear-regression optimum theorem is claimed."
+    },
+    {
+      "section": 7,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Chain rule gives dG/dC=g/q whereq>0 and inverse is meaningful. Uniform[0,1] moment calculation yieldscorr(t,t²)=sqrt(15)/4. Full-period sine has zero integral but RMS|A|/sqrt2."
+    },
+    {
+      "section": 8,
+      "status": "PASS_SCOPE",
+      "basis": "Recorded changes, independent units, nested selection, historical one-heat frozen scores and new-method developmental status remain distinct."
+    },
+    {
+      "section": 9,
+      "status": "PASS_SCOPE",
+      "basis": "Uses problem-definedm³/s gas andm³ oxygen units; missing physical balance/calibration variables and lack of validated control performance are explicit."
+    }
+  ],
+  "interpretation_note": "For the progress integral identity, q must be the derivative of the same cumulative curve Ca. A separately smoothed-q model cannot silently substitute into a raw-counter clock. This is a clarification of conditions, not evidence of numerical failure.",
+  "qa_rework_history": [
+    {
+      "directory": "qa/domain_context_numeric_v1",
+      "issue": "QA initially treated the top-level heat index list as a dictionary.",
+      "resolution": "Read-only index access corrected; independent v2 numerical replay passed. No author source/results changed."
+    }
+  ],
+  "not_reviewed": [
+    "D full outcomes",
+    "Final report/paper",
+    "Figure embedding",
+    "OverallP2"
+  ]
+}

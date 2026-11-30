@@ -1,0 +1,663 @@
+{
+  "status": "PASS",
+  "issues": [],
+  "source": "competition\\paper\\full10_compact_appendix_20261129\\Bapmcm26308942.docx",
+  "pdf": "competition\\paper\\full10_compact_appendix_20261129\\Bapmcm26308942.pdf",
+  "docx_sha256": "31d930f79fd6a7cd6f29592e18405134e561a7f644c7d9670dcdc32f7118a79f",
+  "pdf_sha256": "b828f0af370364072132a24d335d89da0adfe410795c336b39b4888106f1deb0",
+  "pages": 175,
+  "non_appendix_pages": 25,
+  "appendix_start_page": 26,
+  "numbered_equations": 19,
+  "native_math_count": 48,
+  "figures": [
+    {
+      "number": 1,
+      "path": "competition\\figures\\full10_final_paper_20261129\\flow_overall_model.png",
+      "caption": "Measurement and information paths. (a) Schematic device positions follow the problem [1]; mouth spectra and downstream gas observe different stages of the response. (b) Q1/Q2 use full records retrospectively. Q3 uses current and past target spectra and oxygen with source-fitted tree/reference predictors. Target gas enters scoring only; centered offline repairs and spline derivatives are excluded from online inputs.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "path": "competition\\figures\\full10_final_paper_20261129\\raw_q1_coherent_change.png",
+      "caption": "A3 (6B03270) around 691.0 s. (a) Native-coordinate overview of recorded log-intensity; (b) selected spectrum and local temporal median; (c) band histories relative to the event. Overview thinning retains endpoints, cap frames, Na/K windows and the full selected context. Intensity uses the problem-stated W/cm² scale. This coherent change motivates protection without assigning every bright frame a universal physical cause.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        6
+      ]
+    },
+    {
+      "number": 3,
+      "path": "competition\\figures\\full10_final_paper_20261129\\process_q1_gain_stress.png",
+      "caption": "Complete-rule perturbation comparison. M0 is raw temporal; M1 uses log/gain temporal screening; M2/M3 add wavelength screening at temporal widths five/31. All share coherence safeguards; scale floors and cap-statistic treatment also differ. Left: repair recall. Right: repaired / untreated RMSE at injected positions. M3 precedes the boundary-consensus veto. These are recorded-reference perturbation tests.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        7
+      ]
+    },
+    {
+      "number": 4,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q1_surfaces_1.png",
+      "caption": "Continuous recorded-domain spectra for A1–A5. Each panel uses its native time/wavelength coordinates and a shared log₁₀(1+J/I*) scale. Magenta flags capped records at a display-marker level, without inferring uncapped peak heights. The full model retains every native node; display sampling preserves cap frames, repaired positions and Na/K windows.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        8
+      ]
+    },
+    {
+      "number": 5,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q1_surfaces_2.png",
+      "caption": "Continuous recorded-domain spectra for A6–A10, with the same coordinates, shared scale and cap convention as Figure 4. Broad capped frames remain visible. The surfaces represent the repaired records within their observed domains and do not establish sub-sampling flame dynamics.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        9
+      ]
+    },
+    {
+      "number": 6,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q1_lowrank_blocks.png",
+      "caption": "Q1 validation at the actual tested gap lengths. (a) Time gaps; (b) spectral gaps. Curves average within heat and then equally across ten heats. (c) Coincident proposal/final recall on 960 paired boundary perturbations, 320 per multiplier. (d) Boundary/interior counts: 53 proposals and 46 adopted repairs. Seven vetoed proposals retain their records. Injection references are not natural clean truth.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        11
+      ]
+    },
+    {
+      "number": 7,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6B03270.png",
+      "caption": "Six signals for A3 (6B03270). Light gray shows raw oxygen-volume and gas-flow observations; colored curves show fits and their integrals. Oxygen flow and volume share one spline. Gas integrals start at the first frame. In affected heat displays, green dashed vertical lines mark retained-tail sensitivity boundaries.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        13
+      ]
+    },
+    {
+      "number": 8,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6C02057.png",
+      "caption": "Six signals for high-flow A5 (6C02057), using the raw/fitted conventions of Figure 7. The green dashed line marks 376.0 s, the retained-tail sensitivity boundary. The unexplained joint change remains in the primary record; retaining it does not assign a physical cause.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        14
+      ]
+    },
+    {
+      "number": 9,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_progress_relations.png",
+      "caption": "Gas flow and accumulated receiver-window volume versus fitted oxygen progress for all ten heats. Curves remain time-parametric at plateaus. The high cumulative correlations describe common progress and do not validate a carbon–oxygen balance.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        15
+      ]
+    },
+    {
+      "number": 10,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_onset.png",
+      "caption": "Receiver CO₂ threshold timing. (a) Measured first-10-s oxygen rates and the all-ten descriptive fit; the shaded early-flow interval contains no observed heat. A5 is the only high-flow heat. (b) Held-heat MAE for inverse flow and two constant baselines, including source-mean and source-median constants. A5 removal repeats fitting and evaluation on nine heats; Table 15 gives threshold sensitivity. Crossing time combines reaction development and downstream response.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        16
+      ]
+    },
+    {
+      "number": 11,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_clock_profiles.png",
+      "caption": "Clock diagnostics using the same 686-dimensional optical state and 10,785 receiver targets. (a) Mean excess loss at the tested k and tau0 coordinates, without an interpolated loss field. (b) Candidates within 5% of each inner minimum; this is not a confidence interval. (c) Aligned-minus-zero-clock held-heat RMSE. Negative values favor alignment; broad near-optimal sets do not identify a unique physical delay.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        18
+      ]
+    },
+    {
+      "number": 12,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q3_lowdim_comparison.png",
+      "caption": "Heat-wise optical-fusion minus matched-process RMSE. (a,b) Pointwise; (c,d) 30 s volume. Negative values favor optical fusion. Open diamonds identify A5; black diamonds are equal-heat means. All ten held heats and identical target support are retained. These reused-heat comparisons are developmental. Whole-heat CO volume error remains 9.097% versus 9.060% for matched process.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        21
+      ]
+    },
+    {
+      "number": 13,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q3_oof_examples.png",
+      "caption": "Outer predictions and signed 30 s volume errors for A1 and A5. Gray: observed; blue: optical fusion; dashed orange: matched process. Residual strips integrate prediction minus observation over [v−30,v] and start at 30 s, plotted at the window end. Dotted vertical lines mark A5's retained 376.0 s boundary. Target gas is used only for scoring.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        22
+      ]
+    },
+    {
+      "number": 14,
+      "path": "competition\\figures\\full10_final_paper_20261129\\process_q3_horizons.png",
+      "caption": "Optical benefit depends on forecast lead and oxygen progress. (a,b) Seven structure-matched forecast refits, scored on the same 12,389 receiver targets v≥60 s; histories start at the first frame and each lead repeats source-only fitting/selection. CO is worse at H=60 s. (c,d) Optical-minus-process RMSE in four descriptive oxygen-counter strata on the separate complete H=0 support (13,589 frames). Positive values favor process. All panels average heat-level metrics equally; neither the strata nor connecting segments identify physical stages or transport lag.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        23
+      ]
+    },
+    {
+      "number": 15,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6B03205.png",
+      "caption": "Six continuous signals for A1 (6B03205). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        27
+      ]
+    },
+    {
+      "number": 16,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6B03206.png",
+      "caption": "Six continuous signals for A2 (6B03206). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        28
+      ]
+    },
+    {
+      "number": 17,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6B03271.png",
+      "caption": "Six continuous signals for A4 (6B03271). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        28
+      ]
+    },
+    {
+      "number": 18,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6C02058.png",
+      "caption": "Six continuous signals for A6 (6C02058). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        29
+      ]
+    },
+    {
+      "number": 19,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6C02059.png",
+      "caption": "Six continuous signals for A7 (6C02059). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        29
+      ]
+    },
+    {
+      "number": 20,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6C02060.png",
+      "caption": "Six continuous signals for A8 (6C02060). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        30
+      ]
+    },
+    {
+      "number": 21,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6C02107.png",
+      "caption": "Six continuous signals for A9 (6C02107). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        30
+      ]
+    },
+    {
+      "number": 22,
+      "path": "competition\\figures\\full10_final_paper_20261129\\result_q2_six_6C02108.png",
+      "caption": "Six continuous signals for A10 (6C02108). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+      "width_cm": 14.6,
+      "caption_pages": [
+        31
+      ]
+    }
+  ],
+  "scientific_tables": 15,
+  "source_file_count": 74,
+  "minimum_embedded_figure_dpi": 400.13875626317787,
+  "source_checks": [
+    {
+      "source": "competition/paper/full10_first_draft_20261127/src/plot_paper_figures.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full_data_update.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/clock_hgb.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/common.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/inherit_context.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/plot_phase1.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/plot_phase2.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/prepare_phase1_figures.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/prepare_phase2_figures.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q1_gain.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q1_lowrank.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q1_stress.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q2_curvature.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q2_diagnostics.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q3_ablation.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q3_nested.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/q3_time_baseline.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/summarize_second.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_integrated_20261126/src/common.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_integrated_20261126/src/integrated_q3.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_integrated_20261126/src/reproduce_integration.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_integrated_20261126/src/summarize_integration.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/audit_inputs.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/feasibility.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/feasibility.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/gas_quality.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/oxygen_replay.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_clock.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_common.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_counter.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_dynamics.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_featurebank.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_fusion.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_gas.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_prediction.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_saturation_budget.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/refinement_spectra.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/full10/transport_clock_study.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/src/b/oxygen_smoothing_selection.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "utils/apply_publication_style.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "utils/audit_publication_figure.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "utils/export_publication_figure.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "requirements-modeling.in",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "requirements-modeling.lock.txt",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/logs/repro/b_full10_20261126/prototype_config.json",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/logs/repro/b_preparation_20261126/prototype_config.json",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_second_draft_20261127/src/prepare_revision.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_second_draft_20261127/src/plot_revision.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_deep5h_20261126/src/run_clock_remaining.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_paper_review_20261127/src/q1_matched_bands.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_paper_review_20261127/src/q1_boundary_injections.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_paper_review_20261127/src/q1_natural_repairs.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_paper_review_20261127/src/q2_thresholds.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_paper_review_20261127/src/q2_joint_changes.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/research/b_paper_review_20261127/src/q2_joint_change_scan.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_second_draft_20261127_q1_resolved/src/q1_boundary_resolution.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_second_draft_20261127_q1_resolved/src/plot_q1_closed.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_fourth_draft_20261128/src/replay_leads_v4.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_fourth_draft_20261128/src/prepare_diagnostics_v4.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_fourth_draft_20261128/src/plot_horizons_v4.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/replay_leads_v4.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/audit_reconstruction_final.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/replay_validation_final.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/audit_raw_workbooks_final.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/verify_final_replays.py",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/refine_raw_legend_final.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    },
+    {
+      "source": "competition/paper/full10_final_draft_20261129/src/refine_oof_spacing_final.m",
+      "all_lines_present": true,
+      "hash_matches": true
+    }
+  ],
+  "fonts": {
+    "BCDEEE+TimesNewRomanPSMT": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "BCDFEE+TimesNewRomanPSMT": {
+      "ext": "ttf",
+      "type": "TrueType",
+      "embedded": true
+    },
+    "BCDGEE+TimesNewRomanPS-BoldMT": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "BCDHEE+DengXian": {
+      "ext": "ttf",
+      "type": "TrueType",
+      "embedded": true
+    },
+    "BCDIEE+TimesNewRomanPS-BoldMT": {
+      "ext": "ttf",
+      "type": "TrueType",
+      "embedded": true
+    },
+    "Arial-BoldMT": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "ArialMT": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "Tahoma": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "BCDJEE+CambriaMath": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "mwb_cmsy10": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "BCDKEE+Consolas": {
+      "ext": "ttf",
+      "type": "TrueType",
+      "embedded": true
+    },
+    "BCDLEE+SimSun": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    },
+    "BCDMEE+Consolas": {
+      "ext": "ttf",
+      "type": "Type0",
+      "embedded": true
+    }
+  },
+  "blank_pages": [],
+  "bad_headers": [],
+  "text_outside": [],
+  "scope_notes": [
+    "All non-appendix pages counted conservatively toward 25.",
+    "Authentic code strings/comments are retained in the appendix, rather than treated as prose Markdown.",
+    "The summary identity table and borderless equation-layout tables are excluded from scientific table numbering."
+  ]
+}

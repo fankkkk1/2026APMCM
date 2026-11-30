@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "result_q2_clock_profiles",
+  "question_ids": [
+    "q2",
+    "q3"
+  ],
+  "figure_kind": "result",
+  "research_question": "Is a response-specific predictive clock localized and does it improve fixed zero-clock predictions?",
+  "supported_claim": "A candidate-loss set is sensitivity, not a physical confidence region; model error and physical delay remain distinct",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "mean normalized inner-loss grid",
+      "evidence_description": "mean normalized inner-loss grid",
+      "source_ids": [
+        "input_1",
+        "input_2",
+        "input_3"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "per-fold 5% near-optimal count",
+      "evidence_description": "per-fold 5% near-optimal count",
+      "source_ids": [
+        "input_1",
+        "input_2",
+        "input_3"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "paired heat RMSE changes versus same-state zero clock",
+      "evidence_description": "paired heat RMSE changes versus same-state zero clock",
+      "source_ids": [
+        "input_1",
+        "input_2",
+        "input_3"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "input_1",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv",
+      "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+      "bytes": 13863,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "heat",
+          "tau0_s",
+          "k_m3",
+          "loss",
+          "relative_excess_loss"
+        ],
+        "units": {
+          "heat": "Categorical identifier; not a numerical covariate by itself",
+          "tau0_s": "s",
+          "k_m3": "m3",
+          "loss": "Dimensionless under the saved formula/scaling",
+          "relative_excess_loss": "Dimensionless under the saved formula/scaling"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    },
+    {
+      "source_id": "input_2",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+      "bytes": 534,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "heat",
+          "tau0_s",
+          "k_m3",
+          "loss",
+          "near_optimal_count",
+          "maximum_grid_boundary"
+        ],
+        "units": {
+          "heat": "Categorical identifier; not a numerical covariate by itself",
+          "tau0_s": "s",
+          "k_m3": "m3",
+          "loss": "Dimensionless under the saved formula/scaling",
+          "near_optimal_count": "Count",
+          "maximum_grid_boundary": "Boolean flag"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    },
+    {
+      "source_id": "input_3",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv",
+      "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7",
+      "bytes": 3214,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "heat",
+          "gas",
+          "evaluation",
+          "aligned_rmse",
+          "zero_rmse",
+          "delta_rmse"
+        ],
+        "units": {
+          "heat": "Categorical identifier; not a numerical covariate by itself",
+          "gas": "Categorical identifier; not a numerical covariate by itself",
+          "evaluation": "Categorical identifier; not a numerical covariate by itself",
+          "aligned_rmse": "m3/s, problem-defined gas units",
+          "zero_rmse": "m3/s, problem-defined gas units",
+          "delta_rmse": "m3/s, problem-defined gas units"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_data_preparation",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase2_figures.py",
+      "script_sha256": "6a86958efd24d02dc2d32b4c08d43a93cf55ad39a0f77f402dd008a64075a23f",
+      "inputs": [
+        "phase2_clock_profiles.csv",
+        "phase2_clock_choices.csv",
+        "phase2_clock_paired.csv"
+      ],
+      "parameters": {
+        "summary": "phase2_summary_v3"
+      },
+      "random_seed": 2026112617,
+      "run_record": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+      "exclusions_and_counts": "24 candidates,three inner source-group folds,ten outer heats;10785 common receiver targets"
+    },
+    {
+      "step_id": "MATLAB_plot",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+      "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+      "inputs": [
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv",
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv",
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv"
+      ],
+      "parameters": {
+        "width_mm": 160,
+        "height_mm": 155,
+        "dpi": 300
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No additional exclusion beyond the retained plotting code",
+      "run_record": {
+        "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\matlab_clock_execution.json",
+        "sha256": "df93a4aeac8250bd458d8f7e88c89324ccff08de4ca2b3aa1b46fd2b1e5bc7fb",
+        "bytes": 4132
+      }
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+    "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+    "inputs": [
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv",
+        "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+        "bytes": 13863
+      },
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv",
+        "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+        "bytes": 534
+      },
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv",
+        "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7",
+        "bytes": 3214
+      }
+    ],
+    "run_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\matlab_clock_execution.json",
+      "sha256": "df93a4aeac8250bd458d8f7e88c89324ccff08de4ca2b3aa1b46fd2b1e5bc7fb",
+      "bytes": 4132
+    },
+    "target_width_mm": 160,
+    "target_height_mm": 155,
+    "font_names": [
+      "Arial"
+    ],
+    "planned_font_size_pt": 8,
+    "console_log": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_clock_final_v1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.svg",
+      "sha256": "d4c5dba91324b59f93b0e02ef9e5c2d5f52ddd82dd3b825db0701deb2d23b111",
+      "bytes": 49540
+    },
+    {
+      "format": "png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.png",
+      "sha256": "4e9de8daccb27cb60e8066e0e6030043c93f69950686afbd81bfdee0e1156a10",
+      "bytes": 204344,
+      "pixels": [
+        1890,
+        1831
+      ],
+      "actual_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "target_width_mm": 160,
+      "target_height_mm": 155
+    },
+    {
+      "format": "pdf",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.pdf",
+      "sha256": "7c95b549fc48debdd78526abd91ef3960282bf07c608b793cb765de054341339",
+      "bytes": 25039,
+      "width_mm": 160.1611111111111,
+      "height_mm": 155.22222222222223,
+      "actual_font_sizes_pt": [
+        7.5
+      ]
+    },
+    {
+      "format": "fig",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.fig",
+      "sha256": "fdc3ad90f02a1c53a1f84f535b94ffd71a11e336b4550ccb7b61fe577ddfa8cf",
+      "bytes": 31867
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\_qa\\result_q2_clock_profiles_grayscale.png",
+      "sha256": "a3362596291649e652ef39ae9ad50aa6a18356dbef862f65d3d56aab734e8b34",
+      "bytes": 90256
+    }
+  ],
+  "caption": {
+    "text": "图7：HGB同状态时钟诊断。左上为逐折相对内层最小损失的超额百分比再等炉平均；右上为各折5%近优候选个数；下为内选时钟相对同状态零时钟的逐炉RMSE变化，负值较好。离散网格不插值成物理置信区域。",
+    "uncertainty_definition": "No inferential interval claimed; sensitivity/points retain their descriptive definitions",
+    "sample_size_and_replication_unit": "Ten outer heats, 24 candidates and three inner training-group folds; 10785 common receiver targets; near-optimum set is descriptive sensitivity",
+    "statistical_method": "Defined by saved inputs and MATLAB source; no significance annotation"
+  },
+  "manuscript_claims": [
+    {
+      "path": "五小时深化研究报告.md",
+      "figure_number": 7,
+      "claim": "A candidate-loss set is sensitivity, not a physical confidence region; model error and physical delay remain distinct"
+    }
+  ],
+  "conditions_and_limitations": [
+    "A candidate-loss set is sensitivity, not a physical confidence region; model error and physical delay remain distinct",
+    "Research addendum only; a later competition manuscript must recheck its own embedding and captions."
+  ],
+  "reviews": {
+    "data_consistency": "PASS_COMPONENT",
+    "automated_precheck": "PASS_EXPORT_CHECKS; separate from scientific/visual acceptance",
+    "automated_precheck_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\export_warning_resolution.json",
+      "sha256": "44d7b760db8d53293b64557d9dc0a609ef53e014c9cc0fea1987a6e5289ee2bf",
+      "bytes": 10705
+    },
+    "final_size_visual": "PASS_COMPONENT",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "PASS_RESEARCH_REPORT",
+    "caption_claim_alignment": "PASS_RESEARCH_REPORT",
+    "records": [
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_clock_figure_component.json",
+          "sha256": "428410fc4c448db365d44fbda03bec54124602eb7c20940dc535c92032f2453a",
+          "bytes": 3455
+        },
+        "review": {
+          "figure_id": "result_q2_clock_profiles",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 155.22222222222223,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "manuscript_embedding": "PENDING_FINAL_REPORT_COMPONENT",
+          "final_caption_claim_alignment": "PENDING_FINAL_REPORT_COMPONENT",
+          "scientific_scope": "24-cell fold-normalized excess-loss mean, ten near-optimum counts and twenty same-state paired RMSE changes. Near sets are descriptive, not physical confidence regions; positive unfavorable changes are retained."
+        }
+      },
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+          "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2",
+          "bytes": 19200
+        },
+        "review": {
+          "figure_id": "result_q2_clock_profiles",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 155.22222222222223,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "manuscript_embedding": "PASS_RESEARCH_REPORT",
+          "final_caption_claim_alignment": "PASS_RESEARCH_REPORT",
+          "scientific_scope": "24-cell fold-normalized excess-loss mean, ten near-optimum counts and twenty same-state paired RMSE changes. Near sets are descriptive, not physical confidence regions; positive unfavorable changes are retained.",
+          "research_report_page": 9,
+          "actual_embedded_width_mm": 160.00038664076064,
+          "embedding_review": "Actual exported PNG pixels equal PDF image; viewed final-size rendered page, readable and unclipped; caption agrees with statistical scope."
+        }
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation_contract": {
+    "path": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+    "sha256": "493b4f106ac2707d3d1c928251e1f4652f3ad9e94bec5b7b979e11450eada313",
+    "bytes": 10645
+  },
+  "upstream_original_sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_by_heat.csv",
+      "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_by_heat.csv",
+      "sha256": "fed67a7f0b4c220bceb7ed1b8644876ae3c97b75f6185d1ba1ff98501d4c9133",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_lowrank.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_representations.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_profiles.csv",
+      "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_alignment_paired.csv",
+      "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\metrics.csv",
+      "sha256": "48dd578934f570491cfb56e4e92a3a737fa7e9af71ee1f856d2c5219646b900c",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_curvature.csv"
+    }
+  ],
+  "scope_exclusions": [
+    "Future submission-manuscript embedding is outside the research addendum acceptance"
+  ]
+}

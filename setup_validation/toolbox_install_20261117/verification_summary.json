@@ -1,0 +1,35 @@
+{
+  "Status": "PASS",
+  "CheckedAt": "2026-11-17T22:45:19.7482885+08:00",
+  "MATLABVersion": "26.2.0.3386108 (R2026b)",
+  "InstalledToolboxes": [
+    {
+      "Name": "Optimization Toolbox",
+      "Passed": true,
+      "FunctionPath": "E:\\Program Files\\MATLAB\\R2026b\\toolbox\\optim\\optim\\linprog.m"
+    },
+    {
+      "Name": "Statistics and Machine Learning Toolbox",
+      "Passed": true,
+      "FunctionPath": "E:\\Program Files\\MATLAB\\R2026b\\toolbox\\stats\\classreg\\fitlm.m"
+    },
+    {
+      "Name": "Global Optimization Toolbox",
+      "Passed": true,
+      "FunctionPath": "E:\\Program Files\\MATLAB\\R2026b\\toolbox\\globaloptim\\globaloptim\\patternsearch.m"
+    },
+    {
+      "Name": "Symbolic Math Toolbox",
+      "Passed": true,
+      "FunctionPath": "E:\\Program Files\\MATLAB\\R2026b\\toolbox\\symbolic\\symbolic\\@sym\\sym.m"
+    }
+  ],
+  "ToolboxTestsPassed": 4,
+  "EnvironmentChecksPassed": 14,
+  "ImportedModules": 88,
+  "SkillChecksPassed": 6,
+  "RegistrationExitCode": 0,
+  "SpecializedTestExitCode": 0,
+  "SkillVerificationExitCode": 0,
+  "EnvironmentVerificationExitCode": 0
+}

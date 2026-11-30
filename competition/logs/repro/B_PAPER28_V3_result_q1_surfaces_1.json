@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER28_V3_result_q1_surfaces_1",
+  "question_ids": [
+    "q1"
+  ],
+  "figure_kind": "result",
+  "research_question": "Native-grid A1 spectrum and capped-node markers; Native-grid A2 spectrum and capped-node markers; Native-grid A3 spectrum and capped-node markers; Native-grid A4 spectrum and capped-node markers; Native-grid A5 spectrum and capped-node markers",
+  "supported_claim": "Continuous recorded-domain spectra for A1–A5. Each panel uses its native time/wavelength coordinates and a shared log₁₀(I+1) scale. Magenta flags capped records at a display-marker level, without inferring uncapped peak heights. The full model retains every native node; display sampling preserves cap frames, repaired positions and Na/K windows.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "Native-grid A1 spectrum and capped-node markers",
+      "evidence_description": "Native-grid A1 spectrum and capped-node markers",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "Native-grid A2 spectrum and capped-node markers",
+      "evidence_description": "Native-grid A2 spectrum and capped-node markers",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "Native-grid A3 spectrum and capped-node markers",
+      "evidence_description": "Native-grid A3 spectrum and capped-node markers",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "Native-grid A4 spectrum and capped-node markers",
+      "evidence_description": "Native-grid A4 spectrum and capped-node markers",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "e",
+      "evidence_role": "Native-grid A5 spectrum and capped-node markers",
+      "evidence_description": "Native-grid A5 spectrum and capped-node markers",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/full10_third_draft_20261128/figure_inputs/surfaces.mat",
+      "sha256": "55144047e4c803513e8aa63633be9cfd629482e9d8719e88870fb293f9e86ded",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1"
+      ],
+      "script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_full/plot_figures_v3.m",
+      "script_sha256": "b8ba897efddb482d16abdf10236e5487af742285860bd518dca3435116921d1d",
+      "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_full.log",
+      "run_record_sha256": "c4a60112e8fa6b8eacb24c9dfaf55d8832b8fe79e16a3c3fd09a8e37d092aaf9",
+      "random_seed": null,
+      "parameters": {
+        "panels": [
+          "Native-grid A1 spectrum and capped-node markers",
+          "Native-grid A2 spectrum and capped-node markers",
+          "Native-grid A3 spectrum and capped-node markers",
+          "Native-grid A4 spectrum and capped-node markers",
+          "Native-grid A5 spectrum and capped-node markers"
+        ],
+        "model_refit": false
+      },
+      "exclusions_and_counts": "All ten heats retained in primary comparisons; only the explicitly labeled A1/A5 example panels select two heats. No statistical interval added.",
+      "output_path": "competition/figures/full10_third_paper_20261128/result_q1_surfaces_1.png",
+      "output_sha256": "fd53af4fdddaa43495e46881a39440ab3a4295636ce6de6f982112effbed1579"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+    "script_sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+    "inputs": [
+      "competition/paper/full10_third_draft_20261128/figure_inputs/surfaces.mat"
+    ],
+    "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_full.log",
+    "target_width_mm": 146,
+    "target_height_mm": 157,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5,
+    "run_record_sha256": "c4a60112e8fa6b8eacb24c9dfaf55d8832b8fe79e16a3c3fd09a8e37d092aaf9",
+    "actual_executed_script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_full/plot_figures_v3.m",
+    "actual_executed_script_sha256": "b8ba897efddb482d16abdf10236e5487af742285860bd518dca3435116921d1d",
+    "revision_scope": "Two final local corrections change only count labels and example-axis positions/ticks; frozen input and metric arrays are unchanged."
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_surfaces_1.png",
+      "sha256": "fd53af4fdddaa43495e46881a39440ab3a4295636ce6de6f982112effbed1579",
+      "width_mm": 146.05029210058422,
+      "height_mm": 157.03581407162815,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_surfaces_1.svg",
+      "sha256": "a4ee88e5862d642239c9dd4042df62d31967522a2b144e5e44667f79c137b3e0",
+      "width_mm": 146.05029210058422,
+      "height_mm": 157.03581407162815,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_surfaces_1.pdf",
+      "sha256": "448fa3ef6c3c29336cb9f989d5fa6fcb57f13ca2627be12fb08100d2dc82090d",
+      "width_mm": 146.05029210058422,
+      "height_mm": 157.03581407162815,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_surfaces_1.fig",
+      "sha256": "43390f0e3024ed388275486b3e6646ac4fbb5ce8748495b184456549bb30c220",
+      "width_mm": 146.05029210058422,
+      "height_mm": 157.03581407162815,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Continuous recorded-domain spectra for A1–A5. Each panel uses its native time/wavelength coordinates and a shared log₁₀(I+1) scale. Magenta flags capped records at a display-marker level, without inferring uncapped peak heights. The full model retains every native node; display sampling preserves cap frames, repaired positions and Na/K windows.",
+    "uncertainty_definition": "No confidence interval; near-optima are discrete objective diagnostics.",
+    "sample_size_and_replication_unit": "Heat is the transfer and equal-weight aggregation unit; sampled frames are correlated.",
+    "statistical_method": "Frozen paired comparisons and native-coordinate visualization as stated in caption and MATLAB source."
+  },
+  "manuscript_claims": [
+    {
+      "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+      "figure_number": 4,
+      "actual_pdf_pages": [
+        8
+      ],
+      "claim": "Continuous recorded-domain spectra for A1–A5. Each panel uses its native time/wavelength coordinates and a shared log₁₀(I+1) scale. Magenta flags capped records at a display-marker level, without inferring uncapped peak heights. The full model retains every native node; display sampling preserves cap frames, repaired positions and Na/K windows."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Developmental reuse of ten heats; no independent external test or invented confidence interval.",
+    "Recorded-domain spectra do not infer uncapped peak heights.",
+    "Clock and lead diagnostics retain their explicitly different companion-model identities."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_P2",
+    "automated_precheck": "PASS_WITH_DOCUMENTED_WARNINGS",
+    "final_size_visual": "PENDING_FINAL_PAGE_REVIEW",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING_EXPORT",
+    "records": [
+      {
+        "checked_at_utc": "2026-11-28T01:25:10.138273+00:00",
+        "method": "Actual PNG/PDF checker; automatic format checks do not establish visual/scientific correctness.",
+        "evidence": "competition/paper/full10_third_draft_20261128/qa/figure_format_checks.json"
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation": {
+    "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_preparation.json",
+    "sha256": "81cf31bf3525e65aa20d7523e2a42189125dc56ec037f77bce270bdafeeec4dc",
+    "script": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+    "script_sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+    "upstream_saved_preparation": "competition/paper/full10_third_draft_20261128/figure_inputs/preparation.json",
+    "role": "Plot-ready arrays and their bound original/result sources. The drawing itself does not fit a model."
+  },
+  "manuscript_embedding": {
+    "width_mm": 146,
+    "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+    "pdf": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.pdf",
+    "pdf_sha256": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+    "actual_pdf_pages": [
+      8
+    ],
+    "source_png_sha256": "fd53af4fdddaa43495e46881a39440ab3a4295636ce6de6f982112effbed1579",
+    "lossless_pixel_report": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.fidelity.json"
+  }
+}

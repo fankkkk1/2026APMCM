@@ -1,0 +1,165 @@
+{
+  "notes": [
+    {
+      "source_id": "D01",
+      "evidence_type": "original_research_selected_pages",
+      "read_scope": "PDF1–5,8–11,15–16; performance targets, covariance, theorem6 and two-fold case",
+      "adopted_lesson": "不同折复用数据；先界定所估误差及方差，不能机械套独立均值公式。",
+      "limits": "深化已有M31摘要；未审计全部证明或复现原实验。"
+    },
+    {
+      "source_id": "D02",
+      "evidence_type": "original_research_selected_pages",
+      "read_scope": "PDF16–25, sections4.4–6, especially model selection within evaluation",
+      "adopted_lesson": "评估应包含实际会执行的训练与选择程序。",
+      "limits": "深化已有M30摘要；未重做原文分类器、数据或效果量。"
+    },
+    {
+      "source_id": "D03",
+      "evidence_type": "official_modeling_documentation",
+      "read_scope": "Cookbook7.2–7.3; opening scaling/exponential examples of7.4",
+      "adopted_lesson": "从边界推导Big-M，分别检查病态、数值尺度与原约束。",
+      "limits": "未安装MOSEK；没有把文档例子的数值当本项目结果。"
+    },
+    {
+      "source_id": "D04",
+      "evidence_type": "official_example_selected_sections",
+      "read_scope": "Lag construction,rolling features,random split and TimeSeriesSplit explanation",
+      "adopted_lesson": "区分输入有效时间与可得时间，切分匹配部署问题。",
+      "limits": "未运行下载的Matplotlib示例；合成时间合同未验证真实预测准确率。"
+    },
+    {
+      "source_id": "D05",
+      "evidence_type": "official_document_with_identified_caveats",
+      "read_scope": "Two-stage formulation,non-anticipativity,information values,CVaR expressions",
+      "adopted_lesson": "共享先期信息；具体公式需独立量纲与极端情况检查。",
+      "limits": "抓取版本EVPI方向及离散CVaR简化需修正；保留快照，不否定全部文档。未装PyPSA。"
+    },
+    {
+      "source_id": "D06",
+      "evidence_type": "original_author_manuscript_selected_pages",
+      "read_scope": "Author manuscript2001-11-28; PDF1–6,8–10,14–17, especially definition and theorem10",
+      "adopted_lesson": "离散分位点概率质量下采用准确尾部定义和极小化表达。",
+      "limits": "不是已核出版元数据的完整正式参考条目；未复现文中金融应用。"
+    },
+    {
+      "source_id": "E01",
+      "evidence_type": "official_algorithm_documentation",
+      "read_scope": "Performance-indicator definitions; HV reference and IGD reference-set sections",
+      "adopted_lesson": "评价权衡集时固定方向、参照与可比范围。",
+      "limits": "只对自编有限集合验算几何；未跑NSGA-II或验证软件所有指标。"
+    },
+    {
+      "source_id": "E02",
+      "evidence_type": "official_formulation_documentation",
+      "read_scope": "Objective direction,inequality encoding and scaling in problem definition",
+      "adopted_lesson": "目标与不等式方向要一致，数值尺度与原约束分别核对。",
+      "limits": "未执行教程；等式接口不可由不等式G<=0段落泛化。"
+    },
+    {
+      "source_id": "E03",
+      "evidence_type": "official_evaluation_documentation",
+      "read_scope": "Convergence/evaluation-budget,HV and decision-making selected explanation",
+      "adopted_lesson": "随机求解预算、稳定性与近似前沿不混同全局证明。",
+      "limits": "未复现教程图或算法性能；未采用其中示例数值作为证据。"
+    },
+    {
+      "source_id": "E04",
+      "evidence_type": "official_python312_documentation",
+      "read_scope": "timeit.repeat/Timer,GC behaviour and interpretation of timing vectors",
+      "adopted_lesson": "同一设置保留重复计时，说明统计用途和GC。",
+      "limits": "七次本机单次调用仅作描述，不宣称普遍排序或总体速度CI。"
+    },
+    {
+      "source_id": "E05",
+      "evidence_type": "official_python312_documentation",
+      "read_scope": "Introduction,profiling versus benchmarking,cProfile/pstats usage",
+      "adopted_lesson": "先找热点，再以未剖析运行比较；剖析开销不能当性能差。",
+      "limits": "未安装line-profiler、py-spy等工具；未作实际竞赛程序提速。"
+    },
+    {
+      "source_id": "E06",
+      "evidence_type": "official_api_selected_parameters",
+      "read_scope": "loadmat squeeze/mat_dtype,format support and notes",
+      "adopted_lesson": "格式版本、方向和逻辑类型显式处理。",
+      "limits": "限定实际numeric/cell/mask/time合同；不能据此声称任意MATLAB对象可读。"
+    },
+    {
+      "source_id": "E07",
+      "evidence_type": "official_api_selected_parameters",
+      "read_scope": "savemat oned_as,format and numeric array examples",
+      "adopted_lesson": "写出时就说明行列、类型与单位；跨语言实际往返核对。",
+      "limits": "未复制文档数据；未假定相同种子在两种语言给相同样本。"
+    },
+    {
+      "source_id": "E08",
+      "evidence_type": "original_arxiv_metadata_and_abstract",
+      "read_scope": "Official arXiv author/title,abstract and revision history; v2 dated2026-09-17",
+      "adopted_lesson": "记录本机程序性技能的来源与使用范围。",
+      "limits": "只核元数据/摘要，未通读论文或独立复现可靠性/效率主张；引用置学习报告，不改比赛正文。"
+    },
+    {
+      "source_id": "F02",
+      "evidence_type": "open_textbook_selected_paragraphs",
+      "read_scope": "Chapter3.1 opening:calendar,population and inflation adjustments; transformations context",
+      "adopted_lesson": "总量、率和人均量按题目目标选择。",
+      "limits": "不是全部第3章；bias-adjustment内容来自M23第5.6节，不冒称在本页。"
+    },
+    {
+      "source_id": "F03",
+      "evidence_type": "open_textbook_selected_sections",
+      "read_scope": "Chapter7 selected error-assumption context,scenario forecasts and prediction-interval section7.5",
+      "adopted_lesson": "预测区间说明模型与固定未来解释变量等条件。",
+      "limits": "未运行R教程；未把书中近似1.96表达称为所有样本的精确t区间。"
+    },
+    {
+      "source_id": "F04",
+      "evidence_type": "original_author_manuscript_selected_text",
+      "read_scope": "arXiv1712.03198v3(2018-12-05),PDF1–21 methods text/tables and worked-example introduction",
+      "adopted_lesson": "按目标、生成机制、估计对象、方法、性能量组织模拟并报告MC误差。",
+      "limits": "作者稿含占位DOI不照搬；未审阅全部33页或视觉验收原图，未复现生存案例。该阅读发生于首轮模拟之后。"
+    },
+    {
+      "source_id": "G01",
+      "evidence_type": "official_api_selected_definition",
+      "read_scope": "PCA centering,variance components and SVD-related selected description",
+      "adopted_lesson": "高保留方差不能替代预测目标的验证。",
+      "limits": "自编完整四点总体用NumPy SVD验算；不是训练集/测试集比较或对全部PCA实现的评价。"
+    },
+    {
+      "source_id": "G02",
+      "evidence_type": "official_api_selected_class",
+      "read_scope": "TOPSIS class,normalization parameter and preference-function context",
+      "adopted_lesson": "评价须定义归一化、方向、候选集与理想点。",
+      "limits": "反例明确采用自编向量归一化变体，不声称是该库默认配置；AHP另为独立代数构造。"
+    },
+    {
+      "source_id": "H03",
+      "evidence_type": "official_api_formulation_and_status",
+      "read_scope": "lsq_linear formulation,bounds,convexity,solver choices,status/success and termination",
+      "adopted_lesson": "给定速率后的线性校准检查有界最小二乘与原单位RSS。",
+      "limits": "非线性三参数问题不继承该凸子问题的全局性质。"
+    },
+    {
+      "source_id": "I01",
+      "evidence_type": "original_published_paper_selected_pages",
+      "read_scope": "Physical PDF1–5 (printed35–39): uncertainty budget,proposition1,LP dual reformulation and theorem2 assumptions; theorem3 statement only",
+      "adopted_lesson": "区分所设集合内的可行性保证与附条件的概率界；保护预算不直接等于置信水平。",
+      "limits": "未通读19页、未审计后续概率证明或复现论文应用；自编三维精确算术例子单独标明合成。"
+    }
+  ],
+  "not_used": {
+    "M02": "归档页面正文不足（约399字符），未当作NIST完整V&V依据。",
+    "M06": "归档供备用；未实质审阅或用于本轮新规定。",
+    "F01": "HTTP获取成功但只得浏览器检查页（约131字符）；不用作论文正文证据。",
+    "H01": "作者大学PDF抓取SSL失败；未声称已读全文。",
+    "H02": "HTTP获取成功但只得约100字符检查页；不算已读原始文摘。"
+  },
+  "expanded_existing_scope": {
+    "W01": "Additionally read rules7–10 main prose: result logic,discussion,prioritization and feedback; no original figure visual audit. Separately consulted the publisher correction on the web (DOI10.1371/journal.pcbi.1005830): it concerns the missing Fig1 key,not a retraction of the prose. This associated web check is not an additional archived payload or independent study.",
+    "W03": "Subsequently read the main prose of all ten rules,including3/4/6/7/9 and conclusion. Figure captions were encountered as extracted text; no independent visual audit of original illustrations,no external example execution or installation. Guidance on reuse,testing,refactoring and publication is adapted to project scope,not a fixed software framework.",
+    "M23": "Additionally read chapter5.6 inverse transformations and bias adjustment; exact lognormal relation derived independently, not copied from second-order approximation.",
+    "M11": "Additionally read t_eval output-grid semantics,stepwise event sign-change caveat and success definition; checked deterministic known-root example in both Python and MATLAB.",
+    "M22": "Additionally read physical PDF pages91–93,102–106,217–221 (printed89–91,100–104,215–219): communication/audience,iterative process,irrelevant assumptions,dimensional scoring and educational feedback/rubrics. These are teaching examples,not competition scoring or formatting authority; no full-guide reading claimed."
+  }
+}

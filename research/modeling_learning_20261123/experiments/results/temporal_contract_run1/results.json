@@ -1,0 +1,35 @@
+{
+  "not_competition_evidence": true,
+  "status": "PASS",
+  "script_sha256": "20289ea4518050ad449f5275d26130ec6987401acdd7c432c5cf193e0406f4d5",
+  "cutoff_utc": "2026-03-02T00:00:00+00:00",
+  "horizon_days": 7,
+  "release_delay_days": 2,
+  "training_rows_by_origin_only": 122,
+  "training_rows_with_labels_available_at_fit": 104,
+  "unavailable_training_labels_rejected": 18,
+  "latest_training_row_origin_utc": "2026-02-21T00:00:00+00:00",
+  "group_split": {
+    "train": [
+      "A",
+      "B"
+    ],
+    "test": [
+      "C",
+      "D"
+    ],
+    "overlap": []
+  },
+  "future_validity_can_be_known_now": [
+    "future_calendar",
+    "weather_forecast_issued_before_origin"
+  ],
+  "future_actual_rejected": true,
+  "later_revision_rejected": true,
+  "naive_timestamp_rejected": true,
+  "limits": [
+    "Synthetic availability rules only; no real forecasts or accuracy claims",
+    "Release delay and horizon are chosen example values, not universal gap settings",
+    "Held-out-group history availability must be defined for the actual deployment task"
+  ]
+}

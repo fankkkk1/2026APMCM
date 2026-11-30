@@ -1,0 +1,306 @@
+[
+  {
+    "held": "6B03205",
+    "bank": "base93",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03205",
+    "bank": "edge93",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03205",
+    "bank": "contrast6",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03205",
+    "bank": "C_contrast7",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03206",
+    "bank": "base93",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03206",
+    "bank": "edge93",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03206",
+    "bank": "contrast6",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6B03206",
+    "bank": "C_contrast7",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02057",
+    "bank": "base93",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02057",
+    "bank": "edge93",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02057",
+    "bank": "contrast6",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02057",
+    "bank": "C_contrast7",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02059",
+    "bank": "base93",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02059",
+    "bank": "edge93",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02059",
+    "bank": "contrast6",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  },
+  {
+    "held": "6C02059",
+    "bank": "C_contrast7",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_delta_nm": 0,
+    "test_deltas_nm": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "target_rows": 180,
+    "fit_count_per_gas": 1
+  }
+]

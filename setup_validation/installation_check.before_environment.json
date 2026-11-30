@@ -1,0 +1,120 @@
+{
+  "scope": "Installation and basic API smoke checks; no contest workflow executed.",
+  "package_policy": "Existing packages only; no package installed or upgraded.",
+  "python": "3.12.4",
+  "sources": [
+    {
+      "repo": "XiaoMaColtAI/math-modeling-skill",
+      "commit": "061c60d17d6326807f24373feaef3e7c9b8af4a9"
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "2d2065fb4520fa3f3f2bcf61cff26ec8b7eba4b5"
+    }
+  ],
+  "skills": [
+    {
+      "name": "math-modeling",
+      "path": "C:\\Users\\DELL\\.codex\\skills\\math-modeling",
+      "sha256": "252b8d70f6080c78e358b0904d2ce739636a6d233e220640ff51a3defd253a7c",
+      "status": "PASS"
+    },
+    {
+      "name": "sympy",
+      "path": "C:\\Users\\DELL\\.codex\\skills\\sympy",
+      "sha256": "74540d16a2c4e920a62685635822aeaa9eb0df4b6ecee8e96df9f65e590d8b8e",
+      "status": "PASS"
+    },
+    {
+      "name": "pymoo",
+      "path": "C:\\Users\\DELL\\.codex\\skills\\pymoo",
+      "sha256": "1cd37c2eaf4fa1806d9c80c235982ae0b8669b731c2d57cc144cb5cbc0b1bba7",
+      "status": "PASS"
+    },
+    {
+      "name": "scikit-learn",
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scikit-learn",
+      "sha256": "fe68d54967aab64ee46533bd4efa749e748f6787b4096a2400e0968a52aaf562",
+      "status": "PASS"
+    },
+    {
+      "name": "statsmodels",
+      "path": "C:\\Users\\DELL\\.codex\\skills\\statsmodels",
+      "sha256": "fd9390102751eca3fed438ed9901834655df7380aa719ca027ec61dc9d09bcd3",
+      "status": "PASS"
+    },
+    {
+      "name": "scientific-visualization",
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-visualization",
+      "sha256": "bddc46cb5e027db1a0ddf7e9674cefe4f54bb259f78e77cf2960fe0368f0e5ae",
+      "status": "PASS"
+    }
+  ],
+  "checks": {
+    "main_support_files": {
+      "status": "PASS",
+      "checked": 7
+    },
+    "sympy": {
+      "status": "ENVIRONMENT_ERROR",
+      "error_type": "AttributeError",
+      "error": "module 'sympy' has no attribute 'symbols'",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 58, in run_check\n    report[\"checks\"][name] = {\"status\": \"PASS\", **function()}\n                                                  ^^^^^^^^^^\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 64, in check_sympy\n    x = sp.symbols(\"x\", real=True)\n        ^^^^^^^^^^\nAttributeError: module 'sympy' has no attribute 'symbols'\n"
+    },
+    "scikit-learn": {
+      "status": "ENVIRONMENT_ERROR",
+      "error_type": "ImportError",
+      "error": "cannot import name 'LinearRegression' from 'sklearn.linear_model' (unknown location)",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 58, in run_check\n    report[\"checks\"][name] = {\"status\": \"PASS\", **function()}\n                                                  ^^^^^^^^^^\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 73, in check_sklearn\n    from sklearn.linear_model import LinearRegression\nImportError: cannot import name 'LinearRegression' from 'sklearn.linear_model' (unknown location)\n"
+    },
+    "statsmodels": {
+      "status": "ENVIRONMENT_ERROR",
+      "error_type": "ModuleNotFoundError",
+      "error": "No module named 'statsmodels.api'",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 58, in run_check\n    report[\"checks\"][name] = {\"status\": \"PASS\", **function()}\n                                                  ^^^^^^^^^^\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 88, in check_statsmodels\n    import statsmodels.api as sm\nModuleNotFoundError: No module named 'statsmodels.api'\n"
+    },
+    "figure_command": {
+      "command": [
+        "C:\\Users\\DELL\\anaconda3\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py",
+        "--demo",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\figure_export_demo",
+        "--formats",
+        "png,svg",
+        "--manifest"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py\", line 670, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py\", line 640, in main\n    with style_context(args.style, palette_name=args.palette):\n  File \"C:\\Users\\DELL\\anaconda3\\Lib\\contextlib.py\", line 137, in __enter__\n    return next(self.gen)\n           ^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\style_presets.py\", line 245, in style_context\n    style = _matplotlib_style(get_style(style_name, palette_name=palette_name))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\style_presets.py\", line 196, in _matplotlib_style\n    prepared[\"axes.prop_cycle\"] = mpl.cycler(color=colors)\n                                  ^^^^^^^^^^\nAttributeError: module 'matplotlib' has no attribute 'cycler'\n"
+    },
+    "scientific-visualization": {
+      "status": "ENVIRONMENT_ERROR",
+      "error_type": "AssertionError",
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py\", line 670, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py\", line 640, in main\n    with style_context(args.style, palette_name=args.palette):\n  File \"C:\\Users\\DELL\\anaconda3\\Lib\\contextlib.py\", line 137, in __enter__\n    return next(self.gen)\n           ^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\style_presets.py\", line 245, in style_context\n    style = _matplotlib_style(get_style(style_name, palette_name=palette_name))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\style_presets.py\", line 196, in _matplotlib_style\n    prepared[\"axes.prop_cycle\"] = mpl.cycler(color=colors)\n                                  ^^^^^^^^^^\nAttributeError: module 'matplotlib' has no attribute 'cycler'\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 58, in run_check\n    report[\"checks\"][name] = {\"status\": \"PASS\", **function()}\n                                                  ^^^^^^^^^^\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\verify_installation.py\", line 101, in check_figure\n    assert result.returncode == 0, result.stderr\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py\", line 670, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\figure_export.py\", line 640, in main\n    with style_context(args.style, palette_name=args.palette):\n  File \"C:\\Users\\DELL\\anaconda3\\Lib\\contextlib.py\", line 137, in __enter__\n    return next(self.gen)\n           ^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\style_presets.py\", line 245, in style_context\n    style = _matplotlib_style(get_style(style_name, palette_name=palette_name))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\.codex\\skills\\scientific-visualization\\scripts\\style_presets.py\", line 196, in _matplotlib_style\n    prepared[\"axes.prop_cycle\"] = mpl.cycler(color=colors)\n                                  ^^^^^^^^^^\nAttributeError: module 'matplotlib' has no attribute 'cycler'\n\n"
+    },
+    "pymoo": {
+      "status": "DEPENDENCY_MISSING",
+      "skill_installed": true,
+      "package_installed": false
+    }
+  },
+  "versions": {
+    "sympy": null,
+    "scikit-learn": null,
+    "statsmodels": null,
+    "numpy": "2.4.6",
+    "scipy": null,
+    "matplotlib": null,
+    "pandas": "2.2.2"
+  },
+  "limitations": [
+    "Basic API checks do not verify every skill feature or a complete competition solution.",
+    "Existing package versions may differ from the upstream skill's reviewed versions.",
+    "pymoo calculations require separate authorization to install the pymoo package."
+  ],
+  "installation_status": "PASS",
+  "runtime_status": "BLOCKED"
+}

@@ -1,0 +1,305 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "5f89844ca79fabab3843a0acd48784557e4597e24d2fa8dd4df78ec31814cb3c",
+  "pages": 286,
+  "b2_source_listing_first_page": 35,
+  "reading_pages_before_b2": 34,
+  "all_fonts_embedded": true,
+  "fonts": [
+    {
+      "name": "BCDEEE+TimesNewRomanPSMT",
+      "format": "ttf",
+      "bytes": 118820
+    },
+    {
+      "name": "BCDFEE+TimesNewRomanPSMT",
+      "format": "ttf",
+      "bytes": 118820
+    },
+    {
+      "name": "BCDGEE+TimesNewRomanPS-BoldMT",
+      "format": "ttf",
+      "bytes": 88160
+    },
+    {
+      "name": "BCDHEE+SimSun",
+      "format": "ttf",
+      "bytes": 440424
+    },
+    {
+      "name": "BCDIEE+DengXian",
+      "format": "ttf",
+      "bytes": 195260
+    },
+    {
+      "name": "BCDJEE+TimesNewRomanPS-BoldMT",
+      "format": "ttf",
+      "bytes": 88160
+    },
+    {
+      "name": "Arial-BoldMT",
+      "format": "ttf",
+      "bytes": 13452
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 17680
+    },
+    {
+      "name": "Tahoma",
+      "format": "ttf",
+      "bytes": 5832
+    },
+    {
+      "name": "BCDKEE+CambriaMath",
+      "format": "ttf",
+      "bytes": 151256
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 17836
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16336
+    },
+    {
+      "name": "mwb_cmsy10",
+      "format": "ttf",
+      "bytes": 1188
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16148
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16368
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16956
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16924
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16180
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 17000
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16268
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16472
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16336
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16284
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16472
+    },
+    {
+      "name": "mwb_cmsy10",
+      "format": "ttf",
+      "bytes": 1188
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16156
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16148
+    },
+    {
+      "name": "ArialMT",
+      "format": "ttf",
+      "bytes": 16284
+    },
+    {
+      "name": "BCDLEE+Consolas",
+      "format": "ttf",
+      "bytes": 73380
+    },
+    {
+      "name": "BCDMEE+Consolas",
+      "format": "ttf",
+      "bytes": 73380
+    }
+  ],
+  "no_empty_pages": true,
+  "no_text_outside_page": true,
+  "toc_destinations": [
+    {
+      "level": 1,
+      "heading": "1 引言",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "heading": "2 数据、假设与符号",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "heading": "2.1 观测窗口与测量约定",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "heading": "2.2 信息可用范围与符号",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "heading": "3 问题1：保守光谱重建",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "heading": "3.1 区分一致增益与孤立候选异常",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "heading": "3.2 原生网格连续曲面与封顶区域",
+      "page": 7
+    },
+    {
+      "level": 2,
+      "heading": "3.3 匹配的时间与波长连续块验证",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "heading": "4 问题2：连续氧气与煤气信号",
+      "page": 10
+    },
+    {
+      "level": 2,
+      "heading": "4.1 通过积分拟合非负流量",
+      "page": 10
+    },
+    {
+      "level": 2,
+      "heading": "4.2 煤气重建与正部精确积分",
+      "page": 11
+    },
+    {
+      "level": 2,
+      "heading": "4.3 氧气进度与煤气关系",
+      "page": 14
+    },
+    {
+      "level": 2,
+      "heading": "4.4 不同流量工况下的接收端越阈时刻",
+      "page": 14
+    },
+    {
+      "level": 2,
+      "heading": "4.5 后期氧进度时钟与可识别性",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "heading": "5 问题3：因果煤气软测量与炉次融合",
+      "page": 18
+    },
+    {
+      "level": 2,
+      "heading": "5.1 原始历史前缀光学特征与输入选择",
+      "page": 18
+    },
+    {
+      "level": 2,
+      "heading": "5.2 进度匹配参考与整炉验证",
+      "page": 18
+    },
+    {
+      "level": 2,
+      "heading": "5.3 完整评估范围误差与短窗口体积",
+      "page": 19
+    },
+    {
+      "level": 2,
+      "heading": "5.4 预测提前量与原生网格组间迁移",
+      "page": 22
+    },
+    {
+      "level": 2,
+      "heading": "5.5 历史模型融合与新炉次推理",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "heading": "6 讨论与结论",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "heading": "参考文献",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "heading": "附录A 其他炉次重建与总量",
+      "page": 26
+    },
+    {
+      "level": 2,
+      "heading": "A.1 拟合分支与评分敏感性",
+      "page": 31
+    },
+    {
+      "level": 2,
+      "heading": "A.2 最终氧气设置与起始基线",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "heading": "附录B 软件与完整计算源代码",
+      "page": 34
+    },
+    {
+      "level": 2,
+      "heading": "B.1 软件与执行",
+      "page": 34
+    },
+    {
+      "level": 2,
+      "heading": "B.2 完整源代码清单",
+      "page": 35
+    }
+  ],
+  "pdf_text_missing_segments": []
+}

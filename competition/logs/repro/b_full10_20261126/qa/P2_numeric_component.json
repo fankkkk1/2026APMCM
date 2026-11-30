@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_numeric_report_component",
+  "gate": "P2_numeric_component",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T08:43:38.138388+00:00",
+  "scope": "Saved-output numeric replay, all19reporttables, revised model/formula/notation boundaries and preservation of frozen prelabel evidence. FinalcompleteP2 remains pending changedfigureheadroom and completedfigure/provenancepackage.",
+  "snapshots": [
+    {
+      "path": "题目分析报告.md",
+      "sha256": "d6e2ea504e256c77368f68d5417f86ae40802450389d8cb39a7a21025d7f2cf2"
+    },
+    {
+      "path": "术语表格.md",
+      "sha256": "a563939568cbc1697f141b610b91b5d3215a304fce8ac427f43de8a529ac9590"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_numeric_replay.py",
+      "sha256": "6ce95986dcd6e1975e73b3073a08217216425e81227cd372daf94a6db392b028"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_numeric_replay.json",
+      "sha256": "1ca7893af18deec7333f95e1986ef5f5525cef870f10696e02d0ed178063f87c"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_report_tables.py",
+      "sha256": "05d829ded3d0758723f66a9ef5067edcbd368e9027f8a43af87f68e73f9dc195"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_report_tables.json",
+      "sha256": "fd1c741391dbfde563d3dd1471975a6be8c9dd69cb9cd1b191360fb4219ff4b9"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/metadata_corrections.json",
+      "sha256": "6eb7e90ab5d09627b5a9409517a52a022f535cc4e3ff85913562fa1fedfbff05"
+    }
+  ],
+  "counts": {
+    "prediction_rows": 1177380,
+    "metric_rows": 3680,
+    "tables": 19,
+    "table_data_rows": 133,
+    "numeric_table_components": 593,
+    "onset_reestimated": 450,
+    "outerchoices": 120,
+    "clockchoices": 10,
+    "budgetrows": 160
+  },
+  "confirmed": [
+    "All6studyrawtruth/mask/timekeys matched currenttenheat data; macro/pooled/perheatmetrics independently reconstructed by manualformulas.",
+    "All19reporttables/133datarows/593scalarcomponents match their precisestudy/model/H/training/evaluation sources at displayedprecision.",
+    "Ten savedoxygenmodels satisfy coefficient/function/integral/nonnegative checks; finalHuberobjective independently matches1/nresidualloss+eta/(2mD)||D2xi||².",
+    "Safe-retained-counter scale, n=|O| andmD definitions corrected.",
+    "k>0firsthitclock and k=0directshift branch match originalpiecewisecounter implementation; no fabricatedhistory.",
+    "54/70 and93/95/109 featureprotocols andTf=0branch distinct and correct; causalprefixconditions retained.",
+    "Fourqualitytraining/evaluation policies, C-onlystrongbaseline, adverseoptical/fusion/expert results and negativeR2 retained.",
+    "All450onsetforecasts manually reestimated without authorfithelper.",
+    "Metadata-only sourcechanges inspected as3stringreplacements; execution snapshots retain originalhashes.",
+    "Prelabelpredictions/truthhashes unchanged; report does not reuse one revealedheat as tenuntouchedfinaltests."
+  ],
+  "limits": [
+    "No independent fullrefit of every learnedmodel claimed.",
+    "This component does not accept finalfigureexports/records/visualembedding or freeze finaldeliveryhashes."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  }
+}

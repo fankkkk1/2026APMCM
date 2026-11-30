@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "seconds": 3.7748600999984774,
+  "warnings": [],
+  "code_sha256": "854f4ed54de68f83aadeb6e9db4088327ec8bbd134731f46ce3a1af8792a5d63",
+  "training_heat_ids": [
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02059",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "blind_labels_used": false,
+  "feature_configuration": "median5_ema4_20_60_fixed93",
+  "horizon_s": 0,
+  "scope": "Blind candidate receiver curves and marginal coverage only; no true accuracy or source emission claim"
+}

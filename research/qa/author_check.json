@@ -1,0 +1,401 @@
+{
+  "status": "PASS",
+  "date": "2026-11-16 Asia/Shanghai",
+  "document_sha256": {
+    "题目分析报告.md": "c74e1c460621a3e66cd01ae9ba6e53f3743a08f6638b6648d94314df16a94a76",
+    "术语表格.md": "cdd90c0bd0ff0cef7dc5ec8aa617de52e7e984f600e3fbfbb053a5e0185d59e5"
+  },
+  "checked": 95,
+  "samples": 12,
+  "official_award_matches": 9,
+  "structure_only_award_unverified": 3,
+  "errors": [],
+  "checks": [
+    {
+      "check": "file-hash:APMCM2026-rules",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM-handbook",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM2021-A-2102970",
+      "passed": true
+    },
+    {
+      "check": "file-hash:CUMCM2023-A-092",
+      "passed": true
+    },
+    {
+      "check": "file-hash:CUMCM2023-B-226",
+      "passed": true
+    },
+    {
+      "check": "file-hash:CUMCM2023-C-050",
+      "passed": true
+    },
+    {
+      "check": "file-hash:CUMCM2024-A-016",
+      "passed": true
+    },
+    {
+      "check": "file-hash:CUMCM2024-B-159",
+      "passed": true
+    },
+    {
+      "check": "file-hash:CUMCM2024-C-038",
+      "passed": true
+    },
+    {
+      "check": "file-hash:MCMICM2024-A-2400996",
+      "passed": true
+    },
+    {
+      "check": "file-hash:COMAP2024-A-awards",
+      "passed": true
+    },
+    {
+      "check": "file-hash:MCMICM2024-C-2401298",
+      "passed": true
+    },
+    {
+      "check": "file-hash:COMAP2024-C-awards",
+      "passed": true
+    },
+    {
+      "check": "file-hash:MCMICM2025-C-2500759",
+      "passed": true
+    },
+    {
+      "check": "file-hash:COMAP2025-C-awards",
+      "passed": true
+    },
+    {
+      "check": "file-hash:MCMICM2025-F-2504223",
+      "passed": true
+    },
+    {
+      "check": "file-hash:COMAP2025-F-awards",
+      "passed": true
+    },
+    {
+      "check": "file-hash:GMCM2024-E-24102870008",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM2021-final-awards",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM2025-final-awards",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM2025-A-25302425",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM2025-B-25304268",
+      "passed": true
+    },
+    {
+      "check": "file-hash:APMCM2025-C-25301412",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S01",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S01",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S01",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S02",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S02",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S02",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S03",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S03",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S03",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S04",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S04",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S04",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S05",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S06",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S07",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S08",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S08",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S08",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S09",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S09",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S09",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S10",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S10",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S10",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S11",
+      "passed": true
+    },
+    {
+      "check": "award-control-id:S11",
+      "passed": true
+    },
+    {
+      "check": "award-designation-near-id:S11",
+      "passed": true
+    },
+    {
+      "check": "page-bounds:S12",
+      "passed": true
+    },
+    {
+      "check": "gmcm-official-match",
+      "passed": true
+    },
+    {
+      "check": "sample-count",
+      "passed": true
+    },
+    {
+      "check": "verified-award-count",
+      "passed": true
+    },
+    {
+      "check": "official-duration",
+      "passed": true
+    },
+    {
+      "check": "nonempty:题目分析报告.md",
+      "passed": true
+    },
+    {
+      "check": "no-latex-delimiters:题目分析报告.md",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/APMCM2021-A-2102970.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/APMCM2025-A-25302425.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/APMCM2025-B-25304268.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/APMCM2025-C-25301412.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/CUMCM2023-A-092.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/CUMCM2023-B-226.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/CUMCM2023-C-050.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/MCMICM2024-A-2400996.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/MCMICM2024-C-2401298.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/MCMICM2025-C-2500759.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/MCMICM2025-F-2504223.pdf",
+      "passed": true
+    },
+    {
+      "check": "local-link:research/pdfs/GMCM2024-E-24102870008.pdf",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S01",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S02",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S03",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S04",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S05",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S06",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S07",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S08",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S09",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S10",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S11",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:题目分析报告.md:S12",
+      "passed": true
+    },
+    {
+      "check": "nonempty:术语表格.md",
+      "passed": true
+    },
+    {
+      "check": "no-latex-delimiters:术语表格.md",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S01",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S02",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S03",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S04",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S05",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S06",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S07",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S08",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S09",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S10",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S11",
+      "passed": true
+    },
+    {
+      "check": "sample-referenced:术语表格.md:S12",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "targeted reading, not full paper audit or numerical reproduction",
+    "APMCM 2025 handbook excerpts may omit original appendices",
+    "no 2026 November English problem statement yet",
+    "hybrid theoretical search returned no usable records; excluded as evidence"
+  ]
+}

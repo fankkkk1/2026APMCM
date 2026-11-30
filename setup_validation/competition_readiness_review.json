@@ -1,0 +1,151 @@
+{
+  "checked_at": "2026-11-17T22:23:38.816707+08:00",
+  "scope": "Precompetition readiness audit; not a completed competition solution or submission",
+  "environment": "PASS_FOR_TESTED_COMMON_WORKFLOWS",
+  "formal_submission_status": "NOT_READY",
+  "environment_checks": {
+    "overall": "PASS",
+    "total": 14,
+    "rerun_this_turn": [
+      "module_imports",
+      "optimization_solvers",
+      "developer_tools"
+    ],
+    "module_imports": {
+      "tested": 88,
+      "failed": {}
+    }
+  },
+  "skill_checks": {
+    "installation": "PASS",
+    "runtime": "PASS",
+    "count": 6
+  },
+  "commands_this_turn": [
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 setup_validation\\verify_installation.py",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 setup_validation\\verify_environment.py --only module_imports --only optimization_solvers --only developer_tools",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 competition\\tools\\submission.py preflight",
+      "exit_code": 2,
+      "meaning": "Expected precompetition missing real materials; not a software failure"
+    }
+  ],
+  "previous_pipeline_evidence": {
+    "role_workflow": "PASS",
+    "role_checked_at": "2026-11-17T19:50:18.840574+08:00",
+    "competition_setup": "PASS",
+    "competition_checked_at": "2026-11-16T12:23:36.476688+00:00",
+    "competition_unit_tests": 24,
+    "unit_tests_rerun_this_turn": false,
+    "artifact_hash_checks": [
+      {
+        "path": "competition/templates/APMCM_English_Working_Template.docx",
+        "hash_matches": true
+      },
+      {
+        "path": "competition/validation/APMCM_English_Working_Template.pdf",
+        "hash_matches": true
+      },
+      {
+        "path": "competition/templates/AI_Usage_Working_Template.docx",
+        "hash_matches": true
+      },
+      {
+        "path": "competition/validation/AI_Usage_Working_Template.pdf",
+        "hash_matches": true
+      },
+      {
+        "path": "competition/validation/smoke/synthetic_export_test.docx",
+        "hash_matches": true
+      },
+      {
+        "path": "competition/validation/smoke/synthetic_export_test.pdf",
+        "hash_matches": true
+      }
+    ]
+  },
+  "literature_evidence": {
+    "openalex_validation_status": "PASS",
+    "openalex_http_status": 200,
+    "checked_at": "2026-11-17T22:05:18.961908+08:00",
+    "dual_engine_available": true,
+    "search_checked_at": "2026-11-17T22:06:12.713262+08:00",
+    "network_retested_this_turn": false
+  },
+  "priority_gaps": [
+    {
+      "priority": "P0",
+      "item": "Registration and account readiness",
+      "status": "NOT_VERIFIED",
+      "next": "Team confirms registration/payment/team identity and platform access; do not put login credentials in chat"
+    },
+    {
+      "priority": "P0",
+      "item": "Version and off-device backup",
+      "evidence": "Project has zero Git commits and no configured Git remote; no competition V1 snapshot",
+      "next": "Create a local version baseline and confirm an independent private backup; no backup created or uploaded by this audit"
+    },
+    {
+      "priority": "P0",
+      "item": "AI disclosure records",
+      "evidence": "Preflight reports incomplete tool version and missing AI details PDF",
+      "next": "Record actual tool/version, prompts/replies, adopted content and human changes; follow current organizer rules"
+    },
+    {
+      "priority": "P1",
+      "item": "Real-problem end-to-end rehearsal",
+      "evidence": "Existing successful pipelines are synthetic fixtures; actual competition inputs/results/paper directories are empty",
+      "next": "Use a past problem for timed rehearsal with genuine computed results and the actual export/packaging chain"
+    },
+    {
+      "priority": "AT_RELEASE",
+      "item": "Official problem, team/problem IDs and signed pledge",
+      "evidence": "Preflight reports missing team/problem settings and pledge; actual problem directory is empty",
+      "next": "Download official problem and attachments at release, retain originals, fill real IDs, collect actual signatures"
+    },
+    {
+      "priority": "BEFORE_SUBMIT",
+      "item": "Final documents and team review",
+      "evidence": "Paper, AI PDF, support whitelist, anonymity terms, human review and formal V1 are not ready",
+      "next": "Build from genuine results, review against latest rules and upload fields/size limits, export, check, freeze and manually submit"
+    }
+  ],
+  "official_sources_verified_this_turn": [
+    {
+      "title": "Organizer event page",
+      "url": "https://m.saikr.com/vse/apmcm26",
+      "registration_deadline": "2026-11-25T23:59:00+08:00",
+      "start": "2026-11-26T06:00:00+08:00",
+      "deadline": "2026-11-30T09:00:00+08:00"
+    },
+    {
+      "title": "AI tools rules, issued 2026-11-04",
+      "url": "https://m.saikr.com/contest/notice_detail/50212",
+      "key_requirement": "Core model, algorithm design/solution and result analysis must be independently completed by the team; AI auxiliary use must be disclosed"
+    },
+    {
+      "title": "Competition rules notice",
+      "url": "https://m.saikr.com/contest/notice_detail/49353",
+      "note": "Official notice and attachment entry rechecked; existing local PDF/text retained; PDF not re-downloaded this turn"
+    }
+  ],
+  "optional_not_required_now": [
+    "MATLAB specialized toolboxes, conditional on chosen model",
+    "GPU/CUDA, conditional on workload and available hardware",
+    "Additional plotting packages; current MATLAB-native helpers already exist"
+  ],
+  "software_installed_or_upgraded": false,
+  "uploaded": false,
+  "independent_modeling_stage_QA": "Not applicable to environment audit; no M1/P1/P2/W1/W2 competition stage claimed",
+  "read_skill_entries": [
+    "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\使用指南.md",
+    "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\references\\交付与截止时间协议.md"
+  ]
+}

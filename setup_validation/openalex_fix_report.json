@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-17T22:07:11.291033+08:00",
+  "root_cause": "Shared-IP anonymous daily OpenAlex budget exhausted",
+  "resolution": "Use the user-provided personal OpenAlex API key from local Windows DPAPI storage",
+  "credential_storage": "Windows DPAPI; private directory ignored by Git",
+  "credential_in_chat_or_command_arguments": false,
+  "search_exit_code": 0,
+  "engine_health": {
+    "openalex": {
+      "api_key_configured": true,
+      "credential_source": "windows_dpapi",
+      "attempts": 1,
+      "http_status": 200,
+      "status": "PASS",
+      "parsed_records": 15
+    },
+    "anysearch": {
+      "status": "PASS",
+      "route": "academic.paper",
+      "parsed_records": 10,
+      "note": "Candidate metadata only. Verify authors/year/venue on DOI or publisher pages before citation."
+    }
+  },
+  "search_statistics": {
+    "openalex_total": 15,
+    "anysearch_total": 10,
+    "cross_validated": 1,
+    "openalex_unique": 13,
+    "anysearch_unique": 7,
+    "filtered_irrelevant": 3,
+    "collapsed_duplicates": 0
+  },
+  "cross_validated_dois": [
+    "10.1109/4235.996017"
+  ],
+  "unit_tests": {
+    "count": 5,
+    "passed": 5,
+    "exit_code": 0,
+    "includes": [
+      "DPAPI encrypted roundtrip",
+      "Authorization header and no secret in diagnostics",
+      "daily budget exhaustion not retried",
+      "Retry-After respected for short throttling",
+      "authentication failure not retried"
+    ]
+  },
+  "software_installed_or_upgraded": false,
+  "source_sha256": {
+    "setup_validation\\openalex_access.py": "49b9dd7eaf5543539961cb2c43f2ae46da34bdf118942e93658dba6736fdfc35",
+    "setup_validation\\search_role_literature.py": "da97358f048823530140a843ec1aef1c24b152a0b88df1145557085d4ddd2c17",
+    "setup_validation\\test_openalex_access.py": "6f654d13b94b661e2770d249b37b8c228285d8aa9f5c78bd665249983af29a5b"
+  }
+}

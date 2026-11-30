@@ -1,0 +1,47 @@
+{
+  "notice": "Export completed with explicit settings. This report does not establish visual, accessibility, scientific-integrity, or journal-submission compliance.",
+  "outputs": [
+    {
+      "format": "png",
+      "kind": "raster",
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\figure_export_demo.png",
+      "size_bytes": 81473
+    },
+    {
+      "format": "svg",
+      "kind": "vector-container",
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\figure_export_demo.svg",
+      "size_bytes": 20184
+    }
+  ],
+  "provenance": {
+    "purpose": "deterministic export smoke test",
+    "raw_data": "analytical sin/cos values generated in code",
+    "transformations": [
+      "none"
+    ]
+  },
+  "schema_version": "1.0",
+  "settings": {
+    "bbox_inches": null,
+    "dpi": 300.0,
+    "facecolor": "white",
+    "figure_size_inches": [
+      3.5,
+      2.5
+    ],
+    "font_mode": "truetype",
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "pad_inches": 0.1,
+    "tiff_rgb": false,
+    "transparent": false
+  },
+  "versions": {
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0"
+  },
+  "warnings": []
+}

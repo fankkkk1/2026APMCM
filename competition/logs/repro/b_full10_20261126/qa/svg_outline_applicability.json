@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_project_figure_format_applicability",
+  "status": "PASS_WITH_DOCUMENTED_LIMITATION",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T08:55:07.802170+00:00",
+  "question": "May9MATLAB-native outlinedSVGs be accepted under the project figure contract while originalstrictresult remainsFAIL?",
+  "decision": "Yes for the projectrender/sourceintegrity check, with explicitSVGtexteditability limitation. The originalstrictFAIL remains accurate for its literaltext-node requirement and is not converted toPASS.",
+  "basis": [
+    {
+      "path": "competition/绘图规定.md",
+      "sections": [
+        "I:MATLABactualdrawingandexport",
+        "III:source/transform/export/caption/reviewtrace",
+        "IV:SVGplus300DPI PNG,dimensions/fonts/vectorinspection",
+        "VI:projectadaptation;upstreamreferencesnotwholesaleinstructions"
+      ],
+      "interpretation": "No requirement that everySVGlabel must be atextnode; actualvisualcontent,vectorintegrity,source/inputtraceandfinalsizeQA are required."
+    },
+    {
+      "path": "C:/Users/DELL/.codex/skills/math-modeling/tools/figure/references/chart-types/flowchart.md",
+      "interpretation": "SpecificeditableSVGflowchartpreference is not an exception needed here: all4flowchartSVGs containtextnodes; all9outlinedSVGs areQ2dataplots."
+    },
+    {
+      "path": "C:/Users/DELL/.codex/skills/math-modeling/references/roles/编程手/scripts/figure_audit.py",
+      "function": "_svg_metadata and audit_figure_directory",
+      "interpretation": "Literalcountof<text>elements; count0=>FAIL. This detectsSVGtexteditability, not labelvisibility,pathequivalence,sourceeditabilityoractualscientificcorrectness."
+    }
+  ],
+  "independent_evidence": {
+    "svg_count": 35,
+    "svg_image_elements": 0,
+    "outlined_svg_count": 9,
+    "outlined_svg_path_counts": [
+      94,
+      99,
+      97,
+      98,
+      119,
+      101,
+      121,
+      100,
+      101
+    ],
+    "direct_svg_visual": "All9SVGs independently rendered directly withPyMuPDF asQAviewrasters, all9seenin3contacts andrelationsfigureseenfullsize; axislabels/ticks/panels/titles/legendssurviveasvisiblevectorpaths.",
+    "native_matlab_figs": "Read-onlyMATLABR2026binspectionofall35FIGs, none saved/reexported. AllcontainnonemptynativeeditableTextorannotationStringobjects. For9affectedSVGs correspondingFIGs contain13or18nonemptyText/legendobjects,fontsize>=7.5pt.",
+    "scientific_outputs": "Actualv4PDF pages inspected; suppliedsource.m/data andpairedPNG/PDF preserved. No dummyhiddenSVGtextwasadded."
+  },
+  "limitations": [
+    "The9SVGs do not retaincharacter-leveltextselection/search/fontreplacement/labeltextediting; do not calltheirSVGtextfullyeditable.",
+    "EditlabelsusingthecorrespondingnativeFIGorMATLAB.mandrerender;thisrestoressourceediting,butdoesnotretroactivelymakecurrentSVGglyphpaths<text>.",
+    "OriginalupstreamstrictFAILmustremainarchivedwithitsdiagnostic;projectadaptedresultmustbenamedseparately.",
+    "Ifafutureexplicitvenue/usercontractrequireseditabletextinsideSVGitself,thisadaptationdoesnotsatisfythatrequirement.",
+    "Thisformatdecisiondoesnotwaiveanyrealvisual/data/provenancefaultorcompletefinalP2recordbinding."
+  ],
+  "snapshots": [
+    {
+      "path": "competition/绘图规定.md",
+      "sha256": "3f5a6fd2f24171329f2aa45f67b5ed43f26ad9f0b0ad7121b366f455096fd03b"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/figure_audit.json",
+      "sha256": "760f934a46f7b904fd89c4cc54a2937ded150353713fb2c71111a46fbdf39b6b"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/svg_representation/structure_and_render.json",
+      "sha256": "3520aa99d90d5295a04630e24dc7272de64b035de259226dd59cf1d700e8f77e"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/inspect_native_fig_text.m",
+      "sha256": "379e4725b14a3dcc810283e83fdc092e75a14b7c4a1912084224c8b477e7eeb8"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/native_fig_text_check.json",
+      "sha256": "e99eff512e6d56ad9ab87822897f82c51813ba83aa3db8aeb49f350d46011101"
+    }
+  ],
+  "affected_figures": [
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_relations.svg",
+      "sha256": "26aefbc52f0b97a8fdb0256b32430e6c28aa7fc57dc134575def121abbec3fde",
+      "text_nodes": 0,
+      "path_nodes": 94,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_relations.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6B03205.svg",
+      "sha256": "51549be24d80b3e234fbb39781962e1625259280ebf90b6dcdc49a4f8f60002a",
+      "text_nodes": 0,
+      "path_nodes": 99,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6B03205.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6B03270.svg",
+      "sha256": "90d83638aee10e556e803002e200a3239c5a7144609778120c281c99280c30a1",
+      "text_nodes": 0,
+      "path_nodes": 97,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6B03270.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6B03271.svg",
+      "sha256": "bd5a5d2ff10a26bb6d4d364c86c68e871f9bb108d299950eaceb1b855b60ebcb",
+      "text_nodes": 0,
+      "path_nodes": 98,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6B03271.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6C02058.svg",
+      "sha256": "f88b163d9e24f9c816046a6bf42cbb480333439a2435dfdfa6aae1e5f27e6543",
+      "text_nodes": 0,
+      "path_nodes": 119,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6C02058.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6C02059.svg",
+      "sha256": "23ce4fb722a233fe89945c4ec197ff47e01e98f5a3e3bc234a95b7460a08a6b5",
+      "text_nodes": 0,
+      "path_nodes": 101,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6C02059.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6C02060.svg",
+      "sha256": "780fae3d435eeaef797300f7ea76ffb01e313549305e7368b14ea5dd3572317d",
+      "text_nodes": 0,
+      "path_nodes": 121,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6C02060.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6C02107.svg",
+      "sha256": "20a730744e48925130ea60940ce1a4dbcc6e84543b1d7356a506e47e13bac6c1",
+      "text_nodes": 0,
+      "path_nodes": 100,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6C02107.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    },
+    {
+      "svg": "competition/figures/b_full10_20261126/result_q2_six_6C02108.svg",
+      "sha256": "e7c6160a9c056be8c24b589523163e376c51e90712ff130829d45d5e1be68c75",
+      "text_nodes": 0,
+      "path_nodes": 101,
+      "image_nodes": 0,
+      "rendered_directly": "competition/logs/repro/b_full10_20261126/qa/svg_representation/result_q2_six_6C02108.png",
+      "renderer": "PyMuPDF SVG-to-PDF view raster, QA only; scientific SVG unchanged"
+    }
+  ]
+}

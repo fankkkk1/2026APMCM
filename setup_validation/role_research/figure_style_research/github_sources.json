@@ -1,0 +1,111 @@
+{
+  "checked_at": "2026-11-17T22:14:41.536219+08:00",
+  "purpose": "Read-only GitHub figure-style research for MATLAB competition figures",
+  "search_queries": [
+    "MATLAB publication quality plots",
+    "MATLAB-PLOT-CHEAT-SHEET",
+    "gramm MATLAB",
+    "BrewerMap",
+    "SciencePlots"
+  ],
+  "repositories": [
+    {
+      "full_name": "slandarer/MATLAB-PLOT-CHEAT-SHEET",
+      "html_url": "https://github.com/slandarer/MATLAB-PLOT-CHEAT-SHEET",
+      "snapshot_exists": true,
+      "readme_snapshot": "setup_validation\\role_research\\figure_style_research\\slandarer__MATLAB-PLOT-CHEAT-SHEET__README.md",
+      "snapshot_sha256": "fc51190fae9aba8487ea3ebf0046c0bd0734da4a2b58fd8bf0a11bd0f17b5d17",
+      "description": "Latest version of MATLAB-PLOT-CHEAT-SHEET.",
+      "language": "MATLAB",
+      "stargazers_count": 37,
+      "pushed_at": "2024-05-16T15:55:33Z",
+      "archived": false,
+      "default_branch": "main",
+      "license_spdx": "BSD-3-Clause"
+    },
+    {
+      "full_name": "mathworks/visualization-cheat-sheet",
+      "html_url": "https://github.com/mathworks/visualization-cheat-sheet",
+      "snapshot_exists": true,
+      "readme_snapshot": "setup_validation\\role_research\\figure_style_research\\mathworks__visualization-cheat-sheet__README.md",
+      "snapshot_sha256": "8a35444e67d61c04633e1466668aec750f28fe9ca50dc86a72d5835119983641",
+      "description": "This repo provides a cheat sheet which contains essential tips in creating plots in MATLAB.",
+      "language": null,
+      "stargazers_count": 66,
+      "pushed_at": "2023-03-10T06:27:41Z",
+      "archived": false,
+      "default_branch": "main",
+      "license_spdx": null
+    },
+    {
+      "full_name": "piermorel/gramm",
+      "html_url": "https://github.com/piermorel/gramm",
+      "snapshot_exists": true,
+      "readme_snapshot": "setup_validation\\role_research\\figure_style_research\\piermorel__gramm__README.md",
+      "snapshot_sha256": "04af37b6c6ccdbe4ee4978eb5d33d23b6c1c58fb3843ccbb06688349d7e5e397",
+      "description": "Gramm is a complete data visualization toolbox for Matlab. It provides an easy to use and high-level interface to produce publication-quality plots of complex data with varied statistical visualizations. Gramm is inspired by R's ggplot2 library.",
+      "language": "MATLAB",
+      "stargazers_count": 828,
+      "pushed_at": "2026-11-17T08:01:20Z",
+      "archived": false,
+      "default_branch": "master",
+      "license_spdx": "MIT"
+    },
+    {
+      "full_name": "masumhabib/PlotPub",
+      "html_url": "https://github.com/masumhabib/PlotPub",
+      "snapshot_exists": true,
+      "readme_snapshot": "setup_validation\\role_research\\figure_style_research\\masumhabib__PlotPub__README.md",
+      "snapshot_sha256": "f2cd67196c1f4dfd7f20fb60a34d377cf317fb22323410edb9a3c903ecfa4915",
+      "description": "Publication quality plot in MATLAB. ",
+      "language": "MATLAB",
+      "stargazers_count": 298,
+      "pushed_at": "2021-10-08T21:47:30Z",
+      "archived": false,
+      "default_branch": "master",
+      "license_spdx": "BSD-2-Clause"
+    },
+    {
+      "full_name": "DrosteEffect/BrewerMap",
+      "html_url": "https://github.com/DrosteEffect/BrewerMap",
+      "snapshot_exists": true,
+      "readme_snapshot": "setup_validation\\role_research\\figure_style_research\\DrosteEffect__BrewerMap__README.md",
+      "snapshot_sha256": "ae226b5862d4ab9e577d680afee06abbaac0b0bd3f6baf388ebad715d404ad80",
+      "description": "[MATLAB] The complete palette of ColorBrewer colormaps. Simple selection by scheme name and map length.",
+      "language": "MATLAB",
+      "stargazers_count": 138,
+      "pushed_at": "2026-11-09T12:27:52Z",
+      "archived": false,
+      "default_branch": "master",
+      "license_spdx": "Apache-2.0"
+    },
+    {
+      "full_name": "garrettj403/SciencePlots",
+      "html_url": "https://github.com/garrettj403/SciencePlots",
+      "snapshot_exists": true,
+      "description": "Matplotlib styles for scientific plotting",
+      "language": "Python",
+      "stargazers_count": 9414,
+      "pushed_at": "2026-06-23T07:51:51Z",
+      "archived": false,
+      "default_branch": "master",
+      "license_spdx": "MIT",
+      "readme_snapshot": "setup_validation\\role_research\\figure_style_research\\garrettj403__SciencePlots__README.md",
+      "snapshot_sha256": "8eb4bf05f86daa3b6987b8546efbd5b1ef862fcc7f0992463e79871268369486",
+      "readme_url": "https://github.com/garrettj403/SciencePlots/blob/master/README.md"
+    }
+  ],
+  "installed_or_upgraded": false,
+  "third_party_source_executed": false,
+  "additional_primary_references": [
+    {
+      "title": "Nature research figure guide: preparing figures",
+      "url": "https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/"
+    },
+    {
+      "title": "The misuse of colour in science communication",
+      "url": "https://www.nature.com/articles/s41467-020-19160-7",
+      "doi": "10.1038/s41467-020-19160-7"
+    }
+  ]
+}

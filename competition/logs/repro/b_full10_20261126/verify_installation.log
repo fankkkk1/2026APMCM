@@ -1,0 +1,22 @@
+{
+  "report": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\installation_check.json",
+  "skills_installed": 6,
+  "versions": {
+    "sympy": "1.14.0",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pandas": "2.3.3"
+  },
+  "checks": {
+    "main_support_files": "PASS",
+    "sympy": "PASS",
+    "scikit-learn": "PASS",
+    "statsmodels": "PASS",
+    "figure_command": 0,
+    "scientific-visualization": "PASS",
+    "pymoo": "PASS"
+  }
+}

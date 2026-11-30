@@ -1,0 +1,27 @@
+{
+  "gate": "P1",
+  "round": 2,
+  "reviewer": "independent b_m1_review subagent",
+  "status": "PASS",
+  "code_sha256": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+  "config_sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef",
+  "report_sha256": "6f1c1c3fbb3eacc928a5a5538b5775ff013a4e5737b9e2089e715ace2d99951a",
+  "independent_command": ".venv/Scripts/python.exe -X utf8 competition/src/b/feasibility.py minimal --output qa_p1_reproduction_v2",
+  "exit_code": 0,
+  "checks": [
+    "Independent strict nine-point-window MAD reproduced candidate 22296/repair10008/coherent11/saturated100 counts",
+    "Raw prediction columns map exactly to nonnegative values",
+    "Two reproduction CSV files byte-identical",
+    "Flow positivity and derivative/integral units",
+    "Constructed lag orientation 12s recovered",
+    "Future optical changes do not alter past features",
+    "Eight-heat train and completely held-out ninth heat, blind targets unused"
+  ],
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "limits": [
+    "Single heat implementation check is not nine-heat generalization",
+    "No known clean spectral truth or actual transport-delay truth"
+  ]
+}

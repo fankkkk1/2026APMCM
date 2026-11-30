@@ -1,0 +1,684 @@
+{
+  "status": "PASS_FINAL_DELIVERY_CHECKS",
+  "created_utc": "2026-11-27T01:49:17.114315+00:00",
+  "manifest_artifacts_checked": 43,
+  "pdf_pages": 4,
+  "pdf_visual_review": "Allfourfinalpagesactuallyviewed;formulas/tables/pathsreadable,nocliporobstruction. Newlyrendered150dpipreviewsarepixel-identical.",
+  "pdf_previews": [
+    {
+      "page": 1,
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\p2_final_v1\\page_01.png",
+      "pixel_identical_to_actually_viewed_preview": true
+    },
+    {
+      "page": 2,
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\p2_final_v1\\page_02.png",
+      "pixel_identical_to_actually_viewed_preview": true
+    },
+    {
+      "page": 3,
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\p2_final_v1\\page_03.png",
+      "pixel_identical_to_actually_viewed_preview": true
+    },
+    {
+      "page": 4,
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\p2_final_v1\\page_04.png",
+      "pixel_identical_to_actually_viewed_preview": true
+    }
+  ],
+  "table_checks": [
+    {
+      "table": 1,
+      "data_rows": 6,
+      "status": "PASS"
+    },
+    {
+      "table": 2,
+      "data_rows": 1,
+      "status": "PASS"
+    },
+    {
+      "table": 3,
+      "data_rows": 6,
+      "status": "PASS"
+    },
+    {
+      "table": 4,
+      "data_rows": 2,
+      "status": "PASS"
+    }
+  ],
+  "recommendation_route_table": "Manuallyreviewedthreequestioncoverage;correctinherited/newboundaries",
+  "prose_checks": [
+    {
+      "label": "Measuredcensoringfacts",
+      "checked_values": [
+        "14805",
+        "12767",
+        "25",
+        "86.234%"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "InheritedM3alterations",
+      "checked_values": [
+        "53"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "InheritedPearsonranges",
+      "checked_values": [
+        "-0.199",
+        "0.249",
+        "0.537",
+        "0.930",
+        "0.992",
+        "0.999",
+        "0.958",
+        "0.985"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "Integratedgassharerange",
+      "checked_values": [
+        "63.80%",
+        "72.68%"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "FrozenonsetMAE",
+      "checked_values": [
+        "3.214",
+        "7.067"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "Clockalignmentmacroerrors",
+      "checked_values": [
+        "3.448",
+        "12.662",
+        "3.034",
+        "10.704"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "SelectorR2andworstheat",
+      "checked_values": [
+        "0.8290",
+        "0.8856",
+        "3.2902",
+        "10.7715"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "Selectorrelativemacrochanges",
+      "checked_values": [
+        "2.17%",
+        "0.68%"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "Actualheatwinrates",
+      "checked_values": [
+        "4/10",
+        "6/10"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "FinalalltenCVchoice",
+      "checked_values": [
+        "0.945804",
+        "0.982857"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "PureopticalR2",
+      "checked_values": [
+        "0.5326",
+        "0.6002"
+      ],
+      "status": "PASS"
+    },
+    {
+      "label": "AdverseopticaldomainR2",
+      "checked_values": [
+        "-1.042",
+        "-0.214"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "final_four_key_inference": [
+    {
+      "heat": "6B03205",
+      "rows": 1479,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6B03206",
+      "rows": 1311,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6B03270",
+      "rows": 1413,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6B03271",
+      "rows": 1420,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6C02057",
+      "rows": 775,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6C02058",
+      "rows": 1343,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6C02059",
+      "rows": 1555,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6C02060",
+      "rows": 1373,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6C02107",
+      "rows": 1459,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    },
+    {
+      "heat": "6C02108",
+      "rows": 1461,
+      "input_keys": [
+        "intensity",
+        "oxygen_m3",
+        "time_s",
+        "wavelength_nm"
+      ],
+      "prefix_lengths": [
+        1,
+        21,
+        101
+      ],
+      "max_difference": 0
+    }
+  ],
+  "all_data_models_not_scored_for_training_accuracy": true,
+  "M1_contract_addendum": "PASS: archivedacceptedv7contracthashisretained;finalmethodskeepthesameQ1/Q2/Q3assumptionsandselectionrule,addexactsource-equivalentbrightnessformulaandverifiedresultsonly.",
+  "reproduction": {
+    "independent_full_core_actual": "full_qc_v1exit0",
+    "independent_summary_evidence": "Alleightsummarytablesindependentlyrebuiltandcompared",
+    "public_wrapper": "StaticallyreviewedcorrectROOT,newnameguardsandsequentialsamecore+summarysubcommands",
+    "author_wrapper_actual_output": "Savedfulland8summaryCSVsexactlyequalvalidatedresults;authorreportedactualexit0",
+    "repeated_full_refit_avoided": "Parentrequestedcompositioncheckafteractualindependentfullreplay,so no thirdsuccessfulidenticalfulltrainingrun isclaimed",
+    "actual_existing_name_probe": {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\reproduce_integration.py",
+        "--name",
+        "full_v1"
+      ],
+      "exit_code": 1,
+      "safely_rejected": true
+    }
+  },
+  "runtime_input_hashes": 10,
+  "runtime_dependencies_checked": 6,
+  "source_snapshots": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\summarize_integration.py",
+      "sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\reproduce_integration.py",
+      "sha256": "d4202083df3cc84ffc0fb5649c92b8b9acbc989451043900f0f3f846388af8bf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\P2_result.json",
+      "sha256": "a549111256c13fae6a3875862600448e950700f2285f037dff974bfca89d88a2"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\executed_integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\inference_checks.json",
+      "sha256": "77441f96e3611ddcb5ad69c7af651be97e9e9d55fba6bcd086df41718dcf5b39"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\new_heat_models.joblib",
+      "sha256": "6212c553f0dd0c816e2e65c17a1e75ec8b9da63d757f2d94974d1307a79a41b6"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\per_heat_metrics.csv",
+      "sha256": "3257f7147646338274f922344110c2cf6fa80a4767158d17dd2c7fa87ef211f1"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\replay.json",
+      "sha256": "131bd3c2838c37a48203c53afa198b5739459c7521bf15fb7cfa4b371f40d490"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\run.json",
+      "sha256": "8395f9b04c97f87a2f591747b31d1505fe31bdec99112688b7b45481af81330d"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\all_macro_metrics.csv",
+      "sha256": "6555584c2f46fe4cdb74226c4bc7d1a066583eea5a02da41e4a0c646d6f0f2af"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\inherited_integrity.json",
+      "sha256": "932eca32d7163f6d5eb4a89f396adcc57dfecd451b504c78da69b5c8eac566fb"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\paired_oxygen_comparison.csv",
+      "sha256": "32d7b88733696a065d6241ccb9d7e881b63ac3e4932bb2b2975eecc66e339798"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_metrics.csv",
+      "sha256": "4d78f9e1d40875c3ad247e24003a3e4cb161533a3fca8f25ec21bd3161071597"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_per_heat.csv",
+      "sha256": "f828978fed028fe4fa9363492c61fd1b64ca16375a1a55392bef01cd57ba2707"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_apparent_delay_scenarios.csv",
+      "sha256": "a3adf96b884e66d9a25f2e76aedcb5d1a8d7138cca1ea73f7a1487d639263235"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_relationship_ranges.csv",
+      "sha256": "5d41945a15bb3c2e6711d702e8692d9b014bc15d055d8c9b143865b95ee85caf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_totals_by_heat.csv",
+      "sha256": "6ea7d677acedec4a33b81677a7ecf54899f255c85c0eed856b4a707fc33f189f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\selected_inputs.csv",
+      "sha256": "b4d94f207f611cbaac722ca823bdaf133d209d3a34f57874e15daa466aec8eca"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\summary.json",
+      "sha256": "4b44ed5564a2b525116f7aaef87f9a13df8790e344c1b0624e7b37b7ebf57a36"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\summarize_integration.py",
+      "sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\integration_manifest.json",
+      "sha256": "6df39f3624ef5e8cb7ea169cb21397d74e9d99eea975594bab5dba176b5df7bf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\B_integrated_notation_notation_contract_v2.md",
+      "sha256": "a47821cc20bfacbde6ca365f59024b4b5d5cb9639f0246a97ab50f6bac3077fc"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\B_integrated_solution_integrated_v3.md",
+      "sha256": "e2de2190c462a74cf9e8451f7dc565981a89b8e3fcd8290fcd19d5d24db3110f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\model_contract_accepted_v7.md",
+      "sha256": "51175f58e328dab84f6968872a20c89ab2f6f2aecfda9628972746e9de14683f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_adaptation_integrated_v3.json",
+      "sha256": "745bbdf2a4193b741e04ab279154f713518d01dd6e0232801627b589ee66b10c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_adaptation_notation_contract_v2.json",
+      "sha256": "4903e75bee6fa66d18766af4ecd903b4e8b3392d1632e9c6488333d6ff77d1fa"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_command_integrated_v3.log",
+      "sha256": "6de7b6981bb2dc9f448fc9ef1f5fa6a500329ca5011721869eee6b576218cc59"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_command_notation_contract_v2.log",
+      "sha256": "d8b1b7b2e068963888954be4f4a1446a5438fcf9733a7a840d11b06bf926a412"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_driver_integrated_v3.py",
+      "sha256": "25910e96b744c92fea031ebd54facc874a2e900f76d69bdbd82e05d55d7c767a"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_driver_notation_contract_v2.py",
+      "sha256": "82759f74d865eb7e40febdd18d65e77d1b04340bd7bbef459dcb912955c5d218"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_integrated_v3.json",
+      "sha256": "bc54b07ffd8229dc665a2e262d74eafa64b33c8a10320802af4581010e99e791"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\render_notation_contract_v2.json",
+      "sha256": "54525b0961958853b338221c7c2a29d1b4318b1302fa7b8a241fd94e6143cd07"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_notation_notation_contract_v2.pdf",
+      "sha256": "b77593dcd24456e24b40054772ea5e513b605a484cf4f743b42f01998976f2ea"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_solution_integrated_v3.pdf",
+      "sha256": "de1eefb09001e3d4acd8e748ed9a3b4588a1cbaab7021070f823d655d69f4354"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\复现清单.json",
+      "sha256": "852635699b503133e0dc38292eeaf4a27fb4c23a13a117a53373a97baa264d79"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\inspect_research_pdf.py",
+      "sha256": "d5adfd9bb3f37237df9588040d6a3c2252bce4893f86f5c236ff32d48b0b1e5d"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\package_integration.py",
+      "sha256": "a2fa578d450292a8d6391ec4ef7da8d6fdcff0496f95b364443e9c19c40f9535"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\render_research.py",
+      "sha256": "a91658779fb06246d74c6711c853bce8c82321f361806802c6af77d5408a1916"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\reproduce_integration.py",
+      "sha256": "d4202083df3cc84ffc0fb5649c92b8b9acbc989451043900f0f3f846388af8bf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\术语表格.md",
+      "sha256": "a67a80c08d361a92126dece67ecbb5c111d4147bc577974471e1d24e1850415e"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\模型与结果使用说明.md",
+      "sha256": "6dfa9c479b9487b4a9d3d80823e48d12a748e09883bf45248f1ed763a98c985f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\题目分析报告.md",
+      "sha256": "9241042dc3fc5196641043835b07d33d4f6a0c8390e709417b5acc54ff46d530"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v3\\page_01.png",
+      "sha256": "37c494734cc65ad8a7463dd8c2c91b52ea19450e97c0ae613c6dd1dbd0eb4652"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v3\\page_02.png",
+      "sha256": "c79c335cf9d5a5622d172d771777a07d9c9024663dfbfb64ea129837635a5d73"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v3\\page_03.png",
+      "sha256": "1b0d73fa85727d768a27e85e4089efcbe64bd576cfd399af9559a7914e097223"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v3\\page_04.png",
+      "sha256": "9fd5a6e930f09a240e30d3e841752411d6a09e46c2ef876f60eb6a32f5521f63"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_macro_metrics.csv",
+      "sha256": "d465c503e362051ca075dbad4a44023b02aac92cfe610caccf22c687ac596712"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\measurement_domain_v1\\wavelength_and_cap_audit.csv",
+      "sha256": "657d3779313b8e6408b65abaf76adfce8409532c869fba78111a032f4f9d09e4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\natural_gain_totals.csv",
+      "sha256": "f1f918e4427661dc5eef1abc1e1c7a5e73ecbc29efe180bbe57a9c58f4a368e6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\early_flow_origin_sensitivity.csv",
+      "sha256": "b394c429597b1c6d7b21160bad1c28a776335e655fec5af453e6b634ec2ed603"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\macro_metrics.csv",
+      "sha256": "12925c8653616f4912da89f634b4ed3c4d8aeaa00de6c23a248be8c39e99d81d"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\run.json",
+      "sha256": "3cc48f64d8bdfbddd9ff2a06064a511a47a74c3433eebf37b1564449c0f2607a"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\per_heat_metrics.csv",
+      "sha256": "3257f7147646338274f922344110c2cf6fa80a4767158d17dd2c7fa87ef211f1"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\all_macro_metrics.csv",
+      "sha256": "6555584c2f46fe4cdb74226c4bc7d1a066583eea5a02da41e4a0c646d6f0f2af"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\primary_metrics.csv",
+      "sha256": "4d78f9e1d40875c3ad247e24003a3e4cb161533a3fca8f25ec21bd3161071597"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\primary_per_heat.csv",
+      "sha256": "f828978fed028fe4fa9363492c61fd1b64ca16375a1a55392bef01cd57ba2707"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\paired_oxygen_comparison.csv",
+      "sha256": "32d7b88733696a065d6241ccb9d7e881b63ac3e4932bb2b2975eecc66e339798"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\selected_inputs.csv",
+      "sha256": "b4d94f207f611cbaac722ca823bdaf133d209d3a34f57874e15daa466aec8eca"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\q2_relationship_ranges.csv",
+      "sha256": "5d41945a15bb3c2e6711d702e8692d9b014bc15d055d8c9b143865b95ee85caf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\q2_totals_by_heat.csv",
+      "sha256": "6ea7d677acedec4a33b81677a7ecf54899f255c85c0eed856b4a707fc33f189f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\q2_apparent_delay_scenarios.csv",
+      "sha256": "a3adf96b884e66d9a25f2e76aedcb5d1a8d7138cca1ea73f7a1487d639263235"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1_summary\\summary.json",
+      "sha256": "a548570592daa131f7d3294512b5da794435468741770de26eff208c7ae72596"
+    }
+  ],
+  "scope": "Chineseintegratedtechnicalsolution/frozenauthorartifacts,currentresultsandinference. Noscientificfigurewasnewlydrawn;futureformalEnglishpaper,newM3ten-heat3Dexportsandsubmissionoutsideacceptance."
+}

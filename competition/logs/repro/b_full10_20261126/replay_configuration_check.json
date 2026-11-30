@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "mode": "configuration_and_commands_only",
+  "model_refits_performed": false,
+  "heats": 10,
+  "records": 13589,
+  "steps": 11,
+  "commands": [
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\audit_gas_quality.py"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\oxygen_replay.py",
+      "all"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_gas.py",
+      "evaluate",
+      "--output",
+      "gas_offline_v1"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_dynamics.py",
+      "evaluate",
+      "--output",
+      "onset_local_v1"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_featurebank.py",
+      "evaluate",
+      "--output",
+      "featurebank93_v1"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_clock.py",
+      "evaluate",
+      "--output",
+      "clock_expanded_v2"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_prediction.py",
+      "evaluate",
+      "--output",
+      "causal_coarse_v1",
+      "--horizons",
+      "0",
+      "20"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_fusion.py",
+      "evaluate",
+      "--output",
+      "fusion_fixed_v1"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\refinement_prediction.py",
+      "horizon",
+      "--output",
+      "common_horizon_v1",
+      "--source",
+      "causal_coarse_v1"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\add_horizon_oxygen.py",
+      "all"
+    ],
+    [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\src\\b\\source_b_full10_replay_20261126_085850\\summarize_outputs.py"
+    ]
+  ]
+}

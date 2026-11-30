@@ -1,0 +1,91 @@
+{
+  "seed": 20261126,
+  "dt_s": 0.5,
+  "blind_heat": null,
+  "threads": 4,
+  "spectral_grid_nm": {
+    "min": 341,
+    "max": 1023,
+    "step": 1
+  },
+  "spectral_features": "log1p of current interpolated intensity plus specified past values; no future processing",
+  "lags_s": [
+    0,
+    2,
+    5,
+    10
+  ],
+  "pls_components_candidates": [
+    4,
+    8,
+    12
+  ],
+  "pls_max_iter": 300,
+  "pls_tol": 1e-06,
+  "forecast_horizons_s": [
+    0,
+    10,
+    20,
+    30,
+    60
+  ],
+  "bounded_first_horizons_s": [
+    0,
+    20
+  ],
+  "single_holdout_for_P1": "6C02059",
+  "outer_validation": "leave one labeled heat out",
+  "inner_validation": "3-fold GroupKFold on remaining heats",
+  "nonnegative_map": "componentwise max(0,prediction), fixed for all models",
+  "flow_spline_degree": 3,
+  "flow_knot_spacing_s": 10,
+  "flow_knot_candidates_s": [
+    5,
+    10,
+    20
+  ],
+  "flow_penalty": 0.001,
+  "flow_penalty_candidates": [
+    1e-05,
+    0.001,
+    0.1
+  ],
+  "flow_scale_C": "median strictly positive observed oxygen increment; floor 0.01 m3; numerical update scale, not noise SD",
+  "flow_scale_q": "scale_C/dt; numerical reference, not true measured instantaneous flow",
+  "huber_delta": 1.345,
+  "irls_max_iter": 30,
+  "irls_relative_objective_tolerance": 1e-07,
+  "bounded_lsq_tolerance": 1e-08,
+  "bounded_lsq_max_iter": 300,
+  "hampel_offline_window_samples": 9,
+  "hampel_candidate_threshold": 6,
+  "hampel_MAD_factor": 1.4826,
+  "hampel_scale_floor_intensity": 1,
+  "hampel_role": "candidate mask only, retain original and saturation flags; no automatic truth claim",
+  "lag_window_s": 90,
+  "lag_step_s": 30,
+  "lag_search_s": [
+    0,
+    60
+  ],
+  "lag_step_grid_s": 0.5,
+  "lag_min_source_samples": 61,
+  "lag_min_actual_span_s": 30,
+  "lag_min_raw_updates": 8,
+  "lag_excitation_cv_min": 0.02,
+  "lag_peak_abs_min": 0.3,
+  "lag_near_peak_tolerance": 0.05,
+  "lag_transform": "first differences of smooth oxygen flow and smooth gas flow, Pearson correlation on equal fixed support",
+  "lag_sign": "positive means gas comes later",
+  "regression_family_2": "HistGradientBoostingRegressor on training-only PLS scores and causal summary features; separate per gas",
+  "hgb_initial": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "status": "All ten gas labels available; numerical settings inherited unchanged",
+  "labeled_heats": 10
+}

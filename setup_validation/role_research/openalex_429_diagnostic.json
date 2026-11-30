@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-17T20:05:35.396117+08:00",
+  "status": 429,
+  "headers": {
+    "Date": "Tue, 17 Nov 2026 12:05:35 GMT",
+    "Content-Type": "application/json",
+    "Retry-After": "42865",
+    "X-RateLimit-Cost-Required-USD": "0.001",
+    "X-RateLimit-Credits-Required": "10",
+    "X-RateLimit-Limit": "1000",
+    "X-RateLimit-Limit-USD": "0.1",
+    "X-RateLimit-Onetime-Remaining": "0",
+    "X-RateLimit-Prepaid-Remaining-USD": "0",
+    "X-RateLimit-Remaining": "0",
+    "X-RateLimit-Remaining-USD": "0",
+    "X-RateLimit-Reset": "42865",
+    "Server": "cloudflare"
+  },
+  "body": "{\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request has no API key, so it counts against the free daily budget shared by everyone on your network's IP address, and that budget is used up ($0 remaining; resets at midnight UTC). Use your own key instead: add ?api_key=YOUR_KEY to the URL, or send it as an \\\"Authorization: Bearer YOUR_KEY\\\" header. Keys are free and have their own budget: https://help.openalex.org/api/authentication/ An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\\\"email\\\": \\\"<your user's email>\\\"}; we email them a link, and the key works once they click it.\",\"retryAfter\":42865,\"costUsd\":0.001,\"dailyRemainingUsd\":0,\"prepaidRemainingUsd\":0,\"creditsRequired\":10,\"creditsRemaining\":0,\"onetimeCreditsRemaining\":0}",
+  "api_key_configured": false
+}

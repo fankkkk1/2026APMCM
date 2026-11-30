@@ -1,0 +1,23 @@
+--- 
++++ 
+@@ -38,15 +38,18 @@
+     parser.add_argument("--resamples",type=int,default=1999)
+     parser.add_argument("--batch",type=int,default=128)
+     parser.add_argument("--max-seconds",type=float,default=1800)
++    parser.add_argument("--seed",type=int,default=20261123)
+     parser.add_argument("--groups",type=int,nargs="+",default=[10,30,100])
+     parser.add_argument("--rho",type=float,nargs="+",default=[0.0,0.5,0.9])
+     args=parser.parse_args()
+     if args.output_dir.exists():
+         raise FileExistsError(args.output_dir)
+-    if args.repetitions<2 or args.resamples<99 or args.batch<1 or any(g<2 for g in args.groups) or any(not 0<=r<=1 for r in args.rho):
++    if args.repetitions<2 or args.resamples<99 or args.batch<1 or args.seed<0 or not np.isfinite(args.max_seconds) or args.max_seconds<=0 or any(g<2 for g in args.groups) or any(not 0<=r<=1 for r in args.rho):
+         raise ValueError("Invalid design")
++    if len(set(args.groups))!=len(args.groups) or len({int(round(r*10000)) for r in args.rho})!=len(args.rho):
++        raise ValueError("Duplicate condition or random stream identifier")
+     args.output_dir.mkdir(parents=True)
+-    seed, m, alpha = 20261123, 20, .05
++    seed, m, alpha = args.seed, 20, .05
+     started=dt.datetime.now(dt.timezone.utc).isoformat()
+     clock=time.perf_counter()
+     source_hash=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()

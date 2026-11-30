@@ -1,0 +1,52 @@
+design: rows 10989 features 687 support per heat [('6B03205', 1219), ('6B03206', 1051), ('6B03270', 1153), ('6B03271', 1160), ('6C02057', 515), ('6C02058', 1083), ('6C02059', 1295), ('6C02060', 1113), ('6C02107', 1199), ('6C02108', 1201)]
+OUTER 6B03205 choices {'fixed_time': (100, 0), 'oxygen_time': (20, 250)} conditional macro so far {'CO2': {'fixed_time': 3.832, 'oxygen_only': 3.2261, 'oxygen_time': 3.8803, 'zero': 3.8808}, 'CO': {'fixed_time': 12.4506, 'oxygen_only': 11.6728, 'oxygen_time': 12.6237, 'zero': 11.986}} elapsed_s 185
+OUTER 6B03206 choices {'fixed_time': (20, 0), 'oxygen_time': (20, 250)} conditional macro so far {'CO2': {'fixed_time': 3.2245, 'oxygen_only': 2.7545, 'oxygen_time': 3.2273, 'zero': 3.2899}, 'CO': {'fixed_time': 10.6151, 'oxygen_only': 8.8043, 'oxygen_time': 9.9889, 'zero': 10.3328}} elapsed_s 368
+OUTER 6B03270 choices {'fixed_time': (120, 0), 'oxygen_time': (0, 400)} conditional macro so far {'CO2': {'fixed_time': 2.9665, 'oxygen_only': 2.5627, 'oxygen_time': 2.9489, 'zero': 3.0079}, 'CO': {'fixed_time': 9.899, 'oxygen_only': 8.7021, 'oxygen_time': 9.4184, 'zero': 9.6364}} elapsed_s 550
+OUTER 6B03271 choices {'fixed_time': (20, 0), 'oxygen_time': (20, 250)} conditional macro so far {'CO2': {'fixed_time': 2.7049, 'oxygen_only': 2.4148, 'oxygen_time': 2.7256, 'zero': 2.6912}, 'CO': {'fixed_time': 9.3893, 'oxygen_only': 8.0514, 'oxygen_time': 9.2255, 'zero': 9.1486}} elapsed_s 726
+OUTER 6C02057 choices {'fixed_time': (120, 0), 'oxygen_time': (0, 400)} conditional macro so far {'CO2': {'fixed_time': 2.6347, 'oxygen_only': 2.4279, 'oxygen_time': 2.6226, 'zero': 2.7494}, 'CO': {'fixed_time': 8.4439, 'oxygen_only': 7.5421, 'oxygen_time': 8.2157, 'zero': 8.5249}} elapsed_s 888
+OUTER 6C02058 choices {'fixed_time': (100, 0), 'oxygen_time': (0, 400)} conditional macro so far {'CO2': {'fixed_time': 2.5275, 'oxygen_only': 2.3599, 'oxygen_time': 2.5323, 'zero': 2.6682}, 'CO': {'fixed_time': 7.6462, 'oxygen_only': 6.8214, 'oxygen_time': 7.3465, 'zero': 7.8522}} elapsed_s 1045
+OUTER 6C02059 choices {'fixed_time': (120, 0), 'oxygen_time': (0, 400)} conditional macro so far {'CO2': {'fixed_time': 2.6426, 'oxygen_only': 2.4716, 'oxygen_time': 2.5928, 'zero': 2.7248}, 'CO': {'fixed_time': 7.8425, 'oxygen_only': 6.9787, 'oxygen_time': 7.4219, 'zero': 7.7823}} elapsed_s 1199
+OUTER 6C02060 choices {'fixed_time': (120, 0), 'oxygen_time': (0, 0)} conditional macro so far {'CO2': {'fixed_time': 2.476, 'oxygen_only': 2.3513, 'oxygen_time': 2.4277, 'zero': 2.5433}, 'CO': {'fixed_time': 7.5459, 'oxygen_only': 6.734, 'oxygen_time': 7.1576, 'zero': 7.473}} elapsed_s 1352
+OUTER 6C02107 choices {'fixed_time': (20, 0), 'oxygen_time': (0, 0)} conditional macro so far {'CO2': {'fixed_time': 2.426, 'oxygen_only': 2.3344, 'oxygen_time': 2.3899, 'zero': 2.4926}, 'CO': {'fixed_time': 7.1664, 'oxygen_only': 6.4861, 'oxygen_time': 6.8231, 'zero': 7.1034}} elapsed_s 1503
+OUTER 6C02108 choices {'fixed_time': (120, 0), 'oxygen_time': (0, 0)} conditional macro so far {'CO2': {'fixed_time': 2.4194, 'oxygen_only': 2.3539, 'oxygen_time': 2.3591, 'zero': 2.4515}, 'CO': {'fixed_time': 7.3026, 'oxygen_only': 6.7548, 'oxygen_time': 6.9097, 'zero': 7.162}} elapsed_s 1655
+FULL    heat      method   s   k      CO2        CO
+6B03205 oxygen_only   0   0 3.226057 11.672766
+6B03205        zero   0   0 3.880846 11.985978
+6B03205  fixed_time 100   0 3.831958 12.450612
+6B03205 oxygen_time  20 250 3.880323 12.623684
+6B03206 oxygen_only   0   0 2.282916  5.935887
+6B03206        zero   0   0 2.698886  8.679712
+6B03206  fixed_time  20   0 2.617075  8.779517
+6B03206 oxygen_time  20 250 2.574356  7.354125
+6B03270 oxygen_only   0   0 2.179031  8.497566
+6B03270        zero   0   0 2.443866  8.243490
+6B03270  fixed_time 120   0 2.450602  8.466974
+6B03270 oxygen_time   0 400 2.391987  8.277283
+6B03271 oxygen_only   0   0 1.971099  6.099188
+6B03271        zero   0   0 1.741225  7.685311
+6B03271  fixed_time  20   0 1.920013  7.860187
+6B03271 oxygen_time  20 250 2.055590  8.646877
+6C02057 oxygen_only   0   0 2.480625  5.505054
+6C02057        zero   0   0 2.982094  6.030119
+6C02057  fixed_time 120   0 2.353983  4.662305
+6C02057 oxygen_time   0 400 2.210701  4.176624
+6C02058 oxygen_only   0   0 2.019406  3.217874
+6C02058        zero   0   0 2.262381  4.488405
+6C02058  fixed_time 100   0 1.991070  3.657525
+6C02058 oxygen_time   0 400 2.080811  3.000434
+6C02059 oxygen_only   0   0 3.142006  7.922813
+6C02059        zero   0   0 3.064351  7.363395
+6C02059  fixed_time 120   0 3.333432  9.020084
+6C02059 oxygen_time   0 400 2.955636  7.874548
+6C02060 oxygen_only   0   0 1.509340  5.021017
+6C02060        zero   0   0 1.272465  5.307316
+6C02060  fixed_time 120   0 1.310057  5.470188
+6C02060 oxygen_time   0   0 1.272465  5.307316
+6C02107 oxygen_only   0   0 2.199250  4.502787
+6C02107        zero   0   0 2.087244  4.147238
+6C02107  fixed_time  20   0 2.025544  4.130012
+6C02107 oxygen_time   0   0 2.087244  4.147238
+6C02108 oxygen_only   0   0 2.529335  9.172718
+6C02108        zero   0   0 2.081863  7.688986
+6C02108  fixed_time 120   0 2.360138  8.528928
+6C02108 oxygen_time   0   0 2.081863  7.688986

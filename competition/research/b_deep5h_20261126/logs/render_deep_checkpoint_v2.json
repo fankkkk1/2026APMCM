@@ -1,0 +1,36 @@
+[
+  {
+    "source": "深化研究检查点.md",
+    "source_sha256": "6670bf8ecb3ecf9b32fe4d228bc3c3a85cc33797f8486d3c977050a85b8252d8",
+    "derived": "logs/B_deep_research_checkpoint_deep_checkpoint_v2.md",
+    "derived_sha256": "1fd23ed5ff75e3e012c98a3eb8c7ffd9267a5e5e387236c84dd14ffbd4b84a83",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\logs\\B_deep_research_checkpoint_deep_checkpoint_v2.md",
+      "--standalone",
+      "--pdf-engine=E:\\texlive\\2023\\bin\\windows\\xelatex.exe",
+      "-H",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\logs\\typeset_header.tex",
+      "-V",
+      "mainfont=Calibri",
+      "-V",
+      "CJKmainfont=Microsoft YaHei",
+      "-V",
+      "geometry:margin=15mm",
+      "-V",
+      "papersize=a4",
+      "-V",
+      "fontsize=11pt",
+      "-o",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\results\\reports\\B_deep_research_checkpoint_deep_checkpoint_v2.pdf"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "figures": 12,
+    "short_tables": 17,
+    "output": "results/reports/B_deep_research_checkpoint_deep_checkpoint_v2.pdf",
+    "output_sha256": "fee52373b00855659e95297b509021c44e51bfe1092fec89c5f9ee606e678c17",
+    "pages": 13
+  }
+]

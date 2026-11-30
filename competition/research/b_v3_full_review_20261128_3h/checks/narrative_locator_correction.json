@@ -1,0 +1,12 @@
+{
+  "status": "PASS_REVIEW_LOCATOR_ONLY",
+  "created_utc": "2026-11-28T03:38:58.296421+00:00",
+  "original_extraction_preserved": true,
+  "source_docx_sha256": "bd016fd965b5562e1e8a77783e556e226089a1086ec0eb07ec93a641b38e0077",
+  "paragraph_records": 274,
+  "toc_records": 26,
+  "first_body_paragraph_index0": 38,
+  "actual_appendix_A_paragraph_index0": 185,
+  "output_sha256": "189aa3b804c22965117206a8d1b7754a2261be00df04674bdd372f226ed36eab",
+  "explanation": "Word uses localized style names such as 标题 11 and 标题 21. The previous locator recognized English Heading styles and left every section as Front matter. Text and indices were correct; this corrects section labels and marks TOC duplicates. Actual PDF page references in the review remain authoritative. No manuscript was changed."
+}

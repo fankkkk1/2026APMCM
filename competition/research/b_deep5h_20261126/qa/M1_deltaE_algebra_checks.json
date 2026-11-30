@@ -1,0 +1,14 @@
+{
+  "scope": "Synthetic matrix-algebra counterexamples and identities only; no author E program, real gap result or scientific figure.",
+  "contract_sha256": "ad6fc3fb4c51c63cd5dd2d00955c2dd23af1c2b2b31402bdbc20ceeb316d49c8",
+  "same_observed_rows_distinct_rank2_completions": true,
+  "projection_identity_max_abs_difference": 4.440892098500626e-15,
+  "linear_factor_reconstruction_max_abs_difference": 1.7763568394002505e-15,
+  "observed_rank_for_incompatible_rank2_example": 4,
+  "retained_original_completed_rank": 4,
+  "clipping_can_raise_rank": true,
+  "compile_exit_code": 0,
+  "notation_pages": 1,
+  "pdf_sha256": "7f5b1feccfa8dc7fc6ddd5f59af58965e5aa780877071063302c87045fd484f2",
+  "visual_acceptance": "PASS: actual one-page PNG opened and inspected after final QA-text clarification. SVD/projector dimensions, hidden-set exclusions, relative-L2 and rank-selection notation readable without observed clipping/overlap. Selected notation only."
+}

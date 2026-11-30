@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "seconds": 25.234340100003465,
+  "source_sha256": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679",
+  "fits": 240,
+  "instantaneous_flow_truth": false,
+  "penalty": "eta*Tscale^3/(2*Qscale^2)*integral(q_second_derivative^2)"
+}

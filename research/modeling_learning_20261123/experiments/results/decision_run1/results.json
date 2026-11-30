@@ -1,0 +1,51 @@
+{
+  "record_type": "synthetic_learning_checks",
+  "not_competition_evidence": true,
+  "run_at_utc": "2026-11-23T12:08:57.301063+00:00",
+  "source_sha256": "cdc631ea682866e91507d29b3a3064e24e5e5c0a87b284a3a4484cbc95d74748",
+  "checks": {
+    "entropy_and_feasibility": {
+      "synthetic": true,
+      "columns": [
+        "cost",
+        "resource_use"
+      ],
+      "data": [
+        [
+          10.0,
+          2.0
+        ],
+        [
+          15.0,
+          2.0
+        ],
+        [
+          20.0,
+          2.0
+        ]
+      ],
+      "entropy_weights": [
+        0.9999999999999936,
+        6.4610972076073254e-15
+      ],
+      "hard_resource_limit": 1.0,
+      "feasible_alternatives": 0,
+      "interpretation": "Low dispersion can yield zero entropy weight; it does not remove a mandatory feasibility condition or establish stakeholder importance."
+    },
+    "units_and_scores": {
+      "synthetic": true,
+      "raw_best": 1,
+      "converted_units_best": 0,
+      "normalized_scores": [
+        0.0,
+        0.19999999999999996
+      ],
+      "normalized_converted_scores": [
+        0.0,
+        0.19999999999999996
+      ],
+      "interpretation": "The example confirms invariance under this positive unit conversion, not universal validity of min-max normalization or these preference weights."
+    }
+  },
+  "status": "PASS"
+}

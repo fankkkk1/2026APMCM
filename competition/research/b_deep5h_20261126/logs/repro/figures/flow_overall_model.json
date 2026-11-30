@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "flow_overall_model",
+  "question_ids": [
+    "q1",
+    "q2",
+    "q3"
+  ],
+  "figure_kind": "schematic",
+  "research_question": "Which data and validation paths support each research conclusion?",
+  "supported_claim": "Q1 centered offline repair does not feed online Q3; evidence paths join only at reporting",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "offline Q1 branch",
+      "evidence_description": "offline Q1 branch",
+      "source_ids": [
+        "input_1",
+        "input_2",
+        "input_3"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "Q2 reconstruction/identifiability branch",
+      "evidence_description": "Q2 reconstruction/identifiability branch",
+      "source_ids": [
+        "input_1",
+        "input_2",
+        "input_3"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "causal Q3 branch",
+      "evidence_description": "causal Q3 branch",
+      "source_ids": [
+        "input_1",
+        "input_2",
+        "input_3"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "input_1",
+      "path": "competition\\research\\b_deep5h_20261126\\题目分析报告.md",
+      "sha256": "54c250d8b7317b40fd6ad4e6eb3fd7680597a1b1196c5abcdc9e46036bee2e30",
+      "bytes": 12873,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "variables": "Methodological contract, no numerical data array"
+      }
+    },
+    {
+      "source_id": "input_2",
+      "path": "competition\\research\\b_deep5h_20261126\\第二批研究合同.md",
+      "sha256": "8d0f00f748f41285e72b5469fe4e31a8227ab84d54fff9b7393a4fdf0cc0914c",
+      "bytes": 9481,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "variables": "Methodological contract, no numerical data array"
+      }
+    },
+    {
+      "source_id": "input_3",
+      "path": "competition\\research\\b_deep5h_20261126\\时钟响应器增量合同.md",
+      "sha256": "eab488b72f50980d4c4b76888f5a36d032c849dedb576f2e00a6a9c3bd553b4d",
+      "bytes": 4623,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "variables": "Methodological contract, no numerical data array"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_data_preparation",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase2_figures.py",
+      "script_sha256": "6a86958efd24d02dc2d32b4c08d43a93cf55ad39a0f77f402dd008a64075a23f",
+      "inputs": [],
+      "parameters": {
+        "summary": "phase2_summary_v3"
+      },
+      "random_seed": 2026112617,
+      "run_record": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+      "exclusions_and_counts": "Method diagram from actual scripts, not experimental data"
+    },
+    {
+      "step_id": "MATLAB_plot",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+      "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+      "inputs": [
+        "competition\\research\\b_deep5h_20261126\\题目分析报告.md",
+        "competition\\research\\b_deep5h_20261126\\第二批研究合同.md",
+        "competition\\research\\b_deep5h_20261126\\时钟响应器增量合同.md"
+      ],
+      "parameters": {
+        "width_mm": 160,
+        "height_mm": 130,
+        "dpi": 300
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No additional exclusion beyond the retained plotting code"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+    "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+    "inputs": [
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\题目分析报告.md",
+        "sha256": "54c250d8b7317b40fd6ad4e6eb3fd7680597a1b1196c5abcdc9e46036bee2e30",
+        "bytes": 12873
+      },
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\第二批研究合同.md",
+        "sha256": "8d0f00f748f41285e72b5469fe4e31a8227ab84d54fff9b7393a4fdf0cc0914c",
+        "bytes": 9481
+      },
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\时钟响应器增量合同.md",
+        "sha256": "eab488b72f50980d4c4b76888f5a36d032c849dedb576f2e00a6a9c3bd553b4d",
+        "bytes": 4623
+      }
+    ],
+    "run_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_phase2_final_controls.log",
+      "sha256": "ee00ac449fbedb91da634f85987f7d603babcb564e63f762c5b838570300144e",
+      "bytes": 49
+    },
+    "target_width_mm": 160,
+    "target_height_mm": 130,
+    "font_names": [
+      "Arial"
+    ],
+    "planned_font_size_pt": 8,
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\flow_overall_model.svg",
+      "sha256": "2aa59100287e2c1288cc7d2b7f32825c5bb603461d7a0b0a167e5ac2de12cf87",
+      "bytes": 44981
+    },
+    {
+      "format": "png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\flow_overall_model.png",
+      "sha256": "7538776eb330e89b7d6de682cfa2546b1aae611e3ba67397999fa45eae05ba40",
+      "bytes": 342956,
+      "pixels": [
+        1890,
+        1536
+      ],
+      "actual_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "target_width_mm": 160,
+      "target_height_mm": 130
+    },
+    {
+      "format": "pdf",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\flow_overall_model.pdf",
+      "sha256": "b1b2876c66204c66e4aed6211e35fa4fa172fcc8c56e52d2c8e694e99e3e7204",
+      "bytes": 17157,
+      "width_mm": 160.1611111111111,
+      "height_mm": 130.175,
+      "actual_font_sizes_pt": [
+        7.5
+      ]
+    },
+    {
+      "format": "fig",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\flow_overall_model.fig",
+      "sha256": "b8d7e86e603c8100e65a58da9df2beee763d978b6a3a56cc3ce41d1c1ce6d024",
+      "bytes": 10695
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\_qa\\flow_overall_model_grayscale.png",
+      "sha256": "901266f70ca6b7b2338901267f400d3febc430f82c69927a925710d158cf7435",
+      "bytes": 156251
+    }
+  ],
+  "caption": {
+    "text": "图1：三问的研究证据路径。Q1为离线诊断与重构；Q3直接使用原始因果前缀，中心窗口修补不进入在线特征。气体观测作为历史训练标签及留出评分目标。",
+    "uncertainty_definition": "No inferential interval claimed; sensitivity/points retain their descriptive definitions",
+    "sample_size_and_replication_unit": "Actual method and validation branches; no statistical sample or causal physical arrow implied",
+    "statistical_method": "Defined by saved inputs and MATLAB source; no significance annotation"
+  },
+  "manuscript_claims": [
+    {
+      "path": "五小时深化研究报告.md",
+      "figure_number": 1,
+      "claim": "Q1 centered offline repair does not feed online Q3; evidence paths join only at reporting"
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 centered offline repair does not feed online Q3; evidence paths join only at reporting",
+    "Research addendum only; a later competition manuscript must recheck its own embedding and captions."
+  ],
+  "reviews": {
+    "data_consistency": "PASS_COMPONENT",
+    "automated_precheck": "PASS_EXPORT_CHECKS; separate from scientific/visual acceptance",
+    "automated_precheck_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\export_warning_resolution.json",
+      "sha256": "44d7b760db8d53293b64557d9dc0a609ef53e014c9cc0fea1987a6e5289ee2bf",
+      "bytes": 10705
+    },
+    "final_size_visual": "PASS_COMPONENT",
+    "schematic_semantics": "PASS_COMPONENT; independently reviewed parallel method branches",
+    "manuscript_embedding": "PASS_RESEARCH_REPORT",
+    "caption_claim_alignment": "PASS_RESEARCH_REPORT",
+    "records": [
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_figures_standalone.json",
+          "sha256": "748e2e46f4d22816d34f87762e2fef7055ee524875a44a6dd554be96ed3d480d",
+          "bytes": 14791
+        },
+        "review": {
+          "figure_id": "flow_overall_model",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 130.175,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Three parallel offlineQ1/Q2and causal-prefixQ3branches. Fifteen directed native annotation arrows visually checked; no Q1centeredrepair-to-Q3online path.14textnodes and zero unused axes confirmed.",
+          "manuscript_embedding": "NOT_REVIEWED",
+          "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+        }
+      },
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+          "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2",
+          "bytes": 19200
+        },
+        "review": {
+          "figure_id": "flow_overall_model",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 130.175,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Three parallel offlineQ1/Q2and causal-prefixQ3branches. Fifteen directed native annotation arrows visually checked; no Q1centeredrepair-to-Q3online path.14textnodes and zero unused axes confirmed.",
+          "manuscript_embedding": "PASS_RESEARCH_REPORT",
+          "final_caption_claim_alignment": "PASS_RESEARCH_REPORT",
+          "research_report_page": 1,
+          "actual_embedded_width_mm": 160.00038664076064,
+          "embedding_review": "Actual exported PNG pixels equal PDF image; viewed final-size rendered page, readable and unclipped; caption agrees with statistical scope."
+        }
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation_contract": {
+    "path": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+    "sha256": "493b4f106ac2707d3d1c928251e1f4652f3ad9e94bec5b7b979e11450eada313",
+    "bytes": 10645
+  },
+  "upstream_original_sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_by_heat.csv",
+      "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_by_heat.csv",
+      "sha256": "fed67a7f0b4c220bceb7ed1b8644876ae3c97b75f6185d1ba1ff98501d4c9133",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_lowrank.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_representations.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_profiles.csv",
+      "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_alignment_paired.csv",
+      "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\metrics.csv",
+      "sha256": "48dd578934f570491cfb56e4e92a3a737fa7e9af71ee1f856d2c5219646b900c",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_curvature.csv"
+    }
+  ],
+  "scope_exclusions": [
+    "Future submission-manuscript embedding is outside the research addendum acceptance"
+  ]
+}

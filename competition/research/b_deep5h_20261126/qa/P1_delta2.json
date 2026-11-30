@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P1_research_addendum_delta_receipt",
+  "gate": "P1_delta2",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T11:23:42.938874+00:00",
+  "scope": "Independent local source audit and minimal real-slice ABC checks. The four new implementation sources are bound below; inherited six first-batch sources remain unchanged. No new all-heat/full-budget performance acceptance, scientific figure, complete paper, or deferred D implementation is covered. Reviewer writes are confined to qa.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "M1_delta2_receipt": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_delta2.json",
+    "sha256": "bd2aa6ad8a12e522b9036990c870afff8f8cbeb722fd548bfec5d3153c97a87c"
+  },
+  "contract": {
+    "path": "competition/research/b_deep5h_20261126/第二批研究合同.md",
+    "sha256": "8d0f00f748f41285e72b5469fe4e31a8227ab84d54fff9b7393a4fdf0cc0914c"
+  },
+  "source_snapshots": [
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q1_gain.py",
+      "sha256": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q2_curvature.py",
+      "sha256": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_representation.py",
+      "sha256": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/minimal_delta2.py",
+      "sha256": "4322d67e7a8cde147aa3c7c46834011f4e3f793334299fca892767f404786b04"
+    }
+  ],
+  "inherited_first_batch_source_snapshots": [
+    {
+      "path": "competition/research/b_deep5h_20261126/src/common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q1_stress.py",
+      "sha256": "6aedd0f0b37f579b9857e6861d3478674aae7145a7094f0d3901c8645f59c4eb"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q2_diagnostics.py",
+      "sha256": "d37195f906aa22522a6ebaacc7de736eebc9b0e6b015faf207fb345dc2b83141"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_nested.py",
+      "sha256": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/minimal.py",
+      "sha256": "f7bd96ada7e543801ea1ffbdb97b7129c1c68c73acb42359a18ea33777314f50"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_ablation.py",
+      "sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2"
+    }
+  ],
+  "additional_inherited_dependency_snapshots": [
+    {
+      "path": "competition/src/b/full10/refinement_counter.py",
+      "sha256": "1fac46115dc957e472069e5c5b4e70b57125e05d3f994ee115a0b2bcc4d7ac7c"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition/src/b/full10/feasibility.py",
+      "sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047"
+    }
+  ],
+  "data_and_cache_snapshots": {
+    "current_index": {
+      "path": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    "representation_cache": {
+      "path": "competition/research/b_deep5h_20261126/results/representations_9903f9485deb.npz",
+      "sha256": "87d5e46e3a1e1995a22f80752debee21eb13d5b8cdc2d2d2dc9969a6d9c3360b"
+    },
+    "representation_cache_record": {
+      "path": "competition/research/b_deep5h_20261126/results/representations_9903f9485deb.json",
+      "sha256": "fd8ba172b6dd1e00d927cb0d43bb256a721a55838c7ebe9d3f62b4313f445558"
+    },
+    "raw_inputs": [
+      {
+        "path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+        "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+        "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+        "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+        "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+        "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+        "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+        "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+        "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+        "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+      },
+      {
+        "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+        "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+      }
+    ],
+    "old_nested_outer": {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/outer_block_metrics.csv",
+      "sha256": "057b28fdcf129d9a971de5a9a15acb4293d8aaca9daf457dc2f3c335cd19e8e9"
+    },
+    "old_nested_inner": {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/inner_selection.csv",
+      "sha256": "2d71b5bdc9bdb3baa0c43a9bac728dfb3c2fcc0ebd4dc7eb548be0ad0bae4bb2"
+    },
+    "old_nested_run": {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/run.json",
+      "sha256": "bf6c460dfd2559e98989d5d9493b520a2c7d964323fe66516739e1193e30cabf"
+    }
+  },
+  "actual_execution": {
+    "command": ".venv\\Scripts\\python.exe -B -X utf8 competition/research/b_deep5h_20261126/qa/check_p1_delta2_independent.py",
+    "exit_code": 0,
+    "seconds": 95.50655310000002,
+    "output_directory": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1",
+    "actual_minimal_CLI_replay_exit": 0,
+    "small_prediction_data": "Four actual heats, attachments1/2/5/7, t<150s; outer H=0/60 common receiver support; 20 iterations/3 leaves/minleaf20. Jitter wrapper uses QA-process local data/budget substitutions only.",
+    "real_signal_checks": "Both native-grid domains; actual saved injection cases; real first300 counter rows plus two full-length old-baseline replays. Synthetic invalid/cap/constant controls are kept separate."
+  },
+  "confirmed": [
+    "A: an independently written scalar-window median/MAD/gain oracle exactly matches clean arrays, repair/candidate masks and gain for M1/M2/M3 on two real-grid windows containing current caps and negative coherent changes.",
+    "A: four actual saved sparse cases from two heats (single-point down-perturbation and coherent whole-frame cases) replay M0 exactly; all four methods losslessly reconstruct from saved reference/injection/repair patches. A and common-context A_eval are distinct. Per-method natural D is computed separately from its injected Dprime; non-repaired and capped values are unchanged.",
+    "A: all-cap fallback, negative coherent support and the composed30-frame temporal dependency boundary are independently exercised. No clean-reference cap oracle is used by gain_methods.",
+    "B: six real counter fits across two heats and three spacing/eta settings have original-model cumulative integrals, six-point Gauss physical roughness and Huber-plus-penalty objective independently reconstructed. Solver statuses are positive and returned fits satisfy nonnegative coefficients/flows. Actual reported projected gradients range through approximately3.4042e-4; this gate certifies the stated objective-change termination and recorded diagnostics, not exact KKT optimality.",
+    "B: replacing outer-hidden C by NaN or1e9 leaves q,C,scale and objective history exactly unchanged. Minimal inner eta trial losses and choice remain unchanged when outer-hidden values are NaN. Old safe_fit also ignores hidden NaNs.",
+    "B: all40 old saved nested choices were independently reaggregated from original inner trials. Two full-length old-baseline gap fits reproduce saved RMSE exactly on the current oxygen data, including the updated first-attachment data. New implementation uses these prior nested per-gap choices rather than full-C-selected hyperparameters.",
+    "C:40 representation-by-coordinate cases over two native grids verify raw prefix/future invariance, finite93-column results, base replay, same-input/delta remaining11 invariants for edge/quad, and original cap-quality feature for UV. Native piecewise-linear quadrature weights were independently checked against direct interpolated-knot trapezoids.",
+    "C: all14 bank dimensions and zero-delta cached replays match their definitions. Corrected ordering is base,quad,edge,UV for both93 and95. Eight H-by-outer-held conditions use exact source/inner-validation complements and the prescribed per-gas dimension/order tie selector. Outer-held label and future-input mutation leaves choices and earlier predictions unchanged.",
+    "C: the actual jitter wrapper runs on four real prefixes, producing28800 prediction rows with16 fit calls (one fit call per held heat/bank; gas models internal) and five concatenated test deltas.32 zero-delta gas/model replays match nominal predictions; keys and prediction finiteness were checked. Training does not refit per delta.",
+    "The unchanged actual minimal_delta2 CLI was independently rerun to an exclusive QA path with exit0. All four reviewed source hashes stayed unchanged during independent execution. Prior six-source hashes and the accepted old delivery manifest remain unchanged."
+  ],
+  "rework_closed": {
+    "location": "q3_representation.py ORDER",
+    "issue": "Initial code put edge before quad for equal-dimension near ties, contrary to the contract.",
+    "resolution": "Author changed only explicit tie order to base,quad,edge,UV; the independently executed version and checks bind SHA015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc."
+  },
+  "interpretation_boundaries": [
+    "Old/new flow comparisons differ in regularizer, parameter grid and selection protocol: old nine-candidate selection retains the original2-percent near-optimal smoother tie preference; new spacing-specific eta selection uses1e-12 near ties. Differences cannot be attributed solely to the physical curvature penalty.",
+    "Converged objective change and positive LS status are numerical conditions, not observed instantaneous-flow truth or an exact mathematical optimality proof.",
+    "A natural-data summaries remain algorithmic alteration audits. Detailed coherent-event preservation claims require the actual retained event evidence in P2; counts alone do not establish clean-signal truth.",
+    "These variants were proposed after seeing developmental first-batch outcomes. Nested selection does not create an untouched final dataset.",
+    "D remains deferred and is neither implemented nor accepted as completed by this receipt."
+  ],
+  "evidence_files": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/independent_checks.json",
+      "sha256": "00803df82e072aba5197bd16f8307ef37c64eaf2cf87d668f1b22bd2a51d0c92"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/check_p1_delta2_independent.py",
+      "sha256": "40fb662b11880076d5c36749452d8d755eadcbc41977df09ff34348e4d8dc7c4"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/author_entry_replay.log",
+      "sha256": "b97f92c40fc1a43ed6e3692d6a5fcdbcb7c09bacddec1e9a9946703a7144ee4c"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/author_entry_replay/design.json",
+      "sha256": "8e58a2979f1105f3064d1643bbe0412287c6e5d2a301104423c5996cc4895f31"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/author_entry_replay/checks.json",
+      "sha256": "419b724ba290e956e5d97ad7cd241dab06ee5a054097fd97b83417888465f062"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/author_entry_replay/choices.json",
+      "sha256": "1d4cf0e67b00cd7593f7c3a915cb8ec3cfb707c86e594519f35eb054a2c18dbb"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/author_entry_replay/fit_ledger.json",
+      "sha256": "6fa71aa4db8eefb0028e412be92d5be7c530cc3642bcfcb52092eb9a5c401a18"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/representation_choices.json",
+      "sha256": "ddf56e27e3f1a407891bedd6246ad08cff960bbc0814b2f0524e20d470cc9ba5"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/representation_fit_ledger_H0.json",
+      "sha256": "e8b216dbff1bad1ecf9d8ddcfc811a0cdda0d3364c4ff7b96db9e0215ce317b8"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/representation_fit_ledger_H60.json",
+      "sha256": "b9d7211300e6eff82e0c1711b6d2b4bcfa9de4802bc7a606359bf9a04598d5d3"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/gain_replay_6B03205_coherent_W2047.npz",
+      "sha256": "4e2d6ea01627a279b575c54aa8eff3249ac54699a523da472fb98be82f62467f"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/gain_replay_6B03205_L1_M0p25.npz",
+      "sha256": "803ba15374b0d01dcfc6b10f40662854b3306d89f54fc8311af3818a73229c81"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/gain_replay_6C02057_coherent_W2047.npz",
+      "sha256": "a2b6d4021f2b89c17287ed4d1137a1ace3182fdd0476660dd43bc2e6a50dd497"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/gain_replay_6C02057_L1_M0p25.npz",
+      "sha256": "514aaf736e193e9088a45823192dc52292893d64a2ce348cc34679f52f72e917"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/jitter_wrapper/predictions.csv",
+      "sha256": "1bd66fac9a7ea11b4a98f492af0dc50e5848f686ce6d3c65ce3abe88c13bc85c"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/jitter_wrapper/per_heat_metrics.csv",
+      "sha256": "b41a2c3bc4dedacbba85f85a59fd262aa86c81d071396bf0db9c4965c1e39d04"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/jitter_wrapper/macro_metrics.csv",
+      "sha256": "53e6a0310f70ecdef7897cde985a906241434a2d918cd457e7da391bfc83c0ce"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/jitter_wrapper/fit_ledger.json",
+      "sha256": "bc77653e6b601c5e93c3f99fe9527066754c70379968f834acd7d3a7d57a2f95"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_p1_delta2_v1/jitter_wrapper/run.json",
+      "sha256": "0643ec723512694e7bb7339c94bdaf3e2c4124f0b65d6d09c1e79dd125ec8de5"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16 (main, Nov 11 2026, 00:20:04) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "pandas": "2.3.3"
+  },
+  "not_reviewed": [
+    "New full-budget/all-ten-heat ABC numerical outcomes",
+    "First-batch ten-study final P2 tables/claims/figures",
+    "Natural real-signal correctness or physical-flow truth",
+    "New MATLAB figures, final report layout or deferred D"
+  ],
+  "acceptance_boundary": "P1_delta2 PASS permits the four bound ABC implementation versions to scale to their contracted studies. Full-run warnings, failures, solver diagnostics, source/input hashes and choices must be retained. Conclusions and scientific figures still need P2. Any substantive changed or additional implementation requires proportional delta review."
+}

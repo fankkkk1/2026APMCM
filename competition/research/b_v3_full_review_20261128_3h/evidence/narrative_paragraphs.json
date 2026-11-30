@@ -1,0 +1,1646 @@
+[
+  {
+    "paragraph_index0": 0,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "2026 APMCM Summary Sheet"
+  },
+  {
+    "paragraph_index0": 1,
+    "style": "标题1",
+    "section": "Front matter",
+    "text": "Spectral Reconstruction, Integral-Consistent Signals, and Causal Gas Soft Sensing in Converter Steelmaking"
+  },
+  {
+    "paragraph_index0": 2,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Abstract"
+  },
+  {
+    "paragraph_index0": 3,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Flame spectra and oxygen-supply records provide complementary views of converter steelmaking, but their use is complicated by rapid optical fluctuations, capped intensities and delayed gas measurements. We study all ten supplied heats, comprising 13,589 observations at 0.5 s intervals and 2,047 spectral channels per observation. The analysis separates continuous representation of recorded signals from prediction using information available in real time."
+  },
+  {
+    "paragraph_index0": 4,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For spectral reconstruction, a log-domain frame-gain estimate and two-direction robust screening protect coherent flame fluctuations while repairing isolated candidates. Screening proposes 53 replacements; a boundary spectral-consensus rule retains seven original records, leaving 46 nodes repaired. A native-grid bilinear surface preserves the repaired nodes and each cell's value range; capped nodes remain marked rather than being assigned unverified peak heights. Matched tests show that same-grid neighboring-band regression improves wavelength-gap recovery, while whole-frame gaps remain substantially harder."
+  },
+  {
+    "paragraph_index0": 5,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Oxygen flow is represented by a nonnegative spline and cumulative oxygen by its integral. Nonnegative gas curves are integrated on the receiving analyzer's time axis. The first receiver CO₂ crossing is predicted with a ten-heat mean absolute error of 3.214 s by an inverse-flow model, against 7.067 s for a constant baseline. Removing the sole high-flow heat reverses that comparison to 3.384 against 1.806 s. This event scale combines reaction development and downstream response."
+  },
+  {
+    "paragraph_index0": 6,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For real-time soft sensing, cumulative oxygen and four causal brightness histories feed an equal-heat pooled tree and a progress-matched historical reference. Their fixed half-and-half fusion achieves ten-heat macro RMSE of 2.004 m³/s for CO₂ and 5.777 m³/s for CO, compared with 2.195 and 6.053 m³/s for the matched oxygen-only architecture. Thirty-second volume RMSE falls from 62.05/172.76 to 55.19/161.35 m³. Whole-heat CO volume error is nearly unchanged, and cross-domain CO₂ transfer remains weaker than oxygen alone. All results are developmental evaluations of ten repeatedly studied heats."
+  },
+  {
+    "paragraph_index0": 7,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Keywords: flame spectrum; nonnegative reconstruction; oxygen-progress clock; causal soft sensing; heat-wise validation"
+  },
+  {
+    "paragraph_index0": 8,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 9,
+    "style": "标题1",
+    "section": "Front matter",
+    "text": "Contents"
+  },
+  {
+    "paragraph_index0": 10,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "1 Introduction\t3"
+  },
+  {
+    "paragraph_index0": 11,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "2 Data, Assumptions and Notation\t3"
+  },
+  {
+    "paragraph_index0": 12,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "2.1 Observation windows and measurement conventions\t3"
+  },
+  {
+    "paragraph_index0": 13,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "2.2 Information budgets and symbols\t5"
+  },
+  {
+    "paragraph_index0": 14,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "3 Question 1: Conservative Spectral Reconstruction\t5"
+  },
+  {
+    "paragraph_index0": 15,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "3.1 Separate coherent gain from isolated candidates\t5"
+  },
+  {
+    "paragraph_index0": 16,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "3.2 Native-grid continuous surface and capped regions\t7"
+  },
+  {
+    "paragraph_index0": 17,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "3.3 Matched temporal and wavelength block validation\t9"
+  },
+  {
+    "paragraph_index0": 18,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "4 Question 2: Continuous Oxygen and Gas Signals\t11"
+  },
+  {
+    "paragraph_index0": 19,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "4.1 Nonnegative flow fitted through its integral\t11"
+  },
+  {
+    "paragraph_index0": 20,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "4.2 Gas reconstruction and exact positive-part integration\t12"
+  },
+  {
+    "paragraph_index0": 21,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "4.3 Oxygen progress and gas relationships\t14"
+  },
+  {
+    "paragraph_index0": 22,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "4.4 Receiver crossing times under different flow regimes\t15"
+  },
+  {
+    "paragraph_index0": 23,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "4.5 Later oxygen-progress clock and identifiability\t16"
+  },
+  {
+    "paragraph_index0": 24,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "5 Question 3: Causal Gas Soft Sensing and Heat Fusion\t18"
+  },
+  {
+    "paragraph_index0": 25,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "5.1 Raw-prefix optical features and input choices\t18"
+  },
+  {
+    "paragraph_index0": 26,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "5.2 Progress-matched reference and whole-heat validation\t19"
+  },
+  {
+    "paragraph_index0": 27,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "5.3 Complete-support errors and short-window volumes\t20"
+  },
+  {
+    "paragraph_index0": 28,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "5.4 Forecast lead and native-grid group transfer\t22"
+  },
+  {
+    "paragraph_index0": 29,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "5.5 Historical model fusion and new-heat inference\t23"
+  },
+  {
+    "paragraph_index0": 30,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "6 Discussion and Conclusions\t24"
+  },
+  {
+    "paragraph_index0": 31,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "References\t24"
+  },
+  {
+    "paragraph_index0": 32,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "Appendix A Additional Heat Reconstructions and Totals\t26"
+  },
+  {
+    "paragraph_index0": 33,
+    "style": "toc 1",
+    "section": "Front matter",
+    "text": "Appendix B Software and Complete Computational Source\t31"
+  },
+  {
+    "paragraph_index0": 34,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "B.1 Software and execution\t31"
+  },
+  {
+    "paragraph_index0": 35,
+    "style": "toc 2",
+    "section": "Front matter",
+    "text": "B.2 Complete source listings\t31"
+  },
+  {
+    "paragraph_index0": 36,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 37,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 38,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "1 Introduction"
+  },
+  {
+    "paragraph_index0": 39,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The supplied converter records combine a dense time-resolved flame spectrum, cumulative oxygen supply and downstream CO₂ and CO measurements [1]. The three tasks require a continuous spectral representation, reconstruction and comparison of oxygen and gas signals, and a model that estimates gas from real-time process information. These tasks share observations but have different information constraints. An offline reconstruction may use samples on both sides of a time point. A deployable soft sensor may use only the current and preceding observations."
+  },
+  {
+    "paragraph_index0": 40,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Our solution therefore uses two data paths. The first constructs conservative continuous representations for visualization, integration and signal analysis. The second constructs history-only features directly from the raw records and evaluates prediction with complete heats withheld. Figure 1 shows how these paths answer the three questions. Cumulative oxygen is an explicit auxiliary input, and a spectrum-only model is retained to quantify what can be obtained without it."
+  },
+  {
+    "paragraph_index0": 41,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Coherence protection preserves broad optical transients. Integral constraints link oxygen flow and volume, and whole-heat validation evaluates gas soft sensing under the information available at prediction time."
+  },
+  {
+    "paragraph_index0": 42,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 43,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 1. Measurement and information paths. (a) Schematic device positions follow the problem [1]; mouth spectra and downstream gas observe different stages of the response. (b) Q1/Q2 use full records retrospectively. Q3 uses current and past target spectra and oxygen with source-fitted tree/reference predictors. Target gas enters scoring only; offline repairs and derivatives are not online inputs."
+  },
+  {
+    "paragraph_index0": 44,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "2 Data, Assumptions and Notation"
+  },
+  {
+    "paragraph_index0": 45,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "2.1 Observation windows and measurement conventions"
+  },
+  {
+    "paragraph_index0": 46,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Every heat has 2,047 spectral channels and a 0.5 s sampling interval. Intensity retains the problem-stated W/cm² unit; logarithms act on its supplied numerical values, without independent radiometric calibration. We set the first recorded frame to time zero. Attachment 1 now contains gas labels and is included in all ten-heat evaluations. Table 1 lists the actual observation windows, conservative repair counts and capped nodes. The two supplied wavelength axes are nonuniform: the 6B group spans 340.535–1027.963 nm, while the 6C group spans 339.390–1023.303 nm. Their respective channel spacings range from 0.285 to 0.377 nm and from 0.285 to 0.374 nm. A single average spacing is not used as a substitute for the supplied coordinates."
+  },
+  {
+    "paragraph_index0": 47,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The gas records retain the problem's stated volumetric-flow unit, m³/s; oxygen volume is in m³. Their absolute scale has not been reconciled by an independent carbon–oxygen balance. Consequently, reported gas totals are receiving-window integrals under the stated unit convention. They are not presented as a verified mass balance or silently reinterpreted as concentrations."
+  },
+  {
+    "paragraph_index0": 48,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 1. Ten-heat input coverage and Q1 interventions. A1–A10 denote attachment order; all windows start at 0 s."
+  },
+  {
+    "paragraph_index0": 49,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A recorded value of 65,535 is treated as a capped observation. There are 14,805 such nodes; 12,767 of them occur in 25 frames with at least 10% of channels capped. Thus, 86.23% of capped nodes are associated with broad frames, rather than isolated potassium peaks alone. Their latent uncapped values are not available. The observed cap can be a lower-bound constraint at a node, but it does not establish a finite upper bound or a lower-bound property between nodes."
+  },
+  {
+    "paragraph_index0": 50,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Repeated adjacent oxygen and gas values are common. They are retained on the original receiving timeline, rather than being interpreted as independent experiments or as proof of an exact hidden refresh clock. Two joint changes occur at 376.0 s in A5 and 717.5 s in A7. Gas values drop while oxygen increments rise. Their cause is unknown. Both tails remain in the primary analysis; excluding their 23 and 120 rows, respectively, is a declared sensitivity calculation rather than an accepted fault diagnosis."
+  },
+  {
+    "paragraph_index0": 51,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Candidate sodium and potassium windows are checked against NIST strong-line tables [2]. Those tables contain K lines near 766.490 and 769.896 nm and Na lines near 588.995 and 589.592 nm. Broad windows are used because this check does not calibrate the supplied instrument axes. Q1 keeps each native grid. Cross-heat optical features use wavelength-defined bins or an explicitly stated common grid, rather than matching channel indices."
+  },
+  {
+    "paragraph_index0": 52,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "2.2 Information budgets and symbols"
+  },
+  {
+    "paragraph_index0": 53,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The recorded gas flow at receiver time t is the supervised target. H=0 estimates the current analyzer readout; H>0 predicts its value H seconds ahead from the permitted prefix. Neither definition by itself recovers the true furnace-mouth flow. Table 2 distinguishes raw counters, offline curves and causal clocks. All macro prediction metrics first score individual heats and then average them equally."
+  },
+  {
+    "paragraph_index0": 54,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 2. Principal notation and units."
+  },
+  {
+    "paragraph_index0": 55,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "3 Question 1: Conservative Spectral Reconstruction"
+  },
+  {
+    "paragraph_index0": 56,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "3.1 Separate coherent gain from isolated candidates"
+  },
+  {
+    "paragraph_index0": 57,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The raw spectra show changes across broad wavelength regions and neighboring frames. Figure 2 links a native-coordinate overview, one selected spectrum and its temporal band context. Deleting an entire bright frame would remove an observed process fluctuation. We instead screen isolated deviations after accounting for a frame-wide multiplicative component."
+  },
+  {
+    "paragraph_index0": 58,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Let L be the log-transformed intensity. At capped positions, values are omitted only from the robust statistics, not from the recorded matrix. A 31-frame temporal median at each wavelength defines a local reference; the median deviation across available channels estimates the frame gain:"
+  },
+  {
+    "paragraph_index0": 59,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (1)"
+  },
+  {
+    "paragraph_index0": 60,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (2)"
+  },
+  {
+    "paragraph_index0": 61,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "On R, temporal and wavelength medians use 31 frames and seven channels. Each robust score divides a deviation by the larger of 1.4826 times the corresponding MAD and 0.005. A node becomes a candidate only when both absolute scores exceed six. Boundary windows repeat the available edge value. Invalid robust statistics trigger retention."
+  },
+  {
+    "paragraph_index0": 62,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A candidate is also retained if at least two of the four neighboring channels within distance two support a same-sign temporal score of magnitude at least three. A frame is protected when at least 25% of its channels exceed the temporal threshold. Capped nodes are always retained. The remaining candidates receive inverse-log temporal replacement proposals after restoring the frame gain, restricted to the recorded intensity range. Boundary proposals then undergo the spectral-consensus check below. Original values, replacements and reasons are retained for inspection."
+  },
+  {
+    "paragraph_index0": 63,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 64,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 2. A3 (6B03270) around 691.0 s. (a) Native-coordinate overview of recorded log-intensity; (b) selected spectrum and local temporal median; (c) band histories relative to the event. Overview thinning retains endpoints, cap frames, Na/K windows and the full selected context. Intensity uses the problem-stated W/cm² scale. This coherent change motivates protection without assigning every bright frame a universal physical cause."
+  },
+  {
+    "paragraph_index0": 65,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Matched perturbation experiments compare raw temporal screening (M0), gain-normalized temporal screening (M1), and gain-normalized two-direction rules with temporal widths five (M2) and 31 (M3). All versions are applied to the same stored reference windows and injected positions. Figure 3 reports initial-screening repair recall and recovery RMSE relative to leaving the perturbations untreated. M3 is conservative: repair recall for a 1.5-fold perturbation is about 0.14 over one frame and 0.06 over five frames, so mild or persistent deviations can remain. Screening proposes 53 replacements, including 47 in the first or last 15 frames, which contain 2.21% of all frames. At these boundaries, compare absolute log-intensity distances to a same-frame wavelength bridge and a ridge estimate trained on other same-grid heats. Veto a temporal replacement when neither context distance improves; ties retain the record. This rule vetoes seven proposals and leaves 46 repairs, including 40 boundary nodes. Table 10 gives the final retained values and the rejected proposals. The checks share wavelength context. In a separate matched test of 960 injected boundary points, the proposal and final rules have identical recall at multipliers 0.5/1.5/2.5, namely 39.69%/14.69%/49.38%, and identical recovery RMSE ratios of 0.759/0.910/0.674. These perturbations assess recovery toward recorded references; natural clean truth remains unobserved."
+  },
+  {
+    "paragraph_index0": 66,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 67,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 3. Matched gain-normalization stress tests. M0 uses raw temporal screening; M1 adds gain normalization; M2 and M3 use wavelength screening and coherence protection with temporal widths five and 31. Left: repair recall at injected positions. Right: repaired / untreated RMSE at those positions. M3 is the initial proposal rule, before the boundary-consensus veto. Artificial perturbations assess rule behavior against recorded references."
+  },
+  {
+    "paragraph_index0": 68,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "3.2 Native-grid continuous surface and capped regions"
+  },
+  {
+    "paragraph_index0": 69,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For a cell bounded by adjacent times and native wavelengths, let the fractional coordinates be a and b. Bilinear interpolation of the repaired values gives the required continuous surface:"
+  },
+  {
+    "paragraph_index0": 70,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (3)"
+  },
+  {
+    "paragraph_index0": 71,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (4)"
+  },
+  {
+    "paragraph_index0": 72,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The four weights are nonnegative and sum to one inside a cell. Therefore S matches every repaired node and remains within the four-corner value range. Adjacent cells agree along their shared edges, so the surface is continuous. Its first derivatives need not be continuous. It is not extrapolated outside the observed rectangle."
+  },
+  {
+    "paragraph_index0": 73,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Figures 4 and 5 display all ten surfaces on their own wavelength grids. Intensity is shown as log₁₀(I+1) to expose the time evolution across its large dynamic range. In the surface labels, I denotes repaired J. The full repaired matrices define the model. Surface display sampling keeps every fifth frame and eighth channel, together with endpoints, all capped frames, repair rows and columns, and the complete Na/K feature windows. Magenta markers identify capped observations. Their plotted level is a marker convention, not an inferred peak height."
+  },
+  {
+    "paragraph_index0": 74,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 75,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 4. Continuous recorded-domain spectra for A1–A5. Each panel uses its native time/wavelength coordinates and a shared log₁₀(I+1) scale. Magenta flags capped records at a display-marker level, without inferring uncapped peak heights. The full model retains every native node; display sampling preserves cap frames, repaired positions and Na/K windows."
+  },
+  {
+    "paragraph_index0": 76,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 77,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 5. Continuous recorded-domain spectra for A6–A10, with the same coordinates, shared scale and cap convention as Figure 4. Broad capped frames remain visible. The surfaces represent the repaired records within their observed domains and do not establish sub-sampling flame dynamics."
+  },
+  {
+    "paragraph_index0": 78,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "3.3 Matched temporal and wavelength block validation"
+  },
+  {
+    "paragraph_index0": 79,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Random isolated omissions underestimate the difficulty of reconstructing an entire missing time interval. We therefore compare linear interpolation, shape-preserving piecewise cubic Hermite interpolation (PCHIP) [3] and singular value decomposition (SVD) projection with linearly interpolated factors on identical continuous blocks. Forty reference windows produce 720 outer gaps. Temporal gaps contain one, three or 11 frames; wavelength gaps contain three, nine or 25 channels near five designated wavelengths. The hidden block is excluded from fitting and scaling. SVD dimension is selected from 2, 4, 8 and 16 using two additional legal inner blocks. Retained observations are unchanged; only hidden SVD predictions are clipped to 0–65,535 for recorded-domain scoring."
+  },
+  {
+    "paragraph_index0": 80,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Figure 6 reports heat-averaged relative L2 errors and boundary diagnostics. The relative error divides the residual norm on the hidden nodes by the norm of their recorded reference values. The mean errors for one-frame gaps are 0.3153, 0.2881 and 0.3274 for linear, PCHIP and selected SVD, respectively. For three-channel wavelength gaps they are 0.0315, 0.0290 and 0.0293. At 25 channels, selected SVD is slightly lower (0.0741) than linear (0.0763) and PCHIP (0.0768). Temporal reconstruction is much harder, and the ranking changes with gap size. These are errors against hidden recorded values, including the stated cap convention, rather than errors against an unknown noiseless spectrum."
+  },
+  {
+    "paragraph_index0": 81,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The conservative primary representation remains bilinear because it preserves the available nodes and creates no new within-cell extrema. PCHIP is a useful short-gap alternative; the experiments do not support a single universal interpolation winner. No natural saturated peak is assigned a quantitative extrapolated value. Under a clipping map, arbitrarily large latent intensities can yield the same capped record, so a finite upper estimate would require additional physical or calibration information."
+  },
+  {
+    "paragraph_index0": 82,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For wavelength gaps, an additional ridge estimator predicts the log-intensity residual relative to the linear bridge. Its eight predictors are the two bracketing intensities and means over three bands on each side, of widths 5, 10 and 15 channels. Standardization and regression use only the other same-grid heats with equal heat weights, a scale floor of 10⁻⁶ and fixed penalty 0.01. The intercept is the source-weighted mean residual. The four evaluation windows and five designated band centers exactly match the interpolation tests. At widths 3/9/25, relative L2 error is 0.0214/0.0331/0.0423 versus 0.0315/0.0690/0.0763 for linear interpolation, with improvement in every heat at every width. Ridge predictions fill only hidden bands and are clipped to the recorded range. The experiment provides no uncapped peak truth."
+  },
+  {
+    "paragraph_index0": 83,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 84,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 6. Q1 validation at the actual tested gap lengths. (a) Time gaps; (b) spectral gaps. Curves average within heat and then equally across ten heats. (c) Coincident proposal/final recall on 960 paired boundary perturbations, 320 per multiplier. (d) Boundary/interior counts: 53 proposals and 46 adopted repairs. Seven vetoed proposals retain their records. Injection references are not natural clean truth."
+  },
+  {
+    "paragraph_index0": 85,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "4 Question 2: Continuous Oxygen and Gas Signals"
+  },
+  {
+    "paragraph_index0": 86,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "4.1 Nonnegative flow fitted through its integral"
+  },
+  {
+    "paragraph_index0": 87,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Directly differentiating a counter that repeats and then jumps amplifies its sampling pattern. We parameterize oxygen flow as a nonnegative cubic B-spline and fit the corresponding cumulative curve. With nonnegative basis functions and coefficients, both nonnegative flow and monotone accumulated volume follow from the same representation:"
+  },
+  {
+    "paragraph_index0": 88,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (5)"
+  },
+  {
+    "paragraph_index0": 89,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The numerical scale sC is the larger of 0.01 m³ and the median positive increment constructed from the retained counter input; Qs=sC/(0.5 s). This is a numerical scale, not an estimated sensor-noise standard deviation. Using the Huber loss with transition 1.345 [4], the fitted coefficients minimize"
+  },
+  {
+    "paragraph_index0": 90,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (6)"
+  },
+  {
+    "paragraph_index0": 91,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Here O is the retained fitting set and D2 is the coefficient second-difference operator. Knot spacings of 5, 10 and 20 s and penalties 10⁻⁵, 10⁻³ and 10⁻¹ are compared. Fits reaching the prescribed iteration limit are not accepted as converged candidates. During validation, hidden counter values do not enter the residuals or numerical scale; any full-grid initialization uses interpolation of retained inputs. The delivered curves use the selected parameterization and its analytic antiderivative, without an extra flow smoother that would break integral consistency."
+  },
+  {
+    "paragraph_index0": 92,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "An outer validation hides 20 adjacent samples at each of four progress positions. The integrated model selects its smoothing parameters from retained-data inner gaps; the same outer points are used by the linear baseline. Its heat-averaged cumulative-volume RMSE is 3.545 m³ versus 3.618 m³ for linear interpolation (Table 3). A separate physical-curvature penalty with 5 s knots achieves 3.371 m³ under its own search budget. That result is a sensitivity candidate, not the error of the delivered curves and not a true-flow accuracy measurement. The counter fixes interval integrals; narrow flow pulses of increasing height can share the same integral, so instantaneous peak flow is not identified without additional smoothness assumptions."
+  },
+  {
+    "paragraph_index0": 93,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "4.2 Gas reconstruction and exact positive-part integration"
+  },
+  {
+    "paragraph_index0": 94,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Gas cleaning uses a 21-point median/MAD rule with threshold six and scale floor 0.05 m³/s. A candidate is repaired only if it is a short returning impulse: at most five points and no more than 3 s between the bracketing observations, with a nearby baseline return and sufficient separation from both endpoints. Persistent steps and the two unexplained tails are retained. The applied repair count in these ten heats is zero; candidate screening is not reported as successful removal of natural faults."
+  },
+  {
+    "paragraph_index0": 95,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A natural cubic smoothing spline with generalized cross-validation (GCV) [5] is fitted to each gas record. Nonnegativity and cumulative gas volume are then defined together:"
+  },
+  {
+    "paragraph_index0": 96,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (7)"
+  },
+  {
+    "paragraph_index0": 97,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Integrating the untruncated spline would be inconsistent with the displayed nonnegative flow. Instead, polynomial segments are split at spline knots and real roots. The ordinary polynomial antiderivative is used only on positive segments. Across the 20 gas curves, the largest discrepancy from a separate 0.05 s trapezoidal integration is below 0.000773 m³. This tests the implementation of the integral, not the accuracy of the gas sensor."
+  },
+  {
+    "paragraph_index0": 98,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The same routine outer gaps compare gas smoothers without fitting hidden target values. Table 3 also includes gaps centered on the two joint changes. For these gaps an offline split is located from the still-observed oxygen jump, using retained gas on both sides. Its error reduction covers only two independent events. Moving that split by 0.5 s substantially worsens recovery. The primary curves retain the unexplained changes; this pressure test does not determine their cause."
+  },
+  {
+    "paragraph_index0": 99,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 3. Matched-gap RMSE against hidden recorded observations. Routine rows average ten heats. Event rows separately hide 20 frames at the A5/A7 joint changes and compare the gas spline with an offline oxygen-landmark split. Oxygen rows score cumulative volume."
+  },
+  {
+    "paragraph_index0": 100,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Figures 7 and 8 show the six requested curves for an ordinary-flow heat (A3) and the high-flow heat (A5): oxygen flow, oxygen volume, two gas flows and their two integrals. Raw oxygen and gas values are distinguished from fitted curves. A5 retains its late joint change. Appendix A supplies the remaining eight heat displays and all receiving-window totals, completing the ten-heat reconstruction."
+  },
+  {
+    "paragraph_index0": 101,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 102,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 7. Six signals for A3 (6B03270). Light gray shows raw oxygen-volume and gas-flow observations; colored curves show fits and their integrals. Oxygen flow and volume share one spline. Gas integrals start at the first frame. In affected heat displays, green dashed vertical lines mark retained-tail sensitivity boundaries."
+  },
+  {
+    "paragraph_index0": 103,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 104,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 8. Six signals for high-flow A5 (6C02057), using the raw/fitted conventions of Figure 7. The green dashed line marks 376.0 s, the retained-tail sensitivity boundary. The unexplained joint change remains in the primary record; retaining it does not assign a physical cause."
+  },
+  {
+    "paragraph_index0": 105,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "4.3 Oxygen progress and gas relationships"
+  },
+  {
+    "paragraph_index0": 106,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Figure 9 plots instantaneous gas flow and integrated volume against fitted oxygen progress, keeping time as the underlying parameter. The CO₂-flow Pearson correlation with oxygen ranges from −0.199 to 0.249 across heats; the CO-flow range is 0.537–0.930. CO₂ flow is generally nonmonotone and cannot be summarized by a universal positive linear dependence. In contrast, correlations with accumulated CO₂ and CO volumes are 0.992–0.999 and 0.958–0.985. Both quantities accumulate as the process proceeds, so a high correlation is not independent evidence of a causal response or material balance."
+  },
+  {
+    "paragraph_index0": 107,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Where oxygen flow is positive, the chain rule gives a useful local interpretation:"
+  },
+  {
+    "paragraph_index0": 108,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (8)"
+  },
+  {
+    "paragraph_index0": 109,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A lower gas-volume slope per unit oxygen can therefore reflect a higher oxygen rate as well as a change in gas flow. At oxygen plateaus the inverse progress mapping is not assumed unique; the parametric curve is retained. The CO fraction of the two recorded gas totals ranges from 63.80% to 72.68%. These fractions apply to the supplied observation windows and the stated gas units, rather than the complete unobserved production cycle."
+  },
+  {
+    "paragraph_index0": 110,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 111,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 9. Gas flow and accumulated receiver-window volume versus fitted oxygen progress for all ten heats. Curves remain time-parametric at plateaus. The high cumulative correlations describe common progress and do not validate a carbon–oxygen balance."
+  },
+  {
+    "paragraph_index0": 112,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "4.4 Receiver crossing times under different flow regimes"
+  },
+  {
+    "paragraph_index0": 113,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For a reproducible flow-dependent timing estimate, define the event as the first recorded receiver CO₂ crossing of 1 m³/s. The forecast is issued at 10 s and uses only the oxygen counter from 0 to 10 s. An intercept-inclusive ordinary least-squares slope gives the early oxygen rate. The onset time is measured from the first recorded frame, not as an additional waiting period after the issue time. We compare a constant-time model with an inverse-flow progress model:"
+  },
+  {
+    "paragraph_index0": 114,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (9)"
+  },
+  {
+    "paragraph_index0": 115,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For each held-out heat, nonnegative least squares fits the coefficient on the other nine records; the constant comparator is their mean onset time. Mean absolute timing error is 3.214 s, versus 7.067 s for the training-heat constant. All ten held-heat predictions occur after the 10 s issue time. Removing A5 from both fitting and evaluation and repeating nine-heat leave-one-out validation gives 3.384 s for inverse flow and 1.806 s for the constant baseline. Figure 10 shows how the conclusion depends on the sole high-flow heat."
+  },
+  {
+    "paragraph_index0": 116,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A descriptive fit to all ten heats gives kon=110.869 m³, yielding Table 4. It is distinct from the mean raw oxygen counter at crossing (116.930 m³) and the mean counter increment from the first frame (115.368 m³). Varying the crossing threshold from 0.5 to 5 m³/s changes the fitted progress scale from 103.526 to 143.494 m³. Reaching a higher gas threshold includes more reaction development; the event is not a pure tracer-arrival experiment."
+  },
+  {
+    "paragraph_index0": 117,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 4. Descriptive first receiver-crossing scenarios from the all-ten fit at CO₂=1 m³/s. The 3–6.5 m³/s cases interpolate across an unsampled flow regime."
+  },
+  {
+    "paragraph_index0": 118,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Nine early rates span 1.999–2.512 m³/s; only A5 reaches 7.198 m³/s. No heat samples the intervening flow regime. The 9 and 12 m³/s cases are extrapolations. At 12 m³/s the 9.24 s descriptive onset precedes the 10 s issue time, so that entry cannot be interpreted as a future-event prediction issued at 10 s. At the same numerical threshold, CO crosses 48–67.5 s after CO₂ in the nine ordinary heats and 2 s after it in A5. Reaction initiation, threshold development, transport, mixing and analyzer response remain combined in this event scale."
+  },
+  {
+    "paragraph_index0": 119,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 120,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 10. Receiver CO₂ threshold timing. (a) Measured first-10-s oxygen rates and the all-ten descriptive fit; the shaded early-flow interval contains no observed heat. A5 is the only high-flow heat. (b) Held-heat MAE, including complete A5 removal and retraining. Recorded crossing time combines reaction development and downstream response."
+  },
+  {
+    "paragraph_index0": 121,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "4.5 Later oxygen-progress clock and identifiability"
+  },
+  {
+    "paragraph_index0": 122,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A separate clock tests alignment later in the record, after enough history has accumulated. Define the available counter as the nondecreasing envelope of the raw oxygen record. For a receiver decision v and a positive progress shift k, map to an earlier optical state by"
+  },
+  {
+    "paragraph_index0": 123,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (10)"
+  },
+  {
+    "paragraph_index0": 124,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The inverse is the first-hit generalized inverse of a nondecreasing piecewise-linear counter. Duplicate levels are not collapsed in a way that interpolates through a plateau. For k=0, u(v)=v−τ₀ is defined directly. If the required history is absent, the pair remains missing; it is not clipped to the initial frame. Optical interpolation uses no right bracket later than the receiver decision. Under a constant rate on this same counter, the apparent difference reduces to τ₀+k/qᵃ."
+  },
+  {
+    "paragraph_index0": 125,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The comparison fixes a 686-dimensional instantaneous optical state: 683 log-spectrum values on a 1 nm PCHIP grid from 341 to 1023 nm, standardized within frame, plus its mean, standard deviation and capped-channel proportion. The grid uses τ₀ in {0,10,20,30} s and k in {0,50,100,150,250,400} m³. All candidates share the same 10,785 valid receiving targets. Three-fold grouped inner validation minimizes the equal-heat mean absolute error over both gases, scaled by each inner-training gas standard deviation (sample denominator n−1; floor 0.01 m³/s). An eight-component partial least-squares (PLS) responder [6] and a tree responder with the fixed budget in Section 5.1 use that same state. The clock itself uses oxygen, so this aligned-state comparison is not oxygen-free."
+  },
+  {
+    "paragraph_index0": 126,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Figure 11 and Table 5 show that alignment improves the tree responder relative to its own zero-clock control, from 3.448/12.662 to 3.034/10.704 m³/s for CO₂/CO. However, oxygen alone is better on exactly this support. All ten tree folds select 20 s and 250 m³, but each inner 5%-near-optimal set contains six to 11 grid points; the PLS choices differ. Repetition of a grid minimizer therefore does not establish a uniquely identifiable physical delay. The onset coefficient and this later alignment parameter answer different statistical questions and are not combined."
+  },
+  {
+    "paragraph_index0": 127,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 5. Later-clock diagnostic on the same 10,785 receiver targets. Heat-averaged RMSE is in m³/s; these scores use a different support and feature state from the complete H=0 model."
+  },
+  {
+    "paragraph_index0": 128,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 129,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 11. Clock diagnostics using the same 686-dimensional optical state and 10,785 receiver targets. (a) Mean excess loss at the tested k and tau0 coordinates, without an interpolated loss field. (b) Candidates within 5% of each inner minimum; this is not a confidence interval. (c) Aligned-minus-zero-clock held-heat RMSE. Negative values favor alignment; broad near-optimal sets do not identify a unique physical delay."
+  },
+  {
+    "paragraph_index0": 130,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "There is also a structural ambiguity. If a response is an unrestricted function of shifted progress, translating that function can compensate for a change in k and preserve the same output. Local delayed first-order fits near flow changes additionally mix transport, reaction and baseline-trend choices. Without an independently observed source signal or controlled tracer excitation, the data support predictive alignment and apparent onset timing, rather than a calibrated duct volume or a unique pure transport lag."
+  },
+  {
+    "paragraph_index0": 131,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "5 Question 3: Causal Gas Soft Sensing and Heat Fusion"
+  },
+  {
+    "paragraph_index0": 132,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "5.1 Raw-prefix optical features and input choices"
+  },
+  {
+    "paragraph_index0": 133,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The reconstructions in Sections 3–4 characterize signal structure and candidate clocks. Real-time features are recomputed from the available raw prefix, without Q1's centered repair or Q2's offline oxygen derivative. Within 350–1006 nm, 41 adjacent 16 nm bins collect native-channel mean intensities. A trailing five-frame median is applied to each bin, using only the known first frame for initial padding. The mean of these bin values is floored at one before taking its natural logarithm to form brightness ℓ. This is an empirical intensity feature, not an absolute temperature estimate."
+  },
+  {
+    "paragraph_index0": 134,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Brightness histories use exponential moving averages with time constants 4, 20 and 60 s and a fall relative to the previously attained running peak:"
+  },
+  {
+    "paragraph_index0": 135,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (11)"
+  },
+  {
+    "paragraph_index0": 136,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (12)"
+  },
+  {
+    "paragraph_index0": 137,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The EMA starts at the first known brightness. These operations preserve the causal prefix: changing future frames cannot change earlier features. The optional oxygen slope q10 uses counter endpoints from the latest 10 s; before 10 s it uses the available interval from zero, and at zero it is defined as zero. The ordered candidate inputs are"
+  },
+  {
+    "paragraph_index0": 138,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (13)"
+  },
+  {
+    "paragraph_index0": 139,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The six-input spectrum-only control uses 4 s and 20 s EMAs of three log contrasts, comparing 763–772 with 780–800 nm, 586–592 with 600–620 nm, and 900–1000 with 450–550 nm. A 95-input control additionally includes binned spectral shapes and process variables. Both controls use the same causal median. The oxygen-only control uses C/1000."
+  },
+  {
+    "paragraph_index0": 140,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Each gas is fitted separately with histogram gradient-boosted trees (HGB) [7], using 150 iterations, learning rate 0.05, at most seven leaves, at least 50 samples per leaf and L2 regularization one. Early stopping is disabled and random_state is 20261126. Inputs are float32 and outputs are clipped at zero. The revised five-input model weights each training row by , where  is the number of source heats,  is its heat length and  is the total training rows. Thus each heat has equal aggregate weight. Earlier equal-row controls retain their original protocol."
+  },
+  {
+    "paragraph_index0": 141,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "5.2 Progress-matched reference and whole-heat validation"
+  },
+  {
+    "paragraph_index0": 142,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Historical source-heat gas curves supply a second predictor. For each source, bin its nondecreasing oxygen counter to the nearest 5 m³ and smooth the sums and counts with a Gaussian kernel of bandwidth 40 or 120 m³, truncated at five standard deviations. Dividing smoothed sums by counts gives gas, 20 s brightness and running-peak-drop reference curves. Retain grid points within 5 m³ of the observed source range and with denominator above 10⁻¹⁰. Linear interpolation reads a reference at the target current oxygen progress; beyond a source range, its endpoint is used and its weight decreases."
+  },
+  {
+    "paragraph_index0": 143,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The source mismatch  is the squared distance outside its oxygen range divided by (120 m³)². The optical weighting option adds squared differences in 20 s log brightness and running-peak drop, each divided by 0.8². The process-only option omits both optical differences. With source-reference values , normalized weights and the reference predictor are"
+  },
+  {
+    "paragraph_index0": 144,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (14)"
+  },
+  {
+    "paragraph_index0": 145,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (15)"
+  },
+  {
+    "paragraph_index0": 146,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The outer evaluation leaves out each complete heat. Within its other nine heats, three-fold grouped validation selects the bandwidth and whether to use optical weights. It minimizes the mean of the two gas macro-RMSE ratios, normalized by the inner five-input tree errors [8]. Source smoothing, model fitting and option selection exclude the outer heat. Equal loss favors the first declared option. Target gas never determines reference weights. Historical source records may contain their complete trajectories."
+  },
+  {
+    "paragraph_index0": 147,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The matched process architecture averages an equal-heat oxygen-only tree and a reference selected from process-only options. The revised fusion averages the five-input tree and its selected reference, with fixed half weights. This comparison tests the optical increment under the same fusion structure. All complete-support results score 13,589 receiving targets. The original 5/6-input selector remains a separately evaluated comparator."
+  },
+  {
+    "paragraph_index0": 148,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "5.3 Complete-support errors and short-window volumes"
+  },
+  {
+    "paragraph_index0": 149,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "RMSE and R² are computed within each test heat and averaged equally across ten heats. Whole-window volume error compares trapezoidal integrals of predictions and raw receiver observations on the native time grid. Both unexplained tails remain in primary training and scoring."
+  },
+  {
+    "paragraph_index0": 150,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (16)"
+  },
+  {
+    "paragraph_index0": 151,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 6. Complete H=0 outer evaluation. RMSE is in m³/s and heat-level volume errors are averaged as percentages. The original controls use equal-row fitting; the two matched fusion architectures use equal-heat fitting."
+  },
+  {
+    "paragraph_index0": 152,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Table 6 compares the complete-support models. Revised fusion yields CO₂/CO macro RMSE of 2.004/5.777 m³/s and macro R² of 0.8544/0.8984. Against matched process fusion at 2.195/6.053 m³/s, pointwise error improves in nine of ten heats for CO₂ and seven for CO. Whole-heat volume error changes from 7.861%/9.060% to 6.265%/9.097%. The small CO total-volume disadvantage remains."
+  },
+  {
+    "paragraph_index0": 153,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For each 30 s sliding window, integrate prediction minus observation by the trapezoidal rule, take RMSE across windows within heat, then average equally over heats. Revised, matched-process and original-selector CO₂/CO errors are respectively 55.19/161.35, 62.05/172.76 and 58.06/171.73 m³. Revised fusion improves this measure in all ten heats for CO₂ and eight for CO. Overlapping windows remain dependent. Figure 12 shows the per-heat fusion-minus-process differences at these two scales, exposing both improvements and adverse heat-level changes."
+  },
+  {
+    "paragraph_index0": 154,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 155,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 12. Heat-wise optical-fusion minus matched-process RMSE. (a,b) Pointwise; (c,d) 30 s volume. Negative values favor optical fusion. Open diamonds identify A5; black diamonds are equal-heat means. All ten held heats and identical target support are retained. These reused-heat comparisons are developmental. Whole-heat CO volume error remains 9.097% versus 9.060% for matched process."
+  },
+  {
+    "paragraph_index0": 156,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Table 7 lists every held-heat result of revised fusion. Figure 13 shows A1 and high-flow A5, each excluded from fitting and reference selection. A5 lacks a comparable high-flow source heat when held out, and its two pointwise errors are slightly higher than the process controls. The spectral-contrast control has macro R² of 0.5326/0.6002 and remains weaker than oxygen progress under this feature budget."
+  },
+  {
+    "paragraph_index0": 157,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 7. Revised fusion on all ten held heats. RMSE is in m³/s. Volume columns list CO₂ / CO absolute relative error percentages."
+  },
+  {
+    "paragraph_index0": 158,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 159,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 13. Outer predictions and signed 30 s volume errors for A1 and A5. Gray: observed; blue: optical fusion; dashed orange: matched process. Residual strips integrate prediction minus observation over [v−30,v] and start at 30 s, plotted at the window end. Dotted vertical lines mark A5's retained 376.0 s boundary. Target gas is used only for scoring."
+  },
+  {
+    "paragraph_index0": 160,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "5.4 Forecast lead and native-grid group transfer"
+  },
+  {
+    "paragraph_index0": 161,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Elapsed-time controls assess shared process progress. On complete H=0 support, the original time-only and oxygen-plus-time trees give CO₂/CO RMSE of 3.116/8.157 and 2.314/6.566 m³/s, compared with 2.243/6.152 m³/s for the original oxygen tree. These predictive comparisons do not isolate a causal oxygen effect."
+  },
+  {
+    "paragraph_index0": 162,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Figure 14 retains the fixed companion-model forecast test on 12,389 common receiver targets at v≥60 s. The spectral-contrast model gives CO₂ RMSE of 3.805, 3.321 and 3.329 m³/s at H=0, 20 and 60 s, with CO values 11.658, 11.744 and 11.365. These companion models differ from revised fusion. A lower forecast error at a particular lead can reflect shared slow trends and does not uniquely calibrate physical transport."
+  },
+  {
+    "paragraph_index0": 163,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 164,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 14. Fixed companion controls on 12,389 common receiver targets. Only H=0, 20 and 60 s are tested, using causal origin features. Oxygen, contrast-six and fusion-six controls differ from the optical fusion in Figures 12 and 13; connecting segments guide the eye and do not locate an optimal lead."
+  },
+  {
+    "paragraph_index0": 165,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Group transfer trains on all 6B heats and tests 6C, then reverses the groups. Both fitting and evaluation use receiver times at least 60 s; option selection uses only source-group labels. Table 8 shows revised fusion has higher CO₂ error than matched process fusion in both directions. CO also worsens from 6B to 6C but improves in reverse. Native grids and heat prefixes define these observed groups; their hardware cause is unverified."
+  },
+  {
+    "paragraph_index0": 166,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 8. Whole-group transfer on common v≥60 s support. RMSE is in m³/s. Target-group labels enter final scoring only."
+  },
+  {
+    "paragraph_index0": 167,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "5.5 Historical model fusion and new-heat inference"
+  },
+  {
+    "paragraph_index0": 168,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "For the original 95-input control, equal averaging of nine 150-round single-heat models gives CO₂/CO RMSE of 4.408/9.493 m³/s, versus 2.439/6.886 for 150-round pooled fitting. Nine 17-round experts give 4.690/12.305; equal-heat pooled fitting gives 2.402/6.824. Thus simple expert averaging is weaker in that control. Revised fusion instead combines two complementary predictors using a fixed weight."
+  },
+  {
+    "paragraph_index0": 169,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "   (17)"
+  },
+  {
+    "paragraph_index0": 170,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Final fitting uses all ten source heats. Grouped internal selection chooses 40 m³ reference smoothing and optical weights. Both gas trees use equal-heat training. A new target supplies only its current and preceding spectra and oxygen counter. Historical reference gas curves are fixed after training. Prefix checks at lengths 1, 5, 21 and 101 match the corresponding full-record outputs exactly in all ten heats."
+  },
+  {
+    "paragraph_index0": 171,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "When oxygen is unavailable, the dedicated spectrum-only entry computes the six contrast features directly and calls its two existing regressors. Across 13,589 frames, outputs match the original spectral branch exactly, and the same prefix checks pass. Its reported spectral-only accuracy remains applicable. All-data fitting adds no independent test observation. All ten heats have been reused during development, and whole-group transfer exposes limits to deployment."
+  },
+  {
+    "paragraph_index0": 172,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "6 Discussion and Conclusions"
+  },
+  {
+    "paragraph_index0": 173,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Q1 combines coherence-aware local screening with a node-preserving continuous surface. Same-grid neighboring-band regression improves missing-band recovery at all tested widths, while temporal gaps remain harder. The wavelength-consensus veto retains the original records at seven boundary proposals, leaving 46 adopted repairs. Their data-processing actions are specified in Table 10."
+  },
+  {
+    "paragraph_index0": 174,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Q2 enforces oxygen flow–volume consistency and integrates nonnegative gas curves over the recorded receiver windows. Removing the only high-flow heat reverses the onset-model ranking. Reported crossing times and later predictive alignment therefore require their measured flow support and do not identify a unique transport mechanism."
+  },
+  {
+    "paragraph_index0": 175,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Q3 combines an equal-heat tree and progress-matched reference. Pointwise and 30 s volume errors improve over the matched process architecture, but whole-heat CO volume error and cross-group CO₂ transfer retain adverse results. The ten reused heats support a developmental comparison. Further heats with repeated high-flow regimes, calibrated spectra and independent source/receiver timing would test the deployment claims that remain unresolved."
+  },
+  {
+    "paragraph_index0": 176,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "References"
+  },
+  {
+    "paragraph_index0": 177,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[1] APMCM Organizing Committee. 2026 APMCM Problem B: Dual-modal Temporal Information Fusion Modeling for Converter Steelmaking Process. Problem statement and Attachments 1–10, 2026."
+  },
+  {
+    "paragraph_index0": 178,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[2] National Institute of Standards and Technology. Strong Lines of Potassium (K) and Strong Lines of Sodium (Na). Handbook of Basic Atomic Spectroscopic Data. https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2.htm ; https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2.htm (accessed November 27, 2026)."
+  },
+  {
+    "paragraph_index0": 179,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[3] SciPy Developers. PchipInterpolator. SciPy API Reference. https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html (accessed November 27, 2026)."
+  },
+  {
+    "paragraph_index0": 180,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[4] SciPy Developers. least_squares: robust loss functions. SciPy API Reference. https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html (accessed November 27, 2026)."
+  },
+  {
+    "paragraph_index0": 181,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[5] SciPy Developers. make_smoothing_spline. SciPy API Reference. https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.make_smoothing_spline.html (accessed November 27, 2026)."
+  },
+  {
+    "paragraph_index0": 182,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[6] scikit-learn Developers. PLSRegression. scikit-learn API Reference. https://scikit-learn.org/stable/modules/generated/sklearn.cross_decomposition.PLSRegression.html (accessed November 27, 2026)."
+  },
+  {
+    "paragraph_index0": 183,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[7] scikit-learn Developers. HistGradientBoostingRegressor. scikit-learn API Reference. https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html (accessed November 27, 2026)."
+  },
+  {
+    "paragraph_index0": 184,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "[8] Varma, S., and Simon, R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics, 2006, 7: 91. doi:10.1186/1471-2105-7-91."
+  },
+  {
+    "paragraph_index0": 185,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "Appendix A Additional Heat Reconstructions and Totals"
+  },
+  {
+    "paragraph_index0": 186,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The receiver observation windows and curve definitions are identical to Section 4. Figure 15, Figure 16, Figure 17, Figure 18, Figure 19, Figure 20, Figure 21 and Figure 22 give the remaining eight heat displays. Together with Figure 7 and Figure 8 they provide all ten sets of six signals. Table 9 lists the corresponding terminal integrals. The totals integrate the fitted nonnegative gas curves on the recorded receiving window and include the retained tails."
+  },
+  {
+    "paragraph_index0": 187,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 9. End-of-window reconstructed oxygen and gas volumes. Gas units follow the problem statement; no independent material-balance validation is claimed."
+  },
+  {
+    "paragraph_index0": 188,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Table 10 records the seven vetoed temporal replacements. Each adopted value is the supplied original record. For a contiguous candidate run, the bridge joins its nearest retained channels. The ridge diagnostic uses six context entries at offsets 1, 2 and 4 channels from the two run edges; the outermost entry is clipped at an axis boundary. Its log-residual model is trained on the other same-grid heats with equal aggregate heat weights, a scale floor of 10⁻⁸ and penalty 0.01. Both context estimates are at least as close to the record as to its proposed replacement in absolute log-intensity distance. The action is fixed by this processing rule without asserting a noiseless natural intensity."
+  },
+  {
+    "paragraph_index0": 189,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Table 10. Closed boundary decisions. Adopted values retain the original record; rejected values are the temporal replacement proposals. Intensities use the supplied numerical scale."
+  },
+  {
+    "paragraph_index0": 190,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 191,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 15. Six continuous signals for A1 (6B03205). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 192,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 193,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 16. Six continuous signals for A2 (6B03206). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 194,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 195,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 17. Six continuous signals for A4 (6B03271). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 196,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 197,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 18. Six continuous signals for A6 (6C02058). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 198,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 199,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 19. Six continuous signals for A7 (6C02059). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 200,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 201,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 20. Six continuous signals for A8 (6C02060). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 202,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 203,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 21. Six continuous signals for A9 (6C02107). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 204,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": ""
+  },
+  {
+    "paragraph_index0": 205,
+    "style": "题注1",
+    "section": "Front matter",
+    "text": "Figure 22. Six continuous signals for A10 (6C02108). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained."
+  },
+  {
+    "paragraph_index0": 206,
+    "style": "标题 11",
+    "section": "Front matter",
+    "text": "Appendix B Software and Complete Computational Source"
+  },
+  {
+    "paragraph_index0": 207,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "B.1 Software and execution"
+  },
+  {
+    "paragraph_index0": 208,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The numerical calculations use Python 3.12.16, numpy 2.5.5, scipy 1.18.1, pandas 2.3.3, scikit-learn 1.9.1, joblib 1.6.0, pywin32 312. MATLAB R2026b draws and exports all scientific figures. Microsoft Excel 16.0 reads the binary workbooks, and Microsoft Word 16.0 exports the editable manuscript to PDF. No code below requires modifying the original workbooks."
+  },
+  {
+    "paragraph_index0": 209,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "Complete scientific source files follow, with their project-relative names. Numerical reconstruction and prediction are implemented in Python; the MATLAB plotting programs consume saved CSV/MAT inputs. The current ten-heat routines use the updated input index. The historical oxygen-parameter selection routine is included with its original input configuration, while the ten-heat replay applies the retained selected settings to the current records. Output routines require a new run identifier and should not overwrite an existing result directory."
+  },
+  {
+    "paragraph_index0": 210,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The input-update listing uses project-relative captured-workbook and output locations. Its numerical parsing is unchanged and was checked against all seven current attachment-1 arrays. The raw workbooks themselves are not repeated in the source listing. Paths in executable strings and comments are part of the authentic programs. The source includes complete local helper modules and numerical configuration. The Q1 surfaces apply q1_boundary_resolution.py after initial screening. Figure inputs are assembled by prepare_figures_v3.py and the linked layouts are drawn by plot_figures_v3.m; the earlier screening and plotting listings supply the corresponding comparison routines."
+  },
+  {
+    "paragraph_index0": 211,
+    "style": "标题 21",
+    "section": "Front matter",
+    "text": "B.2 Complete source listings"
+  },
+  {
+    "paragraph_index0": 212,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.1 competition/paper/full10_first_draft_20261127/src/plot_paper_figures.m"
+  },
+  {
+    "paragraph_index0": 418,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.2 competition/src/b/full_data_update.py"
+  },
+  {
+    "paragraph_index0": 486,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.3 competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py"
+  },
+  {
+    "paragraph_index0": 580,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.4 competition/research/b_deep5h_20261126/src/clock_hgb.py"
+  },
+  {
+    "paragraph_index0": 698,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.5 competition/research/b_deep5h_20261126/src/common.py"
+  },
+  {
+    "paragraph_index0": 893,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.6 competition/research/b_deep5h_20261126/src/inherit_context.py"
+  },
+  {
+    "paragraph_index0": 962,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.7 competition/research/b_deep5h_20261126/src/plot_phase1.m"
+  },
+  {
+    "paragraph_index0": 1106,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.8 competition/research/b_deep5h_20261126/src/plot_phase2.m"
+  },
+  {
+    "paragraph_index0": 1304,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.9 competition/research/b_deep5h_20261126/src/prepare_phase1_figures.py"
+  },
+  {
+    "paragraph_index0": 1381,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.10 competition/research/b_deep5h_20261126/src/prepare_phase2_figures.py"
+  },
+  {
+    "paragraph_index0": 1464,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.11 competition/research/b_deep5h_20261126/src/q1_gain.py"
+  },
+  {
+    "paragraph_index0": 1623,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.12 competition/research/b_deep5h_20261126/src/q1_lowrank.py"
+  },
+  {
+    "paragraph_index0": 1821,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.13 competition/research/b_deep5h_20261126/src/q1_stress.py"
+  },
+  {
+    "paragraph_index0": 1997,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.14 competition/research/b_deep5h_20261126/src/q2_curvature.py"
+  },
+  {
+    "paragraph_index0": 2153,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.15 competition/research/b_deep5h_20261126/src/q2_diagnostics.py"
+  },
+  {
+    "paragraph_index0": 2301,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.16 competition/research/b_deep5h_20261126/src/q3_ablation.py"
+  },
+  {
+    "paragraph_index0": 2410,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.17 competition/research/b_deep5h_20261126/src/q3_nested.py"
+  },
+  {
+    "paragraph_index0": 2640,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.18 competition/research/b_deep5h_20261126/src/q3_time_baseline.py"
+  },
+  {
+    "paragraph_index0": 2728,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.19 competition/research/b_deep5h_20261126/src/summarize_second.py"
+  },
+  {
+    "paragraph_index0": 2902,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.20 competition/research/b_integrated_20261126/src/common.py"
+  },
+  {
+    "paragraph_index0": 2926,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.21 competition/research/b_integrated_20261126/src/integrated_q3.py"
+  },
+  {
+    "paragraph_index0": 3166,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.22 competition/research/b_integrated_20261126/src/reproduce_integration.py"
+  },
+  {
+    "paragraph_index0": 3182,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.23 competition/research/b_integrated_20261126/src/summarize_integration.py"
+  },
+  {
+    "paragraph_index0": 3267,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.24 competition/src/b/audit_inputs.py"
+  },
+  {
+    "paragraph_index0": 3413,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.25 competition/src/b/feasibility.py"
+  },
+  {
+    "paragraph_index0": 3835,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.26 competition/src/b/full10/feasibility.py"
+  },
+  {
+    "paragraph_index0": 4257,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.27 competition/src/b/full10/gas_quality.py"
+  },
+  {
+    "paragraph_index0": 4299,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.28 competition/src/b/full10/oxygen_replay.py"
+  },
+  {
+    "paragraph_index0": 4333,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.29 competition/src/b/full10/refinement_clock.py"
+  },
+  {
+    "paragraph_index0": 4431,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.30 competition/src/b/full10/refinement_common.py"
+  },
+  {
+    "paragraph_index0": 4581,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.31 competition/src/b/full10/refinement_counter.py"
+  },
+  {
+    "paragraph_index0": 4687,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.32 competition/src/b/full10/refinement_dynamics.py"
+  },
+  {
+    "paragraph_index0": 4833,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.33 competition/src/b/full10/refinement_featurebank.py"
+  },
+  {
+    "paragraph_index0": 4928,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.34 competition/src/b/full10/refinement_fusion.py"
+  },
+  {
+    "paragraph_index0": 5018,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.35 competition/src/b/full10/refinement_gas.py"
+  },
+  {
+    "paragraph_index0": 5136,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.36 competition/src/b/full10/refinement_prediction.py"
+  },
+  {
+    "paragraph_index0": 5328,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.37 competition/src/b/full10/refinement_saturation_budget.py"
+  },
+  {
+    "paragraph_index0": 5407,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.38 competition/src/b/full10/refinement_spectra.py"
+  },
+  {
+    "paragraph_index0": 5591,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.39 competition/src/b/full10/transport_clock_study.py"
+  },
+  {
+    "paragraph_index0": 5812,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.40 competition/src/b/oxygen_smoothing_selection.py"
+  },
+  {
+    "paragraph_index0": 5886,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.41 utils/apply_publication_style.m"
+  },
+  {
+    "paragraph_index0": 5956,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.42 utils/audit_publication_figure.m"
+  },
+  {
+    "paragraph_index0": 6054,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.43 utils/export_publication_figure.m"
+  },
+  {
+    "paragraph_index0": 6100,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.44 requirements-modeling.in"
+  },
+  {
+    "paragraph_index0": 6204,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.45 requirements-modeling.lock.txt"
+  },
+  {
+    "paragraph_index0": 6463,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.46 competition/data/derived/B_2026_updated_20261126/index.json"
+  },
+  {
+    "paragraph_index0": 6526,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.47 competition/logs/repro/b_full10_20261126/prototype_config.json"
+  },
+  {
+    "paragraph_index0": 6618,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.48 competition/logs/repro/b_preparation_20261126/prototype_config.json"
+  },
+  {
+    "paragraph_index0": 6709,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.49 competition/paper/full10_second_draft_20261127/src/fusion_v2.py"
+  },
+  {
+    "paragraph_index0": 6949,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.50 competition/paper/full10_second_draft_20261127/src/prepare_revision.py"
+  },
+  {
+    "paragraph_index0": 7015,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.51 competition/paper/full10_second_draft_20261127/src/plot_revision.m"
+  },
+  {
+    "paragraph_index0": 7126,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.52 competition/research/b_deep5h_20261126/src/run_clock_remaining.py"
+  },
+  {
+    "paragraph_index0": 7290,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.53 competition/research/b_paper_review_20261127/src/q1_matched_bands.py"
+  },
+  {
+    "paragraph_index0": 7342,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.54 competition/research/b_paper_review_20261127/src/q1_boundary_injections.py"
+  },
+  {
+    "paragraph_index0": 7413,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.55 competition/research/b_paper_review_20261127/src/q1_natural_repairs.py"
+  },
+  {
+    "paragraph_index0": 7453,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.56 competition/research/b_paper_review_20261127/src/q2_thresholds.py"
+  },
+  {
+    "paragraph_index0": 7513,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.57 competition/research/b_paper_review_20261127/src/q2_joint_changes.py"
+  },
+  {
+    "paragraph_index0": 7563,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.58 competition/research/b_paper_review_20261127/src/q2_joint_change_scan.py"
+  },
+  {
+    "paragraph_index0": 7596,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.59 competition/paper/full10_second_draft_20261127_q1_resolved/src/q1_boundary_resolution.py"
+  },
+  {
+    "paragraph_index0": 7854,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.60 competition/paper/full10_second_draft_20261127_q1_resolved/src/plot_q1_closed.m"
+  },
+  {
+    "paragraph_index0": 7952,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.61 competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py"
+  },
+  {
+    "paragraph_index0": 8110,
+    "style": "标题 31",
+    "section": "Front matter",
+    "text": "B.2.62 competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m"
+  }
+]

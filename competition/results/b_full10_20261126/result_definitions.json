@@ -1,0 +1,29 @@
+{
+  "problem": "2026 APMCM B",
+  "labels": 13589,
+  "heats": 10,
+  "quality_masked_targets": 13446,
+  "common_horizon_targets": 12389,
+  "source_index": "competition/data/derived/B_2026_updated_20261126/index.json",
+  "source_index_sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4",
+  "label_order": [
+    "CO2",
+    "CO"
+  ],
+  "gas_units": "m3/s as explicitly stated in the problem",
+  "integral_units": "m3 over the receiving observation window",
+  "spectral_grid": "Native wavelength coordinates; distinct physical-bin feature definitions54/93 are retained",
+  "HGB": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261126
+  },
+  "validation": "Ten leave-one-heat-out fits train on the other nine. Inner3group splits only where settings are selected.",
+  "prediction_curves": "All rows are out-of-fold, not fits trained on the target heat. Primary file contains fixed93optical,95fusion andC-only full-label row-weighted models.",
+  "scopes": "Developmental comparisons; no new independent future deployment guarantee. Frozen prelabel single-heat check remains separate.",
+  "figure_backend": "MATLAB R2026b; source m, native FIG, saved inputs and export records retained"
+}

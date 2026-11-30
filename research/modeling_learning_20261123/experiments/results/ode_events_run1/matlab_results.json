@@ -1,0 +1,71 @@
+{
+  "not_competition_evidence": true,
+  "status": "completed",
+  "matlab_version": "26.2.0.3386108 (R2026b)",
+  "cases": [
+    {
+      "case_name": "coarse",
+      "first_step_s": 3,
+      "max_step_s": 3,
+      "requested_tspan_points": 2,
+      "returned_points": 2,
+      "rtol": 1E-6,
+      "atol_m": 1E-9,
+      "max_trajectory_error_m": 8.8817841970012523E-16,
+      "event_times_s": [],
+      "event_count": 0
+    },
+    {
+      "case_name": "coarse_tight_tolerance",
+      "first_step_s": 3,
+      "max_step_s": 3,
+      "requested_tspan_points": 2,
+      "returned_points": 2,
+      "rtol": 1E-12,
+      "atol_m": 1E-14,
+      "max_trajectory_error_m": 8.8817841970012523E-16,
+      "event_times_s": [],
+      "event_count": 0
+    },
+    {
+      "case_name": "coarse_dense_output",
+      "first_step_s": 3,
+      "max_step_s": 3,
+      "requested_tspan_points": 1001,
+      "returned_points": 1001,
+      "rtol": 1E-12,
+      "atol_m": 1E-14,
+      "max_trajectory_error_m": 5.3290705182007514E-15,
+      "event_times_s": [],
+      "event_count": 0
+    },
+    {
+      "case_name": "step_limited",
+      "first_step_s": 0.1,
+      "max_step_s": 0.1,
+      "requested_tspan_points": 2,
+      "returned_points": 31,
+      "rtol": 1E-12,
+      "atol_m": 1E-14,
+      "max_trajectory_error_m": 4.4408920985006262E-16,
+      "event_times_s": [
+        0.50000000000000711,
+        1.0000000000000142,
+        1.5000000000000144,
+        2.0000000000000289,
+        2.5000000000000009,
+        3.0000000000000013
+      ],
+      "event_count": 6
+    }
+  ],
+  "expected_event_times_s": [
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5,
+    3
+  ],
+  "note": "Returned normally is not a guarantee of complete events; dense output is not a step bound."
+}

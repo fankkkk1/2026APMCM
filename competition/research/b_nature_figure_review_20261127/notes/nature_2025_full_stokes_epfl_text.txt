@@ -1,0 +1,699 @@
+PDF PAGE 1
+Article
+Broadband transient full-Stokes
+luminescence spectroscopy
+
+
+
+https://doi.org/10.1038/s41586-025-09197-3    Antti-Pekka M. Reponen1, Marcel Mattes1,2, Zachary A. VanOrman1,2, Lilian Estaque3,
+                                        Grégory Pieters3 & Sascha Feldmann1,2 ✉Received: 12 January 2025
+Accepted: 27 May 2025
+                                         Materials emitting circularly polarized light (CPL) are highly sought after forPublished online: xx xx xxxx
+                                          applications ranging from efficient displays to quantum information technologies1–7.
+Open access                                     However, established methods for time-resolved CPL (TRCPL) characterization have
+   Check for updates                      notable limitations8–17, generally requiring a compromise between sensitivity, accessible
+                                         timescales and spectral information. This has limited the acquisition of in-depth
+                                       photophysical insight necessary for materials development. Here we demonstrate
+                                      a high-sensitivity (noise level of the order of 10−4), broadband (about 400–900 nm),
+                                           transient (nanosecond resolution, millisecond range) full-Stokes (CPL and linear
+                                           polarizations) spectroscopy setup. The achieved combination of high-sensitivity,
+                                    broad wavelength response and flexible time ranges represents a substantial
+                                   advancement over previous TRCPL approaches. As a result, TRCPL measurements are
+                                 shown to be applicable to hitherto inaccessible material systems and photophysical
+                                         processes, including systems with low (10−3) dissymmetry factors and luminescence
+                                    pathways spanning nanosecond to millisecond time ranges. Finally, full-Stokes
+                                   measurements allow tracking the temporal evolution of linear polarization
+                                    components, of interest by themselves, but especially relevant in the context
+                                         of controlling for associated CPL artefacts18,19 in the time domain.
+
+
+
+Materials emitting circularly polarized luminescence have seen a resur-  measurements remain rare. This is despite several TRCPL instruments
+gence in research interest over recent years. This is largely driven by   using PEMs reported in the 1990s (refs. 8–12) alongside applications
+emerging and commercially promising technologies using CPL across   in revealing racemization and energy transfer dynamics26,27. In par-
+a broad range in photonics, spin electronics and optoelectronics20,21,   ticular, a previous study13 used time-correlated single photon count-
+including photonic and quantum computing1,2, security inks3, bio-   ing (TCSPC) and differential photon counting for nanosecond (ns)
+medical imaging4, efficient device displays5 and holographic6 and   time resolution and measurement of dissymmetry at the 10−3 level
+three-dimensional display7 technologies. Accordingly, there is marked   in 1995.
+interest in the accurate characterization of polarized light emission     In practice, combining PEMs with time resolution introduces limi-
+processes.                                                            tations. The modulation rate must be compatible with the detec-
+  Earliest CPL measurements trace back to the mid-twentieth cen-   tor readout rate, excitation repetition rate and the luminescence
+tury22,23, and in the following decades, high-sensitivity CPL instruments  decay timescale. As the detection scheme is monochromatic, even
+were developed. Using a photoelastic modulator (PEM) for rapid polari-   steady-state broad-spectrum acquisition is time-consuming18. With
+zation modulation24,25 followed by lock-in amplification (LIA) or dif-  TCSPC additionally dividing signal into time bins and limiting detec-
+ferential photon counting, relative intensity differences of the order   tor count rates to about 1–5% of the excitation rate to avoid pile-up,
+of 10−5 are measurable. These basic detection principles continue to   collecting time-resolved CPL spectra becomes impractical (more
+underlie most high-sensitivity CPL measurements today. CPL is often   discussion in Supplementary Information section 4.3). We note that
+characterized by the dissymmetry factor, defined as                      ref. 13 discusses long measurement times in the context of TCSPC-
+                                                            based TRCPL despite MHz excitation rates and a simple filter to select
+                 Δ ILCP/RCP                                                            ILCP − IRCP                     the emission range, already excluding long-lived luminescence and                           =  1                g lum =                                            Iavg                                             2 ( ILCP + IRCP)                     detailed spectra13.
+                                                          These limitations may be why the few contemporary works in
+where ILCP and IRCP refer to the intensity of LCP (left-handed circu-   TRCPL14–17 rely on quarter-wave plates (QWP) instead of modulation,
+larly polarized) and RCP (right-handed circularly polarized) light,   resulting in simpler instruments and faster acquisition. However, the
+respectively.                                                        lack of modulation results in low CPL sensitivity. These approaches
+  Although time-resolved measurements are ubiquitous in the char-   are, therefore, mostly limited to materials such as chiral lanthanide
+acterization of luminescent materials, time-resolved CPL (TRCPL)  complexes with extreme dissymmetries28.
+
+
+1Rowland Institute, Harvard University, Cambridge, MA, USA. 2Institute of Chemical Sciences and Engineering, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland.
+3Département Médicaments et Technologies pour la Santé, Université Paris-Saclay, CEA, INRAE, Gif-sur-Yvette, France. ✉e-mail: sascha.feldmann@epfl.ch
+
+                                                                                                            Nature  |  www.nature.com  |  1
+
+PDF PAGE 2
+Article
+
+a
+
+                                                                Automated transformation of                       Time-resolved full Stokes vector
+                                                                                      polarization vectors
+                                                                  S3                          S3
+   180° Geometry                                           QWP                       S1             S2             S3             ns msResolution,range
+
+                     Sample
+                                                                                                                           (ns)                                              HWP                                                                                                                                           (ns) (nm) t(ns)                                                                         (nm)  t                                                                                                                      (nm) t                                                                              S2    S1                S2  Pulsed                                                   S1
+   excitation
+                                     Lens                                                                                                                                           glum with 10–4
+                                                                                                                                                                        noise level
+                                                      Motorized HWP
+                                                                                                                                      Vertical track
+
+                                                                 Motorized QWP                                 Horizontal track
+       90° Geometry
+                                                                               Wollaston                                                                                                                                                Broadband
+                                                                                  prism                                                                                                                                                                                       acquisition
+                                                                                      Lens
+                                                                                                                                         Filter                                                                                                                                Wavelength
+
+            Time-dependent polarized luminescence                                                                            Time gate                    Calibration-free
+                                                                                                                                                                                            error cancelling
+                                           S3
+          Ex                        Time        Stokes
+                                                                                                        Spectrograph                                                     vector
+
+
+       Ey
+                      Time    S1                  S2                                                                                                                    Full-Stokes
+                                                                                                                                              Trigger signal from                characterization
+                                                                                                                              source
+
+
+b                       Vertical      Horizontal              c  180                        180                        180
+                                                                RCP                            LP0°                             LP+45°
+       1                                                      135                        135                        135
+                                                                                   (°)
+                              90                         90                         90      0.5        Intensity                                                                             HWP                                                                                                       ΔI
+       0                                                       45                         45                         45
+                                                                                                                                                                            0.5
+           Simultaneous         Sequential                                                               0                          0                          0
+        0        45        90       135       180       0 45 90 135 180  0 45 90 135 180   0 45 90 135 180     0
+                 QWP  (°)
+                          Vertical      Horizontal                       180                        180                       180                              –0.5
+                                                                   LCP                             LP90°                              LP–45°
+                                                             135                        135                       135
+       1                                                                        (°)                                                                                                  –1.0
+                              90                         90                        90
+      0.5                                                                        HWP        Intensity
+                                                              45                         45                        45
+       0
+
+                                                               0                          0                         0
+        0        45        90       135       180                             0 45 90 135 180   0 45 90 135 180  0 45 90 135 180
+                 HWP  (°)                            QWP  (°)              QWP  (°)             QWP  (°)
+
+Fig. 1 | Overview of key setup components, features and principles.            allows swapping the detection tracks, which results in the cancellation of
+a, Schematic of the key optical components and measurement procedure.        the largest channel transmission mismatches and temporal instabilities.
+Excitation by a pulsed laser (200 fs, variable repetition rate 0.5–50 kHz) in         b, Calculated intensities at vertical and horizontal detection tracks as a
+the 90° geometry eliminates certain polarization artefacts, whereas the 180°     function of QWP angle for an RCP luminescence input and HWP angle for a
+geometry is more suitable for thin samples. Superachromatic waveplates (HWP    linearly polarized input. Two tracks are simultaneously recorded, and the
+for half-wave plate, QWP for quarter-wave plate) in appropriate orientations      measurement is repeated at a second QWP/HWP position at which the tracks
+transform polarization components into orthogonal linear components, which   swap. c, Calculated intensity difference between measurement tracks as a
+are separated by a Wollaston prism and passed through a grating spectrograph.   function of both QWP and HWP angle for the pure Stokes basis polarizations.
+Orthogonally polarized spectra are recorded simultaneously as two tracks on a   Red crosses indicate angles where measurements are taken for that polarization
+single CCD array detector. An intensifier tube is electronically gated to provide   component. For reference, black crosses (each of which is at ΔI = 0) indicate
+time resolution. Waveplate rotation, automatable by motorized housings,        angles where measurements are taken for other polarization components.
+
+  However, lanthanide complexes are only a fraction of the diverse
+material platforms explored at present for CPL applications, many  Measuring principle
+of which feature short-lived (ns) luminescence and/or small dissym-  Our approach to TRCPL is shown in Fig. 1. An electronically gated
+metry factors (around 10−3) (refs. 29,30). Hence, to fuel these develop-   charge-coupled device (CCD) camera allows flexible time gates from
+ments, TRCPL methods are required that combine sensitive broadband   2 ns to several milliseconds (ms), is inherently broadband, and is not
+acquisition with the flexibility to probe both fluorescence (ns) and   limited by photon pile-up effects. To achieve high sensitivity without
+phosphorescence (µs–ms) on their respective timescales.              polarization modulation, we simultaneously record orthogonal linear
+
+2  |  Nature  |  www.nature.com
+
+PDF PAGE 3
+         a                           d                1                                                                                                     Eu[(+)-facam]3
+
+                                                                                                                                                   CF3                        ×10–3                                                                              counts) 10   ×104
+                   3                                   5                                                                          O–                                      (norm.) 0.5
+                                                     5                                                                                           Eu3+                                                                                                      (×106                            ltotal
+                   0                                                                    ltotal    0                                                 O         3                   440        550                     440        550
+                0                                   0                                                                 g                5D0 →7 F2
+                 400     500     600     700        400     500     600     700       0.10
+                                                                                                                                 100
+        b                            e
+                                                     4
+                0.04                                        50 μs    250 μs
+                                          5D0 →7 F2            100 μs   500 μs                                                                                                                                       glum 0.05                                                                                                   (norm.)                0.02                                   2    150 μs   700 μs                                                                                                                                                                  counts)                                                                                                                                                                                                                                                                                                 ltotal                                    (norm.)                                                                                                                            10–1
+         Δl   0                                                                 (×105  0
+                                         Δl                                       0
+               –0.02          5D0 →7 F1                   –2                                      0    200   400   600   800
+                                                                                                    Time delay (μs)                 400     500     600     700        400     500     600     700
+
+         c                                             f                           h                5D0 →7 F1
+                                                                                                       –0.5                  0.2                                         0.2
+                                                                                                                                 100
+                0                                   0
+                                                                                                       –0.6
+                –0.2                                       –0.2                                                                                                                                                                                                                                                                                                                                                                                                                    (norm.)                 glum                                                      glum                                                        glum
+                –0.4                                       –0.4                                                                                                       –0.7                                                                       ltotal
+                                                                                                                                            10–1
+                –0.6                                       –0.6
+
+                –0.8                                       –0.8                                        –0.8
+                 400     500     600     700           585        605        625          0    200   400   600   800
+                           Wavelength (nm)                        Wavelength (nm)                        Time delay (μs)
+
+Fig. 2 | Steady-state and microsecond time-resolved CPL spectroscopy        near 615 nm. c, Steady-state spectrum of the luminescence dissymmetry factor
+of the chiral standard Eu[(+)-facam]3 in DMSO solution. Structure of the           glum. d, Time-resolved total luminescence spectra (343 nm excitation pulsed at
+chiral standard Eu[(+)-facam]3 is shown at the top right. a, Total steady-state       500 Hz, 50 µs time bins) at selected gate delays. e, Time-resolved CPL spectra at
+luminescence intensity (405 nm continuous wave excitation, 450 nm long-pass    selected gate delays. f, Time-resolved spectra of the luminescence dissymmetry
+filter). The inset shows weak emission on the blue side, partially cut off by the      factor at selected gate delays. g, Intensity and dissymmetry factors as a function
+filter. b, Steady-state CPL spectrum showing the intensity difference ∆I between   of time at the 5D0 → 7F2 peak. h, Intensity and dissymmetry factors as a function
+LCP and RCP luminescence, normalized to the maximum total luminescence       of time at the 5D0 → 7F1 peak (small upticks at 450 μs in g and 650 μs in h are
+intensity. The main CPL features are labelled, 5D0 → 7F1 near 595 nm and 5D0 → 7F2     probably because of cosmic rays).
+
+
+polarizations on different parts of the CCD array (2,048 × 512 pixels),   than the measurement time resolution33. Besides photoluminescence,
+as recently applied in ref. 31 for calibration-free error cancelling in a   circularly polarized electroluminescence (CP-EL), for example, from a
+steady-state CPL spectrometer and previously used in fluorescence   spin-LED, could equally be characterized instead.
+correlation time imaging32. The reader is referred to these works for an     For the remainder of this work, we showcase setup performance with
+excellent coverage of the theory and associated errors. Error cancelling   data collected on small molecules in solution with varying degrees
+enables sensitive measurements of dissymmetry, with noise floors of   (strong, weak and none) of CPL dissymmetry and excited-state time-
+the order of 10−4 for sufficiently bright luminescence. Using a single   scales from single-ns to >100 μs.
+CCD further eliminates issues with channel synchronicity and reduces
+overall cost and complexity compared with dual-detector approaches17.
+  Polarization components are separated by a series of polarization  Chiral lanthanide complex
+optics consisting of a half-wave plate (HWP), QWP and a Wollaston   Steady-state and microsecond gating of Eu[(+)-facam]3
+prism. Repeating measurements for a series of waveplate angles allows  luminescence
+for cancellation of various error sources31 and isolation of specific polar-   Lanthanide complexes with chiral ligands often show strong CPL28,34.
+ization components. Waveplate interactions with different polarization   In particular, Eu[(+)-facam]3 ((+)-facam = 3-(trifluoromethylhydroxym­
+states are shown in Fig. 1c. At suitable angle combinations, only a spe-   ethylene)-(+)-camphorate; structure shown in Fig. 2) is commercially
+cific component of the Stokes vector is translated to the intensity differ-   available and possesses high emission dissymmetry (glum reaching −0.78
+ence between channels. Accordingly, linear polarization components   in dry DMSO at 595 nm) (ref. 24). As such, Eu[(+)-facam]3 is a common
+in luminescence (a primary error source in CPL measurements18) can   standard for CPL setup validation and testing for which multiple litera-
+be quantified apart from CPL. This results in a sensitive, time-resolved   ture sources exist for comparison18,24. These reports include a recent
+broadband measurement of the full Stokes vector. More detail is given  CCD-based CPL setup with time gating functionality17 and fully time-
+in the Methods and Supplementary Information sections 1, 2 and 4.    resolved studies in ref. 16, which shows the temporal evolution of dis-
+ We note that the relative angle and polarization of the excitation  symmetry with approximately 10 μs resolution and millisecond range.
+beam with respect to the collection optics (common configurations    To establish comparison with existing literature, we first present
+shown in Fig. 1a) result in varying photoselection effects19 and can affect   steady-state and long timescale time-resolved (50 μs gate width) CPL
+the polarization of collected luminescence (Methods and Supplemen-   spectra of Eu[(+)-facam]3 in dry DMSO (Fig. 2). The sharp emission
+tary Information section 4.1). These effects can be especially relevant in   features in this complex arise from f–f transitions of the Eu3+ centre,
+time-resolved studies, if relaxation of dipole orientations occurs slower   which generally are of the form 5D J 1 → 7F J 2 (where J1, J2 are the total angu-
+
+                                                                                                           Nature  |  www.nature.com  |  3
+
+PDF PAGE 4
+Article
+
+a                                                                       b
+      1.5                                                                                                      100                                                                               Time delay
+             LC                       5D1 →7 FJ2                              3 ns      840 ns
+                                                                            8 ns      3 μs            10–2      1.0                                                                            13 ns     8 μs                       (norm.)    (norm.)                                                                         23 ns     15 μs
+                                                                                                                     10–4   ltotal 0.5                                                                     38 ns     65 μs                 counts                                                                                                          450 nm   595 nm
+                                                                            48 ns     165 μs                                                                                           PL         560 nm   615 nm
+                                                                            140 ns    525 μs         10–6     588 nm
+      0                                                                     240 ns    1,025 μs
+       400       450       500       550       600       650       700      340 ns    1,525 μs          100       102       104       106
+                                   Wavelength (nm)                                                                   Time delay (ns)
+
+c                                                                                     f
+       10
+                                                                           10            counts)                                                                                                                                                                                                                              counts)
+        5                                                   Time                                                                  Time
+                                                                    delay       (×106                                                                                                                                                       (×106  5                                                           delay0.5 ns                                                            5 ns
+        ltotal  0                                                   10 ns                   ltotal  0                                                              1.0 ns
+                                                            15 ns                                                                              1.5 ns                                                      gd                                                                                                                                                          2.0 ns                                                            25 ns
+                                                                                                                                                          2.5                                                                                                                                           ns                                                                 ns        0.2    5D1 →7 F2                                       35        counts)                                                                                    0.4                                                                                                                                                          3.0                                                                                                                                           ns                                                            50                                                                 ns                          counts) 0.2
+     (×106   0                                                                                                                                   (×106                                                                  3.54.0 nsns
+  Δl –0.2                                                      Δl  0                                                              4.5 ns
+                                                                                                                                                          5.0 ns
+e      0.2                                              h                                                                     5.5 ns
+                                                                                          0.2                                                              6.0 ns        0
+                                                                                          0.1   glum –0.2                                                                                                                            S1/S0                                                                  6.5 ns                                                                                                                                                          7.0 ns
+      –0.4
+                                                                            0
+      –0.6
+        400    450    500    550    600    650    700                      400    450    500    550    600    650    700
+                           Wavelength (nm)                                                          Wavelength (nm)
+
+Fig. 3 | Nanosecond time-resolved non-polarized luminescence, circular       c–e, Time-resolved CPL spectra (excitation 343 nm, 200 fs and 50 kHz) with
+anisotropy and photoselection-induced linear anisotropy of Eu[(+)-facam]3    5 ns bins using horizontal excitation polarization to avoid photoselection.
+in DMSO solution. a, Non-polarization sensitive luminescence spectra         The transition 5D1 → 7F2 at 560 nm is shown magnified in an inset and labelled.
+(excitation 343 nm, 200 fs and 500 Hz) with varying time bins, normalized by       f–h, Time-resolved S1 linear polarization measurement (excitation 343 nm,
+maximum value to highlight spectral changes. Key early-time spectral features     200 fs and 50 kHz) with 2 ns bins and 0.5 ns steps, using vertical excitation
+are labelled as the broad peak around 400–500 nm (LC), and a series of peaks      polarization to intentionally induce photoselection (note that because of the
+at 520–600 nm ( 5D 1 → 7F J 2). b, Kinetic traces of the non-polarization sensitive     time step and bin width, early-time bins fall within instrument response).
+luminescence signal, at wavelengths corresponding to key features in spectra.
+
+lar momentum quantum numbers) and can be assigned to 5D0 → 7F J 2   the earliest time bins (Fig. 2d, inset), which will overlap more with the
+transitions specifically35–37. Of these, the most striking CPL features    5D0 → 7F1 peak at 595 nm than the 5D0 → 7F2 peak at 613 nm. These features
+appear at 595 nm and 613 nm, corresponding to a 5D0 → 7F1 magnetic   are also faintly visible in the steady-state measurement (Fig. 2a, inset),
+dipole transition and a 5D0 → 7F2 induced electric dipole transition, with   although partially cut off by the filter. These early-time features are
+reported glum values of –0.78 and +0.072, respectively16,18,24 (although   investigated in more depth in the next section. A flat or slightly rising
+with some variance and environmental sensitivity38, notably to water16).   glum at early times is also reported in ref. 16, although in this study, the
+  In the steady state, our luminescence and CPL spectra match litera-   earliest time points were not sampled. Overall, both steady-state and
+ture (Fig. 2a–c), although the recorded glum of −0.745 for the 5D0 → 7F1   μs-timescale time-resolved measurements are consistent with the
+transition is slightly lower than expected. Besides potential issues   literature for Eu[(+)-facam]3 in DMSO.
+with, for example, water ingress, a possible explanation is the rela-
+tively coarse grating necessary for broadband acquisition and finite  Nanosecond polarization dynamics of Eu[(+)-facam]3
+detector pixel size resulting in a wavelength resolution limit of about  Having established a comparison with available literature in the
+1 nm, similar to the line width of the feature (see Supplementary Fig. 19   steady-state and μs-timescale TRCPL of Eu[(+)-facam]3 in DMSO, we
+for effects of water contamination and Supplementary Fig. 10 for the   turn to TRCPL on single-ns timescales (Fig. 3). To the best of our knowl-
+effects of slit width on measured glum).                              edge, this is the first report of such data.
+  Although the time-resolved luminescence spectra (Fig. 2d–f) show    The time-resolved luminescence spectra (Fig. 3a) show several fea-
+little evolution of the spectral shape over time, the magnitude of glum   tures at early times apart from the aforementioned 5D0 → 7F J 2 transitions.
+changes (Fig. 2g,h). The reduction in glum over time is similar to what was  Most prominent is a broad unstructured peak around 435 nm (exact
+observed in ref. 16, in which a decrease from a peak value of approxi-  peak position may be affected by transmission and sensitivity at the
+mately −0.8 with a time constant of approximately 1 ms is reported   blue edge), with a series of narrower peaks in the 520–570 nm range.
+and assigned to sample heterogeneity. Moreover, our data show an  To assign these early-time Eu[(+)-facam]3 features, we briefly discuss
+increase in glum for the first few time bins. This is more apparent for the   the photophysics of europium(III) complexes35. The Eu3+ ion has several
+5D0 → 7F1 peak (Fig. 2h) than the 5D0 → 7F2 peak (Fig. 2g). The early-time   well-studied spectral lines arising from 5D 1 → 7F J 2 transitions37,39. These
+rise in glum is possibly linked to weak transitions seen on the blue side in   transitions are weakly absorbing (being magnetic dipole transitions or
+
+4  |  Nature  |  www.nature.com
+
+PDF PAGE 5
+Laporte forbidden electric dipole transitions40,41), but strongly absorb-  Hence, we demonstrate the broad applicability and sensitivity of
+ing ligands with suitable energy levels can act as antennae that sensitize   our TRCPL setup using a CPL-active organic molecule. To introduce
+the luminescent f–f excited states in the lanthanide ion42.              multiple luminescence timescales, we used a chiral organic dye
+   Initially, a ligand-centred state (1LC) is excited, which can transfer   (R/S)-BINOL-phthalonitrile-tBuCz ((R/S)-BPC; Fig. 4), which shows
+the energy to the Eu3+ ion after intersystem crossing (ISC) to a 3LC tri-   thermally activated delayed fluorescence (TADF) and for which only
+plet state43. Incomplete ISC or energy transfer can result in LC-state   steady-state CPL has been previously measured47.
+luminescence44. As energy transfer occurs preferentially via the 5D1     Steady-state CPL spectra of the two enantiomers in toluene solution
+level45 per the respective selection rules, emission from 5D1 (and even  show the expected mirror-image CPL (Fig. 4a–c) with glum values of
+the higher-energy states 5D2 and 5D3) is occasionally observed, typically   +1.8 × 10−3 (R) and –1.3 × 10−3 (S) at the luminescence peak, matching
+with a much shorter decay time than the main 5D0 emission35.          previous reports (|glum| = 1.6 × 10−3) (ref. 47). To introduce time resolu-
+  The features observed for Eu[(+)-facam]3 are consistent with such   tion, we performed two experiments: first, we separately gated the
+a mechanism,            showing features consistent with LC, 5D 1 → 7F J 2 and   prompt, delayed and total emission components of R-BPC (Fig. 4d–f).5      7
+D0 → F J 2 with progressively longer lifetimes. Kinetics at various wave-  The kinetic trace of the total emission (Fig. 4g) shows a biexponential
+lengths are collected in Fig. 3b, and multi-exponential fits are collected   decay process. Compared with the delayed component, prompt emis-
+in Supplementary Fig. 6). Owing to multiple timescales and overlapping   sion is much shorter-lived (23 ns compared with 18 μs), but more than
+features        (LC and 5D 1 → 7F J 2 luminescence have different lifetimes, and   10,000 times more intense. Consequently, the total emission spectrum5     7
+D0 → F J 2 luminescence has previously been reported as biexponen-    is dominated by prompt emission and prompt and total spectra over-
+tial16), extracting robust lifetimes is difficult. Estimated timescales are   lap (Fig. 4d). There is a slight unexpected spectral shift between the
+13 ns for the LC peak and                        130 ns                               for the 5D 1 → 7F J 2 lines. Both are short-  prompt and delayed components. For TADF, the luminescent state is                              5                                   7
+lived compared with the D0 → F J 2 lines (lifetimes of the order of 100 μs),   expected to be the same (1CT) in both time regimes. In principle, the
+which dominate steady-state measurements.                             shift could arise from delayed fluorescence overlapping with another
+  To determine the CPL activity of early-time luminescence pathways,   triplet-mediated luminescence pathway. Regardless, the dissymmetry
+we have performed a time-resolved CPL measurement with gate steps   of the delayed component is not meaningfully affected, and the CPL/glum
+and widths of 5 ns (Fig. 3c–e). For minimizing photoselection effects,   spectra (Fig. 4e,f) are indistinguishable within noise for the different
+a horizontal excitation polarization was used. To achieve a sufficient   components. This not only confirms that the measurement is sensitive
+signal-to-noise ratio for CPL, a 50-kHz laser repetition rate was neces-  enough to accurately quantify glum of the order of 10−3, but it can also do
+sary, and, therefore, some roll-over emission is present (data with 50 ns   so reliably for a temporally separated emission component comprising
+gate steps and 500 Hz repetition rate to avoid roll-over is shown   less than 3% of the total emission intensity.
+in Supplementary Fig. 8). Both LC and 5D 1 → 7F J 2 luminescence are      Finally, we demonstrate ns-scale kinetic traces of weak CPL with
+observed. The ligand-centred transition does not seem to be discern-   S-BPC (Fig. 4h). The first few bins show a rise caused by the instrument
+ibly CPL-active. Even if some dissymmetry were present, we might   response. As convolution and division are not commutative, dissym-
+expect this to be far smaller than that of Eu3+ transitions and within the   metry factors in this region should not be interpreted48. The measured
+noise level of this measurement. By contrast, some 5D 1 → 7F J 2 transitions   glum remains constant over the remaining part of the measured 15-ns
+possess evident luminescence dissymmetry. In particular, the 5D1 → 7F2   time range, demonstrating the ability to track glum values of the order of
+transition around 560 nm shows strong bisignate CPL with |glum| ≈ 0.2   10−3 on ns timescales. Temporal characterization of CPL in this material,
+as might be expected, because it is a magnetic dipole transition similar   which combines ns-scale and μs-scale decays with glum of the order of
+to the strongly dissymmetric 5D0 → 7F1 transition at 595 nm (ref. 40).      10−3, would not be feasible with pre-existing techniques.
+  To rule out ns-timescale linear polarization artefacts, we intention-
+ally induced photoselection by exciting Eu[(+)-facam]3 with vertically
+polarized light and performed an S1 linear polarization measurement  Polarization artefacts and relaxation in achiral dye
+with 2 ns oversampled (partially overlapping) time bins (Fig. 3f–h).   Finally, using the achiral dye rhodamine B (Fig. 5), we demonstrate the
+Linear polarization is measured in the LC emission band, almost com-   low-noise zero baseline of our setup when photoselection is minimized,
+pletely disappearing within the instrument response (around 2 ns).  and the time evolution of various apparent polarization components
+Eu3+ features exhibit far less linear polarization, as might be expected,  when photoselection is induced on purpose.
+because these states are populated by energy transfer and not direct      First, we measured the steady-state luminescence spectra of rhoda-
+excitation. Our results are consistent with strong photoselection of  mine B in water as a relatively low-viscosity environment with different
+ligand dipoles followed by rapid reorientation on a timescale within   excitation polarizations (Fig. 5a–c). Specifically, we used horizontal
+the instrument response (2 ns). Even when intentionally maximized,   excitation polarization to minimize and vertical excitation polarization
+substantial linear polarization is not present on timescales used for   to intentionally maximize photoselection effects. The total emission
+the CPL measurements in Fig. 3c–e, increasing our confidence in those  spectrum is not affected by the excitation polarization (Fig. 5a) and
+findings.                                                           horizontally polarized excitation yields a flat baseline about 0 with
+  To summarize, TRCPL with ns time resolution allows us to observe   noise on the order of 10−3 or below for all polarization components S1,
+several short-lived electronic transitions in a europium(III) complex   S2 and S3, as expected for an achiral molecule (Fig. 5b,c, dashed lines;
+and evaluate their CPL activity for the first time. Hence, the method   also see Supplementary Fig. 13 for measurements showing S1/2/3 noise
+provides a handle to uncover signals that are otherwise suppressed   levels pushed to the order of 10−4).
+in steady-state and microsecond time-resolved measurements but    When vertically polarized excitation is used, non-zero values for all
+may be crucial for understanding photophysical relaxation pathways.   polarization components appear (Fig. 5b,c, solid lines).
+                                                                     Expectedly, the S1 component (horizontal–vertical linear polariza-
+                                                                       tion) shows the greatest response (the S2 component at 45°/135° lin-
+Chiral organic TADF emitter                                  ear polarization may partially arise from a slight tilt of the excitation
+Although CPL-active lanthanide complexes provide a convenient  beam, so the excitation polarization is not perfectly vertical along the
+benchmark, studies on chiral emitters often involve materials with   detection axis).
+much weaker dissymmetry and faster luminescence decay. For     Importantly, we observe a substantial non-zero S3 component for
+example, purely organic small molecules in solution rarely exceed  an achiral sample, that is, a CPL artefact. CPL artefacts induced by lin-
+dissymmetry factors of 10−2 even in best-performing materials30,46.   ear polarization components are the main challenge in accurate CPL
+
+                                                                                                           Nature  |  www.nature.com  |  5
+
+PDF PAGE 6
+Article
+a                                 d                                                   BPC
+    1.0                                                   1.0
+                             R-enantiomer                                          Delayed
+    0.8                       S-enantiomer             0.8                                Total
+                                                                             Prompt                                 tBu  O   O   tBu    0.6                                                   0.6(norm.)                                                                                                                                              (norm.)                                                                                                                   N      N                                                                                                                                                  tBu
+ltotal 0.4                                                                                             ltotal 0.4                                                                                                          tBu
+                                                                                                                    N    N
+    0.2                                                   0.2
+                                                                     g
+                                                                                                       100
+     0                                            0
+
+b                                  e
+        ×10–3                                             ×10–3                                                                                                              10–2                                                                                                                                                                                                                                                                                                          (norm.)
+                                                                                                        A1 ≈ 1         A2 ≈ 3.2 × 10–5     2                                            2
+                                                                                                                                       1 = 23 ns        2 = 18 μs                                                                                                                                                                                                                                                               counts 10–4
+                                                                                     PL
+     0                                            0    (norm.)                                                                                                                                              (norm.)
+ Δl                                    Δl                                                     10–6
+                                                                                                         100          102          104
+    –2                                             –2
+                                                                                                            Time delay (ns)
+
+c                                                      f                                 h       ×10–3
+                                                                                               0        ×10–3                                             ×10–3
+                                                                                                                                             100
+     5                                            5                                                                                                   –1
+                                                                                                   –2                                                                                                                        (norm.)
+                                                                                                                                                glum  glum  0                                                               glum  0                                                                                                   –3                                                                                                       counts
+                                                                                                                              PL
+                                                                                                   –4                                      10–1
+
+    –5                                             –5
+                                                                                                   –5
+     400        500        600        700        400        500        600        700               0       5      10      15
+                  Wavelength (nm)                                 Wavelength (nm)                               Time delay (ns)
+
+Fig. 4 | Steady-state and time-resolved CPL experiments of a chiral TADF-     complete emission process (0–80 μs). g, Kinetic trace of the total intensity
+active dye BPH in toluene solution. Structure of the chiral TADF-active dye      decay integrated over the full spectrum, with highlighted regions showing the
+BPH is shown at the top right. a–c, Steady-state CPL spectra of (R)- and (S)-        ‘Prompt’ and ‘Delayed’ time regions and parameters of a biexponential fit (red
+enantiomers (excitation 343 nm, 200 fs, 12.5 kHz). d–f, Time-resolved CPL         trace). h, Kinetic traces of the dissymmetry factor (average from 445–455 nm)
+spectra of the (R)-enantiomer. ‘Prompt’ refers to the first 100 ns, ‘Delayed’       and total intensity decay (integrated over 400–450 nm) with 3 ns time bins and
+refers to approximately 500 ns–80 μs, and ‘Total’ refers to a gate covering the      1 ns steps for the S-enantiomer (50 kHz repetition rate).
+
+
+measurements18,19 across setup designs31. They are usually attributed   low-viscosity solution, depolarization is almost complete within the
+to imperfections in the optical components, such as residual static   instrument response and the Stokes parameters are subsequently
+birefringence and circular dichroism18,31.                              clustered around 0. For the high-viscosity solution, emission remains
+  For time-resolved CPL measurements, it is important to understand   partially polarized after 10 ns, tracing an approximately straight line
+how the temporal evolution of linear polarization components trans-   through the S1/S2/S3 space (Fig. 5g). The S3 component, representing
+lates to CPL artefacts. This requires time-evolving linear polarization   a CPL artefact, is therefore proportional to the real S1 component
+luminescence on sufficiently long timescales to be measured.         (although considerably smaller in magnitude).
+  In solution, photoselection-induced linear polarization decays as    Our results reaffirm the importance of linear-polarization-induced
+the excited molecules rotate and randomize the orientation of their  CPL artefacts and, consequently, the importance of measuring linear
+transition dipoles. To vary the rotational relaxation times of our fluo-   polarization components. Even in isotropic samples, linear anisotropy
+rophore and thus the linear polarization decay times, we increased  may be induced by photoselection, and especially for high-viscosity
+the solvent viscosity49 by adding sucrose. This is an alternative to   solutions or solid-state samples these effects can influence the lumi-
+changing solvents completely, as the luminescence of rhodamine B   nescence polarization dynamics. Even in these cases, the impact can
+is solvent-dependent50.                                      be minimized by appropriate measurement parameters.
+  In a high-viscosity environment with maximized photoselection, a
+very large S1 component is present immediately after excitation (Fig. 5d)
+and decays over time. Smaller S2 and S3 components are also measured  Conclusion and discussion
+and depolarize over time (Fig. 5e,f). Their spectral shape and magnitude  We developed time-resolved broadband full-Stokes-vector lumines-
+relative to S1 are consistent with the steady-state measurements in a   cence spectroscopy as a versatile method for the polarization-resolved
+low-viscosity medium (Fig. 5b).                                        investigation of excited-state dynamics. Our design establishes broad-
+  Time evolution of the Stokes parameters about the luminescence  band ns time resolution at ms range with a sensitivity noise floor of
+peak in low- and high-viscosity solutions is shown in Fig. 5g. For the   the order of 10−4.
+
+6  |  Nature  |  www.nature.com
+
+PDF PAGE 7
+a                               d
+      1.0
+                          S1 v      S1 h              0.4                                                       Rhodamine B      0.8
+                          S2 v      S2 h              0.3                                                                          N       O         N+
+                                                                                                                                                                                                                                                                                  Cl–      0.6                  S3 v      S3 h                         (norm.)    (norm.)                                                      0.2                                                                                   O
+   ltotal  0.4                                                                                                       l90°/0°                                                                                          OH
+                   Δ  0.1      0.2                                                            g
+
+                                                  0      0
+           550    600    650    700    750             550    600    650    700    750                       Low viscosity
+                  Wavelength (nm)                                Wavelength (nm)
+                                                                                            0
+b                                e
+                                                  0                                           –0.01     0.06
+                                                                                                     –0.02
+     0.04                                                                                                                                                (norm.)                                                                                S3/S0 –0.03                                                     –0.05  (norm.) 0.02
+                                                                                                     –0.04Δl                                                                                                                                    0                                                                                                                                                                           l+45°/–45°                                                                                                            High viscosity
+      0               Δ                                                  –0.05                                       –0.05
+                                                     –0.10
+                                                                                                                                             –0.10  S2/S0                                                                                             0   0.1   0.2   0.3   0.4   –0.02
+           550    600    650    700    750             550    600    650    700    750                        S1/S0
+                  Wavelength (nm)                                Wavelength (nm)
+
+c                                                    f                                                      0.02                                                        Time delay
+     0.06                                                                                                       1.5 ns       5.0 ns       8.5 ns       12.0 ns
+                                                                                                                2.0 ns       5.5 ns       9.0 ns       12.5 ns
+                                                  0                                                   2.5 ns       6.0 ns       9.5 ns       13.0 ns     0.04                                                                                                                                               (norm.)                                                          3.0 ns       6.5 ns      10.0 ns      13.5 ns
+                                                                                                                3.5 ns       7.0 ns      10.5 nsSn/S0 0.02                                            –0.02
+                                                                                                                4.0 ns       7.5 ns      11.0 ns                                                                                                                                        lLCP/RCP                                                                                                                4.5 ns       8.0 ns      11.5 ns
+      0               Δ
+                                                     –0.04
+
+   –0.02
+           550    600    650    700    750             550    600    650    700    750
+                  Wavelength (nm)                                Wavelength (nm)
+
+Fig. 5 | Broadband steady-state and time-resolved full Stokes vector            in a, and in b and c the dashed lines are all flat about 0. d–f, Time-resolved
+spectroscopy of a standard achiral dye in aqueous solutions with low and      intensity differences (excitation 515 nm, 200 fs and 50 kHz) over the Stokes
+high viscosity. Structure of rhodamine B is shown at the top right. a–c, Steady-    polarization basis (normalized to total intensity maximum) in a high-viscosity
+state Stokes vector measurements (excitation 515 nm, 200 fs and 50 kHz) in a     environment with vertical excitation polarization to induce photoselection.
+low-viscosity environment with horizontal (h) and vertical (v) excitation          g, Time evolution of all three Stokes components (averaged over a 10 nm range
+polarizations to inhibit and induce photoselection effects, respectively.        about the emission peak) in low-viscosity and high-viscosity environments
+Vertical excitation polarizations correspond to solid lines, and horizontal        with vertical excitation polarization (2 ns time bins and 0.5 ns time steps).
+excitation polarizations to dashed lines. We point out that all spectra overlap
+
+
+ We then demonstrated the use of this setup in probing various time-   variations in detector pixel sensitivity. These factors open new avenues
+scales and degrees of CPL activity.                                    to further push the limits of sensitivity and time resolution in the future,
+   First, we validated our setup using the CPL standard Eu[(+)-facam]3,   for example, by using optical gating for covering ultrafast timescales.
+for which we reproduced previously reported steady-state and μs-scale      Overall, broadband time-resolved full-Stokes luminescence spectros-
+time-resolved spectra. Leveraging the ns time resolution of our instru-  copy greatly expands the sensitivity, timescale and scope of accessible
+ment, we showed the polarization-resolved luminescence dynamics of   polarization information compared with the state-of-the-art methods.
+ligand-centred excited states and high-energy f–f transitions in Eu3+.    Importantly, this is achieved while retaining a straightforward design
+  The high sensitivity of our method allowed us to track the temporal   using stock components. We hope that our work will fuel the develop-
+evolution (early-time ns to late-time µs) of weak CPL signals in a chiral  ment of next-generation high-performance optical materials by reveal-
+TADF emitter with dissymmetry factors of the order of 10−3, marking   ing their underlying dynamics with unprecedented detail.
+the first CPL dynamics report of such a material.
+  Last, we mapped out the temporal dynamics of polarization com-
+ponents and artefacts covering the full Stokes vector by deliberately  Online content
+introducing photoselection in an achiral dye. We show that CPL arte-  Any methods, additional references, Nature Portfolio reporting summa-
+facts may also show time dynamics for certain timescales and experi-    ries, source data, extended data, supplementary information, acknowl-
+mental parameters, but also show that such artefacts can be effectively   edgements, peer review information; details of author contributions
+mitigated with appropriate experimental design.                  and competing interests; and statements of data and code availability
+  To facilitate adoption by the wider community, we share the full   are available at https://doi.org/10.1038/s41586-025-09197-3.
+setup design, along with the algorithms used for measurement automa-
+tion. Furthermore, we provide a compendium of practical considera-      1.    Mair, A., Vaziri, A., Weihs, G. & Zeilinger, A. Entanglement of the orbital angular momentum
+tions, including non-obvious error sources such as beam deviation and         states of photons. Nature 412, 313–316 (2001).
+
+                                                                                                           Nature  |  www.nature.com  |  7
+
+PDF PAGE 8
+Article
+
+2.    Aiello, C. D. et al. A chirality-based quantum leap. ACS Nano 16, 4989–5035 (2022).          30.  Han, J. et al. Recent progress on circularly polarized luminescent materials for organic
+3.   MacKenzie, L. E. & Pal, R. Circularly polarized lanthanide luminescence for advanced              optoelectronic devices. Adv. Opt. Mater. 6, 1800538 (2018).
+     security inks. Nat. Rev. Chem. 5, 109–124 (2021).                                                   31.  Baguenard, B. et al. Theoretical and experimental analysis of circularly polarized
+4.   Stachelek, P., MacKenzie, L., Parker, D. & Pal, R. Circularly polarised luminescence laser          luminescence spectrophotometers for artifact-free measurements using a single CCD
+     scanning confocal microscopy to study live cell chiral molecular interactions. Nat.              camera. Nat. Commun. 14, 1065 (2023).
+    Commun. 13, 553 (2022).                                                                  32.  Siegel, J. et al. Wide-field time-resolved fluorescence anisotropy imaging (TR-FAIM):
+5.   Wan, L., Liu, Y., Fuchter, M. J. & Yan, B. Anomalous circularly polarized light emission in           imaging the rotational mobility of a fluorophore. Rev. Sci. Instrum. 74, 182–192 (2003).
+     organic light-emitting diodes caused by orbital–momentum locking. Nat. Photon. 17,         33.  Steinberg, I. Z. & Ehrenberg, B. A theoretical evaluation of the effect of photoselection
+     193–199 (2023).                                                              on the measurement of the circular polarization of luminescence. J. Chem. Phys. 61,
+6.   Wang, Q. et al. Reflective chiral meta-holography: multiplexing holograms for circularly         3382–3386 (1974).
+     polarized waves. Light Sci. Appl. 7, 25 (2018).                                            34.  Bonsall, S. D., Houcheime, M., Straus, D. A. & Muller, G. Optical isomers of
+7.   Zhang, M. et al. Processable circularly polarized luminescence material enables flexible           N,N′-bis(1-phenylethyl)-2,6-pyridinedicarboxamide coordinated to europium(III) ions as
+     stereoscopic 3D imaging. Sci. Adv. 9, eadi9944 (2023).                                              reliable circularly polarized luminescence calibration standards. Chem. Commun. 2007,
+8.   Metcalf, D. H. et al. Excited-state chiral discrimination observed by time-resolved circularly        3676–3678 (2007).
+     polarized luminescence measurements. J. Am. Chem. Soc. 111, 3082–3083 (1989).            35.  Binnemans, K. Interpretation of europium(III) spectra. Coord. Chem. Rev. 295, 1–45 (2015).
+9.   Blok, P. M. L., Schakel, P. & Dekkers, H. P. J. M. Time-resolved and continuous-wave           36.  Cui, M. et al. Two homochiral EuIII and SmIII enantiomeric pairs showing circularly
+     circular polarisation of luminescence spectroscopy using a commercial                          polarized luminescence, photoluminescence and triboluminescence. Dalton Trans. 50,
+     spectrofluorimeter. Meas. Sci. Technol. 1, 126–130 (1990).                                    1007–1018 (2021).
+10.  Rexwinkel, R. B., Schakel, P., Meskers, S. C. J. & Dekkers, H. P. J. M. Time-resolved               37.  Hellwege, K. H. & Kahle, H. G. Spektrum und Struktur kristalliner Europiumsalze. Z. Physik
+     polarization of luminescence spectroscopy: an accurate and versatile digital instrument          129, 85–103 (1951).
+      for the sub-μs time domain. Appl. Spectrosc. 47, 731–740 (1993).                            38.  Brittain, H. G. & Richardson, F. S. Circularly polarized emission studies on the chiral
+11.   Schauerte, J. A., Gafni, A. & Steel, D. G. Improved differentiation between luminescence           nuclear magnetic resonance lanthanide shift reagent tris(3-trifluoroacetyl-d-camphorato)
+    decay components by use of time-resolved optical activity measurements and selective           europium(III). J. Am. Chem. Soc. 98, 5858–5863 (1976).
+      lifetime modulation. Biophys. J. 70, 1996–2000 (1996).                                     39.  Axe, J. D. Jr Radiative transition probabilities within 4fn configurations: the fluorescence
+12.  Schauerte, J. A., Steel, D. G. & Gafni, A. Time-resolved circularly polarized protein               spectrum of europium ethylsulfate. J. Chem. Phys. 39, 1154–1160 (1963).
+    phosphorescence. Proc. Natl Acad. Sci. USA 89, 10154–10158 (1992).                       40.  Görller‐Walrand, C. & Godemont, J. MCD of the Eu3+ ion in aqueous solution. Analysis of
+13.  Schauerte, J. A., Schlyer, B. D., Steel, D. G. & Gafni, A. Nanosecond time-resolved circular          the 5D0,1,2 ← 7F0,1,2 transitions. J. Chem. Phys. 67, 3655–3658 (1977).
+     polarization of fluorescence: study of NADH bound to horse liver alcohol dehydrogenase.     41.  Kaczkan, M., Kowalczyk, M., Szostak, S., Majchrowski, A. & Malinowski, M. Transition
+     Proc. Natl Acad. Sci. USA 92, 569–573 (1995).                                                        intensity analysis and emission properties of Eu3+:Bi2ZnOB2O6 acentric biaxial single
+14.  De Rosa, D. F., Stachelek, P., Black, D. J. & Pal, R. Rapid handheld time-resolved circularly              crystal. Opt. Mater. 107, 110045 (2020).
+     polarised luminescence photography camera for life and material sciences. Nat. Commun.    42.  Weissman, S. I. Intramolecular energy transfer the fluorescence of complexes of europium.
+     14, 1537 (2023).                                                                                                                    J. Chem. Phys. 10, 214–217 (1942).
+15.   Frawley, A. T., Pal, R. & Parker, D. Very bright, enantiopure europium(III) complexes allow      43.  Crosby, G. A., Whan, R. E. & Freeman, J. J. Spectroscopic studies of rare earth chelates.
+     time-gated chiral contrast imaging. Chem. Commun. 52, 13349–13352 (2016).                             J. Phys. Chem. 66, 2493–2499 (1962).
+16.  Hananel, U. et al. Time-resolved circularly polarized luminescence of Eu3+-based systems.    44.  Chang, V. Y. et al. Photophysical and chiroptical properties of the enantiomers of N,N′-
+      Chirality 33, 124–133 (2021).                                                                     bis(1-phenylpropyl)-2,6-pyridinecarboxamide and their chiral 9-coordinate Ln3+ complexes.
+17.  MacKenzie, L. E., Pålsson, L.-O., Parker, D., Beeby, A. & Pal, R. Rapid time-resolved circular              J. Org. Inorg. Chem. 2020, 3815–3828 (2020).
+     polarization luminescence (CPL) emission spectroscopy. Nat. Commun. 11, 1676 (2020).      45.  Klink, S. I., Hebbink, G. A., Alink, P. G. B. O., Veggel, F. C. J. M.van & Werts, M. H. V. Synergistic
+18.  Kitzmann, W. R., Freudenthal, J., Reponen, A.-P. M., VanOrman, Z. A. & Feldmann, S.              complexation of Eu3+ by a polydentate ligand and a bidentate antenna to obtain ternary
+     Fundamentals, advances, and artifacts in circularly polarized luminescence (CPL)              complexes with high luminescence quantum yields. J. Phys. Chem. A 106, 3681–3689
+     spectroscopy. Adv. Mater. 35, 2302279 (2023).                                                   (2002).
+19.   Blok, P. M. L. & Dekkers, H. P. J. M. Measurement of the circular polarization of the            46.   Li, X., Xie, Y. & Li, Z. The progress of circularly polarized luminescence in chiral purely
+    luminescence of photoselected samples under artifact-free conditions. Appl. Spectrosc.         organic materials. Adv. Photon. Res. 2, 2000136 (2021).
+     44, 305–309 (1990).                                                                            47.  Frédéric, L. et al. Maximizing chiral perturbation on thermally activated delayed
+20.  VanOrman, Z. A. et al. Chiral light–matter interactions in solution-processable                   fluorescence emitters and elaboration of the first top-emission circularly polarized
+     semiconductors. Nat. Rev. Chem. 9, 208–223 (2025).                                     OLED. Adv. Funct. Mater. 30, 2004838 (2020).
+21.  Crassous, J. et al. Materials for chiral light control. Nat. Rev. Mater. 8, 365–371 (2023).         48.  Lakowicz, J. R. Principles of Fluorescence Spectroscopy (Springer, 2006).
+22.  Samoilov, B. N. Absorption and luminescence spectra of uranyl salts at temperatures of      49.  Rice, S. A. & Kenney-Wallace, G. A. Time-resolved fluorescence depolarization studies of
+      liquid helium; Spektry Pogloshcheniya i Luminestsentsii Uranilovykh Solei pri                       rotational relaxation in viscous media. Chem. Phys. 47, 161–170 (1980).
+    Temperature Zhidkogo Geliya. Zhur. Eksptl. i Teoret. Fiz. 18, 1030–1040 (1948).               50.  Hinckley, D. A., Seybold, P. G. & Borris, D. P. Solvatochromism and thermochromism of
+23.  Emeis, C. A. & Oosterhoff, L. J. Emission of circularly-polarised radiation by                    rhodamine solutions. Spectrochim. Acta A 42, 747–754 (1986).
+     optically-active compounds. Chem. Phys. Lett. 1, 129–132 (1967).
+24.  Schippers, P. H., van den Buekel, A. & Dekkers, H. P. J. M. An accurate digital instrument       Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in
+      for the measurement of circular polarisation of luminescence. J. Phys. E Sci. Instrum. 15,      published maps and institutional affiliations.
+    945 (1982).
+25.  Schippers, P. H. & Dekkers, H. P. J. M. Direct determination of absolute circular dichroism               Open Access This article is licensed under a Creative Commons Attribution
+     data and calibration of commercial instruments. Anal. Chem. 53, 778–782 (1981).                           4.0 International License, which permits use, sharing, adaptation, distribution
+26.  Glover-Fischer, D. P. et al. Excited-state enantiomer interconversion kinetics probed by                   and reproduction in any medium or format, as long as you give appropriate
+     time-resolved chiroptical luminescence spectroscopy. The solvent and temperature          credit to the original author(s) and the source, provide a link to the Creative Commons licence,
+    dependence of Λ-Eu(dpa)33- ⇄ Δ-Eu(dpa)33- enantiomer interconversion rates in solution.     and indicate if changes were made. The images or other third party material in this article are
+     Inorg. Chem. 37, 3026–3033 (1998).                                                   included in the article’s Creative Commons licence, unless indicated otherwise in a credit line
+27.  Reid, M. F. Time-resolved circularly polarized luminescence as a probe of energy-transfer     to the material. If material is not included in the article’s Creative Commons licence and your
+    dynamics in rare-earth doped crystals. J. Lumin. 45, 384–386 (1990).                      intended use is not permitted by statutory regulation or exceeds the permitted use, you will
+28.  Zinna, F. & Di Bari, L. Lanthanide circularly polarized luminescence: bases and applications.   need to obtain permission directly from the copyright holder. To view a copy of this licence,
+      Chirality 27, 1–13 (2015).                                                                                       visit http://creativecommons.org/licenses/by/4.0/.
+29.  Furlan, F. et al. Chiral materials and mechanisms for circularly polarized light-emitting
+     diodes. Nat. Photon. 18, 658–668 (2024).                            © The Author(s) 2025
+
+
+
+
+
+8  |  Nature  |  www.nature.com
+
+PDF PAGE 9
+Methods                                                       Horizontally polarized excitation was used for artefact-free CPL
+                                                           measurements. Vertically polarized excitation was used to intention-
+Separation of polarization components of sample luminescence    ally induce photoselection and linear components in luminescence.
+A schematic of the setup with specifications and part numbers of the     Excitation beam polarization states were set using a HWP and linear
+main components are provided in Supplementary Fig. 1 and Supple-   polarizer after the excitation light source.
+mentary Information section 1.1.
+  Sample luminescence is collected by a lens and passed through a set of  Sample preparation and measurement conditions
+polarization optics consisting of a superachromatic HWP, a superachro-   Eu[(+)-facam]3 was used as received from the supplier (Sigma-Aldrich).
+matic QWP and a 1° Wollaston prism. The HWP and QWP are placed in  Rhodamine B was used as received from the supplier (Radiant Dyes).
+motorized rotation mounts, whereas the Wollaston prism remains fixed.   (R/S)-BINOL-phthalonitrile-tBuCz was synthesized according to previ-
+After the polarization optics, the luminescence is focused onto a (verti-   ously described methods47.
+cal) spectrograph slit by a lens. The result is a free-space configuration     Solution concentrations were 0.5 mM (non-polarization-resolved
+with no fibre coupling or mirrors between the sample and spectrograph.  measurements) and 11 mM (polarization-resolved measurements) for
+  Polarization tracks are spatially separated (vertically) from the sin-   Eu[(+)-facam]3 in DMSO, 0.6 mM for (R/S)-BINOL-phthalonitrile-tBuCz
+gle luminescence beam by the fixed Wollaston prism. Therefore, one   in toluene, 37 μM for rhodamine B in water, 33 μM for rhodamine B in
+track will always correspond to a vertical polarization and the other   a water:sucrose mixture.
+to a horizontal polarization (which we will call horizontal and vertical     Solution samples were prepared using anhydrous solvents in a
+tracks accordingly). Tracks are passed to a grating and focused onto   nitrogen-filled glovebox, except for aqueous solutions of rhodamine
+an intensified CCD 2D-array detector (ICCD).                          B, which were prepared under ambient conditions. Aqueous solu-
+  An illustration of how the various Stokes components produce inten-   tions were prepared using distilled water. For high-viscosity solutions,
+sity differences between the tracks in the ideal case with both a HWP and   sucrose was dissolved in water near the solubility limit (approx. 2 g ml−1).
+QWP present is presented in Fig. 1c. Waveplate orientations are defined  The Eu[(+)-facam]3 solution in ‘wet’ DMSO was prepared by adding 0.5%
+about the fast axis relative to the table plane. Rotation of waveplates   v/v deionized water to the 11 mM Eu[(+)-facam]3 solution, in which the
+results in projecting the luminescence polarization components of   solution was measured 5 h after the addition of water, similar to the
+interest (0°/90°, +45°/−45°, LCP/RCP for S1, S2 and S3, respectively) onto  methodology described in ref. 16.
+the horizontal or vertical tracks. The other waveplate orientation (varied     Solutions were placed in screw-top four-windowed quartz cuvettes
+by 45°/90° from the first for the HWP/QWP, respectively) is then used to   with a 1-cm square base. Air ingress to cuvettes was reduced by fur-
+swap the polarization components between the tracks. This combina-   ther sealing with PTFE tape and parafilm within the glovebox, where
+tion of simultaneous (orthogonal polarizations measured at the same   appropriate. Solutions were measured at ambient temperature in a
+time on different tracks) and sequential (orthogonal polarizations   laboratory with controlled and monitored temperature, recorded as
+measured on the same track after waveplate rotation) measurements   21 ± 0.3 °C for all measurements.
+allows for cancellation of major errors due to different transmissions
+along the two beam paths and time instability as previously described31.  Sample excitation
+ We note that it is in principle possible to only use an HWP for con-   For time-resolved measurements, samples were optically excited
+ducting an S1/S2-only measurement and to only use a QWP for an S3-only   using the output of a Light Conversion PHAROS laser (Yb:KGW lasing
+measurement. Yet, for a faster, fully automatable full-Stokes meas-  medium, 1,030 nm, pulse energy 400 μJ, pulse width duration 200 fs
+urement, it is advantageous to have both waveplates in place for all  and repetition rate of 50 kHz). The pump beam was generated from the
+measurements. In all cases, the waveplate angles for measuring a given   seed in a harmonic generation unit (Light Conversion HIRO) by nonlin-
+Sn component are such that the other two components are split evenly   ear crystals (beta-barium borate and lithium triborate) with residual
+across the two channels and, therefore, are not measured as a false  fundamental removed by dichroic mirrors within the unit. Second
+polarization signal in the ideal case. Importantly, for CPL measure-  and third harmonics can be generated, giving pump wavelengths of
+ments, the HWP orientation in principle does not matter, but in all   515 nm or 343 nm, respectively. Other excitation wavelengths were
+orientations, the HWP will act to transform LCP to RCP and vice versa,   generated using an optical parametric amplifier (Light Conversion
+which must be accounted for in processing.                      ORPHEUS-NEO). Pump pulse energy at the sample was 10–70 nJ, with
+  Imperfections in real-life optics can produce polarization artefacts,   the pump focused down to a beam diameter of approximately 1 mm on
+including the well-known false CPL signals when substantial linear   the sample. The laser repetition rate is controllable by a pulse picker,
+polarization is present18. It is, therefore, advisable in polarization meas-  and repetition rates in the range of 0.5–50 kHz were used as specified,
+urements to take care when interpreting small polarization compo-  where data are presented.
+nents in the presence of other, larger polarization components.         For continuous wave excitation at 405 nm, a laser diode (ThorLabs
+                                                              DL5146-101S mounted in a ThorLabs LDM9T temperature-controlled
+Excitation/collection geometry and excitation polarization      mount) was used, with a constant output power of 5–50 mW.
+Sample excitation is possible in various configurations, defined by the
+relative angle and polarization of the excitation beam with respect to   Signal collection and time ranges
+the collection optics. In general, artefact-free CPL measurements are  The ICCD sensor has 2,048 × 512 pixels, enabling simultaneous record-
+possible in two configurations: (1) with 90° excitation/collection geom-   ing of multiple tracks. Horizontal and vertical polarization components,
+etry and horizontal excitation polarization or (2) with 180° excitation/   spatially separated (on the vertical axis) by a Wollaston prism, are simul-
+collection and unpolarized excitation polarization19.                  taneously recorded. The spectrograph grating splits the wavelengths in
+   All data presented in this work were collected from solution samples,   both tracks horizontally across the sensor. Vertical pixel binning is used
+for which the 90° excitation/collection geometry with square-based   to produce two effective vertical pixels for each wavelength pixel, giv-
+four-window cuvettes was found to be the most straightforward   ing Ih(λ) and Iv(λ) for the horizontal and vertical channels, respectively.
+approach (more details in Supplementary Information section 4.1).    The intensifier of the ICCD only passes through a signal when a gate
+In this geometry, photoselection effects in collected luminescence   pulse is applied across it. Setting gate pulse values allows for adjust-
+(affecting the degree of induced linear polarization) can be minimized   ing the time over which luminescence is measured. For time-resolved
+by using a horizontal excitation polarization and maximized by a verti-  measurements, the quantities recorded during a single acquisition
+cal excitation polarization.                                          are Ih(λ, t) and Iv(λ, t), where t is defined by the gate pulse applied. Time
+
+PDF PAGE 10
+Article
+series are built up by repeating the measurement with modified gate   with analogous processing steps for the linear components S1 and S2 for
+delays and widths.                                                     different waveplate angles and LCP/RCP replaced by the appropriate
+  Accessible time bins range from approximately 2 ns to 2 ms for the   linear polarization axes (0°/90° and +45°/−45°, respectively). These
+described setup, with the lower limit arising from the intensifier speci-   are shown in Supplementary Information section 2.
+fications. The upper limit is practically limited by the laser repetition    Where appropriate, the transmission curve of long-pass filters used
+rate, as very long gate pulse values are achievable. In our setup, the laser  was measured and corrected for in data processing. Transmission char-
+operates at 50 kHz and can be pulse-picked for a lower frequency opera-   acters of other optical components were not corrected for.
+tion at the same per-pulse fluence (and lower time-averaged power).
+The practical limit for sufficient luminescence for measurements was
+found to be approximately 500 Hz, corresponding to a maximum time  Data availability
+range of 2 ms; extending this would be reasonably straightforward by  Raw and processed data underlying the plots in this paper are available
+increasing per-pulse power at the sample, in principle.                 at Zenodo (https://doi.org/10.5281/zenodo.15360970)51. Source data
+  For time-averaged values, comparable to steady-state measure-   are provided with this paper.
+ments, a bin size spanning the entire time period between excitation
+pulses (or at least the time period during which luminescence is pre-
+sent) can be used with a pulsed excitation. Alternatively, the setup  Code availability
+can be switched to a continuous wave excitation source, in which case  Pseudocode describing the applied algorithms is provided in the
+only a time-averaged value is measured regardless of detector time  Supplementary Information. The Python implementation for hard-
+gating.                                                     ware control, which relies on a proprietary software development kit
+                                                            (SDK) for the specific camera used and therefore cannot be publicly
+Data processing                                                    released, is available from the corresponding author upon reason-
+Error cancellation and changing the Stokes polarization component   able request.
+measured require repeating the measurement with rotated waveplates.
+Subsequent data processing to remove dark background signals and     51.  Reponen, A.-P. M. et al. Dataset for broadband transient full-Stokes luminescence
+obtain error-corrected polarization spectra and related quantities was         spectroscopy, Zenodo, https://doi.org/10.5281/zenodo.15360970 (2025).
+carried out with simple scripts. Algorithms for measurement automa-
+tion are presented in Supplementary Information section 5.             Acknowledgements We thank the Rowland Institute at Harvard, the Studienstiftung des
+  To denote the orientations of the HWP and QWP, we will call the   deutschen Volkes and EPFL for providing funding. We acknowledge W. R. Kitzmann for                                                                                                discussions, K. O. Mastej for assistance with experimental work and the staff of the Rowland
+recorded intensities Iv,QWPθ,HWPθ and Ih,QWPθ,HWPθ and drop the wavelength/     Institute at Harvard, in particular R. C. Stokes, for technical assistance. G.P. and L.E. thank
+time label for conciseness. The exact series of performed measure-    D. Buisson for analytical support, and the doctoral school 2MIB and the French Ministry of
+ments depends on the specific experiment.                                  Higher Education, Research and Innovation for funding.
+  A simple S3 measurement measures ILCP and IRCP, recorded as            Author contributions A.-P.M.R. designed the project and experiments, built and validated the
+                                                                                       setup with help from M.M., prepared the solution samples with help from Z.A.V., performed all
+                         ILCP = I h,QWP45°,HWP0° + I v,QWP135°,HWP0°                       experiments except investigation of water-mixed DMSO solutions, analysed and interpreted
+                                                                                         the data, produced figures and wrote the paper. M.M. designed and wrote the software and
+                                                                                     automation algorithm, wrote the paper and performed experiments for investigation of water-
+                         IRCP = I v,QWP45°,HWP0° + I h,QWP135°,HWP0°                     mixed DMSO solutions with help from Z.A.V., who prepared solution samples. S.F. supervised
+                                                                                         the project. S.F. and Z.A.V. edited the paper. L.E. prepared powder samples of the chiral dye
+                                                                      BPC under the supervision of G.P.
+  From this, we may calculate the quantities
+                                                                                 Funding Open access funding provided by EPFL Lausanne.
+                  Δ I = ILCP − IRCP
+                                                                           Competing interests A patent concerning the transient broadband sensitive full-Stokes vector
+                                                                                       setup reported here has been recently filed.
+                                      Itotal = S0 = ILCP + IRCP
+                                                                                          Additional information
+                                                                               Supplementary information The online version contains supplementary material available at
+                                                   ILCP − IRCP                                        https://doi.org/10.1038/s41586-025-09197-3.
+                    g lum =  1                                           Correspondence and requests for materials should be addressed to Sascha Feldmann.
+                                      2 ( ILCP + IRCP)                                Peer review information Nature thanks Lorenzo Di Bari, Yutaka Okazaki and the other,
+                                                                               anonymous, reviewer(s) for their contribution to the peer review of this work.
+                                                                                       Peer reviewer reports are available.
+                       S3 = IRCP − ILCP                                      Reprints and permissions information is available at http://www.nature.com/reprints.

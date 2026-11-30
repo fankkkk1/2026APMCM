@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Synthetic structural counterexample, not real-data performance",
+  "code_sha256": "fa9b3e4088b35be3937af09a18b254a02df5d1b829c97ea16a66b173c5a83ccb",
+  "time": [
+    0.0,
+    1.0,
+    2.0
+  ],
+  "wavelength": [
+    -1.0,
+    0.0,
+    1.0
+  ],
+  "intensities": [
+    [
+      10.0,
+      10.0,
+      10.0
+    ],
+    [
+      9.0,
+      10.0,
+      11.0
+    ],
+    [
+      10.0,
+      11.0,
+      12.0
+    ]
+  ],
+  "query_time": 1.5,
+  "derivatives": [
+    {
+      "epsilon": 0.001,
+      "left_derivative": 1.0624999999997442,
+      "right_derivative": 1.312250249748459
+    },
+    {
+      "epsilon": 0.0001,
+      "left_derivative": 1.0624999999997442,
+      "right_derivative": 1.3124750024751108
+    },
+    {
+      "epsilon": 1e-05,
+      "left_derivative": 1.0624999999819806,
+      "right_derivative": 1.3124975000167183
+    },
+    {
+      "epsilon": 1e-06,
+      "left_derivative": 1.0624999990938022,
+      "right_derivative": 1.3124997479962985
+    },
+    {
+      "epsilon": 1e-07,
+      "left_derivative": 1.062499990212018,
+      "right_derivative": 1.3124999576064056
+    }
+  ]
+}

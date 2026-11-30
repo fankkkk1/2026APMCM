@@ -1,0 +1,40 @@
+{
+  "status": "PASS_LIMITED_CLARIFICATION_BINDING",
+  "created_utc": "2026-11-28T04:22:29.995387+00:00",
+  "independent_reviewed_snapshot_sha256": "7cd295dcd0bb375b6575a49342a63ac1b34581cda18873e63a9c17a5f1cbf17b",
+  "clarified_report_sha256": "57bb4ca83cdb72f422a10f6ca6bd95139eb606b9c8fa12c7b319c9b2f9e7fa02",
+  "change_count": 6,
+  "changes": [
+    {
+      "new": "| §3.1，实页 5 | “an observed process fluctuation” 单独看略易预设变化的物理来源 | 可选改为 “an observed broadband variation”；全文已有原因未知的限定，不据此判定存在实质因果错误 |\n",
+      "old": "",
+      "reason": "Optional precision from the separately completed coherent_variation_wording_note.json; not a newly established causal error."
+    },
+    {
+      "new": "| [500,1500) | 3,830 |",
+      "old": "| 500–1500 | 3,830 |",
+      "reason": "Explicit half-open stratum interval labels match unchanged C<1500 and C<2500 code."
+    },
+    {
+      "new": "| [1500,2500) | 3,781 |",
+      "old": "| 1500–2500 | 3,781 |",
+      "reason": "Boundary disambiguation only; no score or row changes."
+    },
+    {
+      "new": "旧实验还包含一个因果保护规则：观察满 10 s 后，若目标前 10 s 的供氧斜率位于 `[0.8 × min(源炉早期斜率), 1.2 × max(源炉早期斜率)]` 之外，则从 t=10 s 起固定回退到五输入树，不采用历史参考分支；此前仍使用固定混合。它没有切换到纯供氧模型。本轮从冻结分支重新组成这一既有规则，结果与旧日志一致。",
+      "old": "旧实验还包含一个因果保护规则：观察满 10 s 后，若目标早期供氧斜率超出源炉早期斜率范围的 0.8–1.2 倍，则回退到五输入树，暂不采用历史参考分支；此前仍使用固定混合。它没有切换到纯供氧模型。本轮从冻结分支重新组成这一既有规则，结果与旧日志一致。",
+      "reason": "Applies the independent QC optional precision: exact source support interval and fixed t>=10 s fallback."
+    },
+    {
+      "new": "| §4.2，实页 12 | “The same routine outer gaps compare gas smoothers…” 的主语不自然 | 改为 “Gas smoothers are compared using the same routine outer gaps, without fitting hidden target values.” |\n",
+      "old": "",
+      "reason": "Adds E03 from the completed independent English review; unchanged gap protocol."
+    },
+    {
+      "new": "from 0.0763 with linear interpolation to 0.0423",
+      "old": "from 0.0763 to 0.0423",
+      "reason": "Applies independent QC optional precision: names the existing baseline in the conclusion suggestion."
+    }
+  ],
+  "limit": "Independent final-report QC applies to the bound snapshot. This receipt checks exactly six local post-QC clarifications, supported by unchanged code/metrics and independent language-review findings. It does not relabel the final report as wholly re-reviewed or modify the manuscript."
+}

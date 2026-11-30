@@ -1,0 +1,3100 @@
+[
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6B03206",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7343626264978704
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7297114718264714
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6402915537754852
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6053331949622798
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 63.3510497999996
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6B03270",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.735481516223609
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7278711370481288
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6222004197376059
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5916856668263688
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 61.71501179999996
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6B03271",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7275399763731409
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.784154239983961
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6843061054080515
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.66160437981405
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 41.51146139999946
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7530719400917427
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7643898913037652
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6663776773488583
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.641202110209608
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 39.697590599999785
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6866829680001516
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.656259965087924
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6009579160776324
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5894527791720109
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 43.14593109999987
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6C02059",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7774581551078812
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.809419221609261
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7191007006325392
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6979905043712105
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 43.4131182000001
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6C02060",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7588146733838123
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7590965133143018
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6813803549603763
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6651566981454103
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 28.71752320000087
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6C02107",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.8467997019143285
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 1.459407830945676
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 1.6265359372584962
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 1.2049243555450702
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 22.45584940000026
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 0.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7787752562277521
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8584355039478184
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7638761657621386
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7327979722015454
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 24.240266699999665
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6B03206",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7145889616953185
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.716233635806993
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6314176234439852
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6034213415805655
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 25.655378499999642
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6B03270",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.716868583464306
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7338992133270658
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6107562792248957
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5993539039400442
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 29.218300999999883
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6B03271",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7065498034311342
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.764571159159123
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6793689768927976
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.670279187113654
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 29.60744799999975
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7467452934693835
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7865756616233338
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6726398478048905
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6586406113135269
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 29.622171199999684
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6769151715826445
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6476782520386746
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5927432977852618
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5694542493155783
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 36.0395238000001
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6C02059",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7616590455491137
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8067375251417566
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7171567395483314
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7148238256632773
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 32.77058269999998
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6C02060",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7438125640467615
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7770212666129515
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6694767335787826
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6612621558554941
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.959028899999794
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6C02107",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.8442450080353557
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.9383373543634392
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 1.5528603370891072
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 1.1636758124629802
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 21.512437800000043
+  },
+  {
+    "variant": "log_spectrum",
+    "horizon_s": 20.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7647836827735368
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8419044308200501
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7809587947481239
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7470236988757007
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 28.12628969999969
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6B03206",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6785420486701885
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6614523735698302
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6314183903501154
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5725602803406628
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.65123980000044
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6B03270",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6707351103568819
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6682038025580797
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.618334802060237
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5860598678952391
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.053935900000397
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6B03271",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7045072404547947
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7019319078132644
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6631781569518078
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6610073345194287
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 27.25491989999955
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6948569448136809
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6682002699757367
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6389128629152596
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6360695192123371
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 25.169715900000483
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6503585951554153
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6123019235639864
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5965690284399419
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5539281661705892
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.08414040000025
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6C02059",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7253025605878174
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7285963104549364
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6993419954858978
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6985096373735438
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 24.49931110000034
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6C02060",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6954298865391833
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6976506093411807
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6577838876850164
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.639742649863526
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 25.694819699999243
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6C02107",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7705930726163585
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8134360080946593
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7875214327738396
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7540199512571015
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 24.145417699999598
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 0.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7301089235620017
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7147574821841549
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6879539069014082
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6793531475822912
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [
+      "Maximum number of iterations reached"
+    ],
+    "seconds": 26.582262099999753
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6B03206",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6867713684637647
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6573304506587421
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6213190758929603
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5686075818374475
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 27.114211500000238
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6B03270",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6772048790914548
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6450823332457352
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5971411166617087
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5865622111706031
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 27.790376700000706
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6B03271",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7140398864208823
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6839541781682645
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6482116836326153
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6644221141915256
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 25.558518800000456
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6C02057",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7070922589356594
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6701220813249045
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6414806020227238
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6434040879472973
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.409708400000454
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6509299799571836
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6084003102098811
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5956235728393555
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.552768769540881
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 29.906292499999836
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6C02059",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7327715807497727
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7133698193472194
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6876005418734322
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6954281745700008
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 24.552108199999566
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6C02060",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7016261535838713
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6843228353790978
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6425575123603303
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6470676628649525
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 24.532667600000423
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6C02107",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.8122874907621196
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8688856420593158
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.817825000734162
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.732053517078763
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 33.79012169999987
+  },
+  {
+    "variant": "shape_brightness",
+    "horizon_s": 20.0,
+    "heat": "6C02108",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7411446230472543
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7153398347209257
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6933404503159626
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6962398310727634
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 38.03988439999921
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6B03206",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6104950922016364
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7004470009697661
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6687761491895083
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7264631736580784
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271"
+    ],
+    "warnings": [],
+    "seconds": 4.0236853000005794
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6B03270",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6986395622408064
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.773486978224825
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7711853219021584
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.813964948731155
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271"
+    ],
+    "warnings": [],
+    "seconds": 3.956999800000631
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6B03271",
+    "components": 8,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.8405711753808371
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.793098773977885
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.8850965742819945
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.8837086154123178
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270"
+    ],
+    "warnings": [],
+    "seconds": 4.221382800000356
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7118989846587478
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6788766146185872
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6273244262293497
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5784154144893796
+      }
+    ],
+    "training_heat_ids": [
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 24.12888699999985
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.5653567735102334
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.5225704572442318
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.49421801344509236
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.4674908126435685
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.75496740000017
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6C02059",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7926900250844267
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7849736037331694
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7173192598513062
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7297930492231142
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 34.72124689999964
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6C02060",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7690957590031149
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7772308075868306
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7282054997765386
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6479673844278662
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 23.522285400000328
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6C02107",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7448822675806654
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7486390490703576
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7151703896516972
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6508674971758366
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 16.027796800000033
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 0.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.762487258078368
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7625410512680195
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6887094291701931
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6471115852482653
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 16.474095699999452
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6B03206",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6120767280911967
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6930369826381582
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6172758685987734
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6946725871031154
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271"
+    ],
+    "warnings": [],
+    "seconds": 2.7681345999999394
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6B03270",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7250440029054224
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7838695715742707
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7807812596015575
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.810678827062185
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271"
+    ],
+    "warnings": [],
+    "seconds": 2.585650400000304
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6B03271",
+    "components": 8,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.8803461604640335
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7757806479152056
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.881162969922218
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.8762020336978075
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270"
+    ],
+    "warnings": [],
+    "seconds": 2.8721175999999105
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7001797660633194
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6546968212714384
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6383210104840412
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5944248931199765
+      }
+    ],
+    "training_heat_ids": [
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 16.897651600000245
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.5481855693121502
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.49764132915474163
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.47319235724646325
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.47150379068642845
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 16.993557000000692
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6C02059",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7670570381637931
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7312507566202514
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6814290173608251
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6967439313535082
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 18.312181500000406
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6C02060",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7604138570607807
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7442444931365897
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6978663398965578
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6466764928661142
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 15.105208599999969
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6C02107",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.725434457382392
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7150768296098228
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.685316717885189
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6539773286957997
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 14.88749319999988
+  },
+  {
+    "variant": "shape_grid_experts",
+    "horizon_s": 20.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7405136259995556
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7020350107101965
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6888903359149492
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6618189237816108
+      }
+    ],
+    "training_heat_ids": [
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 15.842223499999818
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6B03206",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6457532766412006
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6784735393402462
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7063492758535487
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.623996674781046
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 24.993975200000023
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6B03270",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6367409885215334
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6776125720318864
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6582991339029243
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5782000261148048
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 25.196626700000706
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6B03271",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6667653005300271
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7054268157279509
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7001434614631956
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6245527093829125
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 26.554148500000338
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6598304001879333
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.5663622859185299
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5358847622139264
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5137587502971458
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 30.47000019999996
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6C02058",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6200656346660718
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6048087890559968
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5834582822563354
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.582112366910626
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 33.244478399999934
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6C02059",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6807787877534619
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7277944309358855
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6892666680143267
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6753507020084002
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 27.086022200000116
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6C02060",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6573057983754842
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6901603541884467
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6835701606282902
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6686366382449335
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 21.503638799999862
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6C02107",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7228830760311951
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7569652169647783
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7945712933834094
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.8760962638500159
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 21.670144900000196
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 0.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6947592517622927
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7494064721087631
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7283538793555786
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6408455372376438
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 25.589009799999985
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6B03206",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6593437464464094
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6746847032388282
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6836434552636695
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6356613840732619
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 31.961857600000258
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6B03270",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6427348743255016
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6713137206912057
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6607165870511563
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5945331943922829
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 33.957860399999845
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6B03271",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6730224776750715
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7067030919264226
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7029119845753387
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.647393780064204
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 35.0366970999994
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6C02057",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6687462073403907
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.5538641658215994
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5279531713366855
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5188032835733315
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 43.19843310000033
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6C02058",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6241095029313338
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6064955328048284
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5861292900367643
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.5957897928548259
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 38.18010640000011
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6C02059",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6923295628559132
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.736318067654719
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7478698953072027
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.7169222748384727
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 33.64755640000021
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6C02060",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6652677680347314
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7125091987021787
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6993448926037582
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.711939925502708
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 31.873587099999895
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6C02107",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.7696347473140871
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8115171996591415
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.8265242121076417
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.825045789096798
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 27.730422399999952
+  },
+  {
+    "variant": "shape_oxygen_clock",
+    "horizon_s": 20.0,
+    "heat": "6C02108",
+    "components": 24,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.704856540639609
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7666224950221895
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7542763237693406
+      },
+      {
+        "components": 24,
+        "inner_macro_scaled_mae": 0.6780235802817024
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 33.307746399999814
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6B03206",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6842067234340716
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.63318858886407
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6268539927196877
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.13849630000004254
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6B03270",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6721295944625275
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.8030915721954186
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.8064433764065482
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.11739609999949607
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6B03271",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6801100696504545
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.822423098231655
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.8259364277028887
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.12166699999943376
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6C02057",
+    "components": 8,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.5084558160172469
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.505095963877596
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.505807424334715
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.14840449999974226
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6C02058",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6812084049246783
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.613451656836197
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6108438510873445
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.1448006999999052
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6C02059",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6280199867547493
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6110150957730542
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6080798273565121
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.14509020000059536
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6C02060",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6631608176735495
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.5990063665532808
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5969504735289739
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.14080119999925955
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6C02107",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6796017520182385
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.624374436732841
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6235307143141051
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.14160379999975703
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 0.0,
+    "heat": "6C02108",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6821690095040966
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7643787556323546
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7696514717056656
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 0.10763199999928474
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6B03206",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6773487805988977
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6047040297616268
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5993238204025522
+      }
+    ],
+    "training_heat_ids": [
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.14303060000020196
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6B03270",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6664985628926237
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7654881249115505
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7690320073093347
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.12426979999963805
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6B03271",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6755621071320986
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.784147447008773
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.788015002350335
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.1300794999997379
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6C02057",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.49978327501019826
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.4927363590413164
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.4922361869260973
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.1638573999998698
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6C02058",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6758534795737379
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.612451635958824
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6120505951803463
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.1715594000006604
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6C02059",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6333238234153414
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6131782181471008
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6093255343527708
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.15621600000031322
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6C02060",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6567065010420583
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.5921014882044677
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.5894205240153627
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.12453269999969052
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6C02107",
+    "components": 12,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6820432106347514
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.6229816419959475
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.6208933645798229
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "warnings": [],
+    "seconds": 0.13623259999985748
+  },
+  {
+    "variant": "oxygen_clock_only",
+    "horizon_s": 20.0,
+    "heat": "6C02108",
+    "components": 4,
+    "inner": [
+      {
+        "components": 4,
+        "inner_macro_scaled_mae": 0.6723178013840224
+      },
+      {
+        "components": 8,
+        "inner_macro_scaled_mae": 0.7409935236348313
+      },
+      {
+        "components": 12,
+        "inner_macro_scaled_mae": 0.7445805074335801
+      }
+    ],
+    "training_heat_ids": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "warnings": [],
+    "seconds": 0.12567020000005868
+  }
+]

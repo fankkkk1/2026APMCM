@@ -1,0 +1,656 @@
+[
+  {
+    "number": 1,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\flow_overall_model.png",
+    "caption": "Solution structure for ten labeled heats. Q1 uses local spectral context and matched gap tests, Q2 constructs continuous signals and receiver timing diagnostics, and Q3 combines a pooled tree with historical reference curves from causal target prefixes. Arrows show computational dependence.",
+    "width_cm": 14.6,
+    "file_bytes": 172353,
+    "pages": [
+      3
+    ],
+    "embedded_images": [
+      {
+        "page": 3,
+        "bbox_pt": [
+          90.7249984741211,
+          381.3800048828125,
+          504.5350036621094,
+          664.9299926757812
+        ],
+        "pixel_dimensions": [
+          1725,
+          1182
+        ]
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\raw_q1_coherent_change.png",
+    "caption": "Observed coherent flame change in A3 (6B03270) at 691.0 s. Intensity uses the problem-stated W/cm² unit. The selected spectrum is compared with its local temporal reference; two broad bands show its context relative to the event time. This example motivates coherence protection without assigning every large frame a universal physical explanation.",
+    "width_cm": 14.6,
+    "file_bytes": 245282,
+    "pages": [
+      6
+    ],
+    "embedded_images": [
+      {
+        "page": 6,
+        "bbox_pt": [
+          90.7249984741211,
+          353.469970703125,
+          504.55499267578125,
+          586.219970703125
+        ],
+        "pixel_dimensions": [
+          1890,
+          1063
+        ]
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\process_q1_gain_stress.png",
+    "caption": "Matched gain-normalization stress tests. M0 uses raw temporal screening; M1 adds gain normalization; M2 and M3 use wavelength screening and coherence protection with temporal widths five and 31. Left: repair recall at injected positions. Right: repaired / untreated RMSE at those positions. M3 is the initial proposal rule, before the boundary-consensus veto. Artificial perturbations assess rule behavior against recorded references.",
+    "width_cm": 14.6,
+    "file_bytes": 239675,
+    "pages": [
+      7
+    ],
+    "embedded_images": [
+      {
+        "page": 7,
+        "bbox_pt": [
+          90.7249984741211,
+          248.54998779296875,
+          504.5450134277344,
+          507.3499755859375
+        ],
+        "pixel_dimensions": [
+          1890,
+          1182
+        ]
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q1_surfaces_1.png",
+    "caption": "Continuous recorded-domain spectra for A1–A5. Each panel uses its own native time and wavelength coordinates and the same log₁₀(I+1) display range. Magenta indicates capped observations; no uncapped peak height is inferred. Display sampling preserves cap frames, repaired positions and Na/K windows, while the model retains all native nodes.",
+    "width_cm": 14.6,
+    "file_bytes": 870115,
+    "pages": [
+      8
+    ],
+    "embedded_images": [
+      {
+        "page": 8,
+        "bbox_pt": [
+          90.7249984741211,
+          181.7099609375,
+          504.5350036621094,
+          626.7099609375
+        ],
+        "pixel_dimensions": [
+          1725,
+          1855
+        ]
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q1_surfaces_2.png",
+    "caption": "Continuous recorded-domain spectra for A6–A10, with the same conventions as Figure 4. Broad capped frames are retained. The surfaces describe the repaired records within their observed domains and do not establish sub-sampling flame dynamics.",
+    "width_cm": 14.6,
+    "file_bytes": 905496,
+    "pages": [
+      9
+    ],
+    "embedded_images": [
+      {
+        "page": 9,
+        "bbox_pt": [
+          90.7249984741211,
+          75.699951171875,
+          504.5350036621094,
+          520.699951171875
+        ],
+        "pixel_dimensions": [
+          1725,
+          1855
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q1_lowrank_blocks.png",
+    "caption": "Q1 validation. (a) Whole-frame gap errors. (b) Same-grid missing-band recovery, including neighboring-band ridge. Curves average within heat and then across ten heats. (c) Proposal and final-rule recall on the same 960 boundary perturbations, 320 per multiplier. (d) Proposed and adopted boundary/interior repairs. The seven vetoed proposals retain their original records. Injection references do not supply natural clean truth.",
+    "width_cm": 14.6,
+    "file_bytes": 231997,
+    "pages": [
+      11
+    ],
+    "embedded_images": [
+      {
+        "page": 11,
+        "bbox_pt": [
+          90.7249984741211,
+          77.0999755859375,
+          504.56500244140625,
+          394.4999694824219
+        ],
+        "pixel_dimensions": [
+          1725,
+          1323
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6B03270.png",
+    "caption": "Six signals for A3 (6B03270). Light gray shows raw oxygen-volume and gas-flow observations; colored curves show fits and their integrals. Oxygen flow and volume share one spline. Gas integrals start at the first frame. In affected heat displays, green dashed vertical lines mark retained-tail sensitivity boundaries.",
+    "width_cm": 14.6,
+    "file_bytes": 214918,
+    "pages": [
+      13
+    ],
+    "embedded_images": [
+      {
+        "page": 13,
+        "bbox_pt": [
+          90.7249984741211,
+          389.0999755859375,
+          504.5450134277344,
+          681.0499877929688
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6C02057.png",
+    "caption": "Six signals for high-flow A5 (6C02057), using the raw/fitted conventions of Figure 7. The green dashed line marks 376.0 s, the retained-tail sensitivity boundary. The unexplained joint change remains in the primary record; retaining it does not assign a physical cause.",
+    "width_cm": 14.6,
+    "file_bytes": 238121,
+    "pages": [
+      14
+    ],
+    "embedded_images": [
+      {
+        "page": 14,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_progress_relations.png",
+    "caption": "Gas flow and accumulated receiver-window volume versus fitted oxygen progress for all ten heats. Curves remain time-parametric at plateaus. The high cumulative correlations describe common progress and do not validate a carbon–oxygen balance.",
+    "width_cm": 14.6,
+    "file_bytes": 354650,
+    "pages": [
+      15
+    ],
+    "embedded_images": [
+      {
+        "page": 15,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_onset.png",
+    "caption": "Receiver crossing analysis. (a) All-ten descriptive fit and measured first-10-s oxygen rates, with only one high-flow heat. (b) Genuine leave-one-heat-out MAE, including complete removal of A5 and retraining within the remaining nine heats. Times start at the first recorded frame.",
+    "width_cm": 14.6,
+    "file_bytes": 96798,
+    "pages": [
+      16
+    ],
+    "embedded_images": [
+      {
+        "page": 16,
+        "bbox_pt": [
+          90.7249984741211,
+          372.55999755859375,
+          504.5350036621094,
+          590.8599853515625
+        ],
+        "pixel_dimensions": [
+          1725,
+          910
+        ]
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_clock_profiles.png",
+    "caption": "Clock diagnostics with the same 686-dimensional optical state and 10,785 receiver targets: (a) excess inner loss in percent, (b) number of candidates within 5% of the inner minimum, and (c) aligned-minus-zero held-heat RMSE differences. Broad near-optimal sets and responder-dependent choices limit physical interpretation of the selected progress shift.",
+    "width_cm": 14.6,
+    "file_bytes": 204344,
+    "pages": [
+      18
+    ],
+    "embedded_images": [
+      {
+        "page": 18,
+        "bbox_pt": [
+          90.7249984741211,
+          74.3499755859375,
+          504.5450134277344,
+          475.2499694824219
+        ],
+        "pixel_dimensions": [
+          1890,
+          1831
+        ]
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q3_lowdim_comparison.png",
+    "caption": "Complete-support error ratios against matched process fusion. (a) Pointwise RMSE. (b) Thirty-second window-volume RMSE. Both use equal-heat aggregation over the same 13,589 targets. Ratios below one indicate improvement; the original selector retains its separately fitted protocol.",
+    "width_cm": 14.6,
+    "file_bytes": 52591,
+    "pages": [
+      21
+    ],
+    "embedded_images": [
+      {
+        "page": 21,
+        "bbox_pt": [
+          90.7249984741211,
+          117.06999206542969,
+          504.57501220703125,
+          338.2699890136719
+        ],
+        "pixel_dimensions": [
+          1725,
+          922
+        ]
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q3_oof_examples.png",
+    "caption": "Outer predictions for A1 and A5. Dotted gray shows observations, blue shows revised fusion, and dashed orange shows matched process fusion. Target-heat gas is used only for scoring. The unexplained A5 tail remains visible.",
+    "width_cm": 14.6,
+    "file_bytes": 183808,
+    "pages": [
+      22
+    ],
+    "embedded_images": [
+      {
+        "page": 22,
+        "bbox_pt": [
+          90.7249984741211,
+          78.41998291015625,
+          504.5350036621094,
+          361.969970703125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1182
+        ]
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\process_q3_horizons.png",
+    "caption": "Fixed companion-model forecast errors on the same 12,389 receiver targets. H=0, 20 and 60 s use causal origin features. These curves report the original fixed oxygen, contrast-six and fusion-six models, separately from revised fusion.",
+    "width_cm": 14.6,
+    "file_bytes": 71213,
+    "pages": [
+      23
+    ],
+    "embedded_images": [
+      {
+        "page": 23,
+        "bbox_pt": [
+          90.7249984741211,
+          72.04997253417969,
+          504.5350036621094,
+          290.3499755859375
+        ],
+        "pixel_dimensions": [
+          1725,
+          910
+        ]
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6B03205.png",
+    "caption": "Six continuous signals for A1 (6B03205). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 225995,
+    "pages": [
+      27
+    ],
+    "embedded_images": [
+      {
+        "page": 27,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 27,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6B03206.png",
+    "caption": "Six continuous signals for A2 (6B03206). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 242694,
+    "pages": [
+      27
+    ],
+    "embedded_images": [
+      {
+        "page": 27,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 27,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6B03271.png",
+    "caption": "Six continuous signals for A4 (6B03271). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 212246,
+    "pages": [
+      28
+    ],
+    "embedded_images": [
+      {
+        "page": 28,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 28,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6C02058.png",
+    "caption": "Six continuous signals for A6 (6C02058). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 233758,
+    "pages": [
+      28
+    ],
+    "embedded_images": [
+      {
+        "page": 28,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 28,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6C02059.png",
+    "caption": "Six continuous signals for A7 (6C02059). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 229094,
+    "pages": [
+      29
+    ],
+    "embedded_images": [
+      {
+        "page": 29,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 29,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6C02060.png",
+    "caption": "Six continuous signals for A8 (6C02060). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 244157,
+    "pages": [
+      29
+    ],
+    "embedded_images": [
+      {
+        "page": 29,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 29,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6C02107.png",
+    "caption": "Six continuous signals for A9 (6C02107). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 223623,
+    "pages": [
+      30
+    ],
+    "embedded_images": [
+      {
+        "page": 30,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 30,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "path": "competition\\figures\\full10_second_paper_q1_closed_20261127\\result_q2_six_6C02108.png",
+    "caption": "Six continuous signals for A10 (6C02108). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "width_cm": 14.6,
+    "file_bytes": 224910,
+    "pages": [
+      30
+    ],
+    "embedded_images": [
+      {
+        "page": 30,
+        "bbox_pt": [
+          90.7249984741211,
+          74.219970703125,
+          504.5450134277344,
+          366.16998291015625
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      },
+      {
+        "page": 30,
+        "bbox_pt": [
+          90.7249984741211,
+          406.82000732421875,
+          504.5450134277344,
+          698.77001953125
+        ],
+        "pixel_dimensions": [
+          1725,
+          1217
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-27T01:41:02.686910+00:00",
+  "random_seed": 20261126,
+  "input_files": [
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026_updated_20261126\\heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+      "bytes": 5902223
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511",
+      "bytes": 5605623
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c",
+      "bytes": 5936160
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed",
+      "bytes": 6004182
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62",
+      "bytes": 3490102
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f",
+      "bytes": 5639367
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77",
+      "bytes": 6905612
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1",
+      "bytes": 6142768
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138",
+      "bytes": 6497557
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f",
+      "bytes": 6567576
+    }
+  ],
+  "runtime": {
+    "name": "python",
+    "version": "3.12.16",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "dependencies": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "key_parameters": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261126
+  },
+  "reproduce_command": ".venv\\Scripts\\python.exe -B -X utf8 competition/research/b_integrated_20261126/src/reproduce_integration.py --name reproduction_v1"
+}

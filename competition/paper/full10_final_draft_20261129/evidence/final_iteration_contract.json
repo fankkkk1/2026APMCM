@@ -1,0 +1,51 @@
+{
+  "iteration": "final",
+  "base": "competition/paper/full10_sixth_draft_20261128",
+  "started_utc": "2026-11-29T01:34:36+00:00",
+  "requested_duration_seconds": 18000,
+  "earliest_completion_utc": "2026-11-29T06:34:36+00:00",
+  "timezone": "Asia/Shanghai",
+  "submission_deadline_recorded": "2026-11-30T09:00:00+08:00",
+  "internal_content_freeze_recorded": "2026-11-29T21:00:00+08:00",
+  "scope": "Five-hour final refinement of the actual sixth draft; preserve baseline and truthful research evidence. Independent gates re-run for changed artifacts.",
+  "immutable_baseline": [
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/Bapmcm26308942.docx",
+      "sha256": "a95bff48da8994d8174bed6167a68adfeea37153d61e59d35543cf656519fd78"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/Bapmcm26308942.pdf",
+      "sha256": "6f1da4c47b60d5673b3e0116120322ae6eb5c1409f448ef544b4efb03840bc01"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/src/paper_content.py",
+      "sha256": "285f1c0aaeb00fd2004f21335a288b1da1c4d7c2f6c711913c4b2f6f9cc5aaa3"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/src/document_builder.py",
+      "sha256": "e3acb6b4676d4acd2e4158f7422043ed234948eb5219e13cee9db7a359b5c2c4"
+    }
+  ],
+  "phase_plan": [
+    {
+      "phase": "Evidence and task coverage audit",
+      "latest_end_utc": "2026-11-29T02:30:00Z"
+    },
+    {
+      "phase": "Reproduction and formula review",
+      "latest_end_utc": "2026-11-29T03:25:00Z"
+    },
+    {
+      "phase": "Figures and artifact chain",
+      "latest_end_utc": "2026-11-29T04:25:00Z"
+    },
+    {
+      "phase": "English and manuscript layout",
+      "latest_end_utc": "2026-11-29T05:25:00Z"
+    },
+    {
+      "phase": "Freeze, independent acceptance and delivery",
+      "latest_end_utc": "2026-11-29T06:34:36+00:00"
+    }
+  ]
+}

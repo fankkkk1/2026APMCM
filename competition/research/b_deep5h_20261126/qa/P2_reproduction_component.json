@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_reproduction_entry_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:57:06.070696+00:00",
+  "scope": "Clean-process non-executing refit plan, current source-gate fault probes, actual default complete saved-evidence audit and static refit inspection.",
+  "evidence": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\reproduce_research.py",
+      "sha256": "bac8e53120fec7c2701f2880065f1a34e37d0477643fbe657aaaefdd10522474"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\check_reproduction_entry_v3.py",
+      "sha256": "6942f802a77aea07f4e4b8e1110866582b42b3e6f3e1652dd4382e33ea54b7e7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\reproduce_entry_review_v3\\checks.json",
+      "sha256": "e0b47ef1b9921ee25c58f82b91cfb82f8d9b546d9d21deb707aa52e7d850ad1c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\evidence_replay_independent_final_v1\\checks.json",
+      "sha256": "bbe447f092255fd1a29f2c7d62cd155b0f9b06afb93d62f6a2cac14c1668ed24"
+    }
+  ],
+  "counts": {
+    "studies": 22,
+    "gates": 11,
+    "planned_numerical_jobs": 13,
+    "prediction_rows_recomputed": 4312970,
+    "previous_frozen_artifacts_rehashed": 462,
+    "explicit_source_schemas_fault_tested": 5
+  },
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "actual_checks": [
+    "--refit--plan ranexit0 and createdno sibling or model output; includes Ffixedtimebaselinebeforephase2summary.",
+    "Digest fault injection for allfive explicit sourcebinding schemas rejected drift, includingnewF source and inheriteddependency; no authorfilemodified.",
+    "Current default CLI independently ran22.48sexit0, no pendingclockallowance, nonfast; all22studiescomplete, all11gatesaccepted,4312970savedpredictionrows rescored,462oldartifacts rehashed.",
+    "Full refit statically inspected: createsfreshsibling; copies actualcode/contracts/publicsources/gates; inheritedacceptance labelled; Fisorderedbeforefinalsummary; optionalfigures useMATLABonly."
+  ],
+  "limits": [
+    "Default audit is saved-output metric/provenance replay, not estimator refitting or full revalidation of nonpredictionphysics/gain metrics.",
+    "The full hours-long--refit/--with-figureschain has not been executed by this QA; model component replays and actual original runs are separately bound.",
+    "New research-manifest freeze and packagedfigure-record/runtime integration are reviewed separately; this source audit does not confer submission approval."
+  ]
+}

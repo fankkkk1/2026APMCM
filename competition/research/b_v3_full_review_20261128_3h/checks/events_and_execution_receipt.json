@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-11-28T02:38:38.850196+00:00",
+  "source_sha256": "9ef34e413df5e6ac282fbdd6deed33f069979f85b3c36e69097ee5bb559a8b49",
+  "event": {
+    "status": "PASS",
+    "onset_scale_m3": 110.8689879786151,
+    "mean_raw_crossing_counter_m3": 116.92999999999999,
+    "mean_crossing_counter_increment_m3": 115.36800000000001,
+    "early_flow_min": 1.999194805194805,
+    "early_flow_max": 7.197896103896104,
+    "scenario_at_12_m3_s": 9.239082331551257,
+    "note": "Closed-form source-only leave-one-heat-out arithmetic, separately re-estimated after A5 removal. All outcomes remain developmental on the same current records."
+  },
+  "paper_modified": false,
+  "scope": "Independent event arithmetic, saved-curve relationships and static execution documentation; no predictive-model refit or figure export."
+}

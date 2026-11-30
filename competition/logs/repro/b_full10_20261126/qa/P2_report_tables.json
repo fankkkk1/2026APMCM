@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-26T08:52:49.647650+00:00",
+  "report_sha256": "8b5e45d875a7b4f3bbd68011cb265312fbf03b8651e5d0cc1787a764bca936ca",
+  "script_sha256": "05d829ded3d0758723f66a9ef5067edcbd368e9027f8a43af87f68e73f9dc195",
+  "tables": 19,
+  "data_rows": 133,
+  "numeric_cells_or_pair_components": 593,
+  "table_locations": [
+    {
+      "line": 37,
+      "header": "| 附件/炉号 | 帧数 | 终点/s | 修补候选点 | 65535记录数 |",
+      "rows": 10
+    },
+    {
+      "line": 104,
+      "header": "| 缺口方向 | 方法 | 相对L2 | 绝对RMSE |",
+      "rows": 6
+    },
+    {
+      "line": 148,
+      "header": "| 炉号 | 平均q/(m³/s) | 累计量拟合RMSE/m³ | IRLS次数 | 稠密网格最小q |",
+      "rows": 10
+    },
+    {
+      "line": 178,
+      "header": "| 气体 | 方法 | 十炉平均RMSE/(m³/s) | MAE/(m³/s) |",
+      "rows": 6
+    },
+    {
+      "line": 201,
+      "header": "| 炉号 | 终点/s | 氧增量/m³ | CO₂积分/m³ | CO积分/m³ | CO两气体占比/% |",
+      "rows": 10
+    },
+    {
+      "line": 224,
+      "header": "| 炉号 | C—CO₂ | C—CO | C—累计CO₂ | C—累计CO |",
+      "rows": 10
+    },
+    {
+      "line": 260,
+      "header": "| CO₂阈值/(m³/s) | 固定时间MAE/s | 进度/早期流量MAE/s | 常数+进度MAE/s |",
+      "rows": 5
+    },
+    {
+      "line": 271,
+      "header": "| 炉号 | 早期q/(m³/s) | 实测起始/s | 预测/s | 有符号误差/s |",
+      "rows": 10
+    },
+    {
+      "line": 290,
+      "header": "| 恒定流量情景/(m³/s) | 阈值1表观时间/s | 阈值0.5—3范围/s |",
+      "rows": 6
+    },
+    {
+      "line": 317,
+      "header": "| 留出炉 | τ₀/s | k/m³ | 近优候选数 |",
+      "rows": 10
+    },
+    {
+      "line": 400,
+      "header": "| HGB输入 | 维数 | 宏RMSE/(m³/s) | 宏R² | 平均窗口体积相对误差 |",
+      "rows": 8
+    },
+    {
+      "line": 414,
+      "header": "| 输入 | 宏RMSE CO₂/CO | 宏R² CO₂/CO |",
+      "rows": 2
+    },
+    {
+      "line": 428,
+      "header": "| 输入 | pooled RMSE CO₂/CO | pooled R² CO₂/CO |",
+      "rows": 3
+    },
+    {
+      "line": 441,
+      "header": "| 留出炉 | 累计氧 | 93维光谱 | 95维融合 |",
+      "rows": 10
+    },
+    {
+      "line": 457,
+      "header": "| 留出炉 | 累计氧 | 93维光谱 | 95维融合 |",
+      "rows": 10
+    },
+    {
+      "line": 480,
+      "header": "| 策略 | 总轮数/每气体 | 宏RMSE CO₂/CO | 平均体积误差CO₂/CO |",
+      "rows": 4
+    },
+    {
+      "line": 503,
+      "header": "| 训练标签 | 评分标签 | 评分行数 | 宏RMSE CO₂/CO | 宏R² CO₂/CO |",
+      "rows": 4
+    },
+    {
+      "line": 516,
+      "header": "| H/s | 累计氧宏RMSE CO₂/CO | 54维光谱 | 70维融合 |",
+      "rows": 6
+    },
+    {
+      "line": 541,
+      "header": "| 既有冻结候选 | 附件1 RMSE CO₂/CO | R² CO₂/CO | 窗口体积相对误差 |",
+      "rows": 3
+    }
+  ],
+  "scope": "All19displayednumerictables checked against precise sourcepolicies; Pearson/scenario tables directly recomputed. Savedsourceoutputs separately independently replayed in P2_numeric_replay. This does not grant finalfigure/PDFacceptance."
+}

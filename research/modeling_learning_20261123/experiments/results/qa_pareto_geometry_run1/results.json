@@ -1,0 +1,66 @@
+{
+  "not_competition_evidence": true,
+  "status": "PASS",
+  "orientation": "both objectives minimized",
+  "executed_at_utc": "2026-11-23T12:44:49.649781+00:00",
+  "script_sha256": "de397f7d7a9974ec31dc74ed38d9d5a15e66141e1c94ac32c73b6057ea1073c2",
+  "front": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      2.0,
+      2.0
+    ],
+    [
+      3.0,
+      0.0
+    ]
+  ],
+  "weighted_sum_never_selects_middle_point": "analytic inequality in source comment and study note; grid is only a finite check",
+  "epsilon_constraint_pick": [
+    2.0,
+    2.0
+  ],
+  "hypervolume": {
+    "reference": [
+      4,
+      4
+    ],
+    "full_front": 8.0,
+    "independent_inclusion_exclusion": 8.0,
+    "endpoints_only": 7.0,
+    "duplicate_invariant": true,
+    "common_positive_affine_scale_factor": 6
+  },
+  "reference_point_rank_reversal": {
+    "points": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "reference_4_4": [
+      3.0,
+      4.0
+    ],
+    "reference_4_10": [
+      21.0,
+      16.0
+    ]
+  },
+  "igd_for_endpoint_approximation": {
+    "reference_is_all_three_known_points": 0.7453559924999299,
+    "reference_is_only_endpoints": 0
+  },
+  "limits": [
+    "Finite constructed decision set, not a continuous Pareto proof or solver benchmark",
+    "IGD reference here is known exactly only for this finite set",
+    "Positive affine scaling of every set and the same reference multiplies all HV values by a common factor"
+  ]
+}

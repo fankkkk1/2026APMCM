@@ -1,0 +1,15 @@
+{
+  "gate": "P1_reconstruction",
+  "status": "PASS",
+  "reviewer": "independent revision_evidence_review agent",
+  "script_sha256": "eba49461e7ca04e097b4cde1a6f6c5a69cefc70504b5a209f43d314993418965",
+  "scope": "Q1/Q2one-heat reconstruction minimal; allows ten-heat full audit only.",
+  "evidence": [
+    "Raw input hash matches;4proposed3adopted coordinates and values exact to current decision ledger.",
+    "No historical main writer; new HERE-bound output directory guard.",
+    "Q2 solver/IRLS/positivity/monotonicity checked fromraw selected-parameter refit.",
+    "Independent positive-segment polynomial integration implementation agrees with production primitive.",
+    "Actual minimal command exit0; no warnings."
+  ],
+  "findings": []
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-26T07:58:01.956804+00:00",
+  "module_imports_local": 12,
+  "fold_support_checks": 60,
+  "identical_common_targets": 12389,
+  "rawtarget_mapping": true,
+  "newheat_future_prefix_checks": {
+    "optical93": 93,
+    "fusion93_process16": 109,
+    "fusion93_process2": 95,
+    "process2": 2
+  },
+  "gas_audit_rows_recomputed": 180,
+  "primary_candidate_points": 4,
+  "primary_repaired_points": 0,
+  "heldgap_cleaning_noninterference_checks": 80,
+  "max_repairs_in_kept_gap_inputs": 0,
+  "actual_cleaned_newheat_three_model_fit_noninterference": true,
+  "synthetic_boundary_fixtures": "1/2/5point returningimpulses repaired; endpoint/6point/persistentstep/over3sbracket retained",
+  "scope": "Implementation checks only; no claim to actual measurement-error truth,10heat accuracy or physicaldelay."
+}

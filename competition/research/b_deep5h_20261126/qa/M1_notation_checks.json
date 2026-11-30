@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-11-26T09:55:34.918666+00:00",
+  "scope": "Selected notation render and synthetic algebra check only; no model implementation, fitting, competition figure, or real-data numeric result.",
+  "inputs": {
+    "competition\\research\\b_deep5h_20261126\\题目分析报告.md": "54c250d8b7317b40fd6ad4e6eb3fd7680597a1b1196c5abcdc9e46036bee2e30",
+    "competition\\research\\b_deep5h_20261126\\术语表格.md": "89065d6e1beed4744b01db2ca39ff0b54025a7567c2567fb7641d5d516b8aeac"
+  },
+  "translation_comparisons": 242,
+  "maximum_translation_difference": 0.0,
+  "maximum_inverse_roundtrip_difference": 5.684341886080802e-14,
+  "xelatex_exit_code": 0,
+  "compile_warning_matches": [],
+  "rendered_pages": 1,
+  "pdf_sha256": "75dfc75349904d0e2e3b17dbff802252dc067735e6042f7c68814596753ca052",
+  "visual_acceptance": "PASS: actual 1-page QA PNG opened and inspected after compilation. Extracted Q2 display and normalized Q1/Q3 equations have readable indices, primes, inverse, squared terms, radicals, and set differences; no observed clipping or overlap. This is selected-notation QA, not a full report render or scientific figure."
+}

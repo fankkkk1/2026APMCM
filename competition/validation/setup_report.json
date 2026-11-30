@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "scope": "precompetition_environment_and_synthetic_pipeline_only",
+  "checked_at": "2026-11-16T12:23:36.476688+00:00",
+  "new_software_installed": false,
+  "commands": [
+    {
+      "label": "pip_check",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "ruff",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "competition/tools",
+        "competition/tests"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "pytest",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "competition/tests",
+        "-q",
+        "--basetemp",
+        "competition/validation/pytest-tmp",
+        "--junitxml",
+        "competition/validation/pytest.xml"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "docx_check_env",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\check_env.py"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "docx_self_check",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\self_check.py"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "ooxml_1",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\office\\validate.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\templates\\APMCM_English_Working_Template.docx"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "ooxml_2",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\office\\validate.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\templates\\AI_Usage_Working_Template.docx"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "ooxml_3",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\office\\validate.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\validation\\smoke\\synthetic_export_test.docx"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "synthetic_arithmetic",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\validation\\smoke\\src\\arithmetic.py"
+      ],
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "label": "formal_readiness",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\tools\\submission.py",
+        "preflight"
+      ],
+      "exit_code": 2,
+      "expected": [
+        0,
+        2
+      ]
+    }
+  ],
+  "unit_tests": 24,
+  "documents": [
+    {
+      "docx": "competition/templates/APMCM_English_Working_Template.docx",
+      "docx_sha256": "5b7643adb3dd1ae0245b30c1e81fae0c4c18e107b3582f6d97f53f39f95780c9",
+      "pdf": "competition/validation/APMCM_English_Working_Template.pdf",
+      "pdf_sha256": "8b8883bb0d6c36e58646600c41910a373f2a99b76cadbfeb61171bffb34397bc",
+      "pages": 2,
+      "native_equations": 0,
+      "tables": 0,
+      "images": 0,
+      "word_version": "16.0",
+      "expected_non_submission_markers_detected": true
+    },
+    {
+      "docx": "competition/templates/AI_Usage_Working_Template.docx",
+      "docx_sha256": "9d87efac70d3cccd4daf944911542de2dd4d1a125618601dc549f4851d327ceb",
+      "pdf": "competition/validation/AI_Usage_Working_Template.pdf",
+      "pdf_sha256": "6e822e80ddeda3d696346940e61e1139273deab967af4084ecdf0423bf19aec7",
+      "pages": 1,
+      "native_equations": 0,
+      "tables": 0,
+      "images": 0,
+      "word_version": "16.0",
+      "expected_non_submission_markers_detected": true
+    },
+    {
+      "docx": "competition/validation/smoke/synthetic_export_test.docx",
+      "docx_sha256": "99af01e030f45a24ffb198b602436f1f879b569a060f6c574a3458463f42e998",
+      "pdf": "competition/validation/smoke/synthetic_export_test.pdf",
+      "pdf_sha256": "4829e02f3123fe48e6ce75e71cad619128d79e19a3f2d239c9e3ec4335f997b4",
+      "pages": 2,
+      "native_equations": 1,
+      "tables": 1,
+      "images": 1,
+      "word_version": "16.0",
+      "expected_non_submission_markers_detected": true
+    }
+  ],
+  "support_smoke": {
+    "sha256": "e20217cfce24fe729d573a1a19352a847da4b71921e4f43f2630997d8da5b2c2",
+    "files": 2,
+    "extraction_verified": true
+  },
+  "modeling_environment_report": "setup_validation/environment_check.json",
+  "modeling_environment_checks": 14,
+  "formal_readiness": "NOT_READY",
+  "formal_blockers": 21,
+  "uploaded": false,
+  "formal_stage_independent_QA": "not applicable to environment setup; required for future real modeling/programming/paper stages",
+  "source_sha256": {
+    "competition/tools/build_templates.py": "b110ffe9aebaf32c4f63dad13e11d6b36994db8d33521d72520022a5602354ca",
+    "competition/tools/export_docx.py": "d3a603b5fae11cbbbcda3b8ab331ffea8a4aeb3ba6e5eb2496ae84fcc3b4a147",
+    "competition/tools/submission.py": "f27622a0597cbf6cd4ba9b56473c5c524605528523383e9f2d4cce23b10153c7",
+    "competition/tools/verify_setup.py": "e6619e578083f43f40d9913bce02fbcf68e602e2e80e8dbc44d5b0989e4cbb13",
+    "competition/tests/test_submission.py": "ea8bcf0edca7a903b688054017368aa50127cd95c413ed77162b4fc2149568c3"
+  },
+  "visual_review": {
+    "performed": true,
+    "type": "assistant inspection of actual Word-exported page images; not independent contest-paper QA",
+    "pages": [
+      "competition/validation/APMCM_English_Working_Template-page-1.png",
+      "competition/validation/APMCM_English_Working_Template-page-2.png",
+      "competition/validation/AI_Usage_Working_Template-page-1.png",
+      "competition/validation/smoke/synthetic_export_test-page-2.png"
+    ],
+    "findings": "No clipping or overlap observed; template placeholders intentionally remain and block formal submission."
+  }
+}

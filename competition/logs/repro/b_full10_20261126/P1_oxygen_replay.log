@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "heats": 1,
+  "diagnostics": [
+    {
+      "heat": "6B03205",
+      "spacing_s": 5,
+      "penalty": 0.1,
+      "solver_status": 3,
+      "solver_message": "The unconstrained solution is optimal.",
+      "irls_iterations": 2,
+      "min_dense_flow": 0.7155515829765805,
+      "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+      "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+      "cumulative_fit_rmse_m3": 1.738302904335,
+      "q_mean_m3_s": 4.587328378533288
+    }
+  ]
+}

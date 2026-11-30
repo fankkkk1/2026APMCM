@@ -1,0 +1,19 @@
+{
+  "scope": "All literal manuscript prose/headings/captions/table labels in source, source listings excluded. Final dynamic text and DOCX are checked after export.",
+  "literal_count": 93,
+  "candidate_occurrences": [
+    {
+      "line": 145,
+      "term": "yielding",
+      "context": "rts both constants across thresholds.\n\n    A descriptive fit to all ten heats gives kon=110.869 m3, yielding Table 4. It is distinct from the mean raw oxygen counter at crossing (116.930 m3) and the mean coun",
+      "disposition": "Accepted: yielding introduces the computed descriptive Table4 values; it does not promote a scientific claim."
+    },
+    {
+      "line": 347,
+      "term": "excel",
+      "context": "udit_raw_workbooks_final.py compares raw workbook cells with the derived arrays through a read-only Excel instance. These checks reproduce existing evidence and do not add independent test heats.\n\n    The ",
+      "disposition": "Accepted: Excel is the software proper noun, not a performance verb."
+    }
+  ],
+  "policy": "Project writing rules supersede mechanical vocabulary/em-dash bans and AI scores. No authorship or detection claim."
+}

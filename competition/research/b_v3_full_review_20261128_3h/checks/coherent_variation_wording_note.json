@@ -1,0 +1,29 @@
+{
+  "reviewer": "independent v2_review agent",
+  "scope": "Local semantic judgment only; no repeated full review, numerical calculation, testing, prototype or authoritative-file edit.",
+  "coherent_variation": {
+    "classification": "OPTIONAL_PRECISION_IMPROVEMENT_NOT_A_CONFIRMED_SCIENTIFIC_ERROR",
+    "location": "Actual PDF page 5, Section 3.1; page 6, Figure 2 caption",
+    "sentence": "Deleting an entire bright frame would remove an observed process fluctuation.",
+    "caption_context": "This coherent change motivates protection without assigning every bright frame a universal physical cause.",
+    "judgment": "The adjective process can suggest that the recorded variation has already been attributed to the physical steelmaking process. The actual evidence establishes a coherent variation in the measured spectrum; the caption and the rest of the manuscript explicitly preserve uncertainty about physical cause. Read together, these passages do not amount to a demonstrated causal or numerical error. A local measurement-level term would nevertheless be more exact and internally consistent.",
+    "preferred_candidate": "Deleting an entire bright frame would remove an observed broadband variation.",
+    "alternative_boundary": "Broadband variation is preferable to transient if no particular temporal duration is intended. Transient is also possible when explicitly referring to the short event shown in Figure 2, but is unnecessary for the general frame-preservation statement.",
+    "do_not_infer": [
+      "A confirmed physical cause for every bright frame",
+      "A confirmed instrumental artifact or sensor fault",
+      "A need to add a new safety warning, mandatory experiment or hypothetical-risk section",
+      "A reason to discard the existing coherence protection or its verified results"
+    ]
+  },
+  "flow_support_design_section_4": {
+    "path": "competition/research/b_v3_full_review_20261128_3h/后续方案验证设计.md",
+    "sha256": "63ffa9fb3cb9cde12a846d28f1336043a6f642ba82648f497d8ff5b936759daa",
+    "classification": "CORRECT_RESEARCH_DESIGN_BOUNDARY",
+    "judgment": "Being inside a source minimum-maximum interval does not establish observations near the target operating condition. With a gap between ordinary early-flow heats and the sole high-flow heat, including A5 among sources can place an unsampled intermediate flow inside the interval. The same limitation applies to its 0.8/1.2 expanded threshold interval. Failure to trigger that coarse range guard is therefore not evidence of local distributional coverage or calibrated prediction confidence.",
+    "scope_boundary": "The section correctly presents nearest-neighbor, density and regime-group warnings as future candidates requiring source-only rule determination and intermediate/repeated high-flow data. It does not establish that the current guard fails at an observed intermediate target or justify selecting alarms from held-target errors."
+  },
+  "authoritative_paper_modified": false,
+  "main_report_modified": false,
+  "models_or_tests_run": 0
+}

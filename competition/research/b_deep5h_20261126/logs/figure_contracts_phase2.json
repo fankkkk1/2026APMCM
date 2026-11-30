@@ -1,0 +1,219 @@
+{
+  "status": "PREPARED_NOT_VISUALLY_ACCEPTED",
+  "figures": [
+    {
+      "id": "process_q1_gain_stress",
+      "q": "Q1",
+      "kind": "process",
+      "height_mm": 100,
+      "question": "How do gain separation and two-direction tests change response to narrow perturbations?",
+      "panels": [
+        "repair recall for six declared injection cases",
+        "recovery-RMSE / unprocessed-RMSE"
+      ],
+      "claim": "Sensitivity depends on burst length/amplitude; original observations are perturbation references, not clean truth",
+      "statistical_definition": "Mean within heat over four matched windows, then equal mean over ten heats; ratio computed per window before averaging"
+    },
+    {
+      "id": "result_q1_lowrank_blocks",
+      "q": "Q1",
+      "kind": "result",
+      "height_mm": 135,
+      "question": "Does nested SVD projection dominate interpolation on identical missing blocks and both metrics?",
+      "panels": [
+        "time relative L2",
+        "wavelength relative L2",
+        "time absolute RMSE",
+        "wavelength absolute RMSE"
+      ],
+      "claim": "Small relative-error changes do not imply uniform absolute-error improvement; r is projection dimension",
+      "statistical_definition": "Ten heat-level means, each averaging identical windows/locations; no clean-signal or latent-cap truth"
+    },
+    {
+      "id": "result_q2_curvature_limits",
+      "q": "Q2",
+      "kind": "result",
+      "height_mm": 100,
+      "question": "Does physical curvature regularization remove flow sensitivity to smoothness and knot spacing?",
+      "panels": [
+        "high-flow heat q maximum",
+        "ordinary heat q maximum"
+      ],
+      "claim": "More smoothing can reduce knot sensitivity but does not identify unobserved true flow",
+      "statistical_definition": "All 24 predeclared settings per shown heat; deterministic sensitivity, not uncertainty intervals"
+    },
+    {
+      "id": "process_q3_representation_controls",
+      "q": "Q3",
+      "kind": "process",
+      "height_mm": 110,
+      "question": "Do binning/baseline controls or a nested representation selector provide stable spectral gains?",
+      "panels": [
+        "optical controls relative to base93",
+        "fusion controls relative to oxygen on same receiver targets"
+      ],
+      "claim": "All predeclared controls retained; nested selections can fall below the baseline despite a favorable fixed exploratory candidate",
+      "statistical_definition": "H0 common receiver support,12389 targets,ten-heat macro RMSE; different denominators explicitly labeled"
+    },
+    {
+      "id": "result_q3_axis_jitter",
+      "q": "Q3",
+      "kind": "result",
+      "height_mm": 90,
+      "question": "How do fixed models respond to a hypothetical held-heat wavelength-axis shift?",
+      "panels": [
+        "CO2",
+        "CO"
+      ],
+      "claim": "This is test-axis sensitivity, not a calibrated wavelength correction",
+      "statistical_definition": "Training delta=0,held delta=-1,-.5,0,.5,1nm; ten-heat macro RMSE / corresponding nominal RMSE"
+    },
+    {
+      "id": "flow_overall_model",
+      "q": "Q1,Q2,Q3",
+      "kind": "schematic",
+      "height_mm": 130,
+      "question": "Which data and validation paths support each research conclusion?",
+      "panels": [
+        "offline Q1 branch",
+        "Q2 reconstruction/identifiability branch",
+        "causal Q3 branch"
+      ],
+      "claim": "Q1 centered offline repair does not feed online Q3; evidence paths join only at reporting",
+      "statistical_definition": "Method diagram from actual scripts, not experimental data"
+    }
+  ],
+  "sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\gain_by_heat.csv",
+      "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\lowrank_by_heat.csv",
+      "sha256": "fed67a7f0b4c220bceb7ed1b8644876ae3c97b75f6185d1ba1ff98501d4c9133",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_lowrank.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_representations.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\metrics.csv",
+      "sha256": "48dd578934f570491cfb56e4e92a3a737fa7e9af71ee1f856d2c5219646b900c",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_curvature.csv"
+    }
+  ],
+  "profiles": [
+    {
+      "file": "phase2_gain.csv",
+      "rows": 680,
+      "columns": [
+        "heat",
+        "case",
+        "method",
+        "repair_recall",
+        "incremental_recall",
+        "raw_threshold_recall",
+        "off_injection_new_repairs",
+        "rmse_recovery",
+        "rmse_unprocessed",
+        "relative_l2",
+        "recovery_rmse_ratio"
+      ],
+      "missing": {},
+      "units": "RMSE in problem-defined gas m3/s or recorded-intensity units; ratios dimensionless; clocks seconds/m3"
+    },
+    {
+      "file": "phase2_lowrank.csv",
+      "rows": 840,
+      "columns": [
+        "heat",
+        "axis",
+        "size",
+        "method",
+        "scoring",
+        "rmse",
+        "relative_l2"
+      ],
+      "missing": {},
+      "units": "RMSE in problem-defined gas m3/s or recorded-intensity units; ratios dimensionless; clocks seconds/m3"
+    },
+    {
+      "file": "phase2_representations.csv",
+      "rows": 192,
+      "columns": [
+        "study",
+        "kind",
+        "model",
+        "horizon_s",
+        "evaluation",
+        "gas",
+        "rmse",
+        "mae",
+        "r2",
+        "worst_rmse",
+        "volume_error",
+        "heats",
+        "n"
+      ],
+      "missing": {},
+      "units": "RMSE in problem-defined gas m3/s or recorded-intensity units; ratios dimensionless; clocks seconds/m3"
+    },
+    {
+      "file": "phase2_jitter.csv",
+      "rows": 80,
+      "columns": [
+        "study",
+        "model",
+        "horizon_s",
+        "delta_nm",
+        "evaluation",
+        "gas",
+        "rmse",
+        "mae",
+        "r2",
+        "worst_rmse",
+        "volume_error",
+        "heats",
+        "n",
+        "rmse_nominal",
+        "volume_error_nominal",
+        "relative_rmse_change"
+      ],
+      "missing": {},
+      "units": "RMSE in problem-defined gas m3/s or recorded-intensity units; ratios dimensionless; clocks seconds/m3"
+    },
+    {
+      "file": "phase2_curvature.csv",
+      "rows": 240,
+      "columns": [
+        "heat",
+        "spacing_s",
+        "eta",
+        "C_rmse_m3",
+        "q_min",
+        "q_max",
+        "q_p99",
+        "q_total_variation",
+        "projected_gradient_max",
+        "iterations",
+        "roughness_dimensionless",
+        "status"
+      ],
+      "missing": 0,
+      "units": "C_rmse m3; q_max m3/s; eta dimensionless; spacing seconds"
+    }
+  ],
+  "source_sha256": "6a86958efd24d02dc2d32b4c08d43a93cf55ad39a0f77f402dd008a64075a23f",
+  "width_mm": 160,
+  "font_pt": 8,
+  "backend": "MATLAB",
+  "seconds": 0.06534649999957765
+}

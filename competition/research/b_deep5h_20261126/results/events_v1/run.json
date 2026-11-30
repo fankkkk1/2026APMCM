@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "seconds": 0.8592490999944857,
+  "source_sha256": "d37195f906aa22522a6ebaacc7de736eebc9b0e6b015faf207fb345dc2b83141",
+  "thresholds": "counterincrement>=3*past20spositiveincrementmedian and both gases<.2*past10smedian; descriptive, not repair"
+}

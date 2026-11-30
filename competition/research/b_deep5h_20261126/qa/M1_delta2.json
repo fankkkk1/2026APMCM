@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_research_addendum_delta_receipt",
+  "gate": "M1_delta2",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T11:02:40.047027+00:00",
+  "scope": "Contract-only incremental review of A, B and C in the second research batch. D is explicitly deferred and excluded. No new implementation, full-budget outcome, external source, final paper or scientific figure is certified. Prior M1/P1 receipts and frozen deliveries were not overwritten.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "input_snapshots": [
+    {
+      "path": "competition/research/b_deep5h_20261126/第二批研究合同.md",
+      "sha256": "8d0f00f748f41285e72b5469fe4e31a8227ab84d54fff9b7393a4fdf0cc0914c"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/题目分析报告.md",
+      "sha256": "54c250d8b7317b40fd6ad4e6eb3fd7680597a1b1196c5abcdc9e46036bee2e30"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/术语表格.md",
+      "sha256": "89065d6e1beed4744b01db2ca39ff0b54025a7567c2567fb7641d5d516b8aeac"
+    }
+  ],
+  "preserved_contract_snapshot": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_delta2_contract_snapshot.md",
+    "sha256": "8d0f00f748f41285e72b5469fe4e31a8227ab84d54fff9b7393a4fdf0cc0914c"
+  },
+  "prior_gates": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1.json",
+      "sha256": "8433c47785bce5980f568504ce31931073a142a7eae17376902359093b6b51e3"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1.json",
+      "sha256": "251d5b106f4a9571563473c364cc6e7383cce4ba4dccef14af4b0e1579097cf3"
+    }
+  ],
+  "confirmed": [
+    "A is an offline, robust local repair family. Gain and local statistics use only the currently supplied observation and its observed cap mask, including newly injected caps; no clean-reference cap oracle is supplied. All-invalid statistics and all-cap gain fallbacks are explicit, and unmodified/capped values are retained.",
+    "A raw temporal dependency radii are 19,17,30 frames for gain31 composed with T9,T5,T31. The common evaluated injection set now requires 30 original frames of context on both sides. Full injection A and evaluated A_eval are distinct; all injected nodes remain excluded from off-injection repair counts. Positive and negative coherent support now has explicit product-positive / neighbor-absolute-z>=3 definition. M0 must replay the original case exactly.",
+    "B objective is dimensionally consistent: beta and B are dimensionless, B-second-derivative squared integrated in seconds has units s^-3, and Ts^3 removes those units. The alternative physical form eta*Ts^3/(2*Qs^2) times integral(q-second-derivative squared) is algebraically equivalent.",
+    "For the inherited cubic spline family, second derivatives are piecewise linear and pairwise products degree two, so two-point Gauss on each distinct positive-length knot interval integrates the curvature Gram matrix exactly. Independent synthetic basis checks against six-point Gauss and a fixed positive quadratic flow across four knot spacings support this algebra; they are not real-data validation.",
+    "B specifies four spacings by six eta values, hence 24 all-observed configurations; it does not select physical flow truth by in-sample C fit. IRLS and bounded-LS status/finite/nonnegative checks are explicit. For optional nested C gaps, every inner fit and scale excludes the outer gap and current inner gap; inner equal-gap RMSE and larger-eta ties, final restoration of inner observations, and safe-copy old-model scaling are specified.",
+    "C has 41 bins and 40 internal edges on 350 to 1006 nm. Moving only internal edges by 8 nm yields positive widths, with 24 nm first and 8 nm last bins. Shifted/quadrature shape normalization now subtracts the same-input/same-delta original-box brightness, and the remaining 11 features must exactly equal original93 on that input/delta.",
+    "C retains causal current/past-only transforms. UV offset is an unverified common-baseline hypothesis; original observed cap counts remain the quality feature. Pure optical has six candidates; fusion has eight, including the one-dimensional C-only fallback. Selection is inner group-only, per gas, by macro RMSE with defined dimension/order ties; C-only selection cannot be claimed as optical increment.",
+    "C hypothetical wavelength perturbation acts before all wavelength-dependent transforms, including boxes, normalization and local bands, while cap count remains based on original intensity. Training and nested selection remain at delta=0; fixed perturbed versions are a sensitivity test, not calibration selected from test error.",
+    "The contract explicitly acknowledges that these hypotheses were proposed after viewing first-batch developmental results. No untouched-test status is invented. First-batch contextual numeric summaries themselves are not independently accepted by this M1 gate.",
+    "D is excluded from this gate and this batch. Source-time discretization, per-heat common available-history support and phase/synthetic assumptions require a separate contract delta before implementation. Its phase-sign discussion is not a general RMSE-optimal-horizon identity."
+  ],
+  "resolved_during_review": [
+    "A common raw context increased from 15 to 30 after accounting for gain/local-window composition.",
+    "A current-observation cap masks, invalid-statistic fallbacks and signed coherent-neighbor condition made explicit.",
+    "B grid count corrected to 24; nested hidden-value/scale isolation and safe-copy comparator defined.",
+    "C brightness reference, invariant 11 columns, and all-transform coordinate perturbation defined; delta-specific reselection forbidden.",
+    "D expressly deferred rather than implicitly accepted with incomplete sampling definitions."
+  ],
+  "math_QA": {
+    "checks": {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_delta2_math_checks.json",
+      "sha256": "8fe19b4a9271e38881a7bccf5b13d0cdad7fdfdd59e90ae19071138eba958e34"
+    },
+    "script": {
+      "path": "competition/research/b_deep5h_20261126/qa/check_m1_delta2_math.py",
+      "sha256": "55a303b71e2622a45ccd952a0f1da9e1f44b076cf9e643b2fb11bdef0d862212"
+    },
+    "maximum_2_vs_6_point_gram_difference": 1.021405182655144e-14,
+    "same_positive_quadratic_expected_physical_roughness": 0.0001,
+    "scope": "Synthetic mathematical-contract checks only; no empirical performance or flow-truth claim."
+  },
+  "notation_QA": {
+    "checks": {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_delta2_notation_checks.json",
+      "sha256": "a9db1fc70741c924b6195be039ebcd3c58a03fdcf9c0add06d0eebec0d56343c"
+    },
+    "script": {
+      "path": "competition/research/b_deep5h_20261126/qa/check_m1_delta2_notation.py",
+      "sha256": "cc85d64f8953a68dd1152cee086f6771b21fa1c37c4c8a02d56ca7aa57a3576e"
+    },
+    "pdf": {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_delta2_notation.pdf",
+      "sha256": "8776862a8f58d1981aec7c046bf0444af7b4afd63e1335db23023f1843825a86"
+    },
+    "png": {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_delta2_notation.png",
+      "sha256": "63cd0774338c8fb32a40e9bd42503400562293b2a372b32d8829e36dc6b99970"
+    },
+    "actual_visual_inspection": true,
+    "scope": "Selected equations only, not final report layout or a competition figure."
+  },
+  "next_gate": {
+    "gate": "P1_delta2",
+    "required": [
+      "A: minimal real cases in both wavelength domains; exact M0 replay; per-method natural D versus injected Dprime; common A_eval; lossless saved patches/masks; cap/all-invalid/zero-MAD and negative-coherence controls; only actual repair nodes change. Offline A outputs must not enter online Q3 causal features.",
+      "B: reconstruct the objective and original-model integral/penalty independently; 2-vs-higher-order Gauss, physical scaling across spacings, nonnegative coefficients/flow, solver termination and recorded objective checks. Hidden-value mutation must leave fit/scale unchanged in every nested fold and in old-model baseline. Optional gap study may remain unexecuted if time does not permit.",
+      "C: candidate column counts/order; original replay; same-input/delta remaining11 invariants for edge/quadrature; UV cap feature; both native grids and raw-prefix invariance; outer/inner train exclusions; delta=0 fit/selection unchanged by outer labels or coordinate stress; same origin t=v-H and common receiver targets."
+    ]
+  },
+  "not_reviewed": [
+    "Any new A/B/C implementation or its actual outcomes",
+    "First-batch ten-study numeric/visual P2 acceptance",
+    "D clock-profile or synthetic-filter implementation",
+    "New literature verification or final MATLAB figure/report acceptance"
+  ],
+  "acceptance_boundary": "PASS permits implementation of A/B/C and smallest-real-slice P1 delta checks. It does not permit bypassing P1 for new high-cost runs, certify empirical improvement, or include deferred D as completed."
+}

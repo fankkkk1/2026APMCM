@@ -1,0 +1,2588 @@
+===== 2024_A PHYSICAL PAGE 1 =====
+                亚太地
+          Team # apmcm24200438
+
+
+                                 Team Number:    apmcm24200438
+                                     Problem Chosen: A                          亚太地区大学生数学建
+
+                                          2024 APMCM summary sheet
+     A Multi-compound Model for Underwater Image Enhancement Based
+                  on Physical Theorem and Machine learning
+                                             Abstract                                亚太地区大学生数学建模竞赛
+
+          The high cost and low tolerance for error in underwater photography have made salvaging degraded underwater
+           images a signiﬁcant challenge for marine researchers, underwater tourism enthusiasts, and others. Therefore,
+         we leverage physical theorems and machine learning to conduct multidimensional classiﬁcation, cause analysis,
+          and enhancement restoration of degraded underwater images.                                   亚太地区大学              For Question 1: Firstly, we observed the causes of degradation in images, resulting in a visibility ranking
+          from Low Light to Color Cast, and then to Blur. The categorization priority was thus established. Subse-亚太地区大学生数学建模竞赛组委会
+             quently, a grayscale histogram analysis model was developed to determine whether an image is underexposed;
+           an RGB histogram model combined with Jensen-Shannon divergence was employed to assess color cast;
+          and the Laplacian operator was utilized to analyze image blurriness. Ultimately, in Appendix 1, 33 images
+           were identiﬁed as blurry, 215 as color-cast, 22 as low-light, and 130 as normal.
+              For Question 2: According to the Jaﬀe-McGlamery imaging model, we put forward a simpliﬁed and      亚太地区大学生数学建模竞赛组委会
+            revised underwater image model. Then, we decomposed the formula to cope with single degradation case
+          and came up with underwater image degradation models, such as the color cast model, the low-light model,
+          and the clarity model.  In the end, we preprocessed the attachment 1 dataset with an innovate statistical
+         method Noise Adversarial Preprocessing (NAP). Increasingly, we used a algorithm based on methods
+            of least square and exponential smoothing to obtain the approximate value of 𝛽𝐷𝑐and 𝛽𝐵𝑐, analyzed the            亚太地区大学生数学建模竞赛组委会
+              rationality and the outlier data and pointed out the similarities and diﬀerence between these models.
+              For Question 3: For blurred images, we propose a strategy of denoising ﬁrst, followed by sharpening,
+         and ﬁnally enhancing contrast. For color-cast images, we establish a random forest model and extend the
+             dataset using the Forward-backward theory, applying the training results to correct the images. For low-light
+            images, we employ a grayscale adjustment method. Subsequently, PSNR, UCIQE, and UIQM validated                  亚太地区大学生数学建模竞赛组委会
+            the excellence of the comprehensive strategy and grayscale adjustment. Meanwhile, we analyzed the reasons
+           behind the insensitivity of the FbRF model to UCIQE.
+              For Question 4 & 5: We analyzed the drawbacks of current methods of underwater image enhancement,
+          and shed light upon the need for our improved Multi-compound Model with a Multi-scale 𝑁-fold Fusion建模竞赛组委会techniques. After introduce its speciﬁc steps, we applied it to亚太地区大学生数学建模竞赛组委会the pictures in attachment 2, which showcases the
+           beneﬁts of our model.Additionally, SIFT(Scale-Invariant Feature Transform) is introduced to better judge
+            the image quality. Then we put forward feasible suggestions of underwater optical enhancement tailored for
+            speciﬁc and complex scenarios.
+                   Finally, we analyzed the sensitivity of theorem in Question 2 and the robustness of our multi-compound           model. Then we discussed the limitations of our model and the prospects for亚太地区大学生数学建模竞赛组委future research.
+
+          Keywords: Grayscale  RGB&Lab Color Space  Laplacian Operator  Multi-compound Model  Multi-scale
+            𝑁-fold Fusion Techniques  Randon Forest Model  Forward-backward Theory  SIFT Keypoint 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 2 =====
+                亚太地
+          Team # apmcm24200438
+
+
+       Contents                          亚太地区大学生数学建             1. Introduction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1
+            1 . 1 Problem Background. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1
+            1 . 2 Restatement of the Problem  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1
+            1 . 3 Our Work. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2
+             2. Assumptions and Justiﬁcations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2                                亚太地区大学生数学建模竞赛
+             3. Notations  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3
+             4. Model Building and Problem Solving . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   4
+            4 . 1 Question 1: Classify the Degradation Types of the Attached Image  . . . . . . . . . . . . . . . . . . . . . . . .   4
+                4 . 1 . 1 Comprehensive Analysis  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   4
+                4 . 1 . 2 Grayscale-histogram-based Brightness Analysis Model . . . . . . . . . . . . . . . . . . . . . . . . . . . .   4                                   亚太地区大学
+                4 . 1 . 3 Jensen-Shannon-divergence-based RGB Histogram Model  . . . . . . . . . . . . . . . . . . . . . . . . .   5
+                4 . 1 . 4 Laplacian-operator-based Blur Analysis Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   7亚太地区大学生数学建模竞赛组委会
+                4 . 1 . 5 Result and Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   8
+            4 . 2 Question 2: Establish An Image Degradation Model for Underwater Scenes . . . . . . . . . . . . . . . . .   8
+                4 . 2 . 1 A Simpliﬁed and Revised Underwater Image Formation Model . . . . . . . . . . . . . . . . . . . . . .   8
+                4 . 2 . 2 Underwater Image Degradation Model. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  10
+                4 . 2 . 3 Model testing and rationality analysis. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  12      亚太地区大学生数学建模竞赛组委会
+                4 . 2 . 4 Comparison between diﬀerent degradation models  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  13
+            4 . 3 Question 3: Propose Image Enhancement Methods Tailored for A Single Scene . . . . . . . . . . . . . .  14
+                4 . 3 . 1 Fusion Enhancement Strategy Tailored for Blurred Scenarios . . . . . . . . . . . . . . . . . . . . . . .  14
+                4 . 3 . 2 Forward-backward Random Forest Model Tailored for Color Cast Scene . . . . . . . . . . . . . .  14                4 . 3 . 3 Grayscale亚太地区大学生数学建模竞赛组委会Adjustment Model Tailored for Low-Brightness Scene  . . . . . . . . . . . . . . . . . . . .  16
+                4 . 3 . 4 Joint Quality Assessment and Enhancement Validation Using PSNR&UCIQE&UIQM . . . .  17
+            4 . 4 Question 4: Propose Multi-Compound Underwater Image Enhancement Model  . . . . . . . . . . . . . .  19
+                4 . 4 . 1 The Need for a Multi-Compound Model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  19
+                4 . 4 . 2 Our Multi-Compound Model. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  19            4 . 5 Question 5: Propose Feasibility Suggestions亚太地区大学生数学建模竞赛组委会. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  22
+             5. Model Test . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  22
+            5 . 1 Sensitivity Validation  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  22
+            5 . 2 Robustness. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  23
+             6. Strengths and Weaknesses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  24建模竞赛组委会            6 . 1 Analysis of Strengths. . . . . . . . . . . . . . . . . . . . . . . .亚太地区大学生数学建模竞赛组委会. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  24
+            6 . 2 Analysis of Weaknesses  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  25
+             7. References  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  26
+             8. Appendix . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  27                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 3 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 1 of 48
+
+
+       1  Introduction                          亚太地区大学生数学建
+        1 . 1 Problem Background
+
+           Images serve as a critical medium for transmitting substantial information through visual representation. In
+           contemporary marine scientiﬁc research, particularly in areas such as deep-sea topography surveying and
+           seabed resource investigation, underwater imagery plays an indispensable role. Moreover, underwater images           hold invaluable signiﬁcance as precious memories and mementos for many marine亚太地区大学生数学建模竞赛tourism enthusiasts. They
+             exhibit a pronounced demand and aspiration for high-quality images.
+               However, underwater conditions are complex and dynamic, with the shooting environment often un-
+             controllable. Numerous factors can cause catastrophic degradation of image quality. For instance, as depth
+             increases, light rapidly attenuates, resulting in dim images.  Particles, plankton, and pollutants in the water           can interfere with light propagation, leading to blurriness or distortion in underwater images. The亚太地区大学color of
+           underwater scenes can vary depending on depth and water type. Additionally, water currents, waves, or motion亚太地区大学生数学建模竞赛组委会            of objects can induce camera or subject shake, aﬀecting image stability and clarity, among other issues.
+                 Therefore, the establishment of a model capable of enhancing the quality of underwater images is of
+           paramount importance.      亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                         (a) Good Image               (b) Low-light Image              (c) Color-cast Image                (d) Blur Image            亚太地区大学生数学建模竞赛组委会
+                                    Figure 1 Schematic diagram of diﬀerent underwater images
+
+
+
+        1 . 2 Restatement of the Problem                  亚太地区大学生数学建模竞赛组委会           Considering the background information and restricted conditions identiﬁed in the problem statement, we need
+             to solve the following problems:
+
+               1. For the provided set of underwater images, image analysis and statistical techniques should be employed
+                  to develop a multi-dimensional analytical model, with the images classiﬁed into three categories: color
+                    cast, low light, and blur, while the reasons behind each classiﬁcation should be elucidated.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+               2. For underwater images with diﬀerent types of degradation, an underwater scene image degradation model
+                should be established using the given underwater imaging model.  Additionally, the similarities and
+                diﬀerences in the causes of degradation under diﬀerent scenarios should be analyzed, and the distinctions
+             among various degradation models should be compared.
+               3. For underwater images with a single degradation cause, a targeted image enhancement solution should                              亚太地区大学生数学建模竞赛组委
+               be proposed. Image quality assessment metrics such as PSNR, UCIQE [9] , and UIQM [5] should be
+               used to establish an evaluation model, and a quantitative assessment of the obtained enhancement results
+                should be conducted. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 4 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 2 of 48
+
+
+               4. For underwater images with multiple complex degradation causes, a more generalized underwater im-
+                age enhancement model should be established. Meanwhile, a quantitative assessment of the obtained               enhancement results should be performed.      亚太地区大学生数学建
+               5. Compare and analyze various enhancement solutions for single-cause degradation and a uniﬁed enhance-
+              ment model for multiple-cause degradation, in order to propose feasible solutions and strategies for
+                underwater image enhancement technology in practical applications.                                亚太地区大学生数学建模竞赛        1 . 3 Our Work
+
+          Our main work ﬂow is shown in the following ﬁgure.
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                              Our Work                  亚太地区大学生数学建模竞赛组委会
+
+
+       2  Assumptions and Justiﬁcations建模竞赛组委会To simplify the problem and make it convenient for us to simulate亚太地区大学生数学建模竞赛组委会real-life conditions, we make the following
+            basic assumptions, each of which is properly justiﬁed.
+                  • Degradation Feature Independence Assumption
+              The degradation phenomena of underwater images (such as color cast, low light, and blur) can, to some
+                   extent, be regarded as independent features. This implies that detection and enhancement methods can be                              亚太地区大学生数学建模竞赛组委                designed speciﬁcally for each type of degradation in certain scenarios, without excessively considering
+                   their interactive eﬀects.
+                  • Physical Model Generalization Assumption 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 5 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 3 of 48
+
+
+              The physical model of underwater image degradation is applicable to most underwater scenarios, such
+                 as shallow water, deep water, and turbid water.  Although the degradation degree may vary across                 diﬀerent environments, the fundamental principles (such as light亚太地区大学生数学建absorption and scattering eﬀects) can be
+                 eﬀectively described in the model by adjusting the parameters.
+                  • Forward scattering Light Removal Assumption
+              The assumption of not considering the complete removal of forward scattering light is not applicable
+                  in high turbidity water with strong scattering eﬀects.  However, this kind of situation is not common                underwater, so when the camera and the object are close enough, the eﬀect of亚太地区大学生数学建模竞赛forwarding scattered light
+                     is reasonable to remove in the Jafe-McGlamery imaging theory.
+                  • Smoothed Illumination Scene Prior Assumption
+             Due to the inﬂuence of non-uniform illumination under complex lighting conditions, underwater images
+               have a higher probability of non-uniform color decay and high brightness areas, which is easy to cause               problems such as over-enhancement of local areas and loss of details. Considering the unpredictability亚太地区大学
+               and chaos of complex lighting scenes, it is diﬃcult to simulate the underwater imaging problem with亚太地区大学生数学建模竞赛组委会
+                 physical and mathematical models, so we mainly consider the attenuation of natural light in the water
+                without occlusion, and also forget the case of artiﬁcial ﬁlling light.
+
+
+       3  Notations      亚太地区大学生数学建模竞赛组委会
+
+                    Symbols  Description
+
+                        𝑅, 𝐺, 𝐵  A structured color system used in digital devices and light-based media
+
+                     𝐿     Luminance or Lightness in CIELAB            亚太地区大学生数学建模竞赛组委会
+
+                          𝐴, 𝐵    Represent the green-rad & blue-yellow axis in CIELAB
+
+                                 ℎ𝑖      Probability function of discrete random variable
+
+                            𝐼(𝑥, 𝑦)   Gray value of a pixel at (𝑥, 𝑦)                  亚太地区大学生数学建模竞赛组委会
+
+                           𝑐      𝑅, 𝐺, 𝐵channel
+
+                     𝛽𝐷𝑐      Direck attenuation coeﬃcients
+
+                       𝛽𝐵𝑐      Backscatter coeﬃcients建模竞赛组委会                        亚太地区大学生数学建模竞赛组委会
+
+                             𝑡𝑐(𝑧)    𝑅, 𝐺, 𝐵Light transmission function with respect to distance 𝑧
+
+
+         Where we deﬁne the main parameters while the speciﬁc value of those parameters will be given later.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 6 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 4 of 48
+
+
+       4  Model Building and Problem Solving                          亚太地区大学生数学建
+        4 . 1 Question 1: Classify the Degradation Types of the Attached Image
+
+          4 . 1 . 1 Comprehensive Analysis                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学
+                (a) Low-light & Color-cast &   (b) Color-cast & Blur Image            (c) Blur Image                 (d) Perfect Image
+              Blur Image亚太地区大学生数学建模竞赛组委会
+
+                                   Figure 2 Underwater Image with Overlaid Degradation Types
+
+
+               According to Figure 2(a), under the combination of low light, color cast, and blur, the visibility(The
+            degradation types observable to the naked eye) of low light is the most pronounced. Subsequently, based on            Figure亚太地区大学生数学建模竞赛组委会2(b) and Figure 2(c), the visibility of color cast is less pronounced than low light but greater than blur.
+                 Therefore, we will sequentially detect the types of degradation following the process shown in Figure 3.            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会
+
+                                  Figure 3 The Process of Underwater Degradation Classiﬁcation
+
+
+
+          4 . 1 . 2 Grayscale-histogram-based Brightness Analysis Model建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+          The grayscale histogram helps us understand the brightness distribution of an image by counting the number
+            of pixels at each grayscale level (luminance value). Grayscale images typically use 256 grayscale levels, with
+            values ranging from 0 (black) to 255 (white). By analyzing the histogram, we can determine whether the image
+           has excessive brightness or shadows, insuﬃcient contrast, or if enhancement is needed.
+             As shown in Figure 4, if the histogram has a higher pixel count on the left side (low grayscale value range),                              亚太地区大学生数学建模竞赛组委
+                  it indicates that the image is darker with insuﬃcient brightness. Conversely, if the histogram has a higher pixel
+           count on the right side (high grayscale value range), it indicates that the image is brighter. Therefore, we divide
+            the cumulative number of pixels for each grayscale value and below by the total number of pixels in the image 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 7 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 5 of 48
+                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+
+                                                                    (a) Image with Suﬃcient Brightness
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                                               (b) Image with Insuﬃcient Brightness      亚太地区大学生数学建模竞赛组委会
+
+                    Figure 4 Comparison of Grayscale histograms for Two Images With or Without Suﬃcient Light
+
+
+             to obtain the normalized CDF value. If the CDF value at a grayscale value of 100 is below the set threshold,
+                  it indicates that a larger proportion of low-brightness pixels are present, and thus the image is considered too            亚太地区大学生数学建模竞赛组委会            dark. After repeated validation, we ﬁnd that setting the threshold to 90 is the most appropriate. Below is the
+           normalized cumulative distribution function (CDF).
+
+                                                                    𝑖=0 ℎ𝑖                                       𝐻norm,𝑘=              ,  𝑘= 0, 1, 2, . . . , 𝑛−1                                       Í𝑘                                                                    𝑖=0 ℎ𝑖                                             Í𝑛−1                  亚太地区大学生数学建模竞赛组委会
+          4 . 1 . 3 Jensen-Shannon-divergence-based RGB Histogram Model
+
+            In the RGB histogram, the X-axis represents the color intensity of each channel (ranging from 0 to 255), while
+            the Y-axis represents the frequency at which each intensity value occurs. It illustrates the distribution of each
+            color channel (Red R, Green G, Blue B).建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                 In Figure 5, we can observe that color cast in the RGB histogram typically manifests as one channel
+            deviating from the others. The greater the overlap between this channel and the other channels, the larger the
+            portion of the color represented by this channel at a speciﬁc pixel intensity, which results in a higher degree of
+            color cast in the image.
+                 Therefore, we introduce the Jensen-Shannon divergence to quantitatively evaluate the degree of disparity                              亚太地区大学生数学建模竞赛组委
+           between the color channels. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 8 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 6 of 48
+                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+
+
+
+                                                                        (a) Green Color Cast Image
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会
+
+                                                                      (b) No Color Cast Image
+
+
+                        Figure 5 Comparison of RGB histograms for Two Images With or Without Color Cast              The Jensen-Shannon亚太地区大学生数学建模竞赛组委会divergence (JSD) between two probability distributions 𝑃and 𝑄is deﬁned as:
+
+                                              1             1
+                                   JSD(𝑃||𝑄) =     · 𝐷KL(𝑃||𝑀) +     · 𝐷KL(𝑄||𝑀)
+                                              2             2
+              where 𝑀is the average distribution of 𝑃and 𝑄, deﬁned as:                  亚太地区大学生数学建模竞赛组委会1
+                           𝑀= 2(𝑃+ 𝑄)
+              The terms 𝐷KL(𝑃||𝑀) and 𝐷KL(𝑄||𝑀) represent the Kullback-Leibler divergence between 𝑃and 𝑀, and
+           between 𝑄and 𝑀, respectively. These are deﬁned as:
+
+                                                  𝑃(𝑥)                            𝑄(𝑥)
+                                                        =   𝑄(𝑥) log建模竞赛组委会      𝐷KL(𝑃||𝑀)                             =    𝑃(𝑥) log         𝐷KL(𝑄||𝑀)亚太地区大学生数学建模竞赛组委会
+                                           𝑀(𝑥)                          𝑀(𝑥)                           ∑︁𝑥                       ∑︁𝑥
+               For the pairwise discrete values between the R, G, and B channels—JSD rg, JSD rb, and JSD gb—after
+           sampling analysis of the RGB histogram of the underwater image in Attachment 1 and repeated threshold
+            adjustments based on visual comparison, it is concluded that if any of the three discrete values is greater than
+             0.35, the image is considered to have a color cast.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 9 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 7 of 48
+
+
+          4 . 1 . 4 Laplacian-operator-based Blur Analysis Model
+
+        We use the Laplacian operator to calculate the rate of luminance change for each pixel in the image to identify                          亚太地区大学生数学建
+           edges and details. It eﬀectively detects areas of rapid grayscale changes in the image, especially the edges. The
+           edges of an image are typically the regions with the most signiﬁcant luminance variation, and the Laplacian
+            identiﬁes these changes to detect the edges.                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学
+
+                                                                               (a) Clear Image亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会
+
+
+
+                                                                       (b) Blurred Cast Image
+
+
+                      Figure 6 Comparison of Laplacian Transform for Two Images With or Without Blurriness            亚太地区大学生数学建模竞赛组委会
+
+             As shown in Figure 6, in the blur analysis, the response value of the Laplacian can be used to quantitatively
+            assess the clarity of the image. The clearer the image, the more pronounced the edges, and the stronger the
+            Laplacian response; conversely, the more blurred the image, the weaker the Laplacian response. The Laplacian
+            response is the second derivative of each pixel in the image, represented by the following formula:                  亚太地区大学生数学建模竞赛组委会
+                                                             𝜕2𝐼   𝜕2𝐼
+                                                  ∇2𝐼(𝑥, 𝑦) =    +
+                                                          𝜕𝑥2   𝜕𝑦2
+
+                 In discrete images, the discrete form of the Laplacian operator is:
+
+                            = 𝐼(𝑥+ 1, 𝑦) + 𝐼(𝑥−1, 𝑦) + 𝐼(𝑥,                                               𝑦+ 1) + 𝐼(𝑥, 𝑦−1) −4𝐼(𝑥, 𝑦)建模竞赛组委会       ∇2𝐼(𝑥, 𝑦)                        亚太地区大学生数学建模竞赛组委会
+
+              The variance of the Laplacian response is used to measure the clarity of an image. The calculation formula
+               is as follows:
+
+
+                                                         𝑁
+                                                     1                                                Variance =     (𝐿𝑖−𝜇)2   亚太地区大学生数学建模竞赛组委                                       𝑁                                         ∑︁𝑖=1
+              where 𝐿𝑖represents the Laplacian response of each pixel, 𝜇is the mean of the Laplacian response, and 𝑁
+               is the total number of pixels in the image. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 10 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 8 of 48
+
+
+           We have established that the threshold for determining whether an image is blurry using the Laplacian
+            operator is 90 (images with a value below 90 are considered blurry).                          亚太地区大学生数学建
+          4 . 1 . 5 Result and Analysis
+
+         By analyzing the 400 underwater images in Attachment 1 using the three aforementioned models, the following
+             classiﬁcation results were obtained.                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+
+
+                                                     (a) Table Image                                                      (b) Pie Chart
+
+
+                                             Figure 7 Classiﬁcation Result Statistics      亚太地区大学生数学建模竞赛组委会
+
+             As shown in Figure 8, we use the UCIQE and UIQM metrics to evaluate the quality of the original images,
+          and the results will be compared with the eﬀectiveness of the quality improvement in subsequent steps.            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                       (a) UCIQE Histogram                                              (b) UIQM Histogram建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                         Figure 8 Distribution of Quantitative Evaluation Metrics for Original Image Quality
+
+
+        4 . 2 Question 2: Establish An Image Degradation Model for Underwater Scenes          4 . 2 . 1 A Simpliﬁed and Revised Underwater Image Formation Model 亚太地区大学生数学建模竞赛组委
+
+           There are several factors that can aﬀect the quality of underwater images, such as the depth of camera
+            underwater, light attenuation, water turbidity, and even camera shake,to name but a few. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 11 =====
+                亚太地
+          Team # apmcm24200438                                                                     Page 9 of 48
+
+
+            When light travels underwater, pure water and impurities in the water will cause the light to scatter, making
+          some of the light deviate from the incident direction. Underwater scattering can be divided into two types:           forward scatter and backward scatter.         亚太地区大学生数学建
+                 In the famous Jaﬀe-McGlamery imaging mode[6], underwater images are usually represented by the
+            superposition of a linear combination of three components, which are direct component, backward scattering
+          component and forward scattering component. The forward scattering component mainly causes the loss of
+          image details, and the back scattering component mainly causes the lack of image contrast and image blur.          Compared with backscatter and forward scatter, backscatter usually plays a more important亚太地区大学生数学建模竞赛role in underwater
+          image imaging. Due to the serious scattering of light underwater, underwater images will present serious
+           problems such as low contrast, blurred edge details and signiﬁcant noise as the shooting distance becomes
+             longer. Usually, the imaging eﬀect is better when the distance taken underwater is less than 10 meters. The
+              illustration of the underwater image formation model is shown in Figure 9.                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+                                   Figure 9 Schematic of the Underwater Optical Imaging Model
+
+
+                 Generally, because of closer distance between cameras and objects, a simpliﬁed imaging model used for
+           underwater image formation is governed by:                  亚太地区大学生数学建模竞赛组委会                                𝐼𝑐≈𝐷𝑐+ 𝐵𝑐,  𝑐= {𝑅, 𝐺, 𝐵}
+
+          where 𝑐= {𝑅, 𝐺, 𝐵} represents the three color channels of the image, 𝐼𝑐is the image (with distorted colors)
+            captured by the camera, 𝐷𝑐is the direct signal which contains the information about the attenuated image,
+          and 𝐵𝑐is the backscatter component, an additive signal that degrades the image due to additional light that is建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会            reﬂected from particles in the water.
+              Akkaynak et al. [2] experimentally found that the components 𝐷𝑐and 𝐵𝑐are governed by two distinct
+           coeﬃcients 𝛽𝐷𝑐and 𝛽𝐵𝑐, which are wideband (RGB) attenuation and backscatter coeﬃcients, respectively.
+                Accordingly, the expanded form of above equation is given as [1] :                                       𝐼𝑐= 𝐽𝑐𝑒−𝛽𝐷𝑐·𝑧+ 𝐵∞𝑐(1 −𝑒−𝛽𝐵𝑐·𝑧)  亚太地区大学生数学建模竞赛组委
+
+          where 𝑧is range (distance) between the objects and the camera along the line of sight, 𝐵∞𝑐is veiling light, and
+           𝐽𝑐is the unattenuated scene that would be captured at the spot of the camera had there been no attenuation 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 12 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 10 of 48
+
+           along 𝑧.  In general cases,it was assumed that 𝛽𝐷𝑐= 𝛽𝐵𝑐.  Remarkbly, they found that the 𝛽𝐷𝑐and 𝛽𝐵𝑐are
+              distinct, and furthermore, that they had dependencies on diﬀerent factors, which scientiﬁcally corrected the         common misunderstanding of the model and is simpliﬁed, compared亚太地区大学生数学建with the original model, based on the
+             actual situation of photography.
+
+
+          4 . 2 . 2 Underwater Image Degradation Model
+
+           Underwater optical properties can be divided into two types: intrinsic optical properties [4] and expressive                                亚太地区大学生数学建模竞赛
+             optical properties, which are only related to the intrinsic properties of the water medium,or related to both the
+              intrinsic properties of the water medium and the distribution of the surrounding light ﬁeld, respectively. In
+            the universal situation, the distribution and structure of the light ﬁeld are diﬃcult to be measured, so when
+            studying the underwater optical characteristics, we only study the intrinsic optical characteristics ,such as the
+           depth of objects, and the absorption and scattering eﬀect of the water medium on light.                                   亚太地区大学
+           On land, light is transmitted through air. But when we shoot underwater, the medium becomes water.亚太地区大学生数学建模竞赛组委会When light moves underwater, it will be absorbed and scattered by suspended particles in the water. Absorption
+            causes attenuation of light energy, and of course, scattering causes changes in the direction of light propagation.
+          The attenuation of light under water is mainly caused by the absorption and scattering of light by the medium in
+            the water, and the attenuation degree also changes with the change of distance. Figure 10 shows the attenuation      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                  Figure 10 Schematic Diagram of Underwater Light Attenuation建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+
+            process of underwater light. From the ﬁgure, it is obvious that light of diﬀerent wavelengths has diﬀerent
+             attenuation rates when propagating underwater. Among them, the red light (with the longest wavelength) in the
+             visible light range has the weakest penetration ability, and it completely disappears when it is 5𝑚underwater;
+           while the blue-green light (with a shorter wavelength) can transmits longer in water. In addition, the relationship                              亚太地区大学生数学建模竞赛组委
+           between wavelength and underwater light attenuation rate is not nearly linear. Only the blue-green light with a
+           wavelength of about 480𝑛𝑚± 30𝑛𝑚in the visible light range has the smallest attenuation coeﬃcient in water,
+          and the strongest penetration ability. Therefore, this band is called the ”underwater window”. These problems 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 13 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 11 of 48
+
+
+           has led to the fact that objects seen underwater vary from those on land to a great extent, and most underwater
+           images seem to be covered with a thick blue-green ﬁlter.               According to the physical properties of photons, the attenuation亚太地区大学生数学建equation of light is given by:
+
+                                 𝑃= 𝑃0𝑒−𝜖𝑙
+
+          where 𝑃is the light intensity after attenuation, 𝑃0 is the initial light intensity, 𝜖is the attenuation coeﬃcient
+           with respect to water, and 𝑙is the distance that light travels in water. Additionally, the attenuation coeﬃcient 𝜖                                亚太地区大学生数学建模竞赛
+               is deﬁned by the combination of the absorption coeﬃcient 𝜖𝑎and the scattering coeﬃcient 𝜖𝑠:
+
+                                     𝜖= 𝜖𝑎+ 𝜖𝑠
+
+                    Firstly, based on the above analysis, consider the implications of 𝛽𝐷𝜆and 𝛽𝐵𝜆, we can establish the           underwater image degradation model on the color cast as following formula:        亚太地区大学
+
+                                       = 𝜅𝑒−𝛽𝐷𝑐·𝑧+ 𝜇(1 −𝑒−𝛽𝐵𝑐·𝑧)亚太地区大学生数学建模竞赛组委会     𝑡𝑐(𝑧)
+
+          where 𝑐= {𝑅, 𝐺, 𝐵} represents the color channels of RGB, 𝑡𝑐(𝑧) is the light intensity of the 𝑐channel at
+            the distance 𝑧, 𝜅and 𝜇are the linear way of combination of attenuation coeﬃcients, and 𝛽𝐷𝑐and 𝛽𝐵𝑐are the
+             attenuation coeﬃcients of the direct and backscatter components, respectively, respectively. The model can be
+             further simpliﬁed as:      亚太地区大学生数学建模竞赛组委会
+                                                         𝑡𝑐(𝑧) = 𝜅𝑒−𝛽𝐷𝑐·𝑧+ 𝜇𝑒−𝛽𝐵𝑐·𝑧
+
+           This is the same as the formula above in mathematical form but in another diﬀerent form.
+                Secondly, the underwater image degradation model on the low-light case can be established as following
+            formula:
+                                                            𝑏(𝜆) · 𝐸(𝑑, 𝜆)            亚太地区大学生数学建模竞赛组委会                               𝐵∞𝑐(𝑑) =     𝑆𝑐(𝜆)            𝑑𝜆                                      ∫𝜆2                                                                     𝜆1           𝛽(𝜆)
+          where 𝐵∞𝑐(𝑑) is the veiling light at the distance 𝑑, 𝑆𝑐(𝜆) is the sensor spectral response, 𝑏(𝜆) is the beam
+             scattering coeﬃcient [1] . Notably, 𝜆1 and 𝜆2 here are the limits of the visible range (400𝑛𝑚, 700𝑛𝑚), 𝐸is the
+           spectrum of ambient light at depth 𝑑. Light penetrating vertically attenuates based on the diﬀuse downwelling             attenuation 𝐾𝑑(𝜆), diﬀerent than the beam亚太地区大学生数学建模竞赛组委会attenuation coeﬃcient 𝛽(𝜆) which is solely a function of the type,
+            composition, and density of dissolved substances in the ocean .
+                     If 𝐸(0, 𝜆) is the light on the sea surface, then 𝐸(𝑑, 𝜆) at depth 𝑑is
+
+                                             𝐸(𝑑, 𝜆) = 𝐸(0, 𝜆)𝑒−𝐾𝑑(𝜆)𝑑建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+               These indicates, due to the complexity of environment underwater,that we can not only get a nearly exact
+            value of the coeﬃcient 𝐵∞𝑐by the formula, but also we can get a basic understanding of the relationship between
+            the veiling light and the distance, that is, the veiling light increases with the distance.
+                  Additionally, the inﬂuencing factors of image clarity are more subjective because diﬀerent people have
+            diﬀerent criteria for classifying clarity. The main factors mainly include water turbidity, water ﬂow velocity,                              亚太地区大学生数学建模竞赛组委
+          camera speed, light concentration degree and so on. However, by using the variance of the Laplacian response
+            variance =                           1  𝑖=1(𝐿𝑖−𝜇)2 in the Question 1, the degree of clarity can be quantiﬁed in a more scientiﬁc way.                    𝑁                Í𝑁 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 14 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 12 of 48
+
+
+          4 . 2 . 3 Model testing and rationality analysis
+
+          The model is tested by the data in the training set. We use the low-light case model to predict the depth of                          亚太地区大学生数学建
+            objects in each picture, and then use an innovate statistical method NAP to divide the sample space into four
+            groups. Consequently, we get the intensity of RGB channels in each picture, control the order of magnitudes,
+          and ﬁnally, use light transmission function to ﬁt the scatter points, obtaining the coeﬃcients. The concrete
+             analysis is as follow.                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+
+
+
+
+                              Figure 11 Nap-based Data Preprocessing and Regression Function ﬁtting                  亚太地区大学生数学建模竞赛组委会              To basically control the mapping form the depth underwater to the veiling light, we adopt the result of
+            Brightness in Question 1. Assuming that the proportion of the number of unnatural conditions (that is, artiﬁcial
+           supplementary light that people often use when using camera below a certain depth) in the training set belongs
+             to the degree of noise, we use a statistical techniques NAP, Noise Adversarial Preprocessing, dividing the
+          whole sample space into four groups with the criterion of the upper quartile, the median and the lower quartile建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会            of the set, which oﬀset the inﬂuence of the noise to some extent. Because the noise ruin the simple “linear”
+             relationship between the depth and the veiling light, dividing the sample and then using the average value to
+            represent the average depth of this set of data are an innovative statistical method to combating the outlier noise
+             points. The comparison of images before and after preprocessing is as follow (Figure 11).
+              Then we use a algorithm based on methods of least square and exponential smoothing to obtain the                              亚太地区大学生数学建模竞赛组委
+           approximate value of 𝛽𝐷𝑐and 𝛽𝐵𝑐. The ﬁtted curves obtained with and without the NAP algorithm are above.
+            (Figure 11). Akkaynak et al. found that for short ranges, 𝛽𝐷𝑐(𝑧) can also be modeled as a line [2].
+             As we can see, in the ﬁrst picutre without using NAP, it is evident that near the right side of abscissa, 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 15 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 13 of 48
+
+
+          which means in very shallow water, the value of red channel curves up and even go beyond the others. This is
+           because the noise points are too much to be ignored. However, in the second picture, the curve is more smooth          and the value of red channel is more reasonable and conforms to the亚太地区大学生数学建laws of physics. This is because the NAP
+            algorithm has divided the sample space into four groups, and the noise points are oﬀset by the average value
+            of the set. This is the rationality of the model.
+                Furthermore, let’s take a closer look at the reason why the ﬁtting function of red channel is so weird?
+            Extract the top 2 images in the strange depth range (Figure 12), we can see that the images are taken on the           yellow sand, and the water is very clear. The reason is that in the shallow water area,亚太地区大学生数学建模竞赛when the red light has not
+           been reduced too much, it just meets the yellow (lighter color) sand, which diﬀusely reﬂects the red light, so
+             that the camera abnormally captures a large amount of red light, which leads to the appearance of the abnormal
+              situation. In other words, it is the NAP that allows the data set have excellent anti-interference capability so
+             that the weird case disappears.                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会
+
+
+
+
+                                              (a) image 160.png                                       (b) image 212.png
+
+
+                                     Figure 12 The Noisy Images in the Strange Depth Range            亚太地区大学生数学建模竞赛组委会
+
+
+          4 . 2 . 4 Comparison between diﬀerent degradation models
+
+         From the basic underwater image formation model, we extract and decompose the formula into diﬀerent pieces,
+          which correspond to the diﬀerent models in single degradation case. Hence, by analyze these models,we can                  亚太地区大学生数学建模竞赛组委会
+            spot that the depth plays a signiﬁcant role in the underwater image degradation process, which is the main
+             factor to light attenuation reﬂected in color cast and brightness. Meanwhile, depth acts indirectly on blur in a
+          number of ways, such as the water turbidity and water ﬂow velocity.
+             What distinct each models is the emphasis of each model. The color cast model focuses on the attenuation
+            of light in the water, and the brightness model focuses on the attenuation of light in the water and the inﬂuence建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+            of the light source. The blur model focuses on the inﬂuence of the image quality that light shine on the objects.
+                 In shorts, the models are based on the physical viewpoint, and the core is consistent with the traditional
+           underwater imaging model. By adjusting the change of the parameters in diﬀerent aspects, the simulation of
+            the degradation situation is realized.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 16 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 14 of 48
+
+
+        4 . 3 Question 3: Propose Image Enhancement Methods Tailored for A Single Scene
+
+          4 . 3 . 1 Fusion Enhancement Strategy Tailored for Blurred Scenarios                          亚太地区大学生数学建
+
+           For blurry images, we propose a three-step enhancement scheme. As shown in Figure 13, the image is ﬁrst
+            denoised, followed by sharpening, and ﬁnally, a comprehensive contrast enhancement is applied. This is the
+            optimal sequence derived from repeated experiments.
+                  • Denois : Gaussian ﬁltering is used to remove noise from the image, making it smoother and preventing                                亚太地区大学生数学建模竞赛
+                 noise from interfering with sharpening or contrast enhancement. However, denoising may lead to the
+                  loss of details. As observed in Figure 13, after the denoising process, the Laplacian value of the image
+                 decreases.
+                  • Sharpen : The custom sharpening convolution kernel serves as a sharpening ﬁlter, enhancing pixel
+                   details while reducing the inﬂuence of surrounding pixels on the image. This helps to emphasize the                                   亚太地区大学
+                 edges, making the image appear clearer. Sharpening enhances the edges, but if the image already contains亚太地区大学生数学建模竞赛组委会signiﬁcant noise, the sharpening process can also amplify the noise. Therefore, the denoising step must
+               be performed eﬀectively to ensure that sharpening does not exacerbate the noise issue.
+                  • Contrast Enhance : CLAHE (Contrast Limited Adaptive Histogram Equalization) is used to improve
+                 the contrast of the image, enhancing its visual impact by making bright areas brighter and dark areas
+                  darker, thereby making details more prominent. This method adaptively adjusts the contrast in localized                 regions亚太地区大学生数学建模竞赛组委会of the image, ensuring that over-enhancement or excessive noise ampliﬁcation in uniform regions
+                     is avoided.            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                                            Figure 13 Fusion Enhancement Strategy
+
+
+          4 . 3 . 2 Forward-backward Random Forest Model Tailored for Color Cast Scene
+
+          The speciﬁc color cast and degree of color cast in underwater images are challenging to precisely determine at            the pixel level. Therefore, for underwater images with color cast, we ﬁrst performed亚太地区大学生数学建模竞赛组委traditional random forest
+            learning on color cast images and their corresponding reference images. However, due to the limited sample
+              size, we improved and proposed the FbRF model. We employ the forward-backward random forest model to 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 17 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 15 of 48
+
+
+           perform machine learning on a set of high-quality underwater images(Figure 14). This process generates a
+            color gain correction scheme, which is then applied to color-cast images to achieve correction.                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学
+                              Figure 14 A Fraction of High-Resolution Underwater Image Training Set亚太地区大学生数学建模竞赛组委会
+              To address various complex color cast situations, for each high-quality image, the FbRF model performs
+          random adjustments to contrast(a, b) and brightness(L). The modiﬁcations in the L, a, and b values in the Lab
+            color space will inﬂuence the RGB components as a result of the mathematical relationships governing the
+            conversion processes.
+              The proof is as follows:      亚太地区大学生数学建模竞赛组委会
+              The conversion from RGB to Lab is performed in two steps:
+                  (1) RGB to XYZ:
+
+
+                            𝑋    0.4124564  0.3575761  0.1804375   𝑅
+                               =                               𝑌                                          0.2126729  0.7151522  0.0721750   · 𝐺            亚太地区大学生数学建模竞赛组委会
+                               𝑍     0.0193339  0.1191920  0.9503041   𝐵
+
+                  (2) XYZ to Lab:                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+
+               𝐿= 116 · 𝑓(𝑌𝑛) −16,  𝑎= 500 · ( 𝑓(𝑋𝑛) −𝑓(𝑌𝑛)),  𝑏= 200 · ( 𝑓(𝑌𝑛) −𝑓(𝑍𝑛))                  亚太地区大学生数学建模竞赛组委会             Where 𝑓(𝑡) is a nonlinear function depending on 𝑡.
+                   2. Lab to RGB Conversion
+                  (1) Lab to XYZ:
+
+                            𝐿+ 16         𝑎                 𝑏
+                            𝑌𝑛=             ,  𝑋𝑛=    + 𝑌𝑛,  𝑍𝑛= 𝑌𝑛−
+                                                                      200建模竞赛组委会                      116         500 亚太地区大学生数学建模竞赛组委会
+                  (2) XYZ to RGB:
+
+                           𝑅     3.2404542  −1.5371385  −0.4985314   𝑋
+                              =                      𝐺                                       −0.9692660  1.8760108   0.0415560    · 𝑌
+                           𝐵     0.0556434  −0.2040259  1.0572252    𝑍                              亚太地区大学生数学建模竞赛组委
+                 Therefore, changes in the L, a, and b components in the Lab space directly inﬂuence the RGB values                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+           because of the nonlinear transformations in the conversion process. In conclusion, modifying the brightness
+          and contrast of an image can result in a color-cast image. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 18 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 16 of 48
+
+
+                This process of converting a normal image to a color cast image is then recorded in reverse, yielding
+           an accurate array of color correction parameters for restoring the color-corrected image under those speciﬁc             conditions. This is known as the Forward-backward process. 亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学
+
+                            Figure 15 The Process of Training Forward-backward Random Forest Model亚太地区大学生数学建模竞赛组委会
+
+             As shown in Figure 15, under the Forward-Backward framework, the Random Forest model completes
+            the learning process on both the training and test sets, resulting in a model that predicts the color correction
+             features of the color-cast image based on the original image’s color characteristics.      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会
+
+
+
+
+                            Figure 16 Comparison of the Image Before and After FbRF Model Processing建模竞赛组委会             As shown in Figure 16, the FbRF model performs well.亚太地区大学生数学建模竞赛组委会A detailed analysis can be found in Section 4.3.4.
+
+
+          4 . 3 . 3 Grayscale Adjustment Model Tailored for Low-Brightness Scene
+
+               First, the image is converted to grayscale for histogram equalization. Next, CLAHE is applied for brightness
+           enhancement, and ﬁnally, the result is merged back into the LAB color space. The core of this process lies in                              亚太地区大学生数学建模竞赛组委
+        CLAHE , which enhances image contrast by dividing the image into smaller blocks and performing histogram
+            equalization independently on each block.  It limits the contrast enhancement within each block to prevent
+           over-enhancement and avoid overexposure. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 19 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 17 of 48
+                          亚太地区大学生数学建                                                           (a) Before Grayscale Adjustment Model Processing  亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+                                                         (b) After Grayscale Adjustment Model Processing
+
+
+                    Figure 17 Comparison of the Image Before and After Grayscale Adjustment Model Processing      亚太地区大学生数学建模竞赛组委会          4 . 3 . 4 Joint Quality Assessment and Enhancement Validation Using PSNR&UCIQE&UIQM
+
+          Based on the three parameters provided in the appendix, we perform a before-and-after quality analysis
+           comparison of the underwater images in Attachment 1, which have undergone image enhancement.  The
+           images identiﬁed as high-quality in Problem 1 are excluded from the scope of this analysis.            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会
+
+
+
+
+                                    (a) Blur Image                       (b) Low Light Image                    (c) Color Cast Image
+
+
+                   Figure 18 UIQM Metric Before and After Processing for Diﬀerent Degradation Types of Images建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+
+
+             As shown in Figure 18, all three models improved the image quality based on the UIQM metric. Specif-
+               ically, for blurry and low-brightness images, paired sample t-tests indicated that the enhancement eﬀects of
+            these two models were statistically signiﬁcant.             As shown in Figure 19, unfortunately, for the UCIQE metric, the improvements亚太地区大学生数学建模竞赛组委in numerical performance
+            across our three models did not align well with the enhancements observed visually. Even for the FbRF model,
+            the UCIQE metric showed a mild decline. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 20 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 18 of 48
+
+
+
+                              UCIQE = 0.012 · 𝐿+ 0.021 · 𝐶+ 0.087 · 𝑆                          亚太地区大学生数学建
+          Where: 𝐶represents contrast. 𝑆represents structure, which quantiﬁes the structural details or edge sharpness
+            of the image.
+               However, the UCIQE metric does not eﬀectively reﬂect the performance of the FbRF model.  This
+               is because the FbRF model speciﬁcally addresses color cast correction, and the adjustments to the RGB
+            parameters during the correction process also impact the Lab values (as demonstrated in Section 4.3.2).                                亚太地区大学生数学建模竞赛
+            Consequently, the FbRF model aﬀects the brightness and contrast, leading to a decrease in the UCIQE metric.
+            In reality, the color cast of the image has been signiﬁcantly improved. To achieve even higher-quality images,
+            the model presented in the next section should be applied.                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                              (a) Blur Image                       (b) Low Light Image                    (c) Color Cast Image      亚太地区大学生数学建模竞赛组委会
+
+                   Figure 19 UCIQE Metric Before and After Processing for Diﬀerent Degradation Types of Images
+
+
+             As shown in Figure 20, the peak signal-to-noise ratio (PSNR) of the images before and after processing with
+            the three models is generally below 30, indicating signiﬁcant diﬀerences between the original and processed            亚太地区大学生数学建模竞赛组委会
+            images. This suggests that the images have undergone noticeable changes.                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                              (a) Blur Image                       (b) Low Light Image                    (c) Color Cast Image
+
+
+                    Figure 20 PSNR Metric Before and After Processing for Diﬀerent Degradation Types of Images
+
+
+                 In conclusion, based on various metrics and visual inspection, the images processed by their respective                              亚太地区大学生数学建模竞赛组委
+             targeted enhancement models can signiﬁcantly correct the degradation of this type. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 21 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 19 of 48
+
+
+        4 . 4 Question 4: Propose Multi-Compound Underwater Image Enhancement Model
+
+          4 . 4 . 1 The Need for a Multi-Compound Model                          亚太地区大学生数学建
+
+           Underwater optical image enhancement aims to eliminate the inﬂuence of absorption and scattering, remove
+            color cast, improve contrast and enhance image details through some image processing techniques.
+              At present, the research on underwater optical image enhancement methods focuses on the above problems,
+            including traditional methods based on physical models, traditional methods based on non-physical models,                                亚太地区大学生数学建模竞赛          and methods based on deep learning.  Traditional underwater optical image enhancement methods without
+            physical model do not consider the image degradation process, and directly adjust the image pixels, which lacks
+             certain theoretical basis and is easy to cause problems such as image color distortion and over-enhancement.
+          The traditional underwater optical image enhancement method based on physical model has certain theoretical
+            support for mathematical modeling of underwater optical image degradation process, but it is highly dependent                                   亚太地区大学
+          on the imaging model. The traditional imaging model has the limitation of incomplete description of underwater
+             optical image degradation process, resulting in incomplete color deviation correction.亚太地区大学生数学建模竞赛组委会
+              The underwater optical image enhancement method based on machine learning automatically learns the
+          mapping relationship between high-quality underwater images and low-quality ones by using the powerful
+             feature learning and nonlinear ﬁtting ability of network to realize underwater image enhancement.  Such
+          methods can reduce the inﬂuence of complex underwater environment on the results through a large number of
+           sample learning, but they are highly dependent on the training data set, and often suﬀer from poor robustness.      亚太地区大学生数学建模竞赛组委会
+
+
+          4 . 4 . 2 Our Multi-Compound Model
+
+           For our Multi-Compounded Model, it not only tackles with the issue that traditional methods have estimating
+            the imaging physical model parameters, but also the transmission map parameter estimation method in the            亚太地区大学生数学建模竞赛组委会             original physical model is improved, and the physical model is combined with the machine learning , so that
+            the machine learning method has the principle support of underwater optical imaging, and the dependence of
+            the recovery eﬀect of the machine learning method on the training data set is reduced.                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委
+
+
+                                     Figure 21 The Process of Our Multi-Compounded Model 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 22 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 20 of 48
+
+
+              To bring the superiority of FbRF model into full play, and to avoid the repetitive restorations due to contrast
+           enhancement technology in GAM(Grayscale Adjustment Model) and FES(Fusion Enhancement Strategy), we              utilize multi-scale 𝑁-fold fusion technical route to balance the pros亚太地区大学生数学建and cons when combining the physical
+          model and machine learning model. Remarkbly, the double-used FbRF in the end is reused due to its excellent
+              ability to restoration. Furthermore, we use alpha blending as the image fusion algorithm. The speciﬁc steps
+            are as Figure 21:                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+                                       Figure 22 Applying Our Model to a Particular Image
+
+
+             As shown in Figure 23, it demonstrates the process of a complex image being processed by the Multi-
+         Compound model.
+              With the high-quality test set (some degradated images and their corresponding reference images) used in                  亚太地区大学生数学建模竞赛组委会
+          FbRF, the trained Multi-Compounded Model is enable to tackle complex scenarios, and the enhanced results of
+            the test images from attachment 2 and their corresponding evaluation metrics, such as PSNR, UCIQE, UIQM,
+            are displayed below.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委
+                                                    (a) PSNR                                        (b) UCIQE and UIQM
+
+
+                                   Figure 23 Three Evaluation Metrics of the Enhanced Images 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 23 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 21 of 48
+                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+                     Figure 24 Comparison of the Image Before and After Multi-Compounded Model Processing
+
+
+               Faced with the complex underwater environment, the Multi-Compounded Model can eﬀectively remove
+            the color cast, enhance the contrast, and improve the image details, and the evaluation metrics are signiﬁ-             cantly亚太地区大学生数学建模竞赛组委会improved. The quantized results show that the Multi-Compounded Model has a good performance in
+           underwater image enhancement, and can eﬀectively improve the quality of underwater images.
+              To better evaluate image quality, we introduce the SIFT (Scale-Invariant Feature Transform) algorithm to
+             extract keypoints from the image and generate a descriptor for each keypoint. The descriptor represents the
+             local image features of that point. Therefore, we believe that the more SIFT feature points there are, the richer            the image is in details, 亚太地区大学生数学建模竞赛组委会indicating higher image quality.                  亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                          (a) The SIFT keypoints in original image                              (b) The SIFT keypoints in enhanced image建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                                               (c) The SIFT keypoints Comparision(Numbers represent ratio relationship)亚太地区大学生数学建模竞赛组委
+
+
+                                 Figure 25 Scale-Invariant Feature Transform Comparision Result 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 24 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 22 of 48
+
+
+        4 . 5 Question 5: Propose Feasibility Suggestions
+
+             Traditional underwater optical image enhancement methods based on physical principles, although having                          亚太地区大学生数学建
+            strong reliability, clear theories, and relatively saving computational resources, are basically veriﬁed in labora-
+            tory environments, lacking experimental veriﬁcation in real outdoor underwater scenes and thus lacking certain
+              practicability. Some methods are highly dependent on parameter estimation and have ill-posed problems in
+          complex and changeable water environments. For example, the Low-light Model we used before, the method
+            using orthogonal polarization diﬀerence proposed by Wang [7], and the method of backscattered pixel prior                                亚太地区大学生数学建模竞赛
+           proposed by Zhou [10].
+              The underwater optical image enhancement methods based on deep learning, although able to automat-
+              ically learn the mapping relationship between high-quality underwater images and low-quality underwater
+           images through a large number of sample learning, are highly dependent on the training data set, have high
+            requirements for the quality of the training data set, require large computational power, and small underwater                                   亚太地区大学
+           cameras or detectors often cannot meet the requirements at present, and often have the problem of poor ro-亚太地区大学生数学建模竞赛组委会bustness. For example, the Random Forest Model we used before, the method of pyramid network structure,
+          LCNet, based on CNN proposed by Jiang [3] , and the method of multi-scale generator and dual discriminator
+             structure based on GAN proposed by Yang [8].
+                 Therefore, we put forward the following suggestions:
+
+               1. In actual underwater scenes, the methods based on physical principles should be combined with those      亚太地区大学生数学建模竞赛组委会
+               based on deep learning according to the actual situation to balance the computational power problem and
+                 the ability to deal with complex situations.
+               2. Use multiple algorithms to improve the model’s ability to deal with diﬀerent image degradation scenarios.
+               3. Improve the level of hardware perfection, use multimodal sensors to obtain scene information, explore
+                 the diﬀerent feature distributions of underwater multimodal information, analyze the correlation and            亚太地区大学生数学建模竞赛组委会
+                complementarity between modalities, and eﬀectively fuse the multimodal information to further improve
+                 the underwater image quality.
+
+
+       5  Model Test                  亚太地区大学生数学建模竞赛组委会
+
+        5 . 1 Sensitivity Validation
+
+            In the solution of Problem 2, we mainly apply the formula
+
+                                                         𝑡𝑐(𝑧) = 𝜅𝑒−𝛽𝐷𝑐·𝑧+ 𝜇𝑒−𝛽𝐵𝑐·𝑧建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+
+         when setting four parameters.  Meanwhile, 𝜅and 𝜇can be “replaced” when 𝛽can be substituted to work
+          by mathematical transformation. The sensitivity of the model to the parameters is tested by changing the
+            parameters in a nuanced range and observing the change of the output value. The results are shown in Figure
+            26.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 25 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 23 of 48
+                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+                                          Figure 26 Sensitivity Validation of Problem 2
+
+
+        5 . 2 Robustness      亚太地区大学生数学建模竞赛组委会
+         As is obvious, each sensitivity of parameter is below 5%, in Blue channel the rate even goes down to 2%, which
+             indicates that our model is smoothly reasonable when 𝜅and 𝜇are equal. And in diﬀerent curves, the order
+            of variable sensitivity inﬂuence is also diﬀerent, which reﬂects the diﬀerence and similarity of their overall
+             properties.
+                 In order to make our model adaptable to diﬀerent situations, we need to test the robustness of the model.            亚太地区大学生数学建模竞赛组委会
+           Robustness refers to the tolerance of the model to perturbations in the input data, that is, the stability of the
+            output results when the input data changes. Therefore, we change the input test set and input pictures that do
+            not conform to the underwater environment, such as food on the dining table, humans walking on land, and so
+            on. The performance of our model can be partly detected from the ﬁgure below in these cases.
+               There are three groups of images, where the ﬁrst column is the graph before augmentation, the second                  亚太地区大学生数学建模竞赛组委会
+          column is the graph obtained by training on the biased training set, and the third column is the training
+              result of the original training set. By comparison, we can ﬁnd that the contrast of the latter two groups of
+           images is improved, and the brightness is also recovered well, which indicates that our model has a certain
+             anti-interference ability for biased input data. That is, it has good robustness. However, it is clear that the
+                                                                         of the overall hue diﬀerence between on-land建模竞赛组委会second column is generally green, which is an inevitable result亚太地区大学生数学建模竞赛组委会
+          and underwater, and this is also one of the reasons why underwater image enhancement models need a good
+             training set.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 26 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 24 of 48
+                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                (g) Original Image                     (h) Biased-set Image                     (i) High-quality-set Image      亚太地区大学生数学建模竞赛组委会
+
+                                     Figure 27 The Comparison Graph of the Robustness Test
+
+
+       6  Strengths and Weaknesses            亚太地区大学生数学建模竞赛组委会
+        6 . 1 Analysis of Strengths
+
+               1. The algorithm has a good ability for continuous optimization. The color diﬀerence reduction algorithm
+             among our three core algorithms is based on the random forest algorithm, and the amount of data in
+                 the database can be further expanded to improve the code’s performance. Due to time constraints, it is                  亚太地区大学生数学建模竞赛组委会
+                diﬃcult to collect more pictures as the training set, so the algorithm cannot be perfect, but it still has great
+                  potential and can achieve better restoration results.
+               2. The algorithm has a wide range of applications. This algorithm not only has a high restoration eﬀect
+              on underwater pictures, but also has a good restoration eﬀect on various problems such as external color建模竞赛组委会pollution, high blurriness, and low brightness. When solving亚太地区大学生数学建模竞赛组委会the problem of underwater image restoration,
+            we ﬁrst extracted the main problems existing in the underwater image, then solved the individual problems
+               one by one, and ﬁnally solved the multi-problem images through methods such as joint processing and
+               image fusion.  Such a method enables the algorithm to be widely applied to the restoration of other
+                 polluted pictures.               3. The algorithm has good universality. The algorithm only uses the physical亚太地区大学生数学建模竞赛组委model constructed based on
+                underwater images and the machine learning method of random forest, and cleverly alternately uses single-
+                  factor processing and image fusion on the image to repair the image in complex situations. It avoids using 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 27 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 25 of 48
+
+
+              more complex algorithms such as convolutional neural networks and generative adversarial networks, and
+               can quickly transplant this algorithm to applications such as image processing in hazy environments and               image processing in dynamic blur situations, with high portability亚太地区大学生数学建and strong universality.
+
+
+        6 . 2 Analysis of Weaknesses
+
+               1. The restoration ability for backgrounds such as seawater is inferior to that for objects. Since the color
+                 of the seawater and other environments is relatively light and is easily interfered by external colors, it is                                亚太地区大学生数学建模竞赛
+                diﬃcult to judge its original color. Therefore, it can only reduce the degree of external color interference,
+                 but cannot directly restore the original color of the object. In the future, eﬀorts can be made to separate
+                 the background and object, and better restoration results can be achieved by processing the background
+                  separately.               2. Although the degree of image restoration is relatively high, the restoration still starts from the overall亚太地区大学pic-
+                    ture. In actual life, the restoration methods for diﬀerent objects should be slightly diﬀerent. Subsequently,亚太地区大学生数学建模竞赛组委会the code can be upgraded in this regard. First, the objects in the picture are separated, and each object is
+                  restored separately and then the overall picture is recombined. In this way, the restoration of each part in
+                 the picture will be more in place.      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 28 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 26 of 48
+
+
+       7  References              [1] Derya Akkaynak and Tali Treibitz. A revised underwater image亚太地区大学生数学建formation model. In 2018 IEEE/CVF
+                Conference on Computer Vision and Pattern Recognition, pages 6723–6732, 2018.
+
+              [2] Derya Akkaynak and Tali Treibitz. Sea-thru: A method for removing water from underwater images.
+                Proceedings / CVPR, IEEE Computer Society Conference on Computer Vision and Pattern Recognition.
+             IEEE Computer Society Conference on Computer Vision and Pattern Recognition, 04 2019.                                亚太地区大学生数学建模竞赛
+
+              [3] Nanfeng Jiang, Weiling Chen, Yuting Lin, Tiesong Zhao, and Chia-Wen Lin. Underwater image enhance-
+              ment with lightweight cascaded network. IEEE Transactions on Multimedia, 24:4301–4313, 2022.
+
+              [4] Weiguo Jiang, Yundong Zhang, Fuxing Zhu, Ying Guo, and Guo Yi. Regulation of fast and slow light                   characteristics of the add-drop ring-resonator employing an assisted ring. Opt. Express, 29(4):5141–5151,亚太地区大学
+               Feb 2021.亚太地区大学生数学建模竞赛组委会
+              [5] Karen Panetta, Chen Gao, and Sos Agaian.  Human-visual-system-inspired underwater image quality
+                measures. IEEE Journal of Oceanic Engineering, 41(3):541–551, 2016.
+
+              [6] E. Trucco and A.T. Olmos-Antillon. Self-tuning underwater image restoration. IEEE Journal of Oceanic
+                 Engineering, 31(2):511–519, 2006.      亚太地区大学生数学建模竞赛组委会
+              [7] Hongyuan Wang, Haofeng Hu, Junfeng Jiang, Xiaobo Li, Weihong Zhang, Zhenzhou Cheng, and Tiegen
+                  Liu. Automatic underwater polarization imaging without background region or any prior. Opt. Express,
+                29(20):31283–31295, Sep 2021.
+
+              [8] Miao Yang, Ke Hu, Yixiang Du, Zhiqiang Wei, Zhibin Sheng, and Jintong Hu.  Underwater image            亚太地区大学生数学建模竞赛组委会
+               enhancement based on conditional generative adversarial network. Signal Process. Image Commun., 81,
+                2020.
+
+              [9] Miao Yang and Arcot Sowmya. An underwater color image quality evaluation metric. IEEE Transactions
+              on Image Processing, 24(12):6062–6071, 2015.                  亚太地区大学生数学建模竞赛组委会
+            [10] Jingchun Zhou, Tongyu Yang, Weishen Chu, and Wei shi Zhang.  Underwater image restoration via
+                  backscatter pixel prior and color compensation. Eng. Appl. Artif. Intell., 111:104785, 2022.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 29 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 27 of 48
+
+
+       8  Appendix                          亚太地区大学生数学建
+
+                                          Listing 1: PSNR UCIQE UIQM Joint Assessment
+                       1  import cv2
+                       2  import os
+                       3  import csv
+                       4  import numpy as np
+
+                       5                                亚太地区大学生数学建模竞赛                       6  def get_image_files(folder_path,enhanced_path):
+                       7     image_extensions = (".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".gif")
+                       8     ori_image_files = []
+                       9     enh_image_files = []
+                      10     image_names = []
+                      11     for root, dirs, files in os.walk(folder_path):
+                      12         for file in files:
+                      13            if file.lower().endswith(image_extensions):                                   亚太地区大学
+                      14               ori_image_files.append(os.path.join(root, file))
+                      15               enh_image_files.append(os.path.join(enhanced_path, file))
+                      16               image_names.append(file)亚太地区大学生数学建模竞赛组委会
+                      17     return ori_image_files, enh_image_files, image_names
+
+                      18
+                      19  def ensure_bgr(image):
+                      20     if len(image.shape) == 2:
+                      21         return cv2.cvtColor(image, cv2.COLOR_GRAY2BGR)
+                      22     elif image.shape[2] == 4:
+                      23         return cv2.cvtColor(image, cv2.COLOR_BGRA2BGR)                      24 亚太地区大学生数学建模竞赛组委会return image
+                      25
+                      26  def calculate_psnr(original, processed):
+                      27     mse = np.mean((original - processed) ** 2)
+                      28     if mse == 0:
+                      29         return float(’inf’)
+                      30     max_pixel = 255.0
+                      31     psnr = 10 * np.log10(max_pixel ** 2 / mse)                      32     return psnr 亚太地区大学生数学建模竞赛组委会
+
+                      33
+                      34  def calculate_uciqe(image):
+                      35     lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
+                      36     l, a, b = cv2.split(lab)
+                      37     chroma = np.sqrt(a**2 + b**2)
+
+                      38
+                      39     chroma = np.array(chroma, dtype=np.float64)                      40     chroma = np.clip(chroma, 0,亚太地区大学生数学建模竞赛组委会255)
+                      41     sigma_c = np.std(chroma)
+                      42     con_l = np.max(l) - np.min(l)
+                      43     saturation = cv2.cvtColor(image, cv2.COLOR_BGR2HSV)[:, :, 1]
+                      44     mu_s = np.mean(saturation)
+
+                      45
+                      46     c1, c2, c3 = 0.4680, 0.2745, 0.2576
+                      47     uciqe = c1 * sigma_c + c2 * con_l + c3 * mu_s建模竞赛组委会                        亚太地区大学生数学建模竞赛组委会                      48     return uciqe
+
+                      49
+                      50  def calculate_uiqm(image):
+                      51     def calculate_uicm(image):
+                      52         lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
+                      53         l, a, b = cv2.split(lab)
+                      54         chroma = np.sqrt(a**2 + b**2)
+                      55         return np.mean(chroma)                              亚太地区大学生数学建模竞赛组委
+                      56
+                      57     def calculate_uism(image):
+                      58         gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+                      59         laplacian = cv2.Laplacian(gray, cv2.CV_64F) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 30 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 28 of 48
+
+
+
+                      60         return np.mean(np.abs(laplacian))
+
+                      61
+                      62     def calculate_uiconm(image):
+                      63         gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)                          亚太地区大学生数学建
+                      64         return gray.std()
+
+                      65
+                      66     uicm = calculate_uicm(image)
+                      67     uism = calculate_uism(image)
+                      68     uiconm = calculate_uiconm(image)
+
+                      69
+                      70     c1, c2, c3 = 0.0282, 0.2953, 3.5753                      71     uiqm = c1 * uicm + c2 * uism + c3 * uiconm        亚太地区大学生数学建模竞赛
+                      72     return uiqm
+
+                      73
+                      74  origin_folder_path=r"light_clarity_clarity_light_result"
+                      75  enhanced_folder_path=r"light_clarity_clarity_light_result"
+                      76  ori_image_list, enh_image_list, image_name = get_image_files(origin_folder_path,
+                  enhanced_folder_path)
+                      77  print(ori_image_list)                      78  for file_name in ori_image_list:                  亚太地区大学
+                      79     original = cv2.imread(file_name)
+                      80     proceed_file_name = f"{enhanced_folder_path}/" + os.path.basename(file_name)亚太地区大学生数学建模竞赛组委会81     processed = cv2.imread(proceed_file_name)
+                      82     original = ensure_bgr(original)
+                      83     processed = ensure_bgr(processed)
+                      84     original = cv2.resize(original, (processed.shape[1], processed.shape[0]))
+                      85     psnr = calculate_psnr(original, processed)
+                      86     uciqe = calculate_uciqe(processed)
+                      87     uiqm = calculate_uiqm(processed)
+                      88     with open(’Original Result for P4.csv’, ’r’, newline=’’) as csvfile:      亚太地区大学生数学建模竞赛组委会                      89         reader = list(csv.reader(csvfile))
+                      90     for i, row in enumerate(reader):
+                      91         if i == 0:
+                      92            continue
+                      93         if os.path.join(origin_folder_path, row[0]) == file_name:
+                      94            row[1] = f"{round(psnr,2)}"
+                      95            row[2] = f"{round(uciqe,2)}"
+                      96            row[3] = f"{round(uiqm,2)}"            亚太地区大学生数学建模竞赛组委会
+                      97     with open(’Original Result for P4.csv’, ’w’, newline=’’) as csvfile:
+                      98         writer = csv.writer(csvfile)
+                      99         writer.writerows(reader)
+                     100  print("CSV Updated!")
+
+            For Problem 1:             Key Data Files :       亚太地区大学生数学建模竞赛组委会
+
+               1. ./Problem 1/Blur Validation Result.txt
+               2. ./Problem 1/Color-cast Validation Result.txt
+               3. ./Problem 1/Low-light Validation Result.txt
+               4. ./Problem 1/Original Result for P1.csv建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+
+                                                   Listing 2: Validator Color Cast
+                       1  ### Jensen-Shannon-divergence-based RGB Histogram Model
+                       2  import numpy as np
+                       3  from PIL import Image
+                       4  from scipy.special import kl_div                       5  import matplotlib.pyplot as plt            亚太地区大学生数学建模竞赛组委
+                       6  import os
+
+                       7
+                       8  plt.rcParams[’font.family’] = ’Times New Roman’
+                       9  plt.rcParams[’font.weight’] = ’bold’ 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 31 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 29 of 48
+
+
+
+
+
+                      10
+                      11  def jsd(p, q):
+                      12     m = 0.5 * (p + q)
+                      13     return 0.5 * (np.sum(kl_div(p, m)) + np.sum(kl_div(q, m)))                          亚太地区大学生数学建
+                      14
+                      15  def histogram_to_prob(hist, bins=256):
+                      16     prob = hist / np.sum(hist)
+                      17     return prob
+
+                      18
+                      19  def calculate_jsd(image):
+                      20     r, g, b = image.split()                      21     r_hist = np.array(r.histogram())            亚太地区大学生数学建模竞赛
+                      22     g_hist = np.array(g.histogram())
+                      23     b_hist = np.array(b.histogram())
+
+                      24
+                      25     r_prob = histogram_to_prob(r_hist)
+                      26     g_prob = histogram_to_prob(g_hist)
+                      27     b_prob = histogram_to_prob(b_hist)
+
+                      28                      29     jsd_rg = round(jsd(r_prob, g_prob),2)               亚太地区大学
+                      30     jsd_rb = round(jsd(r_prob, b_prob),2)
+                      31     jsd_gb = round(jsd(g_prob, b_prob),2)亚太地区大学生数学建模竞赛组委会32     r, g, b = image.split()
+
+                      33
+                      34     """
+                      35     r_hist = np.array(r).flatten()
+                      36     g_hist = np.array(g).flatten()
+                      37     b_hist = np.array(b).flatten()
+                      38     plt.figure(figsize=(12, 5))
+                      39     plt.subplot(1, 2, 1) # First subplot for the original image      亚太地区大学生数学建模竞赛组委会                      40     plt.imshow(image) # Convert BGR to RGB for correct display
+                      41     plt.title("Original Image")
+                      42     plt.axis(’off’)
+                      43     plt.subplot(1, 2, 2)
+                      44     plt.title(’RGB Histogram’)
+                      45     plt.xlabel(f’Pixel Intensity\n{analyze_jsd(jsd_rg, jsd_rb, jsd_gb,
+                     image_name[index])}’)
+                      46     plt.ylabel(’Frequency’)            亚太地区大学生数学建模竞赛组委会
+                      47     plt.hist(r_hist, bins=256, color=’red’, alpha=0.6, label=’Red’)
+                      48     plt.hist(g_hist, bins=256, color=’green’, alpha=0.6, label=’Green’)
+                      49     plt.hist(b_hist, bins=256, color=’blue’, alpha=0.6, label=’Blue’)
+                      50     plt.legend()
+                      51     plt.tight_layout()
+                      52     plt.show()
+                      53     """
+                      54     return jsd_rg, jsd_rb, jsd_gb                  亚太地区大学生数学建模竞赛组委会
+                      55
+                      56  def get_image_files(folder_path):
+                      57     image_extensions = (".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".gif")
+                      58     image_files = []
+                      59     image_names = []
+                      60     for root, dirs, files in os.walk(folder_path):
+                      61         for file in files:建模竞赛组委会62            if file.lower().endswith(image_extensions):亚太地区大学生数学建模竞赛组委会
+                      63               image_files.append(os.path.join(root, file))
+                      64               image_names.append(file)
+                      65     return image_files,image_names
+
+                      66
+                      67  folder_path=r"Attachment 1"
+                      68  image_list,image_name = get_image_files(folder_path)
+                      69  with open("Color-cast Validation Result.txt", "w") as file:                      70     for index in range(len(image_list)):        亚太地区大学生数学建模竞赛组委
+                      71         print(index)
+                      72         image = Image.open(image_list[index]).convert(’RGB’)
+                      73         jsd_rg, jsd_rb, jsd_gb = calculate_jsd(image)
+                      74         if jsd_rg > 0.35 or jsd_rb > 0.35 or jsd_gb > 0.35: 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 32 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 30 of 48
+
+
+
+                      75            file.write(f"{image_name[index]}\n")                          亚太地区大学生数学建
+                                                    Listing 3: Validator Low Light
+                       1  import cv2
+                       2  import os
+                       3  import imghdr
+                       4  import matplotlib.pyplot as plt
+
+                       5
+                       6  plt.rcParams[’font.family’] = ’Times New Roman’                                亚太地区大学生数学建模竞赛
+                       7  plt.rcParams[’font.weight’] = ’bold’
+
+                       8
+                       9  def analyze_brightness_histogram(image, brightness_thresh=90):
+                      10     gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+                      11     hist = cv2.calcHist([gray_image], [0], None, [256], [0, 256])
+                      12     hist_cdf = hist.cumsum()
+                      13     hist_cdf_normalized = hist_cdf / hist_cdf[-1]                      14     """                           亚太地区大学
+                      15     plt.figure(figsize=(15, 5))
+                      16     plt.subplot(1, 3, 1) # First subplot for the original image亚太地区大学生数学建模竞赛组委会17     plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB)) # Convert BGR to RGB for
+                     correct display
+                      18     plt.title("Original Image")
+                      19     plt.axis(’off’)
+
+                      20
+                      21     plt.subplot(1, 3, 2) # First subplot
+                      22     plt.imshow(gray_image, cmap=’gray’)
+                      23     plt.title("Grayscale Image")                      24 亚太地区大学生数学建模竞赛组委会plt.axis(’off’) # Turn off the axis
+
+                      25
+                      26     # Plot the histogram
+                      27     plt.subplot(1, 3, 3) # Second subplot
+                      28     plt.plot(hist)
+                      29     plt.title("Image Histogram")
+                      30     plt.xlim(0, 256) # Set x-axis range to [0, 256]
+                      31     plt.xlabel("Pixel Value")            亚太地区大学生数学建模竞赛组委会                      32     plt.ylabel("Frequency")
+
+                      33
+                      34     plt.tight_layout() # Automatically adjust subplot layout
+                      35     plt.show() # Show the image and histogram
+                      36     """
+                      37     if hist_cdf_normalized[100] < brightness_thresh / 100:
+                      38         return True
+                      39     return False                  亚太地区大学生数学建模竞赛组委会
+                      40
+                      41  def is_image_file(filename):
+                      42     file_type = imghdr.what(filename)
+                      43     return file_type in [’jpeg’, ’png’, ’bmp’, ’tiff’, ’gif’, ’webp’]
+
+                      44
+                      45  def analyze_and_save_low_light_images(image_folder_path,
+                  output_txt_path="Low-light Validation Result.txt", brightness_thresh=90):建模竞赛组委会46     low_light_images = []        亚太地区大学生数学建模竞赛组委会
+                      47     for filename in os.listdir(image_folder_path):
+                      48         image_path = os.path.join(image_folder_path, filename)
+                      49         if is_image_file(image_path):
+                      50            print(f"Analyzing image: {filename}")
+                      51            image = cv2.imread(image_path)
+                      52            if image is None:
+                      53               print(f"Error: Could not load image {filename}")                      54               continue                亚太地区大学生数学建模竞赛组委
+                      55            low_light = analyze_brightness_histogram(image, brightness_thresh)
+                      56            if not low_light:
+                      57               low_light_images.append(filename)
+
+                      58 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 33 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 31 of 48
+
+
+
+                      59     with open(output_txt_path, ’w’) as f:
+                      60         for image_name in low_light_images:
+                      61            f.write(image_name + ’\n’)
+                      62     print(f"Low light images saved to: {output_txt_path}")                          亚太地区大学生数学建
+                      63
+                      64  image_folder_path = r"Attachment 1"
+                      65  analyze_and_save_low_light_images(image_folder_path)
+
+
+
+                                                    Listing 4: Validator Blurriness                                亚太地区大学生数学建模竞赛
+                       1  import os
+                       2  import cv2
+                       3  import matplotlib.pyplot as plt
+
+                       4
+                       5  plt.rcParams[’font.family’] = ’Times New Roman’
+                       6  plt.rcParams[’font.weight’] = ’bold’
+
+                       7                       8  def analyze_image_blurriness(image_path, laplacian_thresh=90):       亚太地区大学
+                       9     image = cv2.imread(image_path, cv2.IMREAD_GRAYSCALE)
+                      10     if image is None:亚太地区大学生数学建模竞赛组委会11         return None
+                      12     laplacian = cv2.Laplacian(image, cv2.CV_64F)
+                      13     variance = laplacian.var()
+                      14     is_blurry = variance < laplacian_thresh
+                      15     """
+                      16     laplacian_normalized = cv2.convertScaleAbs(laplacian)
+                      17     fig, axes = plt.subplots(1, 3, figsize=(15, 4.5))
+                      18     axes[0].imshow(cv2.imread(image_path))                      19 亚太地区大学生数学建模竞赛组委会axes[0].set_title("Original Image")
+                      20     axes[0].axis("off")
+
+                      21
+                      22     axes[1].imshow(image, cmap="gray")
+                      23     axes[1].set_title(f"Variance of Laplacian={round(variance,2)}\nGrayscale Image
+                     ")
+                      24     axes[1].axis("off")
+
+                      25            亚太地区大学生数学建模竞赛组委会                      26     axes[2].imshow(laplacian_normalized, cmap="gray")
+                      27     axes[2].set_title("Laplacian Transform")
+                      28     axes[2].axis("off")
+
+                      29
+                      30     plt.tight_layout()
+                      31     plt.show()
+                      32     """
+                      33     return is_blurry                  亚太地区大学生数学建模竞赛组委会
+                      34
+                      35  def analyze_and_output_blurry_images(folder_path, laplacian_thresh=90,
+                  output_txt_file="blurry_images.txt"):
+                      36     image_files = [f for f in os.listdir(folder_path) if
+                     f.lower().endswith((’.png’, ’.jpg’, ’.jpeg’, ’.bmp’, ’.tiff’))]
+                      37     blurry_images = []
+                      38     for image_name in image_files:
+                                                            image_name)建模竞赛组委会39         image_path = os.path.join(folder_path, 亚太地区大学生数学建模竞赛组委会
+                      40         is_blurry = analyze_image_blurriness(image_path, laplacian_thresh)
+                      41         if is_blurry is not None and is_blurry:
+                      42            blurry_images.append(image_name)
+                      43     with open(output_txt_file, ’w’) as f:
+                      44         for image_name in blurry_images:
+                      45            f.write(image_name + ’\n’)
+
+                      46                      47     print(f"images saved to {output_txt_file}")     亚太地区大学生数学建模竞赛组委
+                      48
+                      49  folder_path = r"Attachment 1"
+                      50  output_txt_file = r"Blur Validation Result.txt"
+
+                      51 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 34 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 32 of 48
+
+
+
+                      52  analyze_and_output_blurry_images(folder_path, laplacian_thresh=90,
+                  output_txt_file=output_txt_file)                          亚太地区大学生数学建
+
+                                                         Listing 5: Operator
+                       1  import os
+                       2  import csv
+
+                       3
+                       4  def read_file_names(file_path):
+                       5     with open(file_path, ’r’) as f:                                亚太地区大学生数学建模竞赛
+                       6         return [line.strip() for line in f.readlines()]
+
+                       7
+                       8  def get_file_names_from_directory(directory):
+                       9     return [f for f in os.listdir(directory) if
+                     os.path.isfile(os.path.join(directory, f))]
+
+                      10
+                      11  def create_csv(file_names):                      12     with open(’Original Result for P1.csv’, ’w’, newline=’’) as csvfile:   亚太地区大学
+                      13         writer = csv.writer(csvfile)
+                      14         writer.writerow([’Image file name’, ’DIC’, ’PSNR’, ’UCIQE’, ’UIQM’])亚太地区大学生数学建模竞赛组委会15         for file_name in file_names:
+                      16            writer.writerow([file_name, ’’, ’’, ’’, ’’])
+
+                      17
+                      18  def mark_documents_in_csv(file_names, document_name):
+                      19     with open(’Original Result for P1.csv’, ’r’, newline=’’) as csvfile:
+                      20         reader = list(csv.reader(csvfile))
+                      21     for i, row in enumerate(reader):
+                      22         if i == 0:                      23 亚太地区大学生数学建模竞赛组委会continue
+                      24         if row[0] in file_names:
+                      25            if not row[1]:
+                      26               row[1] = document_name
+
+                      27
+                      28     with open(’Original Result for P1.csv’, ’w’, newline=’’) as csvfile:
+                      29         writer = csv.writer(csvfile)
+                      30         writer.writerows(reader)                      31       亚太地区大学生数学建模竞赛组委会
+                      32  def main():
+                      33     directory = ’Attachment 1’
+                      34     file_names = get_file_names_from_directory(directory)
+                      35     doc_a_files = read_file_names(’Low-light Validation Result.txt’)
+                      36     doc_b_files = read_file_names(’Color-cast Validation Result.txt’)
+                      37     doc_c_files = read_file_names(’Blur Validation Result.txt’)
+                      38     create_csv(file_names)                  亚太地区大学生数学建模竞赛组委会
+                      39
+                      40     mark_documents_in_csv(doc_a_files, ’Low Light’)
+                      41     mark_documents_in_csv(doc_b_files, ’Color Cast’)
+                      42     mark_documents_in_csv(doc_c_files, ’Blur’)
+
+                      43
+                      44     with open(’Original Result for P1.csv’, ’r’, newline=’’) as csvfile:
+                      45         reader = list(csv.reader(csvfile))建模竞赛组委会46     for i, row in enumerate(reader):    亚太地区大学生数学建模竞赛组委会
+                      47         if i == 0:
+                      48            continue
+                      49         if row[0] in file_names:
+                      50            if not row[1]:
+                      51               row[1] = "Good Image"
+                      52     with open(’Original Result for P1.csv’, ’w’, newline=’’) as csvfile:
+                      53         writer = csv.writer(csvfile)                      54         writer.writerows(reader)            亚太地区大学生数学建模竞赛组委
+                      55     print("CSV Updated!")
+
+                      56
+                      57  if __name__ == ’__main__’:
+                      58     main() 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 35 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 33 of 48
+
+
+            For Problem 2:
+             Key Data Files :                          亚太地区大学生数学建               1. ./Problem 2/c1 data.csv
+               2. ./Problem 2/c2 data.csv
+               3. ./Problem 2/c3 data NAP.csv
+               4. ./Problem 2/c3 data origin.csv
+               5. ./Problem 2/output.csv                                亚太地区大学生数学建模竞赛
+
+                                                     Listing 6: Data Generation
+                       1  import numpy as np
+                       2  from PIL import Image
+                       3  from scipy.special import kl_div
+                       4  import os
+                       5  import pandas as pd                                   亚太地区大学
+                       6
+                       7  def jsd(p, q):亚太地区大学生数学建模竞赛组委会8     m = 0.5 * (p + q)
+                       9     return 0.5 * (np.sum(kl_div(p, m)) + np.sum(kl_div(q, m)))
+
+                      10
+                      11  def histogram_to_prob(hist, bins=256):
+                      12     prob = hist / np.sum(hist)
+                      13     return prob
+
+                      14
+                      15  def get_image_files(folder_path):                      16 亚太地区大学生数学建模竞赛组委会image_extensions = (".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".gif")
+                      17     image_files = []
+                      18     image_names = []
+                      19     for root, dirs, files in os.walk(folder_path):
+                      20         for file in files:
+                      21            if file.lower().endswith(image_extensions):
+                      22               image_files.append(os.path.join(root, file))
+                      23               image_names.append(file)                      24       亚太地区大学生数学建模竞赛组委会
+                      25     return image_files,image_names
+
+                      26
+
+                      27
+                      28  def red_intensity(image):
+                      29     r, g, b = image.split()
+                      30     r_hist = np.array(r.histogram())
+                      31     r_prob = histogram_to_prob(r_hist)                  亚太地区大学生数学建模竞赛组委会                      32     r_hist = np.array(r).flatten()
+                      33     return np.sum(r_hist)/1000000
+
+                      34
+                      35  def green_intensity(image):
+                      36     r, g, b = image.split()
+                      37     g_hist = np.array(g.histogram())
+                      38     g_prob = histogram_to_prob(g_hist)
+                      39     g_hist = np.array(g).flatten()建模竞赛组委会                        亚太地区大学生数学建模竞赛组委会                      40     return np.sum(g_hist)/1000000
+
+                      41
+                      42  def blue_intensity(image):
+                      43     r, g, b = image.split()
+                      44     b_hist = np.array(b.histogram())
+                      45     b_prob = histogram_to_prob(b_hist)
+                      46     b_hist = np.array(b).flatten()
+                      47     return np.sum(b_hist)/1000000                              亚太地区大学生数学建模竞赛组委
+                      48
+                      49  def light_intensity(image):
+                      50     r, g, b = image.split()
+                      51     r_hist = np.array(r.histogram()) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 36 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 34 of 48
+
+
+
+                      52     g_hist = np.array(g.histogram())
+                      53     b_hist = np.array(b.histogram())
+                      54     r_prob = histogram_to_prob(r_hist)
+                      55     g_prob = histogram_to_prob(g_hist)                          亚太地区大学生数学建
+                      56     b_prob = histogram_to_prob(b_hist)
+                      57     light = 0.299 * r_prob + 0.587 * g_prob + 0.114 * b_prob
+                      58     return light
+
+                      59
+                      60  def light_fitfun(folder_path):
+                      61     image_list,image_name = get_image_files(folder_path)
+                      62     light = []                      63     red = []                      亚太地区大学生数学建模竞赛
+                      64     green = []
+                      65     blue = []
+                      66     for index in range(len(image_list)):
+                      67         image = Image.open(image_list[index]).convert(’RGB’)
+                      68         light.append(light_intensity(image))
+                      69         red.append(red_intensity(image))
+                      70         green.append(green_intensity(image))                      71         blue.append(blue_intensity(image))               亚太地区大学
+                      72     data = {’Image Name’: image_name, ’Light Intensity’: light, ’Red Intensity’:
+                     red, ’Green Intensity’: green, ’Blue Intensity’: blue}亚太地区大学生数学建模竞赛组委会73     df = pd.DataFrame(data)
+                      74     df.to_csv(’output.csv’, index=False)
+                      75     return df
+
+                      76
+                      77  folder_path=r"Attachment 1"
+                      78  image_list,image_name = get_image_files(folder_path)
+                      79  light_fitfun(folder_path)      亚太地区大学生数学建模竞赛组委会
+
+
+                                                   Listing 7: Fitting Equation NAP
+                       1  import numpy as np
+                       2  import matplotlib.pyplot as plt
+                       3  import pandas as pd
+                       4  from scipy.optimize import curve_fit            亚太地区大学生数学建模竞赛组委会
+                       5
+                       6  plt.rcParams[’font.family’] = ’Times New Roman’
+                       7  plt.rcParams[’font.weight’] = ’bold’
+
+                       8
+                       9  def exp_func_combined(x, b1, c1, b2, c2):
+                      10     return np.exp(b1 * x) + c1 + np.exp(b2 * x) + c2
+
+                      11
+
+                      12                  亚太地区大学生数学建模竞赛组委会
+                      13  def poly_func(x, a, b, c, d):
+                      14     return a * x**3 + b * x**2 + c * x + d
+
+                      15
+                      16  def plot_brightness_intensity():
+                      17     df = pd.read_csv(’c3_data_NAP.csv’)
+
+                      18
+                      19     plt.scatter(df[’Brightness’][::5], df[’Green Intensity’][::5],
+                                                                      Intensity’)建模竞赛组委会  color=’lightgreen’, alpha=0.95, s=7,label=’Green亚太地区大学生数学建模竞赛组委会
+                      20     plt.scatter(df[’Brightness’][::5], df[’Blue Intensity’][::5],
+                     color=’lightblue’, alpha=0.95,s=7,label=’Blue Intensity’)
+                      21     plt.scatter(df[’Brightness’][::5], df[’Red Intensity’][::5],
+                     color=’lightcoral’, alpha=0.95,s=7,label=’Red Intensity’)
+
+                      22
+                      23     X = df[’Brightness’].values
+                      24     y_red = df[’Red Intensity’].values                      25     coeffs_red = np.polyfit(X, y_red, 3)        亚太地区大学生数学建模竞赛组委
+                      26     poly_red = np.poly1d(coeffs_red)
+                      27     y_fit_red = poly_red(X)
+
+                      28
+                      29     y_green = df[’Green Intensity’].values 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 37 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 35 of 48
+
+
+
+                      30     coeffs_green = np.polyfit(X, y_green, 3)
+                      31     poly_green = np.poly1d(coeffs_green)
+                      32     y_fit_green = poly_green(X)
+
+                      33                          亚太地区大学生数学建
+                      34
+                      35     y_blue = df[’Blue Intensity’].values
+                      36     coeffs_blue = np.polyfit(X, y_blue, 3)
+                      37     poly_blue = np.poly1d(coeffs_blue)
+                      38     y_fit_blue = poly_blue(X)
+
+                      39
+                      40     initial_guess = [0.06, 100, 0.06, 10]                      41     popt_red, _ = curve_fit(exp_func_combined, X, y_fit_red, p0=initial_guess)亚太地区大学生数学建模竞赛
+                      42     y_exp_fit_red = exp_func_combined(X, *popt_red)
+
+                      43
+                      44     popt_green, _ = curve_fit(exp_func_combined, X, y_fit_green, p0=initial_guess)
+                      45     y_exp_fit_green = exp_func_combined(X, *popt_green)
+
+                      46
+                      47     popt_blue, _ = curve_fit(exp_func_combined, X, y_fit_blue, p0=initial_guess)
+                      48     y_exp_fit_blue = exp_func_combined(X, *popt_blue)                      49                               亚太地区大学
+                      50     print("Red Intensity Fit Parameters:", popt_red)
+                      51     print("Green Intensity Fit Parameters:", popt_green)亚太地区大学生数学建模竞赛组委会52     print("Blue Intensity Fit Parameters:", popt_blue)
+
+                      53
+                      54     plt.plot(X, y_exp_fit_red, "r-", label=’Red Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)
+                      55     plt.plot(X, y_exp_fit_green, "g-", label=’Green Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)
+                      56     plt.plot(X, y_exp_fit_blue, "b-", label=’Blue Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)      亚太地区大学生数学建模竞赛组委会
+                      57
+                      58     plt.xlim([df[’Brightness’].min()-3, df[’Brightness’].max()+3])
+                      59     plt.ylim([min(df[’Red Intensity’].min(), df[’Green Intensity’].min(), df[’Blue
+                     Intensity’].min())-20,
+                      60              max(df[’Red Intensity’].max(), df[’Green Intensity’].max(), df[’Blue
+                              Intensity’].max())-20])
+
+                      61
+                      62     plt.xlabel(’Brightness (Depth)’)            亚太地区大学生数学建模竞赛组委会
+                      63     plt.ylabel(’Light Intensity’)
+                      64     plt.title(’Light Transmission Function With NAP’)
+                      65     plt.legend()
+                      66     plt.show()
+
+                      67
+                      68  plot_brightness_intensity()                  亚太地区大学生数学建模竞赛组委会
+
+                                                  Listing 8: Fitting Equation Origin
+                       1  import numpy as np
+                       2  import matplotlib.pyplot as plt
+                       3  import pandas as pd
+                       4  from scipy.optimize import curve_fit建模竞赛组委会5                   亚太地区大学生数学建模竞赛组委会
+                       6  plt.rcParams[’font.family’] = ’Times New Roman’
+                       7  plt.rcParams[’font.weight’] = ’bold’
+
+                       8
+                       9  def exp_func_combined(x, b1, c1, b2, c2):
+                      10     return np.exp(b1 * x) + c1 + np.exp(b2 * x) + c2
+
+                      11
+                      12  def poly_func(x, a, b, c, d):                      13     return a * x**3 + b * x**2 + c * x + d        亚太地区大学生数学建模竞赛组委
+                      14
+                      15  def plot_brightness_intensity():
+                      16     df = pd.read_csv(’c3_data_orign.csv’)
+
+                      17 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 38 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 36 of 48
+
+
+
+                      18     plt.scatter(df[’Brightness’][::5], df[’Green Intensity’][::5],
+                     color=’lightgreen’, alpha=0.95, s=7,label=’Green Intensity’)
+                      19     plt.scatter(df[’Brightness’][::5], df[’Blue Intensity’][::5],
+                     color=’lightblue’, alpha=0.95,s=7,label=’Blue Intensity’)                          亚太地区大学生数学建
+                      20     plt.scatter(df[’Brightness’][::5], df[’Red Intensity’][::5],
+                     color=’lightcoral’, alpha=0.95,s=7,label=’Red Intensity’)
+
+                      21
+                      22     X = df[’Brightness’].values
+                      23     y_red = df[’Red Intensity’].values
+                      24     coeffs_red = np.polyfit(X, y_red, 3)
+                      25     poly_red = np.poly1d(coeffs_red)                      26     y_fit_red = poly_red(X)                亚太地区大学生数学建模竞赛
+                      27
+                      28     y_green = df[’Green Intensity’].values
+                      29     coeffs_green = np.polyfit(X, y_green, 3)
+                      30     poly_green = np.poly1d(coeffs_green)
+                      31     y_fit_green = poly_green(X)
+
+                      32
+                      33     y_blue = df[’Blue Intensity’].values                      34     coeffs_blue = np.polyfit(X, y_blue, 3)              亚太地区大学
+                      35     poly_blue = np.poly1d(coeffs_blue)
+                      36     y_fit_blue = poly_blue(X)亚太地区大学生数学建模竞赛组委会37
+                      38     initial_guess = [0.06, 100, 0.06, 10]
+                      39     popt_red, _ = curve_fit(exp_func_combined, X, y_fit_red, p0=initial_guess)
+                      40     y_exp_fit_red = exp_func_combined(X, *popt_red)
+
+                      41
+                      42     popt_green, _ = curve_fit(exp_func_combined, X, y_fit_green, p0=initial_guess)
+                      43     y_exp_fit_green = exp_func_combined(X, *popt_green)
+
+                      44      亚太地区大学生数学建模竞赛组委会                      45     popt_blue, _ = curve_fit(exp_func_combined, X, y_fit_blue, p0=initial_guess)
+                      46     y_exp_fit_blue = exp_func_combined(X, *popt_blue)
+
+                      47
+                      48     print("Red Intensity Fit Parameters:", popt_red)
+                      49     print("Green Intensity Fit Parameters:", popt_green)
+                      50     print("Blue Intensity Fit Parameters:", popt_blue)
+
+                      51
+                      52     plt.plot(X, y_exp_fit_red, "r-", label=’Red Intensity Fit (Exp Combined)’,            亚太地区大学生数学建模竞赛组委会
+                     linewidth=1.8)
+                      53     plt.plot(X, y_exp_fit_green, "g-", label=’Green Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)
+                      54     plt.plot(X, y_exp_fit_blue, "b-", label=’Blue Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)
+
+                      55
+                      56     plt.xlim([df[’Brightness’].min()-3, df[’Brightness’].max()+3])
+                      57     plt.ylim([min(df[’Red Intensity’].min(), df[’Green Intensity’].min(), df[’Blue                  亚太地区大学生数学建模竞赛组委会
+                     Intensity’].min())-20,
+                      58              max(df[’Red Intensity’].max(), df[’Green Intensity’].max(), df[’Blue
+                              Intensity’].max())-20])
+
+                      59
+                      60     plt.xlabel(’Brightness (Depth)’)
+                      61     plt.ylabel(’Light Intensity’)
+                      62     plt.title(’Light Transmission Function Without NAP’)建模竞赛组委会63     plt.legend()            亚太地区大学生数学建模竞赛组委会
+                      64     plt.show()
+
+                      65
+                      66  plot_brightness_intensity()
+
+
+
+                                                          Listing 9: Drawer                              亚太地区大学生数学建模竞赛组委
+                       1  import matplotlib.pyplot as plt
+                       2  import pandas as pd
+
+                       3
+                       4  plt.rcParams[’font.family’] = ’Times New Roman’ 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 39 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 37 of 48
+
+
+
+                       5  plt.rcParams[’font.weight’] = ’bold’
+
+                       6
+                       7  def plot_brightness_intensity():
+                       8     df = pd.read_csv(’c2_data.csv’)                          亚太地区大学生数学建
+                       9     plt.scatter(df[’Brightness’], df[’Green Intensity’], c=’green’,alpha=0.35, s=8,
+                     label=’Green Intensity’)
+                      10     plt.scatter(df[’Brightness’], df[’Blue Intensity’], c=’blue’,alpha=0.35, s=8,
+                     label=’Blue Intensity’)
+                      11     plt.scatter(df[’Brightness’], df[’Red Intensity’], c=’red’,alpha=0.35, s=8,
+                     label=’Red Intensity’)
+                      12     plt.xlabel(’Brightness (Depth)’)                      13     plt.ylabel(’Light Intensity’)             亚太地区大学生数学建模竞赛
+                      14     plt.legend()
+                      15     plt.title(’After NAP’)
+                      16     plt.show()
+
+                      17
+                      18  plot_brightness_intensity()            For Problem 3:                        亚太地区大学
+             Key Data Files :亚太地区大学生数学建模竞赛组委会
+               1. ./Problem 3/Classiﬁcation
+               2. ./Problem 3/Enhance Result(Blur)
+               3. ./Problem 3/Enhance Result(Color Cast)
+               4. ./Problem 3/Enhance Result(Low Light)
+               5. ./Problem 3/Train set      亚太地区大学生数学建模竞赛组委会
+               6. ./Problem 3/Original Result for P3.csv
+
+
+                                                     Listing 10: Improve Clarity
+                       1  import cv2
+                       2  import numpy as np
+                       3  import matplotlib.pyplot as plt            亚太地区大学生数学建模竞赛组委会
+                       4  import os
+
+                       5
+                       6  def sharpen_image(image):
+                       7     kernel = np.array([[0, -1, 0], [-1, 5, -1], [0, -1, 0]])
+                       8     return cv2.filter2D(image, -1, kernel)
+
+                       9
+                      10  def denoise_image(image):                      11     return cv2.GaussianBlur(image,亚太地区大学生数学建模竞赛组委会(5, 5), 0)
+                      12
+                      13  def enhance_contrast_in_lab(image):
+                      14     lab_image = cv2.cvtColor(image, cv2.COLOR_BGR2Lab)
+                      15     l, a, b = cv2.split(lab_image)
+                      16     clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
+                      17     l_clahe = clahe.apply(l)
+                      18     lab_image_eq = cv2.merge([l_clahe, a, b])建模竞赛组委会19     enhanced_image = cv2.cvtColor(lab_image_eq,亚太地区大学生数学建模竞赛组委会cv2.COLOR_Lab2BGR)
+                      20     return enhanced_image
+
+                      21
+                      22  def process_image(image):
+
+                      23
+                      24     lap_mean = [0,0,0,0]
+                      25     gr_image= cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+                      26     lap = cv2.Laplacian(gr_image, cv2.CV_64F)                      27     lap_mean[0] = np.mean(np.abs(lap))         亚太地区大学生数学建模竞赛组委
+
+                      28
+                      29     denoised_image = denoise_image(image)
+                      30     gr_enoised_image = cv2.cvtColor(denoised_image, cv2.COLOR_BGR2GRAY)
+                      31     lap = cv2.Laplacian(gr_enoised_image, cv2.CV_64F) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 40 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 38 of 48
+
+
+
+                      32     lap_mean[1] = np.mean(np.abs(lap))
+
+                      33
+                      34     sharpened_image = sharpen_image(denoised_image)
+                      35     gr_sharpened_image = cv2.cvtColor(sharpened_image, cv2.COLOR_BGR2GRAY)                          亚太地区大学生数学建
+                      36     lap = cv2.Laplacian(gr_sharpened_image, cv2.CV_64F)
+                      37     lap_mean[2] = np.mean(np.abs(lap))
+
+                      38
+                      39     enhanced_image = enhance_contrast_in_lab(sharpened_image)
+                      40     gr_enhanced_image = cv2.cvtColor(enhanced_image, cv2.COLOR_BGR2GRAY)
+                      41     lap = cv2.Laplacian(gr_enhanced_image, cv2.CV_64F)
+                      42     lap_mean[3] = np.mean(np.abs(lap))                      43     ’’’                        亚太地区大学生数学建模竞赛
+                      44     fig = plt.figure(figsize=(18, 6))
+                      45     gs = fig.add_gridspec(2, 4)
+
+                      46
+                      47     ax1 = fig.add_subplot(gs[0, 0])
+                      48     ax1.imshow(image)
+                      49     ax1.set_title("Step 0: Original Image")
+
+                      50                      51     ax2 = fig.add_subplot(gs[0, 1])                 亚太地区大学
+                      52     ax2.imshow(denoised_image)
+                      53     ax2.set_title("Step 1: Denoising")亚太地区大学生数学建模竞赛组委会54
+                      55     ax3 = fig.add_subplot(gs[0, 2])
+                      56     ax3.imshow(enhanced_image)
+                      57     ax3.set_title("Step 2: Sharpening")
+
+                      58
+                      59     ax4 = fig.add_subplot(gs[0, 3])
+                      60     ax4.imshow(enhanced_image)
+                      61     ax4.set_title("Step 3: Enhancing Contrast")      亚太地区大学生数学建模竞赛组委会
+                      62
+                      63     ax5 = fig.add_subplot(gs[1, :])
+                      64     bars=ax5.bar(x=np.arange(0, 4), height=lap_mean, color=’#F5A65B’, label=’Bar
+                     Chart’, alpha=0.6, width=0.4)
+                      65     ax5.plot(np.arange(0, 4), lap_mean, label="Line Plot", color=’#E64532’,
+                     linewidth=3)
+                      66     ax5.bar_label(bars, fontsize=12, padding=2)
+                      67     ax5.set_title("Laplacian Value")            亚太地区大学生数学建模竞赛组委会
+                      68     ax5.set_xticks(np.arange(0, 4, 1))
+                      69     ax5.legend()
+
+                      70
+                      71     plt.tight_layout()
+                      72     plt.show()
+                      73     ’’’
+                      74     return enhanced_image
+
+                      75                  亚太地区大学生数学建模竞赛组委会
+                      76  def process_specific_image(input_image_path, output_folder):
+                      77     image = cv2.imread(input_image_path)
+                      78     if image is None:
+                      79         print(f"Error: Image not found at {input_image_path}.")
+                      80         return
+                      81     processed_image = process_image(image)
+                      82     base_name = os.path.basename(input_image_path)建模竞赛组委会83     output_image_path = os.path.join(output_folder,亚太地区大学生数学建模竞赛组委会base_name)
+                      84     cv2.imwrite(output_image_path, processed_image)
+                      85     print(f"Processed image saved to {output_image_path}")
+
+                      86
+                      87  def main():
+                      88     input_folder = r"Classification\Blur"
+                      89     output_folder = r"Enhance_Result(Blur)"
+                      90     if not os.path.exists(output_folder):                      91         os.makedirs(output_folder)           亚太地区大学生数学建模竞赛组委
+                      92     for filename in os.listdir(input_folder):
+                      93         input_image_path = os.path.join(input_folder, filename)
+                      94         if filename.lower().endswith((’.png’, ’.jpg’, ’.jpeg’, ’.bmp’, ’.tiff’)):
+                      95            process_specific_image(input_image_path, output_folder) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 41 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 39 of 48
+
+
+
+
+
+                      96
+                      97  if __name__ == ’__main__’:
+                      98     main()                          亚太地区大学生数学建
+
+
+                                                      Listing 11: Improve Color
+                       1  import cv2
+                       2  import numpy as np
+                       3  import os
+                       4  from sklearn.ensemble import RandomForestRegressor                                亚太地区大学生数学建模竞赛
+                       5  from sklearn.model_selection import train_test_split
+                       6  from sklearn.metrics import mean_squared_error
+
+                       7
+                       8  def calculate_color_features(image):
+                       9     img_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+                      10     r_mean = np.mean(img_rgb[:, :, 0])
+                      11     g_mean = np.mean(img_rgb[:, :, 1])                      12     b_mean = np.mean(img_rgb[:, :, 2])                亚太地区大学
+                      13     r_std = np.std(img_rgb[:, :, 0])
+                      14     g_std = np.std(img_rgb[:, :, 1])亚太地区大学生数学建模竞赛组委会15     b_std = np.std(img_rgb[:, :, 2])
+                      16     return np.array([r_mean, g_mean, b_mean, r_std, g_std, b_std])
+
+                      17
+                      18  def train_color_cast_model(data_folder):
+                      19     X = []
+                      20     y = []
+
+                      21
+                      22     for filename in os.listdir(data_folder):                      23 亚太地区大学生数学建模竞赛组委会if filename.lower().endswith((’jpg’, ’jpeg’, ’png’, ’bmp’, ’gif’)):
+                      24            image_path = os.path.join(data_folder, filename)
+                      25            original_img = cv2.imread(image_path)
+                      26            if original_img is None:
+                      27               print(f"Warning: Failed to load image {image_path}")
+                      28               continue
+
+                      29
+                      30            corrected_img = apply_color_correction(original_img)            亚太地区大学生数学建模竞赛组委会                      31            original_features = calculate_color_features(original_img)
+                      32            corrected_features = calculate_color_features(corrected_img)
+                      33            X.append(original_features)
+                      34            y.append(corrected_features)
+
+                      35
+                      36     X = np.array(X)
+                      37     y = np.array(y)
+
+                      38                  亚太地区大学生数学建模竞赛组委会
+                      39     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2,
+                     random_state=42)
+
+                      40
+                      41     model = RandomForestRegressor(n_estimators=500, random_state=42)
+                      42     model.fit(X_train, y_train)
+
+                      43
+                      44     y_pred = model.predict(X_test)建模竞赛组委会45     mse = mean_squared_error(y_test, y_pred) 亚太地区大学生数学建模竞赛组委会
+                      46     print(f"Model Mean Squared Error: {mse}")
+
+                      47
+                      48     return model
+
+                      49
+                      50  def correct_color_cast_using_model(image, model):
+                      51     features = calculate_color_features(image)
+                      52     corrected_features = model.predict([features])[0]                      53                         亚太地区大学生数学建模竞赛组委
+                      54     r_gain = corrected_features[0] / features[0]
+                      55     g_gain = corrected_features[1] / features[1]
+                      56     b_gain = corrected_features[2] / features[2]
+
+                      57 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 42 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 40 of 48
+
+
+
+                      58     img_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+
+                      59
+                      60     r_gain = np.clip(r_gain, 0.4, 1.8)
+                      61     g_gain = np.clip(g_gain, 0.4, 1.8)                          亚太地区大学生数学建
+                      62     b_gain = np.clip(b_gain, 0.4, 1.8)
+
+                      63
+                      64     img_rgb[:, :, 0] = np.clip(img_rgb[:, :, 0] * r_gain, 0, 255)
+                      65     img_rgb[:, :, 1] = np.clip(img_rgb[:, :, 1] * g_gain, 0, 255)
+                      66     img_rgb[:, :, 2] = np.clip(img_rgb[:, :, 2] * b_gain, 0, 255)
+
+                      67
+                      68     corrected_img = cv2.cvtColor(img_rgb, cv2.COLOR_RGB2BGR)                      69                           亚太地区大学生数学建模竞赛
+                      70     return corrected_img
+
+                      71
+                      72  def apply_color_correction(image):
+                      73     a = np.random.uniform(-1, 1)
+                      74     b = np.random.uniform(-1, 1)
+                      75     alpha = 1 + 0.1 * a
+                      76     beta = 5 * b                      77     adjusted_image = cv2.convertScaleAbs(image, alpha=alpha, beta=beta)    亚太地区大学
+                      78     return adjusted_image
+
+                      79亚太地区大学生数学建模竞赛组委会80  def main():
+                      81     data_folder = r"Classification\Color Cast"
+                      82     output_folder = r"Enhance_Result(Color Cast)"
+                      83     os.makedirs(output_folder, exist_ok=True)
+
+                      84
+                      85     model = train_color_cast_model("reference-890")
+
+                      86
+                      87     for filename in os.listdir(data_folder):      亚太地区大学生数学建模竞赛组委会                      88         if filename.lower().endswith((’jpg’, ’jpeg’, ’png’, ’bmp’, ’gif’)):
+                      89            image_path = os.path.join(data_folder, filename)
+                      90            test_image = cv2.imread(image_path)
+
+                      91
+                      92            if test_image is None:
+                      93               print(f"Error: Unable to load image from {image_path}")
+                      94               continue
+                      95            corrected_image = correct_color_cast_using_model(test_image, model)            亚太地区大学生数学建模竞赛组委会
+                      96            output_path = os.path.join(output_folder, f"{filename}")
+                      97            cv2.imwrite(output_path, corrected_image)
+
+                      98
+                      99            print(f"Corrected image saved to {output_path}")
+
+                     100
+                     101  if __name__ == "__main__":
+                     102     main()                  亚太地区大学生数学建模竞赛组委会
+
+
+                                                      Listing 12: Improve Light
+                       1  import cv2
+                       2  import numpy as np
+                       3  import os建模竞赛组委会4                   亚太地区大学生数学建模竞赛组委会
+                       5  def enhance_brightness(image, clip_limit=1.5, tile_grid_size=(8, 8)):
+                       6     lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
+                       7     l, a, b = cv2.split(lab)
+                       8     clahe = cv2.createCLAHE(clipLimit=clip_limit, tileGridSize=tile_grid_size)
+                       9     cl = clahe.apply(l)
+                      10     limg = cv2.merge((cl, a, b))
+                      11     enhanced_image = cv2.cvtColor(limg, cv2.COLOR_LAB2BGR)                      12     return enhanced_image              亚太地区大学生数学建模竞赛组委
+                      13
+                      14  def process_images_in_folder(input_folder, output_folder):
+                      15     if not os.path.exists(output_folder):
+                      16         os.makedirs(output_folder) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 43 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 41 of 48
+
+
+
+                      17     for filename in os.listdir(input_folder):
+                      18         input_image_path = os.path.join(input_folder, filename)
+                      19         if filename.lower().endswith((’.png’, ’.jpg’, ’.jpeg’, ’.bmp’, ’.tiff’)):
+                      20            image = cv2.imread(input_image_path)                          亚太地区大学生数学建
+                      21            if image is None:
+                      22               print(f"Error: Unable to load image {input_image_path}")
+                      23               continue
+                      24            enhanced_image = enhance_brightness(image, clip_limit=1.5,
+                            tile_grid_size=(8, 8))
+                      25            output_file_name = f"{filename}"
+                      26            output_image_path = os.path.join(output_folder, output_file_name)                      27            cv2.imwrite(output_image_path, enhanced_image)    亚太地区大学生数学建模竞赛
+                      28            print(f"Enhanced image saved as: {output_image_path}")
+
+                      29
+                      30  if __name__ == "__main__":
+                      31     input_folder = r"Classification\Low Light"
+                      32     output_folder = r"Enhance_Result(Low Light)"
+                      33     process_images_in_folder(input_folder, output_folder)                                   亚太地区大学
+
+                                                  Listing 13: Image Categorization亚太地区大学生数学建模竞赛组委会
+                       1  import os
+                       2  import shutil
+                       3  import pandas as pd
+
+                       4
+                       5  def organize_images_by_type(image_folder, csv_file, output_folder):
+                       6     df = pd.read_csv(csv_file)
+                       7     if not os.path.exists(output_folder):                       8 亚太地区大学生数学建模竞赛组委会os.makedirs(output_folder)
+                       9     image_types = df[’DIC’].unique()
+                      10     type_folders = {}
+                      11     for img_type in image_types:
+                      12         type_folder = os.path.join(output_folder, str(img_type))
+                      13         type_folders[img_type] = type_folder
+                      14         os.makedirs(type_folder, exist_ok=True)
+                      15     for _, row in df.iterrows():            亚太地区大学生数学建模竞赛组委会                      16         image_name = row[’Image file name’]
+                      17         image_type = row[’DIC’]
+                      18         source_path = os.path.join(image_folder, image_name)
+
+                      19
+                      20         if not os.path.exists(source_path):
+                      21            continue
+                      22         target_path = os.path.join(type_folders[image_type], image_name)
+                      23         shutil.move(source_path, target_path)                  亚太地区大学生数学建模竞赛组委会
+                      24         print(f"Move {image_name} To {type_folders[image_type]}")
+                      25     print("Completed")
+
+                      26
+                      27  image_folder = r"Attachment 1"
+                      28  csv_file = r"Original Result for P3.csv"
+                      29  output_folder = r"Classification"
+
+                      30
+                                                              output_folder)建模竞赛组委会31  organize_images_by_type(image_folder, csv_file,亚太地区大学生数学建模竞赛组委会
+
+            For Problem 4: Key Data Files :
+
+               1. ./Problem 4/Attachment 2
+               2. ./Problem 4/Comprehensive Enhanced Result               3. ./Problem 4/Process                 亚太地区大学生数学建模竞赛组委
+               4. ./Problem 4/Original Result for P4.csv 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 44 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 42 of 48
+
+
+                                                Listing 14: Multi-Compounded Model
+                       1  import cv2
+                       2  import numpy as np                       3  import os                亚太地区大学生数学建
+                       4  from sklearn.ensemble import RandomForestRegressor
+                       5  from sklearn.metrics import mean_squared_error
+                       6  from PIL import Image, ImageEnhance
+
+                       7
+                       8  def calculate_color_features(image):
+                       9     img_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+                      10     r_mean = np.mean(img_rgb[:, :, 0])                                亚太地区大学生数学建模竞赛                      11     g_mean = np.mean(img_rgb[:, :, 1])
+                      12     b_mean = np.mean(img_rgb[:, :, 2])
+                      13     r_std = np.std(img_rgb[:, :, 0])
+                      14     g_std = np.std(img_rgb[:, :, 1])
+                      15     b_std = np.std(img_rgb[:, :, 2])
+                      16     return np.array([r_mean, g_mean, b_mean, r_std, g_std, b_std])
+
+                      17
+                      18  def train_color_cast_model(raw_folder, reference_folder):                                   亚太地区大学                      19     X = []
+                      20     y = []
+                      21     for filename in os.listdir(raw_folder):亚太地区大学生数学建模竞赛组委会
+                      22         if filename.lower().endswith((’jpg’, ’jpeg’, ’png’, ’bmp’, ’gif’)):
+                      23            raw_image_path = os.path.join(raw_folder, filename)
+                      24            reference_image_path = os.path.join(reference_folder, filename)
+                      25            raw_img = cv2.imread(raw_image_path)
+                      26            reference_img = cv2.imread(reference_image_path)
+
+                      27
+                      28            if raw_img is None or reference_img is None:                      29 亚太地区大学生数学建模竞赛组委会print(f"Warning: Failed to load image {raw_image_path} or
+                                {reference_image_path}")
+                      30               continue
+
+                      31
+                      32            raw_features = calculate_color_features(raw_img)
+                      33            reference_features = calculate_color_features(reference_img)
+
+                      34
+                      35            X.append(raw_features)                      36            y.append(reference_features)亚太地区大学生数学建模竞赛组委会
+
+                      37
+                      38     X = np.array(X)
+                      39     y = np.array(y)
+
+                      40
+                      41     model = RandomForestRegressor(n_estimators=100, random_state=42)
+                      42     model.fit(X, y)
+
+                      43                      44     mse = mean_squared_error(y,亚太地区大学生数学建模竞赛组委会model.predict(X))
+                      45     print(f"Model Mean Squared Error: {mse}")
+
+                      46
+                      47     return model
+
+                      48
+                      49  def correct_color_cast_using_model(image, model):
+                      50     features = calculate_color_features(image)
+                      51     corrected_features = model.predict([features])[0]建模竞赛组委会                      52                   亚太地区大学生数学建模竞赛组委会
+                      53     r_gain = corrected_features[0] / features[0]
+                      54     g_gain = corrected_features[1] / features[1]
+                      55     b_gain = corrected_features[2] / features[2]
+
+                      56
+                      57     img_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+                      58     r_gain = np.clip(r_gain, 0.8, 1.5)
+                      59     g_gain = np.clip(g_gain, 0.8, 1.5)                              亚太地区大学生数学建模竞赛组委                      60     b_gain = np.clip(b_gain, 0.8, 1.5)
+
+                      61
+                      62     img_rgb[:, :, 0] = np.clip(img_rgb[:, :, 0] * r_gain, 0, 255)
+                      63     img_rgb[:, :, 1] = np.clip(img_rgb[:, :, 1] * g_gain, 0, 255) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 45 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 43 of 48
+
+
+
+                      64     img_rgb[:, :, 2] = np.clip(img_rgb[:, :, 2] * b_gain, 0, 255)
+
+                      65
+                      66     corrected_img = cv2.cvtColor(img_rgb, cv2.COLOR_RGB2BGR)
+                      67     return corrected_img                          亚太地区大学生数学建
+                      68
+                      69  def sharpen_image(image):
+                      70     kernel = np.array([[0, -1, 0], [-1, 5, -1], [0, -1, 0]])
+                      71     return cv2.filter2D(image, -1, kernel)
+
+                      72
+                      73  def denoise_image(image):
+                      74     return cv2.GaussianBlur(image, (5, 5), 0)                      75                           亚太地区大学生数学建模竞赛
+                      76  def enhance_contrast_in_lab(image):
+                      77     lab_image = cv2.cvtColor(image, cv2.COLOR_BGR2Lab)
+                      78     l, a, b = cv2.split(lab_image)
+                      79     clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
+                      80     l_clahe = clahe.apply(l)
+                      81     lab_image_eq = cv2.merge([l_clahe, a, b])
+                      82     enhanced_image = cv2.cvtColor(lab_image_eq, cv2.COLOR_Lab2BGR)                      83     return enhanced_image                     亚太地区大学
+
+                      84
+                      85  def process_image(image):亚太地区大学生数学建模竞赛组委会86     denoised_image = denoise_image(image)
+                      87     sharpened_image = sharpen_image(denoised_image)
+                      88     enhanced_image = enhance_contrast_in_lab(sharpened_image)
+                      89     return enhanced_image
+
+                      90
+                      91  def enhance_brightness(image, clip_limit=1.5, tile_grid_size=(8, 8)):
+                      92     lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
+                      93     l, a, b = cv2.split(lab)      亚太地区大学生数学建模竞赛组委会                      94     clahe = cv2.createCLAHE(clipLimit=clip_limit, tileGridSize=tile_grid_size)
+                      95     cl = clahe.apply(l)
+                      96     limg = cv2.merge((cl, a, b))
+                      97     enhanced_image = cv2.cvtColor(limg, cv2.COLOR_LAB2BGR)
+                      98     return enhanced_image
+
+                      99
+                     100  def alpha_blend_images(img1, img2):
+                     101     img2 = cv2.resize(img2, (img1.shape[1], img1.shape[0]))            亚太地区大学生数学建模竞赛组委会
+                     102     alpha_mask = np.linspace(0, 1, img1.shape[1])
+                     103     alpha_mask = np.tile(alpha_mask, (img1.shape[0], 1))
+                     104     img1_blended = img1 * (1 - alpha_mask[:, :, None])
+                     105     img2_blended = img2 * alpha_mask[:, :, None]
+                     106     fused_image = img1_blended + img2_blended
+                     107     fused_image = np.clip(fused_image, 0, 255).astype(np.uint8)
+                     108     return fused_image
+
+                     109                  亚太地区大学生数学建模竞赛组委会
+                     110  def blend_images_in_folders(folder1, folder2, output_folder):
+                     111     if not os.path.exists(output_folder):
+                     112         os.makedirs(output_folder)
+
+                     113
+                     114     for filename in os.listdir(folder1):
+                     115         img1_path = os.path.join(folder1, filename)
+                     116         img2_path = os.path.join(folder2, filename)建模竞赛组委会117         if os.path.isfile(img1_path) and os.path.isfile(img2_path):亚太地区大学生数学建模竞赛组委会
+                     118            img1 = cv2.imread(img1_path)
+                     119            img2 = cv2.imread(img2_path)
+                     120            if img1 is None:
+                     121               print(f"Error: Image ’{img1_path}’ not found.")
+                     122               continue
+                     123            if img2 is None:
+                     124               print(f"Error: Image ’{img2_path}’ not found.")                     125               continue                亚太地区大学生数学建模竞赛组委
+
+                     126
+                     127            fused_image = alpha_blend_images(img1, img2)
+                     128            output_path = os.path.join(output_folder, f"{filename}")
+                     129            cv2.imwrite(output_path, fused_image) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 46 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 44 of 48
+
+
+
+
+
+                     130
+                     131            print(f’Fused image saved to: {output_path}’)
+
+                     132
+                     133  def lower_contrast(image, factor=0.7):                          亚太地区大学生数学建
+                     134     enhancer = ImageEnhance.Contrast(image)
+                     135     lowered_contrast_image = enhancer.enhance(factor)
+                     136     return lowered_contrast_image
+
+                     137
+                     138  def process_images_in_folder(input_folder_path, output_folder_path,
+                  processing_function):
+                     139     if not os.path.exists(output_folder_path):                     140         os.makedirs(output_folder_path)           亚太地区大学生数学建模竞赛
+                     141     for filename in os.listdir(input_folder_path):
+                     142         input_image_path = os.path.join(input_folder_path, filename)
+                     143         if filename.lower().endswith((’.png’, ’.jpg’, ’.jpeg’, ’.bmp’, ’.tiff’,
+                         ’.gif’)):
+                     144            image = cv2.imread(input_image_path)
+                     145            if image is None:
+                     146               print(f"Error: Image not found at {input_image_path}.")                     147               continue                      亚太地区大学
+
+                     148
+                     149            processed_image = processing_function(image)亚太地区大学生数学建模竞赛组委会150            output_image_path = os.path.join(output_folder_path, f"{filename}")
+                     151            cv2.imwrite(output_image_path, processed_image)
+                     152            print(f"Processed image saved to {output_image_path}")
+
+                     153
+                     154  def process_pil_images_in_folder(input_folder_path, output_folder_path,
+                  processing_function, factor=0.7):
+                     155     if not os.path.exists(output_folder_path):
+                     156         os.makedirs(output_folder_path)      亚太地区大学生数学建模竞赛组委会                     157     for filename in os.listdir(input_folder_path):
+                     158         input_image_path = os.path.join(input_folder_path, filename)
+                     159         if filename.lower().endswith((’.png’, ’.jpg’, ’.jpeg’, ’.bmp’, ’.tiff’,
+                         ’.gif’)):
+                     160            image = Image.open(input_image_path)
+                     161            if image is None:
+                     162               print(f"Error: Image not found at {input_image_path}.")
+                     163               continue            亚太地区大学生数学建模竞赛组委会
+                     164            processed_image = processing_function(image, factor=factor)
+                     165            output_image_path = os.path.join(output_folder_path, f"{filename}")
+                     166            processed_image.save(output_image_path)
+                     167            print(f"Processed image saved to {output_image_path}")
+
+                     168
+                     169  def main():
+                     170     initial_folder_path = r"Attachment 2"
+                     171     color_output_folder = r"color_Attachment_2"                  亚太地区大学生数学建模竞赛组委会
+                     172
+                     173     process_pil_images_in_folder(initial_folder_path, color_output_folder,
+                     lower_contrast)
+
+                     174
+                     175     clarity_color_output_folder = r"clarity_color_Attachment_2"
+                     176     light_color_output_folder = r"light_color_Attachment_2"
+
+                     177建模竞赛组委会178     process_images_in_folder(color_output_folder,亚太地区大学生数学建模竞赛组委会clarity_color_output_folder,
+                     process_image)
+                     179     process_images_in_folder(color_output_folder, light_color_output_folder,
+                     enhance_brightness)
+
+                     180
+                     181     ronghe1_output_folder = r"Merge1"
+                     182     blend_images_in_folders(clarity_color_output_folder, light_color_output_folder,
+                     ronghe1_output_folder)                     183                         亚太地区大学生数学建模竞赛组委
+                     184     clarity_output_folder = r"clarity_Attachment_2"
+                     185     light_output_folder = r"light_Attachment_2"
+
+                     186
+                     187     process_images_in_folder(initial_folder_path, clarity_output_folder, 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 47 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 45 of 48
+
+
+
+                     process_image)
+                     188     process_images_in_folder(initial_folder_path, light_output_folder,
+                     enhance_brightness)
+
+                     189                          亚太地区大学生数学建
+                     190     color_clarity_output_folder = r"color_clarity_Attachment_2"
+                     191     color_light_output_folder = r"color_light_Attachment_2"
+
+                     192
+                     193     model = train_color_cast_model(
+                     194         raw_folder=r"raw-890",
+                     195         reference_folder=r"reference-890"
+                     196     )                     197                           亚太地区大学生数学建模竞赛
+                     198     process_images_in_folder(clarity_output_folder, color_clarity_output_folder,
+                     lambda x: correct_color_cast_using_model(x, model))
+                     199     process_images_in_folder(light_output_folder, color_light_output_folder, lambda
+                     x: correct_color_cast_using_model(x, model))
+
+                     200
+                     201     ronghe2_output_folder = r"Merge2"
+                     202     blend_images_in_folders(color_clarity_output_folder, color_light_output_folder,                     ronghe2_output_folder)                   亚太地区大学
+
+                     203
+                     204     ronghe_ronghe_output_folder = r"Merge3"亚太地区大学生数学建模竞赛组委会205     blend_images_in_folders(ronghe1_output_folder, ronghe2_output_folder,
+                     ronghe_ronghe_output_folder)
+
+                     206
+                     207     final_color_output_folder = r"Comprehensive_Enhanced_Result"
+                     208     process_pil_images_in_folder(ronghe_ronghe_output_folder,
+                     final_color_output_folder, lower_contrast)
+
+                     209
+                     210  if __name__ == "__main__":      亚太地区大学生数学建模竞赛组委会                     211     main()
+
+
+
+                                                       Listing 15: CSV Creator
+                       1  import os
+                       2  import csv            亚太地区大学生数学建模竞赛组委会
+                       3
+                       4  def read_file_names(file_path):
+                       5     with open(file_path, ’r’) as f:
+                       6         return [line.strip() for line in f.readlines()]
+
+                       7
+                       8  def get_file_names_from_directory(directory):
+                       9     return [f for f in os.listdir(directory) if
+                     os.path.isfile(os.path.join(directory, f))]                  亚太地区大学生数学建模竞赛组委会
+                      10
+                      11  def create_csv(file_names):
+                      12     with open(’Original Result for P4.csv’, ’w’, newline=’’) as csvfile:
+                      13         writer = csv.writer(csvfile)
+                      14         writer.writerow([’Image file name’, ’PSNR’, ’UCIQE’, ’UIQM’])
+                      15         for file_name in file_names:
+                      16            writer.writerow([file_name, ’’, ’’, ’’, ’’, ’’])建模竞赛组委会17                   亚太地区大学生数学建模竞赛组委会
+                      18  def main():
+                      19     directory = ’Attachment 2’
+                      20     file_names = get_file_names_from_directory(directory)
+                      21     create_csv(file_names)
+                      22     print("CSV Updated!")
+
+                      23
+                      24  if __name__ == ’__main__’:                      25     main()                     亚太地区大学生数学建模竞赛组委
+
+
+
+                                                          Listing 16: SIFT 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 48 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 46 of 48
+
+
+
+                       1  import cv2
+                       2  import numpy as np
+
+                       3                          亚太地区大学生数学建                       4  image = cv2.imread(r’Attachment 2/test_009.png’, cv2.IMREAD_GRAYSCALE)
+                       5  sift = cv2.SIFT_create()
+                       6  keypoints, descriptors = sift.detectAndCompute(image, None)
+                       7  keypoint_count = len(keypoints)
+                       8  image_with_keypoints = cv2.drawKeypoints(image, keypoints, None)
+
+                       9
+                      10  cv2.imwrite(’image_with.png’, image_with_keypoints)
+                      11  cv2.imshow(’SIFT Keypoints’, image_with_keypoints)                                亚太地区大学生数学建模竞赛
+                      12  cv2.waitKey(0)
+                      13  cv2.destroyAllWindows()
+
+
+
+                                                         Listing 17: Drawer
+                       1  import matplotlib.pyplot as plt                                   亚太地区大学
+                       2  import numpy as np
+
+                       3
+                       4  categories = [1,2,3,4,5,6,7,8,9,10,11,12]亚太地区大学生数学建模竞赛组委会
+                       5  data1 = [933, 125, 31, 3898, 133, 183, 167, 55, 1348, 140, 712, 20]
+                       6  data2 = [2039, 269, 37, 6566, 163, 206, 389, 176, 5068, 232, 914, 28]
+
+                       7
+                       8  x = np.arange(len(categories))
+
+                       9
+                      10  multiples = np.array(data2) / np.array(data1)
+
+                      11                      12  fig,亚太地区大学生数学建模竞赛组委会ax = plt.subplots()
+                      13  width = 0.35
+                      14  bars1 = ax.bar(x - width/2, data1, width, label=’Original Image’, color=’#839DD1’)
+                      15  bars2 = ax.bar(x + width/2, data2, width, label=’Enhanced Image’, color=’#F1766D’)
+
+                      16
+                      17  ax.set_yscale(’log’)
+
+                      18
+                      19  for i, bar1 in enumerate(bars1):                      20     bar2 = bars2[i]亚太地区大学生数学建模竞赛组委会
+                      21     y_pos1 = bar1.get_height()
+                      22     y_pos2 = bar2.get_height()
+
+                      23
+                      24     ax.text(bar1.get_x() + bar1.get_width() / 2, y_pos2 + 0.1,
+                     f’{multiples[i]:.2f}’,
+                      25            ha=’center’, va=’bottom’, color=’black’, fontsize=10)
+
+                      26                      27  ax.set_xlabel(’Image NO.’)  亚太地区大学生数学建模竞赛组委会
+                      28  ax.set_ylabel(’Logarithmic Values’)
+                      29  ax.set_title(’SIFT Keypoint Comparision’)
+                      30  ax.set_xticks(x)
+                      31  ax.set_xticklabels(categories)
+                      32  ax.legend()
+
+                      33
+                      34  plt.show()建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+
+        For Model Test:
+
+
+                                                   Listing 18: Sensitivity Analysis
+                       1  import numpy as np                       2  import matplotlib.pyplot as plt            亚太地区大学生数学建模竞赛组委
+                       3  import pandas as pd
+                       4  from scipy.optimize import curve_fit
+
+                       5
+                       6  plt.rcParams[’font.family’] = ’Times New Roman’ 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 49 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 47 of 48
+
+
+
+                       7  plt.rcParams[’font.weight’] = ’bold’
+
+                       8
+                       9  def exp_func_combined(x, b1, c1, b2, c2):
+                      10     return np.exp(b1 * x) + c1 + np.exp(b2 * x) + c2                          亚太地区大学生数学建
+                      11
+                      12  def poly_func(x, a, b, c, d):
+                      13     return a * x**3 + b * x**2 + c * x + d
+
+                      14
+                      15  def sensitivity_analysis(X, y, initial_guess, perturbation=0.01, maxfev=5000):
+                      16     popt, _ = curve_fit(exp_func_combined, X, y, p0=initial_guess, maxfev=maxfev)
+                      17     y_fit = exp_func_combined(X, *popt)                      18                           亚太地区大学生数学建模竞赛
+                      19     sensitivities = {}
+
+                      20
+                      21     for i, param in enumerate(popt):
+                      22         perturbed_guess = popt.copy()
+                      23         perturbed_guess[i] += perturbation * param
+
+                      24
+                      25         perturbed_popt, _ = curve_fit(exp_func_combined, X, y, p0=perturbed_guess,                         maxfev=maxfev)                     亚太地区大学
+                      26         y_perturbed_fit = exp_func_combined(X, *perturbed_popt)
+
+                      27亚太地区大学生数学建模竞赛组委会28         sensitivity = np.mean(np.abs(y_perturbed_fit - y_fit))
+                      29         sensitivities[f’param_{i}’] = sensitivity
+
+                      30
+                      31     return sensitivities
+
+                      32
+                      33  def plot_brightness_intensity():
+                      34     df = pd.read_csv(’c3_data_NAP.csv’)
+
+                      35      亚太地区大学生数学建模竞赛组委会                      36     plt.scatter(df[’Brightness’][::5], df[’Green Intensity’][::5],
+                     color=’lightgreen’, alpha=0.95, s=7, label=’Green Intensity’)
+                      37     plt.scatter(df[’Brightness’][::5], df[’Blue Intensity’][::5],
+                     color=’lightblue’, alpha=0.95, s=7, label=’Blue Intensity’)
+                      38     plt.scatter(df[’Brightness’][::5], df[’Red Intensity’][::5],
+                     color=’lightcoral’, alpha=0.95, s=7, label=’Red Intensity’)
+
+                      39
+                      40     X = df[’Brightness’].values            亚太地区大学生数学建模竞赛组委会
+                      41     y_red = df[’Red Intensity’].values
+                      42     y_green = df[’Green Intensity’].values
+                      43     y_blue = df[’Blue Intensity’].values
+
+                      44
+                      45     coeffs_red = np.polyfit(X, y_red, 3)
+                      46     poly_red = np.poly1d(coeffs_red)
+                      47     y_fit_red = poly_red(X)
+
+                      48                  亚太地区大学生数学建模竞赛组委会
+                      49     coeffs_green = np.polyfit(X, y_green, 3)
+                      50     poly_green = np.poly1d(coeffs_green)
+                      51     y_fit_green = poly_green(X)
+
+                      52
+                      53     coeffs_blue = np.polyfit(X, y_blue, 3)
+                      54     poly_blue = np.poly1d(coeffs_blue)
+                      55     y_fit_blue = poly_blue(X)建模竞赛组委会56                   亚太地区大学生数学建模竞赛组委会
+                      57     initial_guess = [0.06, 100, 0.06, 10]
+                      58     popt_red, _ = curve_fit(exp_func_combined, X, y_fit_red, p0=initial_guess,
+                     maxfev=5000)
+                      59     y_exp_fit_red = exp_func_combined(X, *popt_red)
+
+                      60
+                      61     popt_green, _ = curve_fit(exp_func_combined, X, y_fit_green, p0=initial_guess,
+                     maxfev=5000)                      62     y_exp_fit_green = exp_func_combined(X, *popt_green)  亚太地区大学生数学建模竞赛组委
+
+                      63
+                      64     popt_blue, _ = curve_fit(exp_func_combined, X, y_fit_blue, p0=initial_guess,
+                     maxfev=5000)
+                      65     y_exp_fit_blue = exp_func_combined(X, *popt_blue) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2024_A PHYSICAL PAGE 50 =====
+                亚太地
+          Team # apmcm24200438                                                                    Page 48 of 48
+
+
+
+
+
+                      66
+                      67     print("Red Intensity Fit Parameters:", popt_red)
+                      68     print("Green Intensity Fit Parameters:", popt_green)
+                      69     print("Blue Intensity Fit Parameters:", popt_blue)                          亚太地区大学生数学建
+                      70
+                      71     plt.plot(X, y_exp_fit_red, "r-", label=’Red Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)
+                      72     plt.plot(X, y_exp_fit_green, "g-", label=’Green Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)
+                      73     plt.plot(X, y_exp_fit_blue, "b-", label=’Blue Intensity Fit (Exp Combined)’,
+                     linewidth=1.8)                      74                           亚太地区大学生数学建模竞赛
+                      75     plt.xlim([df[’Brightness’].min()-3, df[’Brightness’].max()+3])
+                      76     plt.ylim([min(df[’Red Intensity’].min(), df[’Green Intensity’].min(), df[’Blue
+                     Intensity’].min())-20,
+                      77              max(df[’Red Intensity’].max(), df[’Green Intensity’].max(), df[’Blue
+                              Intensity’].max())-20])
+
+                      78
+                      79     plt.xlabel(’Brightness (Depth)’)                      80     plt.ylabel(’Light Intensity’)                  亚太地区大学
+                      81     plt.title(’Light Transmission Function With NAP’)
+                      82     plt.legend()亚太地区大学生数学建模竞赛组委会83     plt.show()
+
+                      84
+                      85     print("======================RED=======================\n")
+                      86     sensitivities_red = sensitivity_analysis(X, y_fit_red, initial_guess)
+                      87     print("Sensitivities (Red Intensity):", sensitivities_red)
+
+                      88
+                      89     print("======================GREEN=======================\n")
+                      90     sensitivities_green = sensitivity_analysis(X, y_fit_green, initial_guess)      亚太地区大学生数学建模竞赛组委会                      91     print("Sensitivities (Green Intensity):", sensitivities_green)
+
+                      92
+                      93     print("======================BLUE=======================\n")
+                      94     sensitivities_blue = sensitivity_analysis(X, y_fit_blue, initial_guess)
+                      95     print("Sensitivities (Blue Intensity):", sensitivities_blue)
+
+                      96
+                      97     fig, axs = plt.subplots(3, 1, figsize=(10, 18))
+
+                      98            亚太地区大学生数学建模竞赛组委会
+                      99     axs[0].bar(sensitivities_red.keys(), sensitivities_red.values(),
+                     color=’lightcoral’)
+                     100     axs[0].set_xlabel(’Parameters’)
+                     101     axs[0].set_ylabel(’Sensitivity’)
+                     102     axs[0].set_title(’Sensitivity Analysis for Red Intensity Fit Parameters’)
+
+                     103
+                     104     axs[1].bar(sensitivities_green.keys(), sensitivities_green.values(),
+                     color=’lightgreen’)                  亚太地区大学生数学建模竞赛组委会
+                     105     axs[1].set_xlabel(’Parameters’)
+                     106     axs[1].set_ylabel(’Sensitivity’)
+                     107     axs[1].set_title(’Sensitivity Analysis for Green Intensity Fit Parameters’)
+
+                     108
+                     109     axs[2].bar(sensitivities_blue.keys(), sensitivities_blue.values(),
+                     color=’lightblue’)
+                     110     axs[2].set_xlabel(’Parameters’)建模竞赛组委会111     axs[2].set_ylabel(’Sensitivity’)    亚太地区大学生数学建模竞赛组委会
+                     112     axs[2].set_title(’Sensitivity Analysis for Blue Intensity Fit Parameters’)
+                     113     plt.tight_layout()
+                     114     plt.show()
+
+                     115
+                     116  plot_brightness_intensity()                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "command": ".venv/Scripts/python.exe -B C:/Users/DELL/.codex/skills/math-modeling/tools/docx/scripts/self_check.py",
+  "returncode": 0,
+  "source_sha256": "8bb08a95e7725d682718c52f4a7b75964b8ec82ce0708cb03961ac780a3cc48e",
+  "actual_output": "Required python-docx/lxml OK; existing Pandoc OK; all validations PASSED; self_check OK.",
+  "installation_performed": false
+}

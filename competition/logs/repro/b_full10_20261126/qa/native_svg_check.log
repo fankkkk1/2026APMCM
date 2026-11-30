@@ -1,0 +1,65 @@
+ <strong>print</strong> - 打印图窗或保存为特定文件格式
+
+    <strong>语法</strong>
+      print(filename,formattype)
+      print(filename,formattype,formatoptions)
+
+      print
+      print(printer)
+      print(driver)
+      print(printer,driver)
+
+      print("-clipboard",clipboardformat)
+
+      print(resize,___)
+      print(resolution,___)
+      print(contenttype,___)
+      print(fig,___)
+
+      cdata = print("-RGBImage");
+
+    <strong>输入参数</strong>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-filename')">filename</a> - 文件名
+        字符向量 | 字符串
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-formattype')">formattype</a> - 文件格式
+        "-djpeg" | "-dpng" | "-dtiff" | "-dpdf" | "-deps" | ...
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-formatoptions')">formatoptions</a> - 其他格式化选项
+        "-tiff" | "-loose" | "-cmyk"
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-printer')">printer</a> - 打印机名称
+        字符向量 | 字符串
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-driver')">driver</a> - 打印机驱动
+        "-dwin" | "-dwinc" | "-dprn" | "-dprnc"
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-clipboardformat')">clipboardformat</a> - 复制到剪贴板的格式
+        -dmeta | -dbitmap | -dpdf
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-resize')">resize</a> - 用来扩大图窗以填满页面的选项
+        "-fillpage" | "-bestfit"
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-resolution')">resolution</a> - 分辨率
+        字符向量 | 字符串
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-renderer')">contenttype</a> - 内容类型
+        "-image" | "-vector"
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-fig')">fig</a> - 图窗、Simulink 模块图
+        图窗对象 | Simulink 模块图
+
+    <strong>输出参数</strong>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6e-1-cdata')">cdata</a> - 图像数据
+        n×m×3 数组
+
+    <strong>示例</strong>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bumf4p_-1_1')">打印图窗纸张副本</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bumf4p_-1')">将图窗复制到剪贴板</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bunifeb-1')">将图窗另存为图像文件</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bukyb6f-2')">将图窗另存为矢量图文件</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bunieue-1')">向 EPS 文件添加 TIFF 预览</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bumf4qa-1')">指定要保存的图窗</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bumf4tm-1')">以屏幕大小和分辨率保存图窗</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bu76pvq-1')">保存填满页面的图窗</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#bumf4qb-1')">返回图窗的 RGB 图像数据</a>
+      <a href="matlab:web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/print.html#mw_8d187b9f-3f15-4bf4-8da5-fee89473f2c6')">创建高分辨率影片帧</a>
+
+    <strong>另请参阅</strong> <a href="matlab:help savefig -displayBanner">savefig</a>, <a href="matlab:help saveas -displayBanner">saveas</a>, <a href="matlab:help copygraphics -displayBanner">copygraphics</a>, <a href="matlab:help exportgraphics -displayBanner">exportgraphics</a>, <a href="matlab:help getframe -displayBanner">getframe</a>, <a href="matlab:help sprintf -displayBanner">sprintf</a>
+
+    已在 R2006a 之前的 MATLAB 中引入
+    <a href="matlab:doc print">print 的文档</a>
+    <a href="matlab:matlab.lang.internal.introspective.overloads.displayOverloads('print')">print 的其他用法</a>
+
+

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_research_addendum_receipt",
+  "gate": "M1",
+  "status": "FAIL",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T09:49:36.656401+00:00",
+  "scope": "Local-only read-only model-contract review of five-hour research addendum; focus Q1 injection reference, Q2 translation invariance, nested residual/expert validation and causal support. No network, download, modelcode, olddelivery modifications or extra fullpaper/three-question-output quotas.",
+  "input_snapshots": [
+    {
+      "path": "competition/research/b_deep5h_20261126/题目分析报告.md",
+      "sha256": "526dd724610a9cb4c59de7d290967d8b6feddecc44c729d4cf77fd3b7ff91504"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/术语表格.md",
+      "sha256": "0cf9bf78a8132fed108647ae65a825933331615b99fa986d7b874ee86ef5f360"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/problem_B_text.txt",
+      "sha256": "fb91ca082578d25f3c5f540c1c3bca790984ad934ba8c80fe09cd1a1b33f2880"
+    }
+  ],
+  "confirmed": [
+    "Scope explicitly freezes the old462-artifact delivery and saves this research separately. Tenheatlabels,13589rows,143rowqualitysensitivity and rawgasunits retained; no newblindtest is invented.",
+    "Q1 explicitly treats originalobservation as injectionreference rather than cleangroundtruth, coherentchangesretainedbydesign not provedrealflame, and artificialcensoring not naturalpeaktruth.",
+    "Q2 translation sign is algebraically correct: kprime=k+delta,Fprime(z)=F(z+delta) preserves F(C(v-tau0)-k). The statement is limited to an arbitrary/free progressresponse class, not alltransportmodels.",
+    "Residual-training principle is correct: baseline targets are group-crossfitted and innerheldheat explicitly forbidden in both baselinecrossfit and residualfitting; alpha0 allowed.",
+    "Current/past rawfeatures only, training-onlyscales, LOHO versus crossdomain tests, nofold-independentCI and nonimprovement/zero-mixture possibilities are acknowledged.",
+    "Source retrieval failures are represented as failures/pendingverification; no newpaperperformance claim is imported. No network verification performed by this reviewer."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [
+      {
+        "id": "DEEP-M1-P1-01",
+        "severity": "P1",
+        "location": "题目分析报告.md section4.3, support-domain expert combination",
+        "finding": "The proposed support weights are not yet a reproducible model: kernel/normalization, progress neighbourhood, support insufficiency threshold/penalty and no-support fallback are unspecified. The sentence pooledmodel trains on alloutertrainingheats also leaves the inner-heldheat pooled/scaler/support refit rule implicit; using that fullouterpool to choose beta would use the innervalidation labels.",
+        "required_fix": "Define w_h>=0 and sumw=1 by an explicit distance/kernel/support formula, progress coordinate/window and source-only support summaries, robust scale and floor, support counts/penalty and all-unsupported fallback; specify projection order. In each innerheldfold, refit pooledmodel, sourceexperts and every learned normalization/support statistic using only remaininginnertrainingheats. State beta/bandwidth selection loss, gas-specific/shared status and tie rule. Outerfinalrefit may then use the outertrainingheats only.",
+        "p1_followup": "MinimalP1 must record exact train/innerheld/outerheld/source lists, mutate heldlabels/futureinputs, check weight sum/nonnegativity, unsupported cases and beta0 fallback."
+      },
+      {
+        "id": "DEEP-M1-P1-02",
+        "severity": "P1",
+        "location": "题目分析报告.md section2, artificial injection experiment",
+        "finding": "Intensity multipliers are listed but the actual injection operator and overflow/censoring treatment are unspecified. Excluding originallycappedpoints does not prevent a4x injection from creating new values>=65535. Recall/untouched-point extra repairs/recovery error also need baseline-relative definitions because originalmeasurements already contain natural flags and are not cleantruth.",
+        "required_fix": "Declare exact point/3frame/5frame/coherent-band/frame perturbation operator, reference amplitude/sign and whether generated values are clipped/rounded or explicitly treated as out-of-range algorithm stress cases. Separate newlycensored cases and retainedcap policy from uncensored impulse detection. Define flag-recall versus repair-recall, baseline-alreadyflagged sites, added noninjected repair counts and restoration error to originalreference; save original/reference/injected/processed values and masks. Do not relabel these as measured realnoise falsepositive/detection rates.",
+        "p1_followup": "Check known injected indices, baseline flag/repair masks, zero-amplitude/constant and near65535 cases, coherent perturbation retention and no influence of heldblock truth on fitting."
+      }
+    ],
+    "P2": [
+      {
+        "id": "DEEP-M1-P2-01",
+        "location": "section3.1 and termF/k/Ca",
+        "finding": "The equivalence is correct under admissible translated domains but its conditions are currently compressed into availabledelta. Make the conditional proof precise and distinguish it from the prior spectrum-to-gas clock model.",
+        "suggestion": "Define commonobserved V, domainofC/F, kprime feasibility and sourcehistory, translationclosedFclass and delta unitsm3. Require two distinct feasible shifts for an actual nonidentification claim. A fixed responsebasis/knownanchor/boundary can restrict equivalence; this proof does not establish nonidentification of unrestricted optical m(s(u)). Align whether C is raw nondecreasingcounter or Ca causal runningmaximum; do not silently switch clocks."
+      },
+      {
+        "id": "DEEP-M1-P2-02",
+        "location": "section4.2 nested residual procedure",
+        "finding": "The high-level anti-leakage condition is explicit and correct. An operational fold ledger will prevent accidental reuse of outercrossfitted residuals inside inner validation.",
+        "suggestion": "For outertrain S, innerheld j: train baseline on S\\{j}; residual label for l in S\\{j} uses a baseline trained on S\\{j,l}; train correction on S\\{j}. After alpha selection, construct group-OOF residuals over allS and refit base/correction onS before outerprediction. State raw/projected baseline convention and per-gas selection metric."
+      },
+      {
+        "id": "DEEP-M1-P2-03",
+        "location": "sections3.2/4.1, batch/instrument domain description",
+        "finding": "Two nativewavelength grids/heatprefixes identify observable groups but do not independently establish different instrument hardware or causal batch origin.",
+        "suggestion": "Call them grid/prefix-defined domains unless provenance independently establishes instrument/batch identity; record4B->6C and6C->4B sample/group asymmetry and source-only calibration."
+      }
+    ]
+  },
+  "rework": {
+    "owner": "Research model author",
+    "required": "Resolve the two P1 contract-definition items in the two existing addendum files; retain corrected conditional proof/nestedledger boundaries. Do not start highcost fitting until M1PASS.",
+    "recheck": "Same twofiles with hashes; no need repeat oldfrozen data/model/output audits. After M1, a separate smallest-real-slice P1 is required before scale-up."
+  },
+  "not_reviewed": [
+    "Newresearchimplementation or numeric outcomes",
+    "Newliterature/line-table content; prohibited network access in this gate",
+    "Finalmathematicalrendering and newfigures",
+    "Independentfuturegeneralization"
+  ]
+}

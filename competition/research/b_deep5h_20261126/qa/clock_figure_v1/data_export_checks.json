@@ -1,0 +1,93 @@
+{
+  "status": "PASS_DATA_AND_EXPORT_METADATA",
+  "matched": [
+    {
+      "type": "scatter",
+      "gas": "CO",
+      "values": 10,
+      "unit": "m3/s"
+    },
+    {
+      "type": "scatter",
+      "gas": "CO2",
+      "values": 10,
+      "unit": "m3/s"
+    },
+    {
+      "type": "bar",
+      "values": 10,
+      "unit": "candidate count"
+    },
+    {
+      "type": "heatmap",
+      "values": 24,
+      "unit": "percent"
+    }
+  ],
+  "export_metadata": {
+    "width_mm": 160.1611111111111,
+    "height_mm": 155.22222222222223,
+    "font_sizes_pt": [
+      7.5
+    ],
+    "png_pixels": [
+      1890,
+      1831
+    ],
+    "png_dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  "bound": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+      "sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\inspect_clock_figure.m",
+      "sha256": "37c254c3656827c26c956da322ae233260e613e463f26e3aa1a4cd448c58e435"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\check_clock_figure.py",
+      "sha256": "bd082f2d21f7cdf623f85921ee423dd6586e48d2fbf98b8fa6c163e429f64bc3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv",
+      "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv",
+      "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.png",
+      "sha256": "4e9de8daccb27cb60e8066e0e6030043c93f69950686afbd81bfdee0e1156a10"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.pdf",
+      "sha256": "7c95b549fc48debdd78526abd91ef3960282bf07c608b793cb765de054341339"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.svg",
+      "sha256": "d4c5dba91324b59f93b0e02ef9e5c2d5f52ddd82dd3b825db0701deb2d23b111"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.fig",
+      "sha256": "fdc3ad90f02a1c53a1f84f535b94ffd71a11e336b4550ccb7b61fe577ddfa8cf"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\_qa\\result_q2_clock_profiles_grayscale.png",
+      "sha256": "a3362596291649e652ef39ae9ad50aa6a18356dbef862f65d3d56aab734e8b34"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\clock_figure_v1\\native_objects.json",
+      "sha256": "26370675efcc9bd201175a741de00b73f9ad8e0ede06dde7df193c69c2082b16"
+    }
+  ],
+  "visual_acceptance": "Separate actual image viewing, not implied by this numerical script"
+}

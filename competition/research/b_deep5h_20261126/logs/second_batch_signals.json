@@ -1,0 +1,82 @@
+[
+  {
+    "label": "gain_compare_v1",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q1_gain.py",
+      "compare",
+      "--output",
+      "gain_compare_v1"
+    ],
+    "started_utc": "2026-11-26T11:25:23.148567+00:00",
+    "finished_utc": "2026-11-26T12:14:45.178294+00:00",
+    "returncode": 0,
+    "seconds": 2962.029899299996,
+    "source_sha256": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+    "log_path": "competition\\research\\b_deep5h_20261126\\logs\\gain_compare_v1.log",
+    "log_sha256": "0034c1b70f4e34322fbf7db75f28c94777dcc1219c6c0878c0f7f3bc6a4d450d"
+  },
+  {
+    "label": "gain_natural_v1",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q1_gain.py",
+      "natural",
+      "--output",
+      "gain_natural_v1"
+    ],
+    "started_utc": "2026-11-26T12:14:45.220536+00:00",
+    "finished_utc": "2026-11-26T12:22:56.447513+00:00",
+    "returncode": 0,
+    "seconds": 491.2267991000044,
+    "source_sha256": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+    "log_path": "competition\\research\\b_deep5h_20261126\\logs\\gain_natural_v1.log",
+    "log_sha256": "355966d7095540153d682d3406a33584c4e2f9ca21527968635f971f1572e10e"
+  },
+  {
+    "label": "physical_curvature_v1",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q2_curvature.py",
+      "sensitivity",
+      "--output",
+      "physical_curvature_v1"
+    ],
+    "started_utc": "2026-11-26T12:22:56.460427+00:00",
+    "finished_utc": "2026-11-26T12:23:24.862677+00:00",
+    "returncode": 0,
+    "seconds": 28.402891500001715,
+    "source_sha256": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679",
+    "log_path": "competition\\research\\b_deep5h_20261126\\logs\\physical_curvature_v1.log",
+    "log_sha256": "76ba3741f1d5d104c85cc5499178ad74894c26fb737b0524b90868c57c00dd34"
+  },
+  {
+    "label": "physical_gaps_v1",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q2_curvature.py",
+      "gaps",
+      "--output",
+      "physical_gaps_v1"
+    ],
+    "started_utc": "2026-11-26T12:23:24.874100+00:00",
+    "finished_utc": "2026-11-26T12:27:09.420199+00:00",
+    "returncode": 0,
+    "seconds": 224.54667109999718,
+    "source_sha256": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679",
+    "log_path": "competition\\research\\b_deep5h_20261126\\logs\\physical_gaps_v1.log",
+    "log_sha256": "87c02b0187ba56c1c2db1b68484918e4e69f579442dd8495e381be5cc761f3f2"
+  }
+]

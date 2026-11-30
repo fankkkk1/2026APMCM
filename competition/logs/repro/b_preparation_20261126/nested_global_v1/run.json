@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 670.6490912999998,
+  "code_sha256": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+  "config_sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef",
+  "horizons_s": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    60.0
+  ],
+  "scope": "nested heat-group development comparison; not frozen final test",
+  "all_outer_heats": [
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02059",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "blind_labels_used": false
+}

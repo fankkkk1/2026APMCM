@@ -1,0 +1,111 @@
+{
+  "report": "题目分析报告.md",
+  "sha256": "0db1d3b286cdccdbb6b9b0f8455c84cdae61cfa4bb3b74d3649d4e4994c17e1b",
+  "builder_sha256": "cb295000a7d313b15f6322e5c56aa128d871f8fa41dd89330cfa89a33b6a6ad1",
+  "inputs": [
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\blind_candidates_v1\\prediction_summary.csv",
+      "sha256": "64e07fff8db46c13979a60ae1e9777a4c0f6e83fbe25ce58cb7dcbc7b35d40aa"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\blind_oxygen_v1\\prediction_summary.csv",
+      "sha256": "2539c3fedc8101ce177efd32c2666e1fa755417bc1125a093135a29cadec68ac"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\causal_coarse_v1\\macro_metrics.csv",
+      "sha256": "ffa6ea35fdaf68f6b508863bc1cec967d59ad1be4ead852ecc4dc022e7ea6d13"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\clock_expanded_v1\\macro_metrics.csv",
+      "sha256": "5e1191031d2d43f3d46ba43ab8d05e1b5d5a3d39126e41ba2fe1b63031f0365c"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\clock_expanded_v2\\choices.json",
+      "sha256": "1edf8f3f0ec15447099dde5b361e2b5fc39faaf23f46b2c9ccd41e5422c847b8"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\clock_expanded_v2\\macro_metrics.csv",
+      "sha256": "5e1191031d2d43f3d46ba43ab8d05e1b5d5a3d39126e41ba2fe1b63031f0365c"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\clock_expanded_v2\\run.json",
+      "sha256": "3700e93dab8f760e6feebbe37f06a328348aa43e79689ee1d3b49899d522f78d"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\common_horizon_v1\\macro_metrics.csv",
+      "sha256": "9929caa03f06ba09d954eecc1a325927e4b65a42fb9055a534a6b955071f1221"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\counter_nested_v1\\macro_metrics.csv",
+      "sha256": "21690578bab36e63ef39534c7e4082073cc9d7f9321515912a13ec34177bb9de"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\external_input_comparison.json",
+      "sha256": "ab9d6cf2d4e71b0f8fec51890a5be65ba038be433376fb835da236516e45bb32"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\featurebank93_v1\\macro_metrics.csv",
+      "sha256": "657a7aad6983b151a369ef42d9f0ea5fc1ecce891f141f257cd7e4e6c48eb2b2"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\fusion_fixed_v1\\macro_metrics.csv",
+      "sha256": "ca4c195ab4bb0e1c65007312cb51b76c9ae73f8552b2932926b9403fcc2e6310"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\gas_offline_v1\\integration_checks.csv",
+      "sha256": "2d754f3e91c9679ca1b90904a58c76e6ff1422417b333bc42ed770f40f890fda"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\gas_offline_v1\\macro_metrics.csv",
+      "sha256": "46abf9f97a7049616476660a65d5c089cc60677a8619b6197ba0269984132789"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\gas_offline_v1\\oxygen_relations.csv",
+      "sha256": "60f4e56b6fc710eb110acb65964f7652f9b6cf4c4fe58064a7d986f340f57310"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\gas_offline_v1\\stage_slopes.csv",
+      "sha256": "c96f2a0ca983a0ebaee20d601dcc2e7c45d96255af548c8f4f5262efa54aa401"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\onset_local_v1\\local_profile_summary.csv",
+      "sha256": "0d8e39152b71b6ebe39189a7b0f194edaaeacc13cfb5eb4ace1be0f84444bcbd"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\onset_local_v1\\onset_macro.csv",
+      "sha256": "a93644743e9e2dee95882277a6d25eda253cc02870b89d1b1ad663114d06bb2e"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\onset_local_v1\\onset_predictions.csv",
+      "sha256": "f2d396f82f003d2a41d504a1cc395b8be0780005e0d84e78fed8a3b28547b0cd"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\paired_heat_influence\\summary.json",
+      "sha256": "4d67aba1cdf42a50637f88377da5e1d63cfaabdb64e24222d3aac7a837271202"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\runtime_optical93_v1\\run.json",
+      "sha256": "43f8857ee6de12eadec4724cbbe65e60b578b5c07bfb8a649dd24af88c9fb537"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\saturation_budget_v1\\budget_metrics.csv",
+      "sha256": "f8eb584613974cc2b84ea844ea1adf21266de569a387940f702091ff29818050"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\saturation_locations.json",
+      "sha256": "b7eec1df78f588fe13b9c00f910829c20e53fc188feb6d459aeea4a4de26960c"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\spectral_blocks_v2\\artificial_clipping.json",
+      "sha256": "ee2c157e354f463d56efe530d51ba785ec755513d8d703b23c6bb49d5412ad31"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\spectral_blocks_v2\\fit_diagnostics.json",
+      "sha256": "42c0603e120e3ad73b334657af143ebb49eb8bac3f6f2a0056ba1f9d0ee29e1c"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_refinement_20261126_1011\\spectral_blocks_v2\\macro_metrics.csv",
+      "sha256": "31b12c415fc7fd93291b6f49c13323626c2d9fe0f06c85fc648812436181456a"
+    }
+  ]
+}

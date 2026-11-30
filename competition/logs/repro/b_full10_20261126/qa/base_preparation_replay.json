@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "method": "Current prepare_base replay with output destinations redirected; same input reads and numerical code. Per-figure contract writes suppressed; no original figures or records overwritten.",
+  "script_sha256": "88292f8c157e755c34be22bad30ee088fef735bb5faf181995a7fe438bd9df14",
+  "preparation_source": {
+    "path": "competition/src/b/full10/prepare_figures.py",
+    "sha256": "1fe9a30af2bbf0103a51ee5cc04d191f02c5de6d8e080984637a5a9fd9135f58"
+  },
+  "historical_execution_sha256": "18f1cc2a461454324957611ea8777760da4112431c9175f10a0d9804a4dedd06",
+  "historical_source_status": "Not retained as an exact source snapshot. This receipt verifies current reproducibility and saved data; it does not relabel the current source as that historical execution.",
+  "contracts": [
+    "result_q1_surfaces_1",
+    "result_q1_surfaces_2",
+    "raw_q1_native",
+    "process_q1_repair",
+    "result_q1_blocks",
+    "raw_q2_signals",
+    "process_q2_delay",
+    "result_q2_relations",
+    "raw_q3_domains",
+    "result_q2_six_6B03205",
+    "result_q2_six_6B03206",
+    "result_q2_six_6B03270",
+    "result_q2_six_6B03271",
+    "result_q2_six_6C02057",
+    "result_q2_six_6C02058",
+    "result_q2_six_6C02059",
+    "result_q2_six_6C02060",
+    "result_q2_six_6C02107",
+    "result_q2_six_6C02108"
+  ],
+  "data_checks": [
+    {
+      "saved_path": "competition/results/b_full10_20261126/figure_inputs/domains.csv",
+      "saved_sha256": "e0c2c03ceccbd1325581047fbd37b440b0561cb071709778eac8c0ba678e8000",
+      "replay_path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay/data/domains.csv",
+      "replay_sha256": "e0c2c03ceccbd1325581047fbd37b440b0561cb071709778eac8c0ba678e8000",
+      "rows": 10,
+      "columns": [
+        "attachment",
+        "heat",
+        "mean_q_m3_s",
+        "mean_log_brightness",
+        "cap_fraction"
+      ],
+      "comparison": "Exact parsed frame equality"
+    },
+    {
+      "saved_path": "competition/results/b_full10_20261126/figure_inputs/heat_summary.csv",
+      "saved_sha256": "9d91b046104b6d5ff277284f43087c99d8b2397b2715e72adf376aa4c6f60807",
+      "replay_path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay/data/heat_summary.csv",
+      "replay_sha256": "9d91b046104b6d5ff277284f43087c99d8b2397b2715e72adf376aa4c6f60807",
+      "rows": 10,
+      "columns": [
+        "attachment",
+        "heat",
+        "rows",
+        "end_s",
+        "start_nm",
+        "end_nm",
+        "flagged",
+        "fraction",
+        "capped",
+        "broad_rows"
+      ],
+      "comparison": "Exact parsed frame equality"
+    },
+    {
+      "saved_path": "competition/results/b_full10_20261126/figure_inputs/q1_blocks.csv",
+      "saved_sha256": "794a05330cf6838881d26bbeb8c1601201f97056abaf6823f8372e81422352af",
+      "replay_path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay/data/q1_blocks.csv",
+      "replay_sha256": "794a05330cf6838881d26bbeb8c1601201f97056abaf6823f8372e81422352af",
+      "rows": 60,
+      "columns": [
+        "heat",
+        "protocol",
+        "axis",
+        "method",
+        "scored",
+        "relative_l2",
+        "mae",
+        "rmse",
+        "cases",
+        "successful_cases",
+        "attachment"
+      ],
+      "comparison": "Exact parsed frame equality"
+    },
+    {
+      "saved_path": "competition/results/b_full10_20261126/figure_inputs/q2_local_delay.csv",
+      "saved_sha256": "500a55ddb505c7e145f2cde58cc15437a07841c13d43b589e457c6041f4d6226",
+      "replay_path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay/data/q2_local_delay.csv",
+      "replay_sha256": "500a55ddb505c7e145f2cde58cc15437a07841c13d43b589e457c6041f4d6226",
+      "rows": 20,
+      "columns": [
+        "heat",
+        "gas",
+        "linear_tau_s",
+        "quadratic_tau_s"
+      ],
+      "comparison": "Exact parsed frame equality"
+    },
+    {
+      "saved_path": "competition/results/b_full10_20261126/figure_inputs/q2_onset.csv",
+      "saved_sha256": "e844377fc4a9b325d005f643215f93ccc2ab7a814c5ac5358f75d551d31fb772",
+      "replay_path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay/data/q2_onset.csv",
+      "replay_sha256": "e844377fc4a9b325d005f643215f93ccc2ab7a814c5ac5358f75d551d31fb772",
+      "rows": 15,
+      "columns": [
+        "origin_s",
+        "threshold_m3_s",
+        "model",
+        "mae_s",
+        "max_abs_error_s",
+        "extrapolated_heats"
+      ],
+      "comparison": "Exact parsed frame equality"
+    },
+    {
+      "saved_path": "competition/results/b_full10_20261126/figure_inputs/spectral_examples.mat",
+      "saved_sha256": "58a229e89e36f182d550486cca1b7f1b5ae8e2c3fc5dcf0908536c0ca8613753",
+      "replay_path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay/data/spectral_examples.mat",
+      "replay_sha256": "4c37b50cb5b38d5fac1803cb6e2abb5970e9b66be9538216326be27d2032f7a6",
+      "variables": [
+        "cap_fraction_C",
+        "medianB",
+        "medianC",
+        "repair_clean",
+        "repair_raw",
+        "repair_t",
+        "repair_time",
+        "repair_wave",
+        "wB",
+        "wC"
+      ],
+      "comparison": "Exact array equality; MAT timestamp header excluded"
+    }
+  ]
+}

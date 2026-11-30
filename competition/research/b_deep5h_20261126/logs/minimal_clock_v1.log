@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "seconds": 53.17559379999875,
+  "source_sha256": "f089e4107e1b91cfc238b223624c6b3225659dab0a40cf9449ca39084fb7c006",
+  "real_heats": [
+    "6B03205",
+    "6B03206",
+    "6C02057",
+    "6C02059"
+  ],
+  "rows": 1338,
+  "dimensions": [
+    686,
+    688
+  ],
+  "candidates": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      10.0,
+      100.0
+    ],
+    [
+      30.0,
+      400.0
+    ]
+  ],
+  "constant_flow_analytic": true,
+  "plateau_first_hit": true,
+  "k0_no_inverse": true,
+  "missing_history_kept_nan": true,
+  "held_label_prediction_mutation_error": 0,
+  "future_prefix_clock_and_state_mutation_error": 0
+}

@@ -1,0 +1,227 @@
+{
+  "generator_sha256": "b70dfcd37aa4c3a4b8fd6c94032386a6091dab8ed0ae199f01fd01e8770744b2",
+  "files": [
+    {
+      "original": "competition/src/b/feasibility.py",
+      "original_sha256": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+      "adapted": "competition/src/b/full10/feasibility.py",
+      "adapted_sha256": "ffb7e816d08222a227d6639ab894bc8b3b5a9b4d5e2eb7b8487587017912c541",
+      "edits": [
+        {
+          "old": "parents[3]",
+          "new": "parents[4]",
+          "occurrences": 1
+        },
+        {
+          "old": "b_preparation_20261126\"",
+          "new": "b_full10_20261126\"",
+          "occurrences": 1
+        },
+        {
+          "old": "derived/B_2026\"",
+          "new": "derived/B_2026_updated_20261126\"",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_common.py",
+      "original_sha256": "d4134cfe1471261857dd09633e66efc20ceaf2059de6def9efcc84f879122de0",
+      "adapted": "competition/src/b/full10/refinement_common.py",
+      "adapted_sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb",
+      "edits": [
+        {
+          "old": "b_refinement_20261126_1011'",
+          "new": "b_full10_20261126'",
+          "occurrences": 1
+        },
+        {
+          "old": "        if h['heat']=='6B03205':continue\n",
+          "new": "",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_prediction.py",
+      "original_sha256": "ae173b3ea0a8e0769a4d35cc6f6eca93f9812deb80bfabc1f747330fbb013234",
+      "adapted": "competition/src/b/full10/refinement_prediction.py",
+      "adapted_sha256": "1aca5244f1f062e249914a754e9b86f10ce17f1fb23342f1269409d64c3a3a8d",
+      "edits": [
+        {
+          "old": "assert '6B03205' not in set(g) and ",
+          "new": "assert '6B03205' in set(g) and ",
+          "occurrences": 1
+        },
+        {
+          "old": "==11967",
+          "new": "==13446",
+          "occurrences": 1
+        },
+        {
+          "old": " for hh in heats if hh['heat']!='6B03205'",
+          "new": " for hh in heats",
+          "occurrences": 1
+        },
+        {
+          "old": "sorted(h['heat'] for h in heats if h['heat']!='6B03205')",
+          "new": "sorted(h['heat'] for h in heats)",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_featurebank.py",
+      "original_sha256": "6ccc1e4329d61a1426362b1c1e9e40020862425c0765d0ae92e7ca77baca8a42",
+      "adapted": "competition/src/b/full10/refinement_featurebank.py",
+      "adapted_sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d",
+      "edits": [
+        {
+          "old": "heats=[h for h in load_heats() if h['heat']!='6B03205']",
+          "new": "heats=load_heats()",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_fusion.py",
+      "original_sha256": "a596ff93dfb3692b0cac2d3c67d486650bcf9d247e9306e0456b4f8dd9fb5b03",
+      "adapted": "competition/src/b/full10/refinement_fusion.py",
+      "adapted_sha256": "54444579b6e0bd29b9b70395e37af97509f117a43f7f409eaba55a4923d007b0",
+      "edits": [
+        {
+          "old": "heats=[h for h in load_heats() if h['heat']!='6B03205']",
+          "new": "heats=load_heats()",
+          "occurrences": 1
+        },
+        {
+          "old": "assert len(training_heats)==8",
+          "new": "assert len(training_heats)==9",
+          "occurrences": 1
+        },
+        {
+          "old": "experts_mean19",
+          "new": "experts_mean17",
+          "occurrences": 2
+        },
+        {
+          "old": "rounds=19 if",
+          "new": "rounds=17 if",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_gas.py",
+      "original_sha256": "1342a321fdad69ad37bf4e770c3008d7b3e74eef1639b122928d8ff1a38451ae",
+      "adapted": "competition/src/b/full10/refinement_gas.py",
+      "adapted_sha256": "234310c6e869ee2b1a1ef8003c68cd7a8638a7d58ddeb1a2681deabd02b8f8f3",
+      "edits": [
+        {
+          "old": "        if h['heat']=='6B03205':continue\n",
+          "new": "",
+          "occurrences": 1
+        },
+        {
+          "old": "from refinement_counter import gap",
+          "new": "from refinement_counter import gap\nfrom gas_quality import clean_gas",
+          "occurrences": 1
+        },
+        {
+          "old": "hidden=gap(n,fraction);keep=~hidden",
+          "new": "hidden=gap(n,fraction);keep=~hidden\n                y_kept,_,_=clean_gas(t[keep],y[keep])",
+          "occurrences": 1
+        },
+        {
+          "old": "s=make_smoothing_spline(t[keep],y[keep])\n                notes.extend",
+          "new": "s=make_smoothing_spline(t[keep],y_kept)\n                notes.extend",
+          "occurrences": 1
+        },
+        {
+          "old": "np.interp(t[hidden],t[keep],y[keep])",
+          "new": "np.interp(t[hidden],t[keep],y_kept)",
+          "occurrences": 1
+        },
+        {
+          "old": "PchipInterpolator(t[keep],y[keep],extrapolate=False)(t[hidden])",
+          "new": "PchipInterpolator(t[keep],y_kept,extrapolate=False)(t[hidden])",
+          "occurrences": 1
+        },
+        {
+          "old": "s=make_smoothing_spline(t,y);g=np.maximum",
+          "new": "y_clean,_,_=clean_gas(t,y)\n            s=make_smoothing_spline(t,y_clean);g=np.maximum",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_counter.py",
+      "original_sha256": "246a8a928e8fb941c0343fd11f9bdc75a76d1af55a3db6725fd2e47d840faacf",
+      "adapted": "competition/src/b/full10/refinement_counter.py",
+      "adapted_sha256": "1fac46115dc957e472069e5c5b4e70b57125e05d3f994ee115a0b2bcc4d7ac7c",
+      "edits": []
+    },
+    {
+      "original": "competition/src/b/refinement_dynamics.py",
+      "original_sha256": "5a9d6cbb416b1859f0ab576e592e9eaff759319b4f055b388f8c875c925c9822",
+      "adapted": "competition/src/b/full10/refinement_dynamics.py",
+      "adapted_sha256": "b6b4bad60935ead39e5c34f1646b8c89a99fb8ae91ab711cb35ea8e434ebd9c7",
+      "edits": [
+        {
+          "old": "labeled=[h for h in heats if h['heat']!='6B03205']",
+          "new": "labeled=list(heats)",
+          "occurrences": 1
+        },
+        {
+          "old": "len(p)==405",
+          "new": "len(p)==450",
+          "occurrences": 1
+        },
+        {
+          "old": "set(x['heat'] for x in heats)-{'6B03205'}",
+          "new": "set(x['heat'] for x in heats)",
+          "occurrences": 1
+        },
+        {
+          "old": "        if h['heat']=='6B03205':continue\n",
+          "new": "",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_clock.py",
+      "original_sha256": "7e5c141500b5077f358f7710000b8ba18f9b84614d7141c636fc97cdadd44119",
+      "adapted": "competition/src/b/full10/refinement_clock.py",
+      "adapted_sha256": "2ebecf9db45950a68433699ec0468c885928fd0944c6e124e885df0e0c05249e",
+      "edits": []
+    },
+    {
+      "original": "competition/src/b/transport_clock_study.py",
+      "original_sha256": "7676e1979739b275eef5cf2ad56b7ea7598043399c9c11d98788175497ede899",
+      "adapted": "competition/src/b/full10/transport_clock_study.py",
+      "adapted_sha256": "cf656f260f230ce96f1d4406b1aa70bb7efb641b9ae0c16c8f19b260c4591109",
+      "edits": [
+        {
+          "old": "        if heat[\"heat\"]==CONFIG[\"blind_heat\"]:continue\n",
+          "new": "",
+          "occurrences": 1
+        }
+      ]
+    },
+    {
+      "original": "competition/src/b/refinement_spectra.py",
+      "original_sha256": "610f7332be633f5444c258d6d2576e582d3979edc1afe6398a7de6f3cd53cadc",
+      "adapted": "competition/src/b/full10/refinement_spectra.py",
+      "adapted_sha256": "aa674c607a1a4d79af7b75993fade5f41d16b72a9adffc8a8c3f6fa09ba95311",
+      "edits": []
+    },
+    {
+      "original": "competition/src/b/refinement_saturation_budget.py",
+      "original_sha256": "08d7497bb50947f3097ac0ff2649b8266d1ab64d9ff0f6e6015a5ac0b211e343",
+      "adapted": "competition/src/b/full10/refinement_saturation_budget.py",
+      "adapted_sha256": "d035e2e3a725b60e55e186d18cf260b6948f087ab4260a32917593bf44849ad7",
+      "edits": []
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "query": "linear programming optimization",
+  "cross_validated": [],
+  "openalex_only": [],
+  "anysearch_only": [
+    {
+      "title": "Linear Programming for Optimization",
+      "authors": [],
+      "year": 1947,
+      "citations": 0,
+      "doi": null,
+      "abstract": null,
+      "sources": [
+        "anysearch"
+      ],
+      "cross_validated": false,
+      "venue": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.30.7118"
+    },
+    {
+      "title": "Application of linear programming — a case study",
+      "authors": [],
+      "year": 2021,
+      "citations": 3,
+      "doi": "10.1080/02640828908723987",
+      "abstract": null,
+      "sources": [
+        "anysearch"
+      ],
+      "cross_validated": false,
+      "venue": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.1080/02640828908723987"
+    },
+    {
+      "title": "LINEAR PROGRAMMING WITH PYTHON AND PULP",
+      "authors": [],
+      "year": 2018,
+      "citations": 1,
+      "doi": "10.34218/ijierd.9.3.2018.001",
+      "abstract": null,
+      "sources": [
+        "anysearch"
+      ],
+      "cross_validated": false,
+      "venue": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.34218/ijierd.9.3.2018.001"
+    }
+  ],
+  "stats": {
+    "openalex_total": 0,
+    "anysearch_total": 10,
+    "cross_validated": 0,
+    "openalex_unique": 0,
+    "anysearch_unique": 10,
+    "filtered_irrelevant": 0,
+    "collapsed_duplicates": 0
+  },
+  "engine_health": {
+    "openalex": {
+      "status": "HTTP_ERROR",
+      "http_status": 429,
+      "api_key_configured": false
+    },
+    "anysearch": {
+      "status": "PASS",
+      "route": "academic.paper",
+      "parsed_records": 10,
+      "note": "Candidate metadata only. Verify authors/year/venue on DOI or publisher pages before citation."
+    }
+  },
+  "dual_engine_available": false,
+  "checked_at": "2026-11-17T19:48:00.706159+08:00"
+}

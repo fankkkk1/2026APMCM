@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "mode": "minimal",
+  "reader": "Private existing Excel instance; read-only; macros/links/recalculation disabled",
+  "source_workbooks_unchanged": true,
+  "heats": [
+    {
+      "heat": "6B03205",
+      "attachment": 1,
+      "raw_path": "competition/data/raw/B_2026_updated_20261126/Attachment 1. Heat No. 6B03205.xlsb",
+      "raw_sha256": "8c73aaefadb9c8d8c3f83b193d9b4583dcfdfb239446c69b7eacd4120820783c",
+      "npz_path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "npz_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 3033429,
+      "spectral_channels": 2047,
+      "frames": 1479
+    }
+  ],
+  "total_numeric_cells_checked": 3033429,
+  "script_sha256": "55aff0c9e7ed389eae624a5379671797554446fd1886dbfc842bdce70d479e40",
+  "elapsed_s": 5.856205199999749,
+  "scope": "Input fidelity audit, not model validation."
+}

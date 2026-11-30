@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "L001_cluster_coverage",
+  "question_ids": [
+    "learning_independent_unit_and_finite_groups"
+  ],
+  "figure_kind": "synthetic_simulation_comparison",
+  "research_question": "在给定正态构造下，忽略组内依赖及组数很少分别怎样影响区间覆盖？",
+  "supported_claim": "独立单位与有限样本区间构造有不同职责；结论限定于本构造。",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "无相关性的对照及仅10组的有限样本边界",
+      "evidence_description": "rho=0; all G and methods",
+      "source_ids": [
+        "cluster_main_run1"
+      ],
+      "transformation_ids": [
+        "saved_results_to_csv"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "中等相关时逐行与组级区间的区别",
+      "evidence_description": "rho=0.5; all G and methods",
+      "source_ids": [
+        "cluster_main_run1"
+      ],
+      "transformation_ids": [
+        "saved_results_to_csv"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "强相关条件下同一判断的适用边界",
+      "evidence_description": "rho=0.9; all G and methods",
+      "source_ids": [
+        "cluster_main_run1"
+      ],
+      "transformation_ids": [
+        "saved_results_to_csv"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "cluster_main_run1",
+      "path": "research/modeling_learning_20261123/experiments/results/cluster_main_run1/results.json",
+      "sha256": "959e24d58393a6f2e9fe484d7da2f31a01466908cacf91d00d7d8a9d44652166",
+      "source_reference": "Self-authored, pre-specified synthetic study; not real competition data",
+      "variables_and_units": {
+        "groups": "count",
+        "rho": "correlation",
+        "coverage": "fraction",
+        "mc_low_high": "95% Wilson interval for Monte Carlo coverage"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_results_to_csv",
+      "inputs": [
+        "research/modeling_learning_20261123/experiments/results/cluster_main_run1/results.json"
+      ],
+      "script": "research/modeling_learning_20261123/prepare_coverage_figure.py",
+      "script_sha256": "5616acd0563b7e3a5ba8859bedc34ef0cd2f66c8a06519e1df17500d440aa9ad",
+      "run_record": "prepared by this script; exact CLI recorded in task tool call",
+      "parameters": {
+        "methods": [
+          "iid_row_percentile",
+          "cluster_percentile",
+          "group_mean_t",
+          "known_variance_normal"
+        ],
+        "rows": 36
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No exclusions; 9 conditions x 4 methods = 36 rows",
+      "output_path": "research/modeling_learning_20261123/figures/coverage_v1/coverage_input.csv",
+      "output_sha256": "24874fdc1f702890e9d0bdba76832b43f54528139f5432098adbc06949065ca6"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": "research/modeling_learning_20261123/experiments/plot_cluster_coverage.m",
+    "script_sha256": "b3a69fdb9cab45df2d4ac020078304eef76742088368e276b03df6de56f0c2af",
+    "inputs": [
+      {
+        "path": "research/modeling_learning_20261123/figures/coverage_v1/coverage_input.csv",
+        "sha256": "24874fdc1f702890e9d0bdba76832b43f54528139f5432098adbc06949065ca6"
+      }
+    ],
+    "run_record": "research/modeling_learning_20261123/figures/coverage_v1/plot_run.json",
+    "target_width_mm": 180,
+    "target_height_mm": 88,
+    "font_names": [],
+    "minimum_font_size_pt": 8.5,
+    "script_snapshot": "research/modeling_learning_20261123/figures/coverage_v1/plot_cluster_coverage.m"
+  },
+  "exports": [],
+  "caption": {
+    "text": "图 L001 合成正态随机截距模型下的区间覆盖率。每组固定20行，独立组数为10、30、100；(a)ρ=0为独立行对照，(b)ρ=0.5与(c)ρ=0.9分别检查中等和较强组内依赖。每条件独立模拟2000次，两种percentile bootstrap每次均取1999个重抽样。点为包含总体均值0的比例，竖线为该覆盖率有限模拟估计的95% Wilson区间，不表示单次数据的抽样标准差或bootstrap区间；灰色虚线为名义0.95。横轴为对数刻度；连线只引导读取已测试组数，不推断中间取值。保留所有九条件及已知真实方差的理想正态参照，包括有限模拟偏离名义值的结果。数据纯属学习用合成构造，不是比赛成果。",
+    "uncertainty_definition": "95% Wilson intervals for finite Monte Carlo estimates of interval coverage",
+    "sample_size_and_replication_unit": "R=2000 independent simulated datasets per condition; G independent groups of 20 rows within each dataset",
+    "statistical_method": "No significance tests; binomial Wilson uncertainty for coverage proportion"
+  },
+  "manuscript_claims": [
+    {
+      "document": "research/modeling_learning_20261123/覆盖率模拟结果.md",
+      "kind": "learning_report_only",
+      "claim": "Methods differ under the specified cluster design; not a contest scientific conclusion."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Normal independent random intercepts; equal cluster size; target marginal mean=0",
+    "First simulation run retained completely; subsequent independent-seed confirmation is separate",
+    "No formal manuscript embedding in this task"
+  ],
+  "reviews": {
+    "data_consistency": "not_checked",
+    "automated_precheck": "not_checked",
+    "final_size_visual": "reviewed; content readable, actual physical size mismatches 180x88mm target",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "not_applicable_learning_report_no_formal_manuscript",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Default tight export cropped physical size: PNG approximately168.57x85.17mm; SVG/PDF169.69x86.08mm. Superseded by explicit-size iteration.",
+    "SVG glyphs are vector paths, not editable text; native FIG preserves source text."
+  ],
+  "learning_only": true,
+  "not_competition_evidence": true,
+  "iteration_status": "superseded_for_export_size_mismatch"
+}

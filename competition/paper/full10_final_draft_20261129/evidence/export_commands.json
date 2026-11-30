@@ -1,0 +1,77 @@
+[
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\paper_content.py",
+      "--name",
+      "Bapmcm26308942.docx"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\update_word_fields.py",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\anonymize_docx.py",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\export_docx_high_quality.py",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942_word_export.pdf"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\embed_matlab_figures.py",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942_word_export.pdf",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.pdf",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942_structure.json"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\validate_manuscript.py",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.pdf"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\office\\validate.py",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx"
+    ],
+    "returncode": 0
+  }
+]

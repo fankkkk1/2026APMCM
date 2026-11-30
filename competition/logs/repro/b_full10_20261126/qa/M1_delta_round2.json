@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_delta_receipt",
+  "gate": "M1_delta",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T07:56:04.979936+00:00",
+  "scope": "Revised complete-ten-heat execution contract; replacement-data and prelabel computations reuse unchanged independently verified hashes. This is a model-contract pass, not approval of new full10code, fit outputs or finalreport.",
+  "supersedes": {
+    "path": "competition/logs/repro/b_full10_20261126/qa/M1_delta_round1.json",
+    "sha256": "7ef3afb3da75a3dac6968a3898d77c7f217e737f16f3d23fd706fe1e2f432405"
+  },
+  "input_snapshots": [
+    {
+      "path": "competition/logs/repro/b_full10_20261126/model_contract.md",
+      "sha256": "6caaa0a8c1fa6e20f51793c02c9daa4d0e9413323a6e3560ba30a1cb042bc810"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/input_update_audit.json",
+      "sha256": "acefdc3a38917d7aed630ee3cbe7b0e33b870abb5487606d18a6f7c34923bc55"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/frozen_prelabel_scores.csv",
+      "sha256": "2eafdd73ca6eb592e32b14ac8512b509ced2a8187c8ed858d28150d4f45d4a2a"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/M1_delta_checks.json",
+      "sha256": "962d0c6e036453eedca1a3ff9e40178289c1d9e13aa78194c694d0349b7058f9"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/gas_quality_audit.json",
+      "sha256": "2842acb2b93b12db53cb25723756670fcabf6062008fd746bd66d5cd6607b7d4"
+    },
+    {
+      "path": "competition/src/b/full10/gas_quality.py",
+      "sha256": "48c2acca7f3732044ebe007335eedf359d150b40f1400d27f9c3497925a963d0"
+    },
+    {
+      "path": "competition/src/b/full10/audit_gas_quality.py",
+      "sha256": "e996574677fd524e7cb282fa7be69871d188a0a2c45344cd713d35379c24eb06"
+    }
+  ],
+  "closed_findings": [
+    {
+      "id": "M1D-P1-01",
+      "resolution": "Contract now defines21point median/MAD gas candidates with explicit floor/threshold,1–5point returning-pulse bracket/scale/endpoint tests, interpolation policy, sensitivity grid and audit, retaining unsupported steps/tails. Each heldgap is removed before all detection/scale/replacement calculations; raw heldtargets remain untouched. Q3 labels remain raw. Main audit states4candidatepoints and0acceptedrepairs without claiming absence of real errors."
+    }
+  ],
+  "confirmed": [
+    "Independent source/raw/NPZ field equality and original Table1 agreement from M1_delta_checks remain hash-valid.",
+    "All10heats have actual nonzero gas labels. Full/masked/commonhorizon counts13589/13446/12389 verified.",
+    "Ten outer LOHO train9 and traininggroups-only selection are explicit; macro versus pooled metrics and9expert budgets separated.",
+    "Q1/oxygen inheritance constrained to unchanged gas-independent inputs/operations; all gas-dependent fits/aggregates rerun on10.",
+    "Frozenprelabel evaluation retains all10candidates with unchanged original prediction hash, no refit and no posthoc bestwinner finaltest claim.",
+    "Synthetic step/impulse checks are implementation checks, not actual clean-gas accuracy."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "implementation_followup": [
+    "New full10pipeline requires separate P1 before scale-up, including causalfeatures, testheat exclusion, imports/paths, rawgas targets and gascleaning heldgap noninterference.",
+    "Persist candidateblock locations/retention reasons, not just counts/acceptedrepair rows, as required by the modelcontract; this is a newcode P1 item.",
+    "Fulloutputs, tenheat coverage, inheritedevidence ledger, MATLABfigures and detailedreport require P2 before delivery."
+  ]
+}

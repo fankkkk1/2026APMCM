@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "mode": "minimal",
+  "part": "all",
+  "elapsed_s": 30.661394700000073,
+  "records": [
+    {
+      "heat": "6B03205",
+      "input_path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "input_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+      "q1_proposed": 4,
+      "q1_adopted": 3,
+      "q1_capped": 0,
+      "q1_repaired_matrix_max_difference": 0.0,
+      "q2_counter_max_difference": 7.503331289626658e-12,
+      "q2_flow_max_difference": 1.9908519277578307e-12,
+      "q2_solver_status": 3,
+      "q2_irls_iterations": 2,
+      "q2_gases": [
+        {
+          "gas": "CO2",
+          "flow_max_difference": 3.552713678800501e-15,
+          "integral_max_difference": 1.8189894035458565e-12,
+          "independent_piecewise_polynomial_area_difference": 1.8189894035458565e-11
+        },
+        {
+          "gas": "CO",
+          "flow_max_difference": 7.105427357601002e-15,
+          "integral_max_difference": 3.637978807091713e-12,
+          "independent_piecewise_polynomial_area_difference": 4.3655745685100555e-11
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "script_sha256": "eba49461e7ca04e097b4cde1a6f6c5a69cefc70504b5a209f43d314993418965",
+  "boundary_source_sha256": "dd275056da12a21860d160e43e1e18f116dd0b052fd6e21592f7457affcf2ed3",
+  "scope": "Actual input refit/reconstruction reproduction and mathematical integration checks; no new field observations."
+}

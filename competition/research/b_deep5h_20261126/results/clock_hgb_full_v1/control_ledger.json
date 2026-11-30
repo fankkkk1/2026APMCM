@@ -1,0 +1,242 @@
+[
+  {
+    "held": "6B03205",
+    "training_heats": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9617,
+    "test_rows": 1168,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6B03206",
+    "training_heats": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9783,
+    "test_rows": 1002,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6B03270",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9683,
+    "test_rows": 1102,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6B03271",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9675,
+    "test_rows": 1110,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6C02057",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 10166,
+    "test_rows": 619,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6C02058",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9708,
+    "test_rows": 1077,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6C02059",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9516,
+    "test_rows": 1269,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6C02060",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "training_rows": 9699,
+    "test_rows": 1086,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6C02107",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "training_rows": 9616,
+    "test_rows": 1169,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  },
+  {
+    "held": "6C02108",
+    "training_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "training_rows": 9602,
+    "test_rows": 1183,
+    "zero_candidate": [
+      0.0,
+      0.0
+    ],
+    "zero_features": 686,
+    "oxygen_features": 1,
+    "configuration": {},
+    "receiving_support": "same complete candidate intersection"
+  }
+]

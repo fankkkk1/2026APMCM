@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": " XeTeX output 2026.11.24:1142",
+    "producer": "MiKTeX-dvipdfmx (20260404)",
+    "creationDate": "D:20261124114217+08'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "page_count": 6,
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "text": "Team # apmcm263XXXXX\n\n\n\n                 Team Number:   apmcm263XXXXX\n\n                    Problem Chosen:  A\n\n\n\n                           2026 APMCM summary sheet\n\napmcmthesis LATEX template is designed by https://www.latexstudio.net for http://www.\napmcm.org. The template is designed to let everyone focus on the content writing of the paper,\n\nwithout spending too much effort on the customization and adjustment of the format.\n    Note that users need to have some experience with LATEX, at least some of the features of com-\nmon macro packages, such as references, math formulas, image usage, list environment, etc. Tem-\n\nplates have added commonly used macros. Package, no additional user added.\n\n    This template is located on https://github.com/latexstudio/APMCMThesis. You can\n\nupdate files from the repository.\n\nKeywords: Keywords1  Keywords2  Keywords3"
+    },
+    {
+      "page": 2,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "text": "Team # apmcm263XXXXX\n\n\n                         Contents\n\n\n1. Introduction  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  1 . 1    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  1 . 2    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  1 . 3    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n2. The Description of the Problem  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  2 . 1 How do we approximate the whole course of ?  . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  2 . 2 How do we define the optimal configuration?  . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  2 . 3 The local optimization and the overall optimization . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  2 . 4 The differences in weights and sizes of . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  2 . 5 What if there is no data available?  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n3. Models  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n  3 . 1 Basic Model  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n       3 . 1 . 1 Terms, Definitions and Symbols  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n       3 . 1 . 2 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n       3 . 1 . 3 The Foundation of Model. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   1\n\n       3 . 1 . 4 Solution and Result . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n       3 . 1 . 5 Analysis of the Result  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n       3 . 1 . 6 Strength and Weakness  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n4. Conclusions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n  4 . 1 Conclusions of the problem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2\n\n  4 . 2 Methods used in our models  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n  4 . 3 Applications of our models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n5. Future Work . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n  5 . 1 Another model. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n       5 . 1 . 1 The limitations of queuing theory  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n       5 . 1 . 2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n       5 . 1 . 3  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n       5 . 1 . 4  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n6. References. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3\n\n7. Appendix. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   4"
+    },
+    {
+      "page": 3,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "text": "Team # apmcm263XXXXX                                                              Page 1 of 4\n\n\n                                 I. Introduction\n\n     In order to indicate the origin of problems, the following background is worth mentioning.\n\n\n1 . 1\n\n1 . 2\n\n1 . 3\n\n                   II. The Description of the Problem\n\n\n2 . 1 How do we approximate the whole course of ?\n\n   •\n\n   •\n\n   •\n\n\n2 . 2 How do we define the optimal configuration?\n\n     1) From the perspective of :\n\n     2) From the perspective of the :\n\n     3) Compromise:\n\n\n2 . 3 The local optimization and the overall optimization\n\n   •\n\n   •\n\n   • Virtually:\n\n\n2 . 4 The differences in weights and sizes of\n\n2 . 5 What if there is no data available?\n\n                                III. Models\n\n\n3 . 1 Basic Model\n\n3 . 1 . 1 Terms, Definitions and Symbols\n\n    The signs and definitions are mostly generated from queuing theory.\n\n\n3 . 1 . 2 Assumptions\n\n3 . 1 . 3 The Foundation of Model\n\n     1) The utility function"
+    },
+    {
+      "page": 4,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "text": "Team # apmcm263XXXXX                                                              Page 2 of 4\n\n\n\n   • The cost of :\n\n   • The loss of :\n\n   • The weight of each aspect:\n\n   • Compromise:\n\n\n\n\n\n                         Figure 1 UTF8gbsn 关注我们公众号，学习更多知识\n\n\n     3) The overall optimization and the local optimization\n\n   • The overall optimization:\n\n   • The local optimization:\n\n   • The optimal number of :\n\n\n3 . 1 . 4 Solution and Result\n\n     1) The solution of the integer programming: 2) Results:\n\n\n3 . 1 . 5 Analysis of the Result\n\n   • Local optimization and overall optimization:\n\n   • Sensitivity: The result is quite sensitive to the change of the three parameters\n\n   •\n\n   • Trend:\n\n   • Comparison:\n\n\n3 . 1 . 6 Strength and Weakness\n\nStrength: The Improved Model aims to make up for the neglect of . The result seems to declare that\n\n      this model is more reasonable than the Basic Model and much more effective than the existing\n\n     design.\n\nWeakness: Thus the model is still an approximate on a large scale. This has doomed to limit the\n\n     applications of it.\n\n\n                         IV. Conclusions\n\n\n4 . 1 Conclusions of the problem\n\n   •"
+    },
+    {
+      "page": 5,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "text": "Team # apmcm263XXXXX                                                              Page 3 of 4\n\n\n\n   •\n\n   •\n\n   •\n\n\n4 . 2 Methods used in our models\n\n   •\n\n   •\n\n   •\n\n   •\n\n\n4 . 3 Applications of our models\n\n   •\n\n   •\n\n   •\n\n   •\n\n\n                         V. Future Work\n\n\n5 . 1 Another model\n\n5 . 1 . 1 The limitations of queuing theory\n\n5 . 1 . 2\n\n5 . 1 . 3\n\n5 . 1 . 4\n\n                       VI. References\n\n[1] Author, Title, Place of Publication: Press, Year of publication.\n\n\n[2] author, paper name, magazine name, volume number: starting and ending page number, year\n\n    of publication.\n\n\n[3] author, resource title, web site, visit time (year, month, day).\n\n[4] LATEXUTF8gbsn 资源和技巧学习https://www.latexstudio.net\n\n[5] LATEXUTF8gbsn 问题交流网站https://wenda.latexstudio.net\n\n[6] UTF8gbsn 模板库维护https://github.com/latexstudio/APMCMThesis"
+    },
+    {
+      "page": 6,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "text": "Team # apmcm263XXXXX                                                              Page 4 of 4\n\n\n                        VII. Appendix\n\n\n\n                         Listing 1: The matlab Source code of Algorithm\n\nkk=2;[mdd,ndd]=size(dd);\n\nwhile ~isempty(V)\n\n[tmpd,j]=min(W(i,V));tmpj=V(j);\n\nfor k=2:ndd\n\n[tmp1,jj]=min(dd(1,k)+W(dd(2,k),V));\n\ntmp2=V(jj);tt(k-1,:)=[tmp1,tmp2,jj];\n\nend\n\ntmp=[tmpd,tmpj,j;tt];[tmp3,tmp4]=min(tmp(:,1));\n\nif tmp3==tmpd, ss(1:2,kk)=[i;tmp(tmp4,2)];\n\nelse,tmp5=find(ss(:,tmp4)~=0);tmp6=length(tmp5);\n\nif dd(2,tmp4)==ss(tmp6,tmp4)\n\nss(1:tmp6+1,kk)=[ss(tmp5,tmp4);tmp(tmp4,2)];\n\nelse, ss(1:3,kk)=[i;dd(2,tmp4);tmp(tmp4,2)];\n\nend;end\n\ndd=[dd,[tmp3;tmp(tmp4,2)]];V(tmp(tmp4,3))=[];\n\n[mdd,ndd]=size(dd);kk=kk+1;\n\nend; S=ss; D=dd(1,:);\n\n\n\n                                 Listing 2: The lingo source code\n\nkk=2;\n\n[mdd,ndd]=size(dd);\n\nwhile ~isempty(V)\n\n   [tmpd,j]=min(W(i,V));tmpj=V(j);\n\nfor k=2:ndd\n\n   [tmp1,jj]=min(dd(1,k)+W(dd(2,k),V));\n\n   tmp2=V(jj);tt(k-1,:)=[tmp1,tmp2,jj];\n\nend\n\n   tmp=[tmpd,tmpj,j;tt];[tmp3,tmp4]=min(tmp(:,1));\n\nif tmp3==tmpd, ss(1:2,kk)=[i;tmp(tmp4,2)];\n\nelse,tmp5=find(ss(:,tmp4)~=0);tmp6=length(tmp5);\n\nif dd(2,tmp4)==ss(tmp6,tmp4)\n\n   ss(1:tmp6+1,kk)=[ss(tmp5,tmp4);tmp(tmp4,2)];\n\nelse, ss(1:3,kk)=[i;dd(2,tmp4);tmp(tmp4,2)];\n\nend;\n\nend\n\n   dd=[dd,[tmp3;tmp(tmp4,2)]];V(tmp(tmp4,3))=[];\n\n   [mdd,ndd]=size(dd);\n\n   kk=kk+1;\n\nend;\n\nS=ss;\n\nD=dd(1,:);"
+    }
+  ]
+}

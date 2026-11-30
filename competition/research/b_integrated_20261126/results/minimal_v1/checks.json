@@ -1,0 +1,49 @@
+{
+  "status": "PASS_AUTHOR_MINIMAL",
+  "seconds": 3.758895100000018,
+  "rows": 1444,
+  "heats": 4,
+  "max_iter": 20,
+  "label_mutation_max_difference": 0.0,
+  "independent_single_gas_max_difference": 0.0,
+  "causal_prefix": [
+    {
+      "heat": "6B03205",
+      "last_prefix_s": 50.0,
+      "maximum_difference": 0.0
+    },
+    {
+      "heat": "6B03206",
+      "last_prefix_s": 50.0,
+      "maximum_difference": 0.0
+    },
+    {
+      "heat": "6C02057",
+      "last_prefix_s": 50.0,
+      "maximum_difference": 0.0
+    },
+    {
+      "heat": "6C02059",
+      "last_prefix_s": 50.0,
+      "maximum_difference": 0.0
+    }
+  ],
+  "columns": {
+    "C_brightness5": [
+      "C/1000",
+      "bEMA4",
+      "bEMA20",
+      "bEMA60",
+      "bEMA20_running_drop"
+    ],
+    "fusion_brightness6": [
+      "bEMA4",
+      "bEMA20",
+      "bEMA60",
+      "bEMA20_running_drop",
+      "C/1000",
+      "q10/10"
+    ]
+  },
+  "source_sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+}

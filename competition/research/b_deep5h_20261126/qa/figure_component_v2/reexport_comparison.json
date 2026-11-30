@@ -1,0 +1,77 @@
+{
+  "native_changed": [
+    "raw_q1_coherent_change.fig"
+  ],
+  "pdf_preview_comparisons": [
+    {
+      "figure": "flow_overall_model_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "process_q1_gain_stress_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "process_q2_regularization_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "process_q3_representation_controls_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "process_q3_residual_change_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "raw_q1_coherent_change_pdf150",
+      "equal": false,
+      "max_pixel_diff": 255
+    },
+    {
+      "figure": "raw_q2_tail_events_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "raw_q3_band_boundaries_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "result_q1_gap_scale_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "result_q1_lowrank_blocks_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "result_q2_curvature_limits_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "result_q3_axis_jitter_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "result_q3_cross_domain_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    },
+    {
+      "figure": "result_q3_information_blocks_pdf150",
+      "equal": true,
+      "max_pixel_diff": 0
+    }
+  ]
+}

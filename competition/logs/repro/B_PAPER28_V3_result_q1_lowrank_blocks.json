@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER28_V3_result_q1_lowrank_blocks",
+  "question_ids": [
+    "q1"
+  ],
+  "figure_kind": "result",
+  "research_question": "Whole-frame missing blocks at actual frame counts; Spectral gaps at actual channel counts; Paired boundary injection recalls; Proposal and adopted boundary/interior counts",
+  "supported_claim": "Q1 validation at the actual tested gap lengths. (a) Time gaps; (b) spectral gaps. Curves average within heat and then equally across ten heats. (c) Coincident proposal/final recall on 960 paired boundary perturbations, 320 per multiplier. (d) Boundary/interior counts: 53 proposals and 46 adopted repairs. Seven vetoed proposals retain their records. Injection references are not natural clean truth.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "Whole-frame missing blocks at actual frame counts",
+      "evidence_description": "Whole-frame missing blocks at actual frame counts",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "Spectral gaps at actual channel counts",
+      "evidence_description": "Spectral gaps at actual channel counts",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "Paired boundary injection recalls",
+      "evidence_description": "Paired boundary injection recalls",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "Proposal and adopted boundary/interior counts",
+      "evidence_description": "Proposal and adopted boundary/interior counts",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/research/b_deep5h_20261126/results/lowrank_blocks_v1/by_heat.csv",
+      "sha256": "2e11bba9a067e052c710d5dccc24f70dc43d91fa583987d3d25007061a8eac48",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition/paper/full10_third_draft_20261128/figure_inputs/q1_ridge_by_heat.csv",
+      "sha256": "27f5eb1c2c4a5bf775164fcfac3cf7d944259d9f4e152123c7349738c0bc704c",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    },
+    {
+      "source_id": "s3",
+      "path": "competition/paper/full10_third_draft_20261128/figure_inputs/q1_consensus_injection_macro.csv",
+      "sha256": "cce20673c2718699b8906939672e68665df204c08827fea140f3877c317ca6ad",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    },
+    {
+      "source_id": "s4",
+      "path": "competition/paper/full10_third_draft_20261128/results/q1_resolution_by_heat.csv",
+      "sha256": "1ed6918027999184ce6ab0a10c98e5d03a8b3e632f661b5d90e3064f4cc46fd4",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "script": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+      "script_sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+      "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_q1_styles.log",
+      "run_record_sha256": "794c0e8d5030c721f04a24c4f2a46a73488290aaedc322e5dc5049fca387c9d5",
+      "random_seed": null,
+      "parameters": {
+        "panels": [
+          "Whole-frame missing blocks at actual frame counts",
+          "Spectral gaps at actual channel counts",
+          "Paired boundary injection recalls",
+          "Proposal and adopted boundary/interior counts"
+        ],
+        "model_refit": false
+      },
+      "exclusions_and_counts": "All ten heats retained in primary comparisons; only the explicitly labeled A1/A5 example panels select two heats. No statistical interval added.",
+      "output_path": "competition/figures/full10_third_paper_20261128/result_q1_lowrank_blocks.png",
+      "output_sha256": "6789c42ca1938c6948c08b3ac5fa21aa58aa7e05cf8873ebc90a9865d0799511"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+    "script_sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+    "inputs": [
+      "competition/research/b_deep5h_20261126/results/lowrank_blocks_v1/by_heat.csv",
+      "competition/paper/full10_third_draft_20261128/figure_inputs/q1_ridge_by_heat.csv",
+      "competition/paper/full10_third_draft_20261128/figure_inputs/q1_consensus_injection_macro.csv",
+      "competition/paper/full10_third_draft_20261128/results/q1_resolution_by_heat.csv"
+    ],
+    "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_q1_styles.log",
+    "target_width_mm": 146,
+    "target_height_mm": 112,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5,
+    "run_record_sha256": "794c0e8d5030c721f04a24c4f2a46a73488290aaedc322e5dc5049fca387c9d5",
+    "actual_executed_script": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+    "actual_executed_script_sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+    "revision_scope": "Two final local corrections change only count labels and example-axis positions/ticks; frozen input and metric arrays are unchanged."
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_lowrank_blocks.png",
+      "sha256": "6789c42ca1938c6948c08b3ac5fa21aa58aa7e05cf8873ebc90a9865d0799511",
+      "width_mm": 146.05029210058422,
+      "height_mm": 112.01422402844806,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_lowrank_blocks.svg",
+      "sha256": "5059bba7c3dd552c95373c7ca2cbc28db2026d89d5cd8c537978576577f7ae07",
+      "width_mm": 146.05029210058422,
+      "height_mm": 112.01422402844806,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_lowrank_blocks.pdf",
+      "sha256": "aef5b65bc174398b4f0f767242620af30ab4109117c1b966fea4745fd5a8350e",
+      "width_mm": 146.05029210058422,
+      "height_mm": 112.01422402844806,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_third_paper_20261128/result_q1_lowrank_blocks.fig",
+      "sha256": "4da650668a727f1cc0d133a8ee90377942b485679ea30f4c805ce013c3a6af0f",
+      "width_mm": 146.05029210058422,
+      "height_mm": 112.01422402844806,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Q1 validation at the actual tested gap lengths. (a) Time gaps; (b) spectral gaps. Curves average within heat and then equally across ten heats. (c) Coincident proposal/final recall on 960 paired boundary perturbations, 320 per multiplier. (d) Boundary/interior counts: 53 proposals and 46 adopted repairs. Seven vetoed proposals retain their records. Injection references are not natural clean truth.",
+    "uncertainty_definition": "No confidence interval; near-optima are discrete objective diagnostics.",
+    "sample_size_and_replication_unit": "Heat is the transfer and equal-weight aggregation unit; sampled frames are correlated.",
+    "statistical_method": "Frozen paired comparisons and native-coordinate visualization as stated in caption and MATLAB source."
+  },
+  "manuscript_claims": [
+    {
+      "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+      "figure_number": 6,
+      "actual_pdf_pages": [
+        11
+      ],
+      "claim": "Q1 validation at the actual tested gap lengths. (a) Time gaps; (b) spectral gaps. Curves average within heat and then equally across ten heats. (c) Coincident proposal/final recall on 960 paired boundary perturbations, 320 per multiplier. (d) Boundary/interior counts: 53 proposals and 46 adopted repairs. Seven vetoed proposals retain their records. Injection references are not natural clean truth."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Developmental reuse of ten heats; no independent external test or invented confidence interval.",
+    "Recorded-domain spectra do not infer uncapped peak heights.",
+    "Clock and lead diagnostics retain their explicitly different companion-model identities."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_P2",
+    "automated_precheck": "PASS_WITH_DOCUMENTED_WARNINGS",
+    "final_size_visual": "PENDING_FINAL_PAGE_REVIEW",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING_EXPORT",
+    "records": [
+      {
+        "checked_at_utc": "2026-11-28T01:25:09.976050+00:00",
+        "method": "Actual PNG/PDF checker; automatic format checks do not establish visual/scientific correctness.",
+        "evidence": "competition/paper/full10_third_draft_20261128/qa/figure_format_checks.json"
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation": {
+    "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_preparation.json",
+    "sha256": "81cf31bf3525e65aa20d7523e2a42189125dc56ec037f77bce270bdafeeec4dc",
+    "script": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+    "script_sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+    "upstream_saved_preparation": "competition/paper/full10_third_draft_20261128/figure_inputs/preparation.json",
+    "role": "Plot-ready arrays and their bound original/result sources. The drawing itself does not fit a model."
+  },
+  "manuscript_embedding": {
+    "width_mm": 146,
+    "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+    "pdf": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.pdf",
+    "pdf_sha256": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+    "actual_pdf_pages": [
+      11
+    ],
+    "source_png_sha256": "6789c42ca1938c6948c08b3ac5fa21aa58aa7e05cf8873ebc90a9865d0799511",
+    "lossless_pixel_report": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.fidelity.json"
+  }
+}

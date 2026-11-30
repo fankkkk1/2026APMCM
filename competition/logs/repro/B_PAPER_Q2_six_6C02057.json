@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER_Q2_six_6C02057",
+  "question_ids": [
+    "Q2"
+  ],
+  "figure_kind": "reconstruction",
+  "research_question": "What are the six receiver-time curves for heat 6C02057?",
+  "supported_claim": "Descriptive paper display; interpretation and limits in caption",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "instantaneous supply",
+      "evidence_description": "oxygen q",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "cumulative supply",
+      "evidence_description": "oxygen C",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "gas flow",
+      "evidence_description": "CO2",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "gas flow",
+      "evidence_description": "CO",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "e",
+      "evidence_role": "gas window integral",
+      "evidence_description": "CO2 integral",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "f",
+      "evidence_role": "gas window integral",
+      "evidence_description": "CO integral",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/logs/repro/b_refinement_20261126_1011/gas_offline_v1/offline_signals.csv",
+      "sha256": "ba202a5dc4afc271045b11a82c5e880d19a4a440aba9609eb543e2f59ed399f0",
+      "source_reference": "Original study data or frozen experimental outputs",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded instrument scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_display",
+      "script": "competition/src/b/paper_figure_data.py",
+      "script_sha256": "1a62df589f20555d07abaaa9853ce7704a3a39259e2825f100beffd2bb54309e",
+      "parameters": {
+        "Q1_display_strides": [
+          5,
+          8
+        ],
+        "Q2_all_original_times": true,
+        "blind_candidates": "three full-training row-weighted H0"
+      },
+      "run_record": "competition/paper/first_draft_20261126/figure_data_run.json"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": "competition/src/b/plot_first_paper.m",
+    "script_sha256": "1862403ada1eaa3a643ddd1e846e1e50efda897952874c2a863f2ba93d73e007",
+    "inputs": [
+      "competition/logs/repro/b_refinement_20261126_1011/gas_offline_v1/offline_signals.csv"
+    ],
+    "run_record": "competition/paper/first_draft_20261126/matlab_figures_v3.log",
+    "target_width_mm": 160,
+    "target_height_mm": 125,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/first_draft_20261126/Q2_six_6C02057.png",
+      "sha256": "b82dd7f1491841dede4f9fa93144531ca058fde3e9e1c2832148a62547720aa5",
+      "pixels": [
+        1890,
+        1477
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/first_draft_20261126/Q2_six_6C02057.svg",
+      "sha256": "3017e822a25e518bba52c3ccfc8765730c09708482c0b1ea61578162436490c9"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/first_draft_20261126/Q2_six_6C02057.pdf",
+      "sha256": "d03be1d2db3054202e7665071076b3b3d4c1f801bad952e6149b65869e961ab0"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/first_draft_20261126/Q2_six_6C02057.fig",
+      "sha256": "75de9bace40b0a7557bb78fe9a3a1348d85e40da531a184e79022ce6e1b2bf8e"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/first_draft_20261126/_qa/Q2_six_6C02057_grayscale.png",
+      "sha256": "4b55a235ce57d1f149a29a91e3e8089f49a52658217a3568ccf2200d754a6f5a"
+    }
+  ],
+  "caption": {
+    "text": "Six corresponding curves for the high-flow heat 6C02057. The dashed vertical line at 376.0 s marks the start of the separate quality-exclusion scenario; the displayed primary reconstruction retains the complete tail. Continued oxygen accumulation prevents identifying this event as the end of blowing from the gas drop alone.",
+    "uncertainty_definition": "None; no calibrated intervals",
+    "sample_size_and_replication_unit": "Ten heat-specific surfaces, nine labeled heats or one blind heat as applicable",
+    "statistical_method": null
+  },
+  "manuscript_claims": [
+    {
+      "figure_number": 6,
+      "manuscript": "manuscript_v1.docx",
+      "embedded_width_cm": 16
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 clean-signal and cap peak truth unavailable",
+    "Q2 time axis is the receiving sensor clock",
+    "Blind model spread is not a prediction interval"
+  ],
+  "reviews": {
+    "data_consistency": "PASS for saved data selection; Q1 cleaning independently checked in qa/P1_figure_data.json",
+    "automated_precheck": "PASS at MATLAB export; dense-surface vector-output performance warning recorded separately",
+    "final_size_visual": "PENDING",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final embedded-page visual acceptance pending"
+  ]
+}

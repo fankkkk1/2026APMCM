@@ -1,0 +1,41 @@
+{
+  "original": "competition\\src\\b\\full10\\render_report.py",
+  "original_sha256": "979b3915894eabecee201e16d79a7d2eb54b2ada63390d383b55a418a17a8d8b",
+  "driver": "competition\\research\\b_deep5h_20261126\\logs\\render_driver_checkpoint_v1.py",
+  "driver_sha256": "62de0a3a54641939b860c9f5daf9e5c43f4e5fd3898d16dc945a68dbb961f44a",
+  "replacements": [
+    {
+      "old": "from refinement_common import ROOT,LOG,save,digest",
+      "new": "from common import ROOT as PARENT_ROOT,STAGE,save,digest\nROOT=STAGE\nLOG=STAGE/'logs'",
+      "count": 1
+    },
+    {
+      "old": "PANDOC=ROOT/",
+      "new": "PANDOC=PARENT_ROOT/",
+      "count": 1
+    },
+    {
+      "old": "OUT=ROOT/'competition/results/b_full10_20261126'",
+      "new": "OUT=STAGE/'results/reports'",
+      "count": 1
+    },
+    {
+      "old": "[('题目分析报告.md','B_full10_detailed_solution'),('术语表格.md','B_full10_notation')]",
+      "new": "[('第一批研究检查点.md', 'B_research_checkpoint')]",
+      "count": 1
+    },
+    {
+      "old": "if name=='题目分析报告.md':",
+      "new": "if True:",
+      "count": 1
+    },
+    {
+      "old": "'fontsize=10pt'",
+      "new": "'fontsize=11pt'",
+      "count": 1
+    }
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\logs\\render_driver_checkpoint_v1.py\", line 45, in <module>\n    p=argparse.ArgumentParser();p.add_argument('--version',default='v1');a=p.parse_args();render(a.version)\n                                                                                          ^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\logs\\render_driver_checkpoint_v1.py\", line 42, in render\n    if r.returncode!=0 or 'Missing character' in r.stderr:raise RuntimeError(rec)\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: {'source': '第一批研究检查点.md', 'source_sha256': 'd823b1e86a65b6a80c100d16384b5f190acd1becfd5bd73791fcc81c3f10065f', 'derived': 'logs/B_research_checkpoint_checkpoint_v1.md', 'derived_sha256': '8591a58b1fb153e2a9a465423327a91082b7a0d0c7eb23a52b3f942a5fcfd9e5', 'command': ['C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\.venv\\\\Lib\\\\site-packages\\\\pypandoc\\\\files\\\\pandoc.exe', 'C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\competition\\\\research\\\\b_deep5h_20261126\\\\logs\\\\B_research_checkpoint_checkpoint_v1.md', '--standalone', '--pdf-engine=E:\\\\texlive\\\\2023\\\\bin\\\\windows\\\\xelatex.exe', '-H', 'C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\competition\\\\research\\\\b_deep5h_20261126\\\\logs\\\\typeset_header.tex', '-V', 'mainfont=Calibri', '-V', 'CJKmainfont=Microsoft YaHei', '-V', 'geometry:margin=15mm', '-V', 'papersize=a4', '-V', 'fontsize=11pt', '-o', 'C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\competition\\\\research\\\\b_deep5h_20261126\\\\results\\\\reports\\\\B_research_checkpoint_checkpoint_v1.pdf'], 'returncode': 0, 'stdout': '', 'stderr': '[WARNING] Missing character: There is no ∈ (U+2208) (U+2208) in font Calibri/OT:script=latn;langua\\n', 'figures': 8, 'short_tables': 8, 'output': 'results/reports/B_research_checkpoint_checkpoint_v1.pdf', 'output_sha256': '365520c17447c9bb330670b2d31e86efea469679107b196e8797c9531f39fe0e', 'pages': 9}\n"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "synthetic_implementation_checks": {
+    "persistent_step_unchanged": true,
+    "positive_and_negative_two_frame_impulses_repaired": true
+  },
+  "main_repaired_points": 0,
+  "primary_threshold": 6,
+  "primary_scale_floor_m3_s": 0.05,
+  "statement": "Rule-defined candidates, not error truth; preserve long/broad steps and both questioned tails. Q3 labels remain raw.",
+  "script_sha256": "515017b30136b3e4f15277c4effe1fca9c9fc5c753569a2033b59ad452a9e7cf",
+  "helper_sha256": "48c2acca7f3732044ebe007335eedf359d150b40f1400d27f9c3497925a963d0"
+}

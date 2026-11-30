@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "max_iter": 2000,
+  "selected_components": 24,
+  "inner": [
+    {
+      "components": 4,
+      "inner_macro_scaled_mae": 0.7301089235620017
+    },
+    {
+      "components": 8,
+      "inner_macro_scaled_mae": 0.7147574821841549
+    },
+    {
+      "components": 12,
+      "inner_macro_scaled_mae": 0.6879539069014082
+    },
+    {
+      "components": 24,
+      "inner_macro_scaled_mae": 0.6771707456662385
+    }
+  ],
+  "warnings": [],
+  "outer_iterations": [
+    4,
+    8,
+    5,
+    8,
+    6,
+    7,
+    4,
+    6,
+    5,
+    5,
+    6,
+    4,
+    6,
+    4,
+    4,
+    11,
+    5,
+    15,
+    17,
+    6,
+    9,
+    14,
+    10,
+    11
+  ],
+  "metrics": [
+    {
+      "gas": "CO2",
+      "n": 1461,
+      "mae": 2.3357313532366684,
+      "rmse": 3.033316756722973,
+      "r2": 0.6605609590312107,
+      "negative_before_map_fraction": 0.0027378507871321013,
+      "observed_integral_m3": 10353.295000000002,
+      "predicted_integral_m3": 10936.924719741179
+    },
+    {
+      "gas": "CO",
+      "n": 1461,
+      "mae": 6.611507866459765,
+      "rmse": 8.394251689512595,
+      "r2": 0.721084558130856,
+      "negative_before_map_fraction": 0.03627652292950034,
+      "observed_integral_m3": 19304.11,
+      "predicted_integral_m3": 19395.24490588881
+    }
+  ],
+  "max_abs_raw_prediction_change": 7.105427357601002e-15,
+  "code_sha256": "ad5ecc7db5befa98935d4852f3e12e92a3709f96a6302553698d7658413e8374",
+  "scope": "Numerical warning recheck of one predefined affected development fold; no new model design"
+}

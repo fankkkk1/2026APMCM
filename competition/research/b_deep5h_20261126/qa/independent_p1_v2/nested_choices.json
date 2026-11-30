@@ -1,0 +1,554 @@
+[
+  {
+    "H": 0,
+    "held": "6B03205",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.17612498998641968,
+          1.0279593467712402,
+          0.07685531303286552,
+          0.05
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03206",
+          "6C02057",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.17612498998641968,
+          1.0279593467712402,
+          0.07685531303286552,
+          0.05
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03206",
+          "6C02057",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 0,
+    "held": "6B03206",
+    "alpha": [
+      0.0,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.17227499932050705,
+          1.7270644903182983,
+          0.09927540551871061,
+          0.07896143198013306
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6C02057",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.17227499932050705,
+          1.7270644903182983,
+          0.09927540551871061,
+          0.07896143198013306
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03205",
+          "6C02057",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 0,
+    "held": "6C02057",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 0.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 120,
+        "scale": [
+          0.1140500083565712,
+          0.9696705341339111,
+          0.05913872178643942,
+          0.05055699497461319
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 0.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 120,
+        "scale": [
+          0.1140500083565712,
+          0.9696705341339111,
+          0.05913872178643942,
+          0.05055699497461319
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 0,
+    "held": "6C02059",
+    "alpha": [
+      0.0,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.11777500063180923,
+          1.4232311248779297,
+          0.09425967000424862,
+          0.08121231570839882
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02057"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.11777500063180923,
+          1.4232311248779297,
+          0.09425967000424862,
+          0.08121231570839882
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02057"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 20,
+    "held": "6B03205",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.26625002175569534,
+          1.2859752178192139,
+          0.09615448117256165,
+          0.05
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03206",
+          "6C02057",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.26625002175569534,
+          1.2859752178192139,
+          0.09615448117256165,
+          0.05
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03206",
+          "6C02057",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 20,
+    "held": "6B03206",
+    "alpha": [
+      0.0,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.26512501388788223,
+          1.9696258306503296,
+          0.1035352386534214,
+          0.08556032180786133
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6C02057",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.26512501388788223,
+          1.9696258306503296,
+          0.1035352386534214,
+          0.08556032180786133
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03205",
+          "6C02057",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 20,
+    "held": "6C02057",
+    "alpha": [
+      0.0,
+      0.1
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 0.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 122,
+        "scale": [
+          0.20969998836517334,
+          0.9051175117492676,
+          0.05207088333554566,
+          0.06082385033369064
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 0.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 122,
+        "scale": [
+          0.20969998836517334,
+          0.9051175117492676,
+          0.05207088333554566,
+          0.06082385033369064
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 20,
+    "held": "6C02059",
+    "alpha": [
+      0.0,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.20604999363422394,
+          1.973052978515625,
+          0.08526643691584468,
+          0.08121231570839882
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02057"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.20604999363422394,
+          1.973052978515625,
+          0.08526643691584468,
+          0.08121231570839882
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02057"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 60,
+    "held": "6B03205",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.3314499780535698,
+          1.396423101425171,
+          0.05784106720238924,
+          0.05
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03206",
+          "6C02057",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.3314499780535698,
+          1.396423101425171,
+          0.05784106720238924,
+          0.05
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03206",
+          "6C02057",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 60,
+    "held": "6B03206",
+    "alpha": [
+      0.1,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.3328999876976013,
+          2.1172783374786377,
+          0.05952855970826931,
+          0.14690153300762177
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6C02057",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.3328999876976013,
+          2.1172783374786377,
+          0.05952855970826931,
+          0.14690153300762177
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03205",
+          "6C02057",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 60,
+    "held": "6C02057",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 0.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 106,
+        "scale": [
+          0.054350003600120544,
+          1.1648998260498047,
+          0.05,
+          0.12937139719724655
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02059"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 0.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 106,
+        "scale": [
+          0.054350003600120544,
+          1.1648998260498047,
+          0.05,
+          0.12937139719724655
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02059"
+        ]
+      }
+    ]
+  },
+  {
+    "H": 60,
+    "held": "6C02059",
+    "alpha": [
+      0.0,
+      0.5
+    ],
+    "gating_selected": [
+      {
+        "gas": "CO2",
+        "beta": 1.0,
+        "bandwidth": "uniform",
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.2968750149011612,
+          2.1172783374786377,
+          0.05783195816911757,
+          0.131272841244936
+        ],
+        "weight_sum_error": 0.0,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02057"
+        ]
+      },
+      {
+        "gas": "CO",
+        "beta": 1.0,
+        "bandwidth": 0.5,
+        "unsupported_test_rows": 0,
+        "scale": [
+          0.2968750149011612,
+          2.1172783374786377,
+          0.05783195816911757,
+          0.131272841244936
+        ],
+        "weight_sum_error": 2.220446049250313e-16,
+        "source_heats": [
+          "6B03205",
+          "6B03206",
+          "6C02057"
+        ]
+      }
+    ]
+  }
+]

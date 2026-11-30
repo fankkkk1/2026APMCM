@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_clock_responder_delta_receipt",
+  "gate": "M1_deltaD",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T11:49:45.380595+00:00",
+  "scope": "Contract-only review of the newly redefined optional D clock-responder study. Does not reopen ABC, certify a new HGB implementation, sign numerical/visual P2, or authorize an unreviewed filter-simulation sweep. D was previously deferred; only this new frozen contract is in scope.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "input_contract": {
+    "path": "competition/research/b_deep5h_20261126/时钟响应器增量合同.md",
+    "sha256": "eab488b72f50980d4c4b76888f5a36d032c849dedb576f2e00a6a9c3bd553b4d"
+  },
+  "preserved_snapshot": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_deltaD_contract_snapshot.md",
+    "sha256": "eab488b72f50980d4c4b76888f5a36d032c849dedb576f2e00a6a9c3bd553b4d"
+  },
+  "confirmed": [
+    "Exactly24 clock candidates reuse the accepted parent grid tau0={0,10,20,30}s and k={0,50,100,150,250,400}m3. Each heat forms its own common sufficient-history receiver support from its inputs only; no label or other-heat support trims training.",
+    "Current raw counters were independently checked: all ten are already nondecreasing, so the causal running maximum equals raw C exactly. Using the frozen helpers, all10785 receiving heat/time keys and gas labels equal the accepted clock_expanded_v2 zero-clock rows. Per-heat support metadata agrees exactly.",
+    "The source-time inverse has explicit first-hit plateau and subsequent-rise bracketing, k=0 special case, missing-history NaNs and available optical interpolation frames no later than receipt decision v. It is a prediction mapping available at v, not knowledge available at source time u.",
+    "The actual instantaneous spectral state has686float32 columns, not93. Adding receiver raw C/1000 and q10/10 gives688. The optical_state, first-hit, sampling, assembly and base_spectral_features function ASTs equal the actual prior execution snapshot definitions; only an unrelated design-description text changed nine to ten outer heats in the current frozen helper.",
+    "Each input budget independently chooses one tau/k pair shared across both gases by inner GroupKFold3 within the outer training nine heats. Loss uses max(0,raw) prediction, inner-training per-gas SD with ddof1 and floor0.01, equal validation-heat MAE after gas normalization, then equal gas averaging. Ties and5percent near-optimum set use explicit rules. The outer held gas labels cannot enter training, scales or selection.",
+    "Receiver C-only HGB is evaluated on the same10785 receiving support. Neither source-only clock-aligned input nor the688-column fusion is claimed completely oxygen-free; better fusion cannot be assigned entirely to optical information. Different responder/compute budgets are acknowledged.",
+    "No new filter simulation is part of D. The LTI low-frequency H approximately delay+Tg-Tf discussion is conditional phase alignment, not a generic RMSE-optimal forecast identity or physical delay calibration.",
+    "Resource gate is explicit: after P1, one actual full-budget outer fold is timed per input budget;686 has priority,688 is run only if the forecast finish is before21:10. Time rather than held accuracy decides execution. Unstarted by20:45 or not reliably finishable near21:30 means deferral to protect ABC and final review. The pilot is not an independent replicate.",
+    "The inverse and normalized-loss equations were rendered in a one-page QA PDF and actually inspected: indices, inverse, clipped prediction, SD floor and near-optimum formula are readable with no observed clipping or overlap. This is selected notation QA, not final report/figure acceptance."
+  ],
+  "helper_and_input_evidence": {
+    "support_checks": {
+      "path": "competition/research/b_deep5h_20261126/qa/clock_contract_support_checks.json",
+      "sha256": "12c7dd883a7f399b308f909fd6fde3f7a26610bb54e6398f51327d39f6138332"
+    },
+    "support_script": {
+      "path": "competition/research/b_deep5h_20261126/qa/check_clock_contract_support.py",
+      "sha256": "48222f8253e3dd992e3cb76131f086dd7795d0bb88acfd897308c5cf31b8068a"
+    },
+    "AST_checks": {
+      "path": "competition/research/b_deep5h_20261126/qa/clock_helper_ast_checks.json",
+      "sha256": "230587734a02b18434efdfa05fd2f56d1a3c40c12b9722b52e45f8abff2e3e4d"
+    },
+    "current_clock_source": {
+      "path": "competition/src/b/full10/refinement_clock.py",
+      "sha256": "2ebecf9db45950a68433699ec0468c885928fd0944c6e124e885df0e0c05249e"
+    },
+    "current_helper_source": {
+      "path": "competition/src/b/full10/transport_clock_study.py",
+      "sha256": "30b4a42052a515d5cf5bee499b66e5f3b7395004177efc1bb9e7e1beed4397d5"
+    },
+    "execution_helper_snapshot": {
+      "path": "competition/logs/repro/b_full10_20261126/snapshots/full10_execution_v1/transport_clock_study.py",
+      "sha256": "cf656f260f230ce96f1d4406b1aa70bb7efb641b9ae0c16c8f19b260c4591109"
+    },
+    "old_clock_predictions": {
+      "path": "competition/logs/repro/b_full10_20261126/clock_expanded_v2/oof_predictions.csv",
+      "sha256": "e4ced4393f6513288690f3f80125ec6d788be9a2120fcb410ac776d6e5a07851"
+    },
+    "old_support": {
+      "path": "competition/logs/repro/b_full10_20261126/clock_expanded_v2/common_support.json",
+      "sha256": "4663730c48d47cb3239129355771107cc8d56a2a2e4918fae77be61ff2ad640f"
+    }
+  },
+  "notation_evidence": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaD_notation.tex",
+      "sha256": "74001da6c3e6c63ce612b58422de0bd1e1cb5a9b38a3a4c7c1a812a330db40ab"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaD_notation.pdf",
+      "sha256": "4bc55757d952c5cabf160844b60a559d7bc5a38535ccb1269059b43477f22a09"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaD_notation.png",
+      "sha256": "f10058d0b3e1ff7b92b4b07c5f70888f1c0aa72fc6d2e5dd53de750f2330fd75"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaD_notation_compile.txt",
+      "sha256": "1e17c7b8e3d807837c735fb674c082b6e837f80c879e7860cf1001bd0d589cea"
+    }
+  ],
+  "next_gate": {
+    "gate": "P1_deltaD",
+    "required": [
+      "Bind and inspect new source; do not alter prior accepted sources. Verify24candidate definitions,686/688column meanings and true same-support baseline.",
+      "Run constant-positive-flow analytic source times, plateau equal-level and post-platform-rise brackets, missing history and available-frame checks, with causal prefix/future mutations and support independence from labels/other heats.",
+      "Use four real heats with sufficient actual history for tau30/k400; do not clamp or weaken support merely to make a short prefix usable.",
+      "Audit outer/inner source lists and per-fold SD stats. Outer-held label mutation must leave clock selection and predictions unchanged. Each input budget chooses a shared two-gas clock without outer-score budget selection.",
+      "Recompute saved loss/tie/near-optimum definitions and actual state sampling. Preserve incomplete/failed status honestly. Only after P1 may the declared full-budget timing pilot determine whether the optional full study fits the remaining window."
+    ]
+  },
+  "not_reviewed": [
+    "Any new D implementation, HGB fit, pilot runtime or selected clock",
+    "Final ABC/D numerical outcomes, scientific figures or final report",
+    "Physical transport-delay identification or a new untouched generalization set"
+  ],
+  "acceptance_boundary": "M1_deltaD PASS allows the frozen contract to enter smallest-real-slice P1 implementation review. It does not bypass P1, promise execution/completion, change the time-based deferral gate, or sign overall P2."
+}

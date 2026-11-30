@@ -1,0 +1,271 @@
+{
+  "date": "2026-11-23",
+  "notes": [
+    {
+      "source_id": "R01",
+      "evidence_type": "official_organization",
+      "read_scope": "Homepage notice titles only",
+      "adopted_lesson": "官方规则入口与具体届次、赛项需区分。",
+      "limits": "不是完整规则或全部最新通知的复核；不采用商业仓库的未核实获奖宣传。"
+    },
+    {
+      "source_id": "M22",
+      "evidence_type": "official_guide",
+      "read_scope": "PDF pages 14-21 and 89-91",
+      "adopted_lesson": "建模围绕真实问题、假设、变量、评估及迭代，例题不能成为万能模板。",
+      "limits": "仅阅读所列页面；不把教育指南当竞赛评分标准或公式配额。"
+    },
+    {
+      "source_id": "M03",
+      "evidence_type": "official_documentation",
+      "read_scope": "Sections 12.1-12.2 including leakage examples",
+      "adopted_lesson": "预处理在训练侧学习，Pipeline有助于在折内保持训练边界。",
+      "limits": "Pipeline不自动修复输入数据已经包含的未来或对象信息泄漏。"
+    },
+    {
+      "source_id": "M04",
+      "evidence_type": "official_documentation",
+      "read_scope": "Grouped-data and time-series split sections",
+      "adopted_lesson": "切分对应未见对象和未来预测问题，时间折保持真实顺序和可比预测范围。",
+      "limits": "未阅读整个交叉验证章节；不是所有任务都需要同一切分器。"
+    },
+    {
+      "source_id": "M05",
+      "evidence_type": "official_example",
+      "read_scope": "Introductory explanation and nested CV example; plotting code not run",
+      "adopted_lesson": "调参分数与最终性能评估应分开，必要时采用嵌套或独立留出。",
+      "limits": "没有复现文档中Iris实验，也未将其数值移入本项目。"
+    },
+    {
+      "source_id": "M07",
+      "evidence_type": "official_documentation",
+      "read_scope": "Problem definition, scale, loss, stopping, sparsity parameter descriptions",
+      "adopted_lesson": "最小二乘有专门结构；尺度、损失及终止准则各自改变计算或解释。",
+      "limits": "不将局部最小化当作全局保证，鲁棒损失也不自动解释异常原因。"
+    },
+    {
+      "source_id": "M08",
+      "evidence_type": "official_documentation",
+      "read_scope": "Notes and overparameterization/conditioning examples",
+      "adopted_lesson": "拟合成功不等于参数可识别，冗余参数可能使协方差和解释不可靠。",
+      "limits": "协方差近似、秩和尺度必须结合具体设计；没有执行文档绘图代码。"
+    },
+    {
+      "source_id": "M09",
+      "evidence_type": "official_documentation",
+      "read_scope": "Problem definition, bounds, result and options descriptions",
+      "adopted_lesson": "核对默认非负边界、目标方向和适用的状态/选项；原模型复算。",
+      "limits": "不把不同算法或回调状态字段混用。"
+    },
+    {
+      "source_id": "M10",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete API and integer-relaxation example text",
+      "adopted_lesson": "检查整数性、状态、原约束及最优界/间隙；松弛解取整无通用可行性保证。",
+      "limits": "小实例最优结论不推广到任意大规模MILP。"
+    },
+    {
+      "source_id": "M11",
+      "evidence_type": "official_documentation",
+      "read_scope": "Problem definition, methods, tolerance and event descriptions",
+      "adopted_lesson": "ODE需匹配刚性、误差控制及事件行为，输出采样点不等于内部积分步。",
+      "limits": "仅通过解析小例检查本地实现，不给所有动力系统统一容差。"
+    },
+    {
+      "source_id": "M12",
+      "evidence_type": "official_documentation",
+      "read_scope": "Bootstrap parameters, pairing, result fields and standard-error example",
+      "adopted_lesson": "明确重抽样单位、配对方式、统计量和区间含义。",
+      "limits": "paired参数不等于组或时间块重抽样，例子不证明任意覆盖率。"
+    },
+    {
+      "source_id": "M13",
+      "evidence_type": "official_tutorial",
+      "read_scope": "Definitions and Sobol sampling/analysis workflow; plotting not run",
+      "adopted_lesson": "参数范围、抽样、模型执行、输出顺序与分析器必须相互匹配，区分一阶与总效应。",
+      "limits": "不运行教程Matplotlib绘图；使用本机支持的sobol.sample而非盲抄旧接口。"
+    },
+    {
+      "source_id": "M14",
+      "evidence_type": "official_documentation",
+      "read_scope": "SALib.analyze.sobol module only",
+      "adopted_lesson": "核对S1、ST、抽样设计和calc_second_order选项，有限样本估计可能略出理论边界。",
+      "limits": "不声称审阅整个SALib分析模块或验证相关输入适用性。"
+    },
+    {
+      "source_id": "M15",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete cond API",
+      "adopted_lesson": "条件数的范数定义和残差概念不同，需识别输入扰动的放大。",
+      "limits": "条件数阈值随问题与误差预算判断，不能机械设为通过/失败标准。"
+    },
+    {
+      "source_id": "M16",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete lstsq API",
+      "adopted_lesson": "检查秩和奇异值；residuals返回空数组不表示残差为零。",
+      "limits": "最小范数解不自动是物理唯一解。"
+    },
+    {
+      "source_id": "M23",
+      "evidence_type": "author_textbook",
+      "read_scope": "FPP3 toolbox section 5.10, rolling-origin and multi-step evaluation",
+      "adopted_lesson": "预测评估只使用当时之前的数据，预测步长要匹配任务。",
+      "limits": "与M24重定向到同一章，不计为独立来源或全文阅读。"
+    },
+    {
+      "source_id": "M24",
+      "evidence_type": "author_textbook",
+      "read_scope": "FPP3 toolbox percentage/scaled errors and forecast accuracy sections",
+      "adopted_lesson": "MAPE在零附近和无意义零点的量上需谨慎；指标与决策损失相配。",
+      "limits": "不把教材示例金融数据用于本项目，不强制一律使用某指标。"
+    },
+    {
+      "source_id": "M25",
+      "evidence_type": "official_documentation",
+      "read_scope": "Selection table and simplified shortest-path interface",
+      "adopted_lesson": "图算法按权重、负权、方向、查询类型和规模选择。",
+      "limits": "未运行网络算法实验，不声称某算法适用于所有网络。"
+    },
+    {
+      "source_id": "M26",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete silhouette_score API text",
+      "adopted_lesson": "轮廓系数有标签数和距离假设，其范围是[-1,1]。",
+      "limits": "单一内部聚类指标不证明真实分组或领域有效性；未运行聚类试验。"
+    },
+    {
+      "source_id": "M27",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete MAPE API text",
+      "adopted_lesson": "库返回相对比例而非乘100后的百分数，零目标可返回很大的有限值。",
+      "limits": "有限数值不等于指标在该数据上可解释。"
+    },
+    {
+      "source_id": "M28",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete R2 API text",
+      "adopted_lesson": "R2可以为负，常数目标的默认有限值修正需要单独理解。",
+      "limits": "没有将样本内R2或默认修正值当作泛化证据。"
+    },
+    {
+      "source_id": "M29",
+      "evidence_type": "official_documentation",
+      "read_scope": "Equal/entropy/standard-deviation weighting formulas",
+      "adopted_lesson": "区分样本离散度权重、偏好和硬约束，归一化与单位须有明确含义。",
+      "limits": "只借鉴定义，不采纳未实证的普遍增效/降风险宣传。"
+    },
+    {
+      "source_id": "M30",
+      "evidence_type": "original_research_abstract",
+      "read_scope": "Original JMLR abstract only",
+      "adopted_lesson": "模型选择准则也可能被过拟合，模型选择与最终评估分开。",
+      "limits": "未声称全文审读或复现该论文实验。"
+    },
+    {
+      "source_id": "M31",
+      "evidence_type": "original_research_abstract",
+      "read_scope": "Original JMLR abstract only",
+      "adopted_lesson": "重叠训练折导致相关，朴素折间方差估计不能无条件当独立样本推断。",
+      "limits": "不把不存在普遍无偏估计器误写成任何不确定性估计都不可能。"
+    },
+    {
+      "source_id": "M32",
+      "evidence_type": "original_research_abstract",
+      "read_scope": "Original MLSys abstract only",
+      "adopted_lesson": "算法比较要分清数据、初始化、调参等方差来源。",
+      "limits": "深度学习基准的具体加速与结论不推广为本次比赛经验。"
+    },
+    {
+      "source_id": "C01",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete NumPy random compatibility policy",
+      "adopted_lesson": "随机重现取决于生成器、调用、版本和环境，种子本身不保证跨环境逐位一致。",
+      "limits": "不使用老RandomState来换取未经验证的全部跨平台保证。"
+    },
+    {
+      "source_id": "C02",
+      "evidence_type": "official_documentation",
+      "read_scope": "SeedSequence spawning and stable task-ID sections",
+      "adopted_lesson": "并行任务使用可追溯的子流或确定任务标识，避免每个任务重置同一种子。",
+      "limits": "有限样本不相同不等于数学证明独立；以生成器设计及文档为依据。"
+    },
+    {
+      "source_id": "C03",
+      "evidence_type": "official_documentation",
+      "read_scope": "Complete allclose API",
+      "adopted_lesson": "比较前核形状，按尺度确定atol/rtol并理解参考方向及广播。",
+      "limits": "不把所有数值误差套一个默认值。"
+    },
+    {
+      "source_id": "C04",
+      "evidence_type": "official_documentation",
+      "read_scope": "pytest.approx selected tolerance and reference comparison section",
+      "adopted_lesson": "不同近似比较器的相对/绝对容差规则有差别，测试需匹配量级。",
+      "limits": "未阅读整个pytest参考，不安装或依赖文档推荐的可选包。"
+    },
+    {
+      "source_id": "C08",
+      "evidence_type": "official_documentation",
+      "read_scope": "merge API, cardinality and missing-key warning",
+      "adopted_lesson": "显式连接键、基数和未匹配记录，避免静默行数扩张。",
+      "limits": "stable文档含较新pandas行为；实际代码以本机2.3与C13为准。"
+    },
+    {
+      "source_id": "C09",
+      "evidence_type": "official_documentation",
+      "read_scope": "Missing-value and fillna/forward/backward fill excerpts",
+      "adopted_lesson": "缺失值与类型需明确，不把填充当作中性操作。",
+      "limits": "仅选段阅读；未采用较新版本专属的默认类型和拷贝行为。"
+    },
+    {
+      "source_id": "C10",
+      "evidence_type": "official_documentation",
+      "read_scope": "Sparse-format comparison and construction sections",
+      "adopted_lesson": "稀疏格式适用操作不同，注意转换及密集化成本。",
+      "limits": "不声称所有稀疏问题都更快或更省内存。"
+    },
+    {
+      "source_id": "C11",
+      "evidence_type": "official_documentation",
+      "read_scope": "Introduction and broadcasting shape/memory discussion",
+      "adopted_lesson": "向量化要核中间数组形状，广播不等于无额外内存成本。",
+      "limits": "未进行性能基准，不报告通用提速倍数。"
+    },
+    {
+      "source_id": "C12",
+      "evidence_type": "official_documentation",
+      "read_scope": "Evaluation budget, stopping and polishing parameters",
+      "adopted_lesson": "启发式比较须考虑实际评估预算及局部抛光的附加计算。",
+      "limits": "未运行差分进化实验，不将搜索名称当作全局最优证明。"
+    },
+    {
+      "source_id": "C13",
+      "evidence_type": "official_documentation",
+      "read_scope": "Matching pandas 2.3 merge API, also read through web",
+      "adopted_lesson": "以本机版本核对连接及验证接口，明确空键语义。",
+      "limits": "无需为跟随stable页面自动升级pandas。"
+    },
+    {
+      "source_id": "W01",
+      "evidence_type": "original_editorial",
+      "read_scope": "Article rules 1-6 and structure guidance through web",
+      "adopted_lesson": "围绕信息与逻辑组织句段，让问题、发现及证据逐级对应。",
+      "limits": "期刊结构经验不是APMCM格式要求，不硬套固定句数。"
+    },
+    {
+      "source_id": "W02",
+      "evidence_type": "original_editorial",
+      "read_scope": "Introduction, data-management and modular-software passages",
+      "adopted_lesson": "原始数据、派生步骤、可读函数、版本及复现入口形成可追溯工作流。",
+      "limits": "不移植通用公开共享建议到比赛私有数据；不强制每个函数固定行数。"
+    },
+    {
+      "source_id": "W03",
+      "evidence_type": "original_editorial",
+      "read_scope": "Rules 1,2,5,8,10 selected prose",
+      "adopted_lesson": "先用小原型检验关键假设，正确后按瓶颈优化，交付可复现脚本。",
+      "limits": "原型mock或合成输出不能替代正式研究结果，也不新增工作流软件。"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "stage": "P1 bounded minimal feasibility, not final model validation",
+  "created_at": "2026-11-26T00:28:03.074676+00:00",
+  "report_sha256": "6f1c1c3fbb3eacc928a5a5538b5775ff013a4e5737b9e2089e715ace2d99951a",
+  "code_sha256": "3636269d3f9a2b9718e51d5552713da465db981470aad284157e0e0d1a9b172d",
+  "configuration_sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef",
+  "spectral": {
+    "heat": "6C02059",
+    "candidate_count": 21376,
+    "exploratory_repair_count": 10955,
+    "saturation_platform_count": 100,
+    "coherent_transient_rows_retained": 10,
+    "node_interpolation_max_abs_error": 4.547473508864641e-13,
+    "dense_query_shape": [
+      231,
+      683
+    ],
+    "dense_query_min": 176.54534295942034,
+    "dense_query_max": 63592.877015347316,
+    "limitations": "Candidate repairs are a feasibility version, not confirmed bad-pixel truth; saturation retained; no real denoising accuracy claimed"
+  },
+  "oxygen": {
+    "heat": "6C02059",
+    "solver_status": 1,
+    "iterations": 7,
+    "coefficients_min": 0.0,
+    "q_min": 1.1109001910264775,
+    "q_max": 7.227607614946326,
+    "c_fit_rmse_m3": 2.2314651378430295,
+    "analytic_increment_m3": 3600.930528108906,
+    "dense_numerical_increment_m3": 3600.930414185924,
+    "integral_check_abs_m3": 0.00011392298210921581
+  },
+  "lag_sign_check": {
+    "source": "constructed deterministic example, not contest evidence",
+    "true_delay_s": 12.0,
+    "estimated_delay_s": 12.0,
+    "peak_correlation": 1.0
+  },
+  "causality": {
+    "altered_future_only": true,
+    "prefix_feature_max_abs_difference": 0.0
+  },
+  "prediction": {
+    "held_out_heat": "6C02059",
+    "training_heats": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "train_rows": 10235,
+    "test_rows": 1515,
+    "horizon_s": 20,
+    "components": 8,
+    "feature_dimension": 2740,
+    "metrics": [
+      {
+        "gas": "CO2",
+        "n": 1515,
+        "mae": 3.656527360784221,
+        "rmse": 4.9648597792107685,
+        "r2": 0.33721140789874626,
+        "negative_before_map_fraction": 0.0,
+        "observed_integral_m3": 9856.9725,
+        "predicted_integral_m3": 10729.429381022699
+      },
+      {
+        "gas": "CO",
+        "n": 1515,
+        "mae": 9.38453658108005,
+        "rmse": 12.498821136334367,
+        "r2": 0.5203241272541234,
+        "negative_before_map_fraction": 0.031683168316831684,
+        "observed_integral_m3": 20239.675,
+        "predicted_integral_m3": 23527.21073208277
+      }
+    ],
+    "fit_seconds": 2.611383200000091,
+    "warnings": []
+  },
+  "elapsed_seconds": 6.941221999999925,
+  "limitations": [
+    "Single held-out heat is an implementation check, not a nine-heat final performance estimate",
+    "No known true physical delay or clean spectrum is supplied",
+    "Blind heat labels are not used for training or scoring",
+    "Synthetic lag orientation check does not establish actual data delay"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "task": "Study user-supplied APMCM2022–2025 paper collection: modeling,programming and writing",
+  "started_at_utc": "2026-11-24T11:53:33+00:00",
+  "started_at_local": "2026-11-24T19:53:33+08:00",
+  "status": "completed",
+  "last_checkpoint_at_utc": "2026-11-24T12:30:53.044282+00:00",
+  "software_installed_by_task": false,
+  "original_paper_code_executed": false,
+  "new_competition_figures_created": false,
+  "reading_scope": "All16 abstracts and selected text locations only; not all657 pages read",
+  "commands": [
+    {
+      "command": ".venv/Scripts/python.exe setup_validation/verify_installation.py",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/Scripts/python.exe setup_validation/verify_environment.py",
+      "exit_code": 0,
+      "checks": 14,
+      "warnings": "Existing dependency/runtime warnings retained in tool logs; no install or policy change."
+    },
+    {
+      "command": ".venv/Scripts/python.exe -X utf8 research/apmcm_exemplars_20261124/index_archive.py",
+      "exit_code": 0,
+      "warning": "fitz import deprecation; changed import name to existing pymupdf, no package upgrade."
+    },
+    {
+      "command": ".venv/Scripts/python.exe -X utf8 research/apmcm_exemplars_20261124/learning_checks.py --output-dir research/apmcm_exemplars_20261124/results/learning_run1",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/Scripts/python.exe -X utf8 research/apmcm_exemplars_20261124/curate_notes.py",
+      "exit_code": 0
+    }
+  ],
+  "review_scope": "Independent source inventory,synthetic calculation and final evidence/prose review; not formal contest M1/P1/P2/W1/W2 certification",
+  "finished_at_utc": "2026-11-24T12:39:20.674685+00:00",
+  "completion_scope": "16 abstract/targeted readings,8 synthetic check groups,source-page inspection and project guidance; not complete-paper reproduction"
+}

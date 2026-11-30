@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "input_checks": [
+    {
+      "heat": "6B03205",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "current_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6B03205.npz",
+      "prior_sha256": "e1ad7eea031fc88c94677f34da748ff9337c96b264e7058f46bed7d41c24c49e"
+    },
+    {
+      "heat": "6B03206",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "current_sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "prior_sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "heat": "6B03270",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "current_sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "prior_sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "heat": "6B03271",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "current_sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "prior_sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "heat": "6C02057",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "current_sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "prior_sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "heat": "6C02058",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "current_sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "prior_sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "heat": "6C02059",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "current_sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "prior_sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "heat": "6C02060",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "current_sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "prior_sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "heat": "6C02107",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "current_sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "prior_sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "heat": "6C02108",
+      "fields_equal": [
+        "sequence",
+        "time_s",
+        "wavelength_nm",
+        "intensity",
+        "oxygen_m3"
+      ],
+      "current_npz": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "current_sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f",
+      "prior_npz": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "prior_sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/artificial_clipping.json",
+      "sha256": "ee2c157e354f463d56efe530d51ba785ec755513d8d703b23c6bb49d5412ad31"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/block_errors.csv",
+      "sha256": "de14d58f7326de43fb564dd520f11d3cca3796ac254ee7fc0316a23f7e7608f4"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/fit_diagnostics.json",
+      "sha256": "42c0603e120e3ad73b334657af143ebb49eb8bac3f6f2a0056ba1f9d0ee29e1c"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/macro_metrics.csv",
+      "sha256": "31b12c415fc7fd93291b6f49c13323626c2d9fe0f06c85fc648812436181456a"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/per_heat_metrics.csv",
+      "sha256": "5ac53ead53f68133cbb4da3d8a7b98a288e204fd9a5c82e391f06029bc85bf37"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/run.json",
+      "sha256": "5209e1b895ae7f2fa9a23339472abc8aab4466a2fc548df3b51129e6a90e80cc"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/saturation_budget_v1/budget_metrics.csv",
+      "sha256": "f8eb584613974cc2b84ea844ea1adf21266de569a387940f702091ff29818050"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/saturation_budget_v1/iteration_trace.csv",
+      "sha256": "135b42463ee81c044c67b3bcff835977f754a15124dccb530da6a4f07e813bfb"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/saturation_budget_v1/run.json",
+      "sha256": "3b9cb1395e3ed354ce58c35643dcb9a0923282220889b6a0a4f3d62c654b7b6a"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/inner_selection.csv",
+      "sha256": "2d71b5bdc9bdb3baa0c43a9bac728dfb3c2fcc0ebd4dc7eb548be0ad0bae4bb2"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/macro_metrics.csv",
+      "sha256": "21690578bab36e63ef39534c7e4082073cc9d7f9321515912a13ec34177bb9de"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/outer_block_metrics.csv",
+      "sha256": "057b28fdcf129d9a971de5a9a15acb4293d8aaca9daf457dc2f3c335cd19e8e9"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/per_heat_metrics.csv",
+      "sha256": "4f02e460cc7a994bab21fe6afcae1cc3a43201dbadf77466f20b48883c83b75a"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/run.json",
+      "sha256": "bf6c460dfd2559e98989d5d9493b520a2c7d964323fe66516739e1193e30cabf"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6B03205.npz",
+      "sha256": "ede38a814bd48cc2a1d7f1f572d5db8fb0c4b0750756e38a1047a6e2486d8eff"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6B03206.npz",
+      "sha256": "364dd07b82a7f4b030682c2d3edf3a5e0d4c92f22ccaa497d1a1a8cfd8774e26"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6B03270.npz",
+      "sha256": "85a5386d4eed963ecd9e63f74b6abd551a540911b24d12fee96caacea710c632"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6B03271.npz",
+      "sha256": "b1a07f1e5bacb2cbcf4e10a66b8fc1f48d6ab3037bd5aa693ef2617238c59926"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6C02057.npz",
+      "sha256": "6e8fd8cf904280fa3c42e78a76912b1e5d7aed5e318574c382c9086db408b9f3"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6C02058.npz",
+      "sha256": "3298bca438062b8c69fe0185a9fa84d875875743c8c3787cb212ebc1fd61e8a1"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6C02059.npz",
+      "sha256": "75fc9de91f5a3156c7199e4e551bacd8101b75385ee88cebe01877a92f74c7ca"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6C02060.npz",
+      "sha256": "a4224be1aebd4d0b10effa6106550165b28b1c64e00c1b0452043d6d7b55a790"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6C02107.npz",
+      "sha256": "48c2aa6613e96289fa4cdb78797d792066543158da56c955ad0d7fc24838766f"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/cleaned_6C02108.npz",
+      "sha256": "d3775ca46c3fc621530639caf9d785abd420d8f0e7c198a0bdf9958e92423c98"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/heat_summary.csv",
+      "sha256": "4a412c12cd44cb0e1c4aa39ca12c7a6e741e6178a57e6c661f4688d525ecc808"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/spectral_repair_audit.csv",
+      "sha256": "1705bbb55260d03257d453624dc97e2cfa2860a892621b617a5b749fa40ba31c"
+    },
+    {
+      "path": "competition/paper/first_draft_20261126/figure_inputs/surfaces.mat",
+      "sha256": "5542796ef4fdc8c65328c5280b142608c71a30972aee34b6bccb82ec0e2df0ad"
+    }
+  ],
+  "rule": "Only gas-independent calculations with identical used fields. No inherited gas fit, gas aggregate, prediction model or ten-heat score.",
+  "independent_Q1_repair_receipt": "competition/paper/first_draft_20261126/qa/P1_figure_data.json",
+  "script_sha256": "5881fd9fa81470f2133ab0f485c9aca7f16c152edfa374f6e185fee55fee315d"
+}

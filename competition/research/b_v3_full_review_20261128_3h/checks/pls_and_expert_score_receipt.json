@@ -1,0 +1,21 @@
+{
+  "status": "PASS_SAVED_OUTPUT_RESCORING",
+  "predictive_models_refitted": 0,
+  "PLS": {
+    "path": "competition\\logs\\repro\\b_full10_20261126\\clock_expanded_v2\\oof_predictions.csv",
+    "sha256": "e4ced4393f6513288690f3f80125ec6d788be9a2120fcb410ac776d6e5a07851",
+    "per_heat_groups": 40,
+    "macro_groups": 4,
+    "maximum_metric_difference": 4.440892098500626e-16,
+    "max_raw_truth_difference": 0.0
+  },
+  "experts": {
+    "path": "competition\\logs\\repro\\b_full10_20261126\\fusion_fixed_v1\\oof_predictions.csv",
+    "sha256": "47cca22f0b07e2164e201140bf920ed25e874548c15ae86e3b125d5fbe452ac8",
+    "per_heat_groups": 80,
+    "macro_groups": 8,
+    "maximum_metric_difference": 1.7763568394002505e-15,
+    "max_raw_truth_difference": 0.0
+  },
+  "scope": "Current raw-label and arithmetic binding for existing PLS clock and 95-input expert comparisons, not new data, new model selection or physical delay identification."
+}

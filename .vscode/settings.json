@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "terminal.integrated.env.windows": {
+    "BROWSER_PATH": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "PYTHONUTF8": "1",
+    "PATH": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts;C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files;E:\\texlive\\2023\\bin\\windows;E:\\Program Files\\MATLAB\\R2026b\\bin;C:\\Users\\DELL\\AppData\\Local\\Programs\\MathModeling\\Graphviz-16.1.1\\Graphviz-16.1.1-win64\\bin;C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1112-737-0_26.1112.737.0_x64__3k8sg7r9htsxt\\dependencies\\native\\poppler\\Library\\bin;${env:PATH}"
+  }
+}

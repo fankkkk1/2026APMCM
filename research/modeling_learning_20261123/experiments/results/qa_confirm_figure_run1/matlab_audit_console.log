@@ -1,0 +1,7 @@
+{错误使用 assert
+断言失败。
+
+出错 audit_native_figure (第 22 行)
+        h=bars(j);m=find(strcmp(markers,h.Marker));assert(isscalar(m));
+                                                   ^^^^^^^^^^^^^^^^^^^
+} 

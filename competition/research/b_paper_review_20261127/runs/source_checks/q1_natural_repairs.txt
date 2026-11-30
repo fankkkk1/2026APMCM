@@ -1,0 +1,10 @@
+      ridge_closer_to_repair     bridge_closer_to_repair      both     neither     unusual    
+                       count sum                   count sum count sum   count sum   count sum
+edge                                                                                          
+False                      6   3                       6   3     6   3       6   3       6   6
+True                      47  36                      47  39    47  35      47   7      47  22
+natural candidate absolute log discrepancies        original_err  replacement_err  err_percentile
+edge                                                
+False        0.6796           0.2596            1.00
+True         0.1095           0.0411            0.94
+max simultaneous group width 2 first/last positions kept separately {(False, 1): 6, (True, 1): 45, (True, 2): 2}

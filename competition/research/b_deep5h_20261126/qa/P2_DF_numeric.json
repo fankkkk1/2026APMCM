@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_completed_DF_numeric_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:43:19.602791+00:00",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "scope": "Completed ten-heat D and fixed F numerical/support/selection/aggregation component. No final report, clock figure, full inner refit scan or overall P2 accepted.",
+  "checks": {
+    "path": "competition/research/b_deep5h_20261126/qa/DF_numeric_v1/checks.json",
+    "sha256": "b6e88d309e09d4f733b977d4cc9c093403015e1684471af657b5af94e1e2f6a1"
+  },
+  "bound_input_manifest": {
+    "path": "competition/research/b_deep5h_20261126/qa/DF_numeric_v1/input_hashes.json",
+    "sha256": "ff67cf29f68f05fc3db780ade47a30df4c63f52add3ed38501dac953d9879980"
+  },
+  "bound_file_count": 162,
+  "independent_script": {
+    "path": "competition/research/b_deep5h_20261126/qa/check_DF_full_numeric.py",
+    "sha256": "826f86a43ba08c9ea86721664dbe243176d79de3cfa6a1a51172e10719ad2dad"
+  },
+  "actual_exit_code": 0,
+  "actual_seconds": 33.18387599999551,
+  "required_gates": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaD.json",
+      "sha256": "a0fdde35845ec5566a02ed10752cb20434ffff5efaf256befe32b16d21b67bfa"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1_deltaD.json",
+      "sha256": "debe07aff17fc75b7d9c4997d39bc63025deee3b4cf0cb7233009e20e51c85e5"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1_deltaD_runner.json",
+      "sha256": "3b24325b23c90611c98491a012c7e4a726a275d1227c433ad1529419e0f3b591"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_F.json",
+      "sha256": "add723c74f2eefbfa3590c5eb89203a3e27a5f7fd34f7d2f649f2a12b4f35a1a"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1_F.json",
+      "sha256": "f6e97646a87979386c5f02064ba0157e5f481ad5d5e704792ff364da79fab526"
+    }
+  ],
+  "current_sources": [
+    {
+      "path": "competition/research/b_deep5h_20261126/src/common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/clock_hgb.py",
+      "sha256": "efe905dcfd35ec49d101e95f2091815d610ca3943e470df6c6b78d373f6a8b99"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/run_clock_remaining.py",
+      "sha256": "198012fb8bd8609215f820bea3645619ae2e82913e7b639f3a0c428f1b1b47cb"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_time_baseline.py",
+      "sha256": "8001f1a63270de68fc88e546fa013d046180e7c521958e3d5103306eb825afdf"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/summarize_second.py",
+      "sha256": "7ed1c790e842314e1cb0df5003c39ffae2e1527f461b65a7643a65a0784ced14"
+    }
+  ],
+  "counts_and_D_interpretation": {
+    "prediction_rows": 64710,
+    "per_heat_rows": 120,
+    "macro_rows": 12,
+    "receiver_rows": 10785,
+    "masked_receiver_rows": 10642,
+    "candidate_trials": 240,
+    "choices": 10,
+    "selected_clock": [
+      20,
+      250
+    ],
+    "near_count_min": 6,
+    "near_count_max": 11,
+    "same_PLS_candidate_count": 0,
+    "pilot_curve_rows_reused_once": 2336,
+    "source_times_checked": 258840,
+    "interpretation": "Stable interior predictive clock under the fixed HGB response map. Broad near-optimal sets and response-map dependence limit pure physical delay interpretation without denying within-map stability."
+  },
+  "counts_F": {
+    "prediction_rows": 155868,
+    "per_heat_rows": 240,
+    "macro_rows": 24,
+    "ledger_rows": 60,
+    "gas_estimators": 120,
+    "C_only_replay_rows": 51956,
+    "C_only_replay_max_difference": 0.0
+  },
+  "direct_full_budget_probes": [
+    {
+      "study": "F",
+      "protocol": "full_H0",
+      "model": "elapsed_time",
+      "held": "6B03271",
+      "gas": "CO2",
+      "rows": 1420,
+      "max_error": 0.0
+    },
+    {
+      "study": "F",
+      "protocol": "common_H0",
+      "model": "oxygen_elapsed_time",
+      "held": "6C02058",
+      "gas": "CO",
+      "rows": 1223,
+      "max_error": 0.0
+    },
+    {
+      "study": "D",
+      "model": "state686",
+      "held": "6B03206",
+      "gas": "CO2",
+      "rows": 1002,
+      "max_error": 0.0
+    },
+    {
+      "study": "D",
+      "model": "zero_state686",
+      "held": "6B03206",
+      "gas": "CO",
+      "rows": 1002,
+      "max_error": 0.0
+    }
+  ],
+  "confirmed": [
+    "All 64,710 D and 155,868 F prediction rows have verified raw heat/time/gas truths, origin time/C, declared masks, finite values and max(0,p) clipping. All 120+240 per-heat and 12+24 macro metric rows independently recomputed. Pooled RMSE remains separate from equal-heat macro RMSE.",
+    "An independently implemented raw-counter first-arrival generalized inverse reconstructs all 24×10,785 source times, the complete candidate support and receiver-time bracket availability. Counters were already nondecreasing, so the recorded envelope changes are zero. HGB/PLS receiver keys and truths coincide.",
+    "All 240 saved candidate losses, lexicographic 1e-12 ties, 5% near-optimum sets, ten held/source partitions, three inner training/validation partitions and training-only ddof1 SD scales are checked. This checks selection arithmetic and source sets, not regeneration of all inner fitted losses.",
+    "D selects the same interior (tau0=20 s,k=250 m3) point in all ten folds, with 6–11 candidates within 5% and 0/10 agreement with PLS choices. Stable predictive alignment within the fixed HGB response map is retained as a positive finding; it is not erased by physical-identification limitations.",
+    "The actual pilot first-fold state686 curve contributes 2,336 gas rows once. The imported first fold is not a new independent replication, and state_process688 remains pilot-only.",
+    "All 60 F fit-ledger rows have disjoint held/source heats and correct full/common training support. All 51,956 same-support C-only gas prediction rows reproduce the old accepted curve exactly and are treated as a replay control.",
+    "Two F full-budget single-gas models and two D full-budget single-gas final models were independently fit directly with sklearn at 150 iterations. Every probe matches exactly. The two D probes use the separately P1-verified source-state builder plus the independently checked progress inverse/support.",
+    "All 19 earlier ABC/E summary CSVs are byte-identical between phase2_summary_v2 and v3. Seven new clock aggregation CSVs independently checked, including paired errors, 240 trial profiles, choices, responder comparison and original PLS table."
+  ],
+  "qa_rework_history": [
+    {
+      "issue": "Initial QA launch contained compact conditional-expression spacing typos; Python rejected parsing before any script execution.",
+      "resolution": "QA syntax corrected before the successful run. No author source/results changed and no numerical failure was hidden."
+    }
+  ],
+  "not_reviewed": [
+    "Independent refit of every D inner candidate model",
+    "New untouched test data or physical calibration",
+    "Final clock figure and report embedding",
+    "Overall P2"
+  ]
+}

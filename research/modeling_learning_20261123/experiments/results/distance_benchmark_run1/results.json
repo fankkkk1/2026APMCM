@@ -1,0 +1,240 @@
+{
+  "not_competition_evidence": true,
+  "design": "one fixed synthetic input; isolated workers, same arithmetic and timeit settings",
+  "status": "completed",
+  "script_sha256": "f930cde164b6eb36c2350466364092231ce19e3800c8c8ed0f168c094b289679",
+  "baseline_script_sha256": "2436cf8202e5157f9f0f84fcd9feeb533e0c8cb22b00b85f0d8fec5dd4964928",
+  "methods": [
+    {
+      "method": "rowwise",
+      "status": "equivalent_on_saved_input",
+      "seconds_all": [
+        0.1027100999999675,
+        0.1027539999995497,
+        0.09843259999615839,
+        0.09850910000386648,
+        0.09587330000067595,
+        0.09653419999813195,
+        0.09439120000024559
+      ],
+      "seconds_min": 0.09439120000024559,
+      "seconds_median": 0.09843259999615839,
+      "timeit_gc": "disabled by timeit; same setup for every method",
+      "traced_peak_increment_bytes": 330948,
+      "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+      "worker_memory_info": {
+        "rss": 39616512,
+        "vms": 666357760,
+        "num_page_faults": 10278,
+        "peak_wset": 39620608,
+        "wset": 39616512,
+        "peak_paged_pool": 217168,
+        "paged_pool": 217168,
+        "peak_nonpaged_pool": 21064,
+        "nonpaged_pool": 20936,
+        "pagefile": 666357760,
+        "peak_pagefile": 666669056,
+        "private": 666357760
+      },
+      "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+      "largest_delta_array_bytes": 2880,
+      "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+      "max_abs_distance_difference": 0.0,
+      "indices_equal": true,
+      "versions": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "psutil": "7.2.2"
+      }
+    },
+    {
+      "method": "broadcast",
+      "status": "equivalent_on_saved_input",
+      "seconds_all": [
+        0.04416550000314601,
+        0.04697890000534244,
+        0.04372789999615634,
+        0.0471936000030837,
+        0.043128199999046046,
+        0.04714349999994738,
+        0.046176600000762846
+      ],
+      "seconds_min": 0.043128199999046046,
+      "seconds_median": 0.046176600000762846,
+      "timeit_gc": "disabled by timeit; same setup for every method",
+      "traced_peak_increment_bytes": 120001288,
+      "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+      "worker_memory_info": {
+        "rss": 39620608,
+        "vms": 666431488,
+        "num_page_faults": 274377,
+        "peak_wset": 159612928,
+        "wset": 39620608,
+        "peak_paged_pool": 217168,
+        "paged_pool": 217168,
+        "peak_nonpaged_pool": 21344,
+        "nonpaged_pool": 20936,
+        "pagefile": 666431488,
+        "peak_pagefile": 786739200,
+        "private": 666431488
+      },
+      "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+      "largest_delta_array_bytes": 57600000,
+      "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+      "max_abs_distance_difference": 0.0,
+      "indices_equal": true,
+      "versions": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "psutil": "7.2.2"
+      }
+    },
+    {
+      "method": "chunk_256",
+      "status": "equivalent_on_saved_input",
+      "seconds_all": [
+        0.045995699998456985,
+        0.0337779000037699,
+        0.03245890000107465,
+        0.033445200002461206,
+        0.032784800001536496,
+        0.03694869999890216,
+        0.0379596999991918
+      ],
+      "seconds_min": 0.03245890000107465,
+      "seconds_median": 0.0337779000037699,
+      "timeit_gc": "disabled by timeit; same setup for every method",
+      "traced_peak_increment_bytes": 1987080,
+      "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+      "worker_memory_info": {
+        "rss": 39227392,
+        "vms": 666324992,
+        "num_page_faults": 206115,
+        "peak_wset": 41029632,
+        "wset": 39227392,
+        "peak_paged_pool": 217168,
+        "paged_pool": 217168,
+        "peak_nonpaged_pool": 21064,
+        "nonpaged_pool": 20936,
+        "pagefile": 666324992,
+        "peak_pagefile": 668098560,
+        "private": 666324992
+      },
+      "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+      "largest_delta_array_bytes": 737280,
+      "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+      "max_abs_distance_difference": 0.0,
+      "indices_equal": true,
+      "versions": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "psutil": "7.2.2"
+      }
+    },
+    {
+      "method": "chunk_1024",
+      "status": "equivalent_on_saved_input",
+      "seconds_all": [
+        0.03591469999810215,
+        0.038584599999012426,
+        0.03851279999798862,
+        0.0351061999972444,
+        0.03679389999888372,
+        0.039776800003892276,
+        0.03633809999882942
+      ],
+      "seconds_min": 0.0351061999972444,
+      "seconds_median": 0.03679389999888372,
+      "timeit_gc": "disabled by timeit; same setup for every method",
+      "traced_peak_increment_bytes": 6719988,
+      "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+      "worker_memory_info": {
+        "rss": 38973440,
+        "vms": 665677824,
+        "num_page_faults": 265826,
+        "peak_wset": 45924352,
+        "wset": 38973440,
+        "peak_paged_pool": 217168,
+        "paged_pool": 217168,
+        "peak_nonpaged_pool": 21208,
+        "nonpaged_pool": 20936,
+        "pagefile": 665677824,
+        "peak_pagefile": 672800768,
+        "private": 665677824
+      },
+      "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+      "largest_delta_array_bytes": 2949120,
+      "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+      "max_abs_distance_difference": 0.0,
+      "indices_equal": true,
+      "versions": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "psutil": "7.2.2"
+      }
+    },
+    {
+      "method": "chunk_8192",
+      "status": "equivalent_on_saved_input",
+      "seconds_all": [
+        0.03579680000257213,
+        0.03978120000101626,
+        0.0402992000017548,
+        0.04118110000126762,
+        0.03725940000003902,
+        0.038332900003297254,
+        0.039230700000189245
+      ],
+      "seconds_min": 0.03579680000257213,
+      "seconds_median": 0.039230700000189245,
+      "timeit_gc": "disabled by timeit; same setup for every method",
+      "traced_peak_increment_bytes": 51505532,
+      "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+      "worker_memory_info": {
+        "rss": 39198720,
+        "vms": 665911296,
+        "num_page_faults": 276086,
+        "peak_wset": 90701824,
+        "wset": 39198720,
+        "peak_paged_pool": 217168,
+        "paged_pool": 217168,
+        "peak_nonpaged_pool": 21480,
+        "nonpaged_pool": 20936,
+        "pagefile": 665911296,
+        "peak_pagefile": 718118912,
+        "private": 665911296
+      },
+      "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+      "largest_delta_array_bytes": 23592960,
+      "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+      "max_abs_distance_difference": 0.0,
+      "indices_equal": true,
+      "versions": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "psutil": "7.2.2"
+      }
+    }
+  ],
+  "limitations": [
+    "local timings are descriptive, not universal speedups",
+    "tracemalloc is scoped, worker peak is not incremental operator memory",
+    "input scale and hardware matter"
+  ],
+  "large_offset_arithmetic_example": {
+    "direct_squared_distances": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "expanded_squared_distances": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "equal": false,
+    "limit": "single constructed input; expanded formula was not accepted as a general replacement"
+  }
+}

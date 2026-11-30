@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_targeted_P1_receipt",
+  "gate": "P1_delta_horizon_oxygen",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T08:16:55.527338+00:00",
+  "scope": "New C-only commonreceiver H0–60 comparison, independent support/index/rawlabel checks, sourcepreservation and one actual H60newheat HGB fit. No fullnewrun, numerical superiority or finalP2 acceptance.",
+  "input_snapshots": [
+    {
+      "path": "competition/src/b/full10/add_horizon_oxygen.py",
+      "sha256": "d70186c0cd120ceb5e2fee6b5b9764d566cff771b6b63db9ca496401aa7d5c0e"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_prediction.py",
+      "sha256": "1aca5244f1f062e249914a754e9b86f10ce17f1fb23342f1269409d64c3a3a8d"
+    },
+    {
+      "path": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/common_horizon_v1/oof_predictions.csv",
+      "sha256": "052aa81d47f539fbb1211b028608d1f7627211b980e58a1be4ba93425469e67e"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/common_horizon_v1/per_heat_metrics.csv",
+      "sha256": "a0fb7733ea94abc268fb129b326c46fa27d27241e7ec493608ca739ff9881491"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_horizon_oxygen.log",
+      "sha256": "323fffcd921f24361689e74720c7779f08b7b9295e86f3698d6b34f547d0c0be"
+    }
+  ],
+  "confirmed": [
+    "All6horizons use exactly12389same heat/receivertimepairs as each of the4existingv1settings.",
+    "C-only features are raw recordedC(origin)/1000; no future oxygen, fullheat fittedC or gaslabels entersinput.",
+    "All60outerfoldspecifications train on9otherheats with heldheat excluded; existing HGB parameters fixed, no newselection.",
+    "Independent H60/held6B03205 fit completed, finite predictions and no warnings.",
+    "Originalv1predictions hash unchanged, source matches previously checked aggregation manifest.",
+    "Sourcecode appends C-only to a new outputdirectory; old4settings are copied in-memory and newduplicates rejected."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "fullrun_acceptance_checks": [
+    "Expect371670OOFrows=12389targets*5settings*6horizons,1200perheatscorerows including2gases/2evaluations; check precise policykeys and coverage.",
+    "Compare every inheritedv1prediction/truth/time/policyfield in v2 against v1 with declared CSVroundtriptolerance; preserve originalfilehash.",
+    "Compute v2genuine pooledmetrics and macroreplay; update summarize_outputs selection and figureinputreader to v2 so oxygenbaseline actually appears in the finalcomparison.",
+    "Do not label C-only as empirically strongest acrossH before reading results; added baseline does not identify physicaldelay."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "record_type": "template",
+  "figure_id": null,
+  "question_ids": [],
+  "figure_kind": null,
+  "research_question": null,
+  "supported_claim": null,
+  "panels": [
+    {
+      "panel_id": null,
+      "evidence_role": null,
+      "evidence_description": null,
+      "source_ids": [],
+      "transformation_ids": []
+    }
+  ],
+  "sources": [
+    {
+      "source_id": null,
+      "path": null,
+      "sha256": null,
+      "source_reference": null,
+      "variables_and_units": {}
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": null,
+      "inputs": [],
+      "script": null,
+      "script_sha256": null,
+      "run_record": null,
+      "parameters": {},
+      "random_seed": null,
+      "exclusions_and_counts": null,
+      "output_path": null,
+      "output_sha256": null
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": null,
+    "script_sha256": null,
+    "inputs": [],
+    "run_record": null,
+    "target_width_mm": null,
+    "target_height_mm": null,
+    "font_names": [],
+    "minimum_font_size_pt": null
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": null,
+      "sha256": null,
+      "width_mm": null,
+      "height_mm": null,
+      "raster_dpi": null
+    },
+    {
+      "format": "png",
+      "path": null,
+      "sha256": null,
+      "width_mm": null,
+      "height_mm": null,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": null,
+    "uncertainty_definition": null,
+    "sample_size_and_replication_unit": null,
+    "statistical_method": null
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [],
+  "reviews": {
+    "data_consistency": "not_checked",
+    "automated_precheck": "not_checked",
+    "final_size_visual": "not_checked",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "not_checked",
+    "records": []
+  },
+  "unresolved_issues": []
+}

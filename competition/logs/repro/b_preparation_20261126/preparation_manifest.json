@@ -1,0 +1,148 @@
+{
+  "created_at": "2026-11-26T09:47:18.814539+08:00",
+  "scope": "Analysis and bounded development preparation only",
+  "python": "3.12.16",
+  "seed": 20261126,
+  "threads": 4,
+  "run_completion_records": {
+    "nested_global_v1": {
+      "status": "complete",
+      "elapsed_seconds": 670.6490912999998,
+      "code_sha256": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+      "config_sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef",
+      "horizons_s": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        60.0
+      ],
+      "scope": "nested heat-group development comparison; not frozen final test",
+      "all_outer_heats": [
+        "6B03206",
+        "6B03270",
+        "6B03271",
+        "6C02057",
+        "6C02058",
+        "6C02059",
+        "6C02060",
+        "6C02107",
+        "6C02108"
+      ],
+      "blind_labels_used": false
+    },
+    "representation_development_v1": {
+      "status": "complete",
+      "elapsed_seconds": 1944.0372739000004,
+      "code_sha256": "10bd1753ef4e8660e7a2b02cfd15ca38cc43c11ac6c922db819dcea6e42e2760",
+      "design_sha256": "0b868f6cb0a06d64a2c6ddf7dc8aec878a3072af3cfe3ca8cc52a04138a52cd5",
+      "scope": "development ablations on reused nine labeled heats; no blind truth scored"
+    },
+    "clock_development_v1": {
+      "status": "complete",
+      "elapsed_seconds": 178.30140440000014,
+      "code_sha256": "7676e1979739b275eef5cf2ad56b7ea7598043399c9c11d98788175497ede899",
+      "design_sha256": "dc9ef4e672280913fa1c800350edf9dc75937e8bab01b0a7f646d669b41f7e9a",
+      "scope": "Causal receiver-clock development consistency, not independently validated physical delay or source volume-flow truth"
+    },
+    "filtering_development_v1": {
+      "status": "complete",
+      "elapsed_seconds": 345.1463561999999,
+      "code_sha256": "cd069b40cb2ac00525bcda5919396aee478d0b042922af1a631378f48fa8dfed",
+      "design_sha256": "2a04f00c74c64805df2a36eb0dbd22298cfa537815811feb8ed2e9d33968b599",
+      "scope": "matched development representations and declared input budgets, not final frozen test"
+    },
+    "nested_filter_selection_v1": {
+      "status": "complete",
+      "code_sha256": "7f62dc1d43c89725c23383c4f031d9ea71408722b18c95adb9d2a87d14fa3796",
+      "source_run_sha256": "34c3c9ffed6ead3d4ed1095573b41476e7be29c37c8380f53f20eee4e38ec1e8",
+      "predeclared_rule_sha256": "e2a7c5fa4220f00b61db4b74ee92aa3539085c5763bf968287a3e3d7c2fd457a",
+      "selection_input": "choices.json inner losses only; no outer target or outer score",
+      "scope": "nested selection inside fixed filter set; iterative overall research remains development",
+      "rule": {
+        "declared_at": "2026-11-26T01:22:56.356276+00:00",
+        "declared_before_full_filter_experiment": true,
+        "input_choices_file": "filtering_development_v1/choices.json",
+        "candidate_time_constants_s": [
+          0,
+          5,
+          15
+        ],
+        "candidate_PLS_components": [
+          4,
+          8,
+          12
+        ],
+        "per_outer_heat_and_H_rule": "select minimum recorded inner training-heat macro scaled MAE across all filter/component pairs; exact ties prefer fewer components then shorter filter constant",
+        "outer_labels_used_to_select": false,
+        "prediction_extraction": "use already fitted full-outer-train PLS prediction for the chosen filter and component pair",
+        "fixed_horizons_evaluated_separately": [
+          0,
+          20
+        ],
+        "scope": "Nested selection within this declared refinement set; overall iterative study remains development, not untouched final test"
+      }
+    },
+    "spectral_quality_v1": {
+      "status": "complete",
+      "elapsed_seconds": 46.77737270000034,
+      "code_sha256": "b904d44837c1cb96889cd57ec305488f1ceed406f874821146a2959ae4c78834",
+      "design_sha256": "f011dd0aacd54a35b723f2f56044d1b131690a265f1e8346ab0008dfb6139666",
+      "scope": "Observed block interpolation and candidate patterns; no clean-signal accuracy established",
+      "heats": 10,
+      "block_comparisons": 240
+    },
+    "oxygen_smoothing_cv_v1": {
+      "status": "complete",
+      "elapsed_seconds": 22.99885859999995,
+      "heats": 10,
+      "candidate_configurations": 90,
+      "code_sha256": "f62c4fbc44091221d03da10d673b492e5d12824fad4ec5c33c603ee0bbea31bb",
+      "design_sha256": "924ecfb3f24caa66faeeac2872b3be369dc8232bae7e9bea83654f60becffa48",
+      "used_for_online_prediction_features": false,
+      "used_for_clock_source_times": false
+    }
+  },
+  "source_hashes": {
+    "competition\\src\\b\\audit_development_outputs.py": "980c0983afef33cdcd1fa4eec5f1da4618bda92e7a25836a4d99d69a83672934",
+    "competition\\src\\b\\audit_inputs.py": "5a3c68ed256c37359a05da4d546c58c22d76fe7bcb762bf7c6d2df832756f4b4",
+    "competition\\src\\b\\feasibility.py": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+    "competition\\src\\b\\lag_diagnostics.py": "aebb977a5ac552920983aaa3b911f836135381ee5f3eeda55debfc99149fb664",
+    "competition\\src\\b\\oxygen_smoothing_selection.py": "f62c4fbc44091221d03da10d673b492e5d12824fad4ec5c33c603ee0bbea31bb",
+    "competition\\src\\b\\plot_input_overview.m": "be06ef2ac869bf70b5002a16da3ba010042462ccf1da7b26490753d42b232a60",
+    "competition\\src\\b\\prediction_refinements.py": "cd069b40cb2ac00525bcda5919396aee478d0b042922af1a631378f48fa8dfed",
+    "competition\\src\\b\\recheck_representation_convergence.py": "ad5ecc7db5befa98935d4852f3e12e92a3709f96a6302553698d7658413e8374",
+    "competition\\src\\b\\representation_study.py": "10bd1753ef4e8660e7a2b02cfd15ca38cc43c11ac6c922db819dcea6e42e2760",
+    "competition\\src\\b\\spectral_quality_study.py": "b904d44837c1cb96889cd57ec305488f1ceed406f874821146a2959ae4c78834",
+    "competition\\src\\b\\summarize_filter_selection.py": "7f62dc1d43c89725c23383c4f031d9ea71408722b18c95adb9d2a87d14fa3796",
+    "competition\\src\\b\\transport_clock_study.py": "7676e1979739b275eef5cf2ad56b7ea7598043399c9c11d98788175497ede899"
+  },
+  "fixed_deliverables": {
+    "题目分析报告.md": "c798f92c7bab1d4966962d5b377f5f881796ad3a2b6e2894f5b785ec061671d7",
+    "术语表格.md": "6c0f2d354c276010598642ee3a4be74b18d389b2a7e87047bad37532be86c5bd"
+  },
+  "verified_commands_exit0": [
+    "project python summarize_filter_selection.py",
+    "project python audit_development_outputs.py",
+    "project python recheck_representation_convergence.py",
+    "Pandoc+XeLaTeX final internal analysis/notation QA renders"
+  ],
+  "nonclaims": [
+    "No P2",
+    "No W1/W2",
+    "No complete competition solution or submission",
+    "No blind-heat ground truth performance",
+    "No unique physical transport parameter"
+  ],
+  "finished_at": "2026-11-26T09:59:56.056699+08:00",
+  "elapsed_wall_seconds": 7241.056699,
+  "final_M1": "PASS",
+  "evidence_hashes": {
+    "qa\\M1_final.json": "3c36b98bea9f48912c80ee96e3bd30730557a1b9ab0c4deee1226b867be2417a",
+    "output_audit.json": "8c45e96f9107c9bed8e02022cceb20093d6be71eafb3de23d8d1f5863dbbcba4",
+    "comparison_contract.json": "dd4bd6a520978d195a773513043265a5a5942d87ca642c89ebb4b80ed8b2e21d",
+    "session.json": "be6fc197773d114ef50cd8a40005fbf9f92a0710fd7af3a26dbfe974954f654a",
+    "analysis_render_v3.pdf": "b31ee995db07fbb8339d271f6e5e6abd4a219bc2cbaf0917bc5b8c2cec19f5f6",
+    "notation_render_v3.pdf": "95e69d4585d9931d9174f263a6ff22646681b6a4ad6b596c93309a59108917ea"
+  }
+}

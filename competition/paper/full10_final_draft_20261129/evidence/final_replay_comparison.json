@@ -1,0 +1,391 @@
+{
+  "status": "PASS",
+  "entry_sha256": "79244048bdd5dd8747b44e7a002a3c7ba4578f753cb433f4a26ad618e1f88a23",
+  "tables": [
+    {
+      "reference": "competition/research/b_deep5h_20261126/results/lowrank_blocks_v1/block_metrics.csv",
+      "reference_sha256": "2814f8197cf6618898d32a7f448a740047bf71d988569c02b38767858dbee3f1",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/block_metrics.csv",
+      "replay_sha256": "37900cfcd6356e8422b071efcafa3be269526eebaad4b16f9c9f1fd1741aea38",
+      "rows": 10080,
+      "max_absolute_differences": {
+        "window": 0.0,
+        "size": 0.0,
+        "location": 0.0,
+        "selected_rank": 0.0,
+        "n": 0.0,
+        "rmse": 4.092726157978177e-12,
+        "relative_l2": 1.5543122344752192e-15
+      }
+    },
+    {
+      "reference": "competition/research/b_deep5h_20261126/results/lowrank_blocks_v1/by_heat.csv",
+      "reference_sha256": "2e11bba9a067e052c710d5dccc24f70dc43d91fa583987d3d25007061a8eac48",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/by_heat.csv",
+      "replay_sha256": "967c0454e0e2393a3368685bb1c22ca8ba80b26088fffecb69d29a00a9658999",
+      "rows": 840,
+      "max_absolute_differences": {
+        "size": 0.0,
+        "rmse": 9.094947017729282e-13,
+        "relative_l2": 7.771561172376096e-16
+      }
+    },
+    {
+      "reference": "competition/research/b_deep5h_20261126/results/lowrank_blocks_v1/macro_metrics.csv",
+      "reference_sha256": "8e65754d071ef9db7e4b05213de0ed3f4cae87d355b5ab99b49f5e1ad6fd6430",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/macro_metrics.csv",
+      "replay_sha256": "88ae5f8d93b079a3cfab40122ae13410ebbc2c25e3196bb2b3d8fe4c3276a23b",
+      "rows": 84,
+      "max_absolute_differences": {
+        "size": 0.0,
+        "rmse": 3.410605131648481e-13,
+        "relative_l2": 1.6653345369377348e-16,
+        "heats": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/outer_block_metrics.csv",
+      "reference_sha256": "057b28fdcf129d9a971de5a9a15acb4293d8aaca9daf457dc2f3c335cd19e8e9",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/counter_validation_full/outer_block_metrics.csv",
+      "replay_sha256": "2926e993882c1247ab879f16595385f0e1d4ec57140a53346432e43f35ceb57c",
+      "rows": 120,
+      "max_absolute_differences": {
+        "outer_fraction": 0.0,
+        "n_hidden": 0.0,
+        "first_hidden_s": 0.0,
+        "last_hidden_s": 0.0,
+        "rmse_m3": 3.5447200730232e-12,
+        "mae_m3": 3.660183267584216e-12,
+        "min_flow_m3_s": 0.0,
+        "negative_flow_fraction": 0.0,
+        "chosen_spacing_s": 0.0,
+        "chosen_penalty": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/inner_selection.csv",
+      "reference_sha256": "2d71b5bdc9bdb3baa0c43a9bac728dfb3c2fcc0ebd4dc7eb548be0ad0bae4bb2",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/counter_validation_full/inner_selection.csv",
+      "replay_sha256": "4d7359599b8b9472c0d22f214d2cdcde7661b0dba2bc95be3a89df05ebce3800",
+      "rows": 360,
+      "max_absolute_differences": {
+        "outer_fraction": 0.0,
+        "spacing_s": 0.0,
+        "penalty": 0.0,
+        "inner_rmse_m3": 4.647393581080905e-12
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/per_heat_metrics.csv",
+      "reference_sha256": "4f02e460cc7a994bab21fe6afcae1cc3a43201dbadf77466f20b48883c83b75a",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/counter_validation_full/per_heat_metrics.csv",
+      "replay_sha256": "b625146f23e7bb71d706d7006814a026753bfd5c3519569df0644d8d043c3d90",
+      "rows": 30,
+      "max_absolute_differences": {
+        "rmse_m3": 5.120348589571222e-13,
+        "mae_m3": 5.626610288800293e-13,
+        "negative_flow_fraction": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_refinement_20261126_1011/counter_nested_v1/macro_metrics.csv",
+      "reference_sha256": "21690578bab36e63ef39534c7e4082073cc9d7f9321515912a13ec34177bb9de",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/counter_validation_full/macro_metrics.csv",
+      "replay_sha256": "f2301ada747ca1c8b1982ce1a3bc8060cc9b30a744f1c2413bb6bb793ae929ab",
+      "rows": 3,
+      "max_absolute_differences": {
+        "rmse_m3": 5.10702591327572e-14,
+        "mae_m3": 5.595524044110789e-14,
+        "negative_flow_fraction": 0.0
+      }
+    }
+  ],
+  "selected_rank_and_inner_support_match": true,
+  "choices_reference_sha256": "c9dc8e62f2d6e3fd203d52f6db64e8a5be5296d0be823af7483df3639d72e03b",
+  "choices_replay_sha256": "20e136b37e128b985ddbee2f66f23ae97e6d86a11f9b5cd9364bad0cd9c1e547",
+  "prediction_array_files": [
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03205_w0_predictions.npz",
+      "reference_sha256": "df1f67bdf64322a2b74b49ec89773fa94a22b379466a58c7649f129ffcd0119e",
+      "replay_sha256": "49b7bf68b22a3e6d033dd2a510a13ca5a16a3503189ade9dbb2756550b204be8",
+      "array_count": 126,
+      "max_absolute_difference": 1.0913936421275139e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03205_w1_predictions.npz",
+      "reference_sha256": "01a1ed8de576e81742285d358b519c35e0090242f2a42ec22f6f2401c2086e32",
+      "replay_sha256": "5897fdf7bc073289bf7dcfc25f95ab23acb9b437d0eb9296d2d0469a9241977b",
+      "array_count": 126,
+      "max_absolute_difference": 2.546585164964199e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03205_w2_predictions.npz",
+      "reference_sha256": "15c5e07b6c3f6998f4fc0e226db1319a46ddde5810e962117981d4be62dbf221",
+      "replay_sha256": "328deabf6ec50087b206d08bfaf1cb57af9cd3e28b8cb5aa07e59f813e9d204b",
+      "array_count": 126,
+      "max_absolute_difference": 2.1827872842550278e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03205_w3_predictions.npz",
+      "reference_sha256": "dcf132f85f994b6ea9b3cd1c1cc431fd98c41e2fc458f809d40584d0f213fd9f",
+      "replay_sha256": "d96f29abd98618f2fc432d78a8216b38f07dc2150203bb001d2d1a3d4eeb3506",
+      "array_count": 126,
+      "max_absolute_difference": 2.546585164964199e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03206_w0_predictions.npz",
+      "reference_sha256": "ca9340646bc4a54408b16df3bc38b4272848a1e502e213842b780eb6b583effa",
+      "replay_sha256": "d805c9877b6afa2a2f919fc7ed80e3aac76f473ac7023ff3a31bc4c7b36646fa",
+      "array_count": 126,
+      "max_absolute_difference": 1.5006662579253316e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03206_w1_predictions.npz",
+      "reference_sha256": "dc45d41880254036b836d1c6d1edc27146830f0d3ca78db8731d4ebaaa0d373c",
+      "replay_sha256": "99e70656424e03748f4921185dc0a04644cc2e5cc9b06b318a638da12e0d6504",
+      "array_count": 126,
+      "max_absolute_difference": 2.9103830456733704e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03206_w2_predictions.npz",
+      "reference_sha256": "72e9e5b608e97a63bf421b8742d46ecb5ca3bc28570b9b8e96f1e4e5701c5ffc",
+      "replay_sha256": "1e53d8b578f6ebb61993b21dcc65408d1b2db372d2fbd6aa64a631f9557fe5d8",
+      "array_count": 126,
+      "max_absolute_difference": 9.640643838793039e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03206_w3_predictions.npz",
+      "reference_sha256": "a4296be1c57741019a49cdefde6f3d69076601a080685a3f51699dc4b0c06e2e",
+      "replay_sha256": "4b174ca148bc3d4bb8b55267dadfcea96ab7327c3b68b28f50b60cd329ca0b03",
+      "array_count": 126,
+      "max_absolute_difference": 5.093170329928398e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03270_w0_predictions.npz",
+      "reference_sha256": "0943b2e8b62e85840563f2975f9198070290422bde7abcf4a9f2013bf50d55b2",
+      "replay_sha256": "1f8f95b1ccd2d60147c5851f3698590f4d5d67d9f276be1977dbdc79b37f89db",
+      "array_count": 126,
+      "max_absolute_difference": 2.7284841053187847e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03270_w1_predictions.npz",
+      "reference_sha256": "e2a6e3e449c6a26cd96da2023610737b0aa3790555f4fa2ed4534cf2fe15dbdd",
+      "replay_sha256": "20a62b3f6df76ca3b0069d912e6b01b05a62a7e051fb4409d6a5eb14ddba02ac",
+      "array_count": 126,
+      "max_absolute_difference": 1.0913936421275139e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03270_w2_predictions.npz",
+      "reference_sha256": "d01e0348c538f22e107f596a7b7ebd200e702af65074725d06d61769a5484ddc",
+      "replay_sha256": "fdd7a494c98a3ac5555f678de03b098c31c4f8fcb5a380c251886ac496df0466",
+      "array_count": 126,
+      "max_absolute_difference": 2.1827872842550278e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03270_w3_predictions.npz",
+      "reference_sha256": "a73595cbfe8cedc4cbec9ace50f6a963bfed582fd06c101b22324ab14b62a709",
+      "replay_sha256": "c949813c6ba5eea1ed070c00f86ac3642d437676fbb3e1d1a023739cc430d2eb",
+      "array_count": 126,
+      "max_absolute_difference": 4.3655745685100555e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03271_w0_predictions.npz",
+      "reference_sha256": "2bf961ecb6994c28eefcb70a7fcdfca8b77fda127cdfb1f43c5018ce351a272f",
+      "replay_sha256": "88c7b3106447cdbd6016274ffadb3f5be731b06c75063d77ab7cd42b7a55b8c3",
+      "array_count": 126,
+      "max_absolute_difference": 1.4551915228366852e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03271_w1_predictions.npz",
+      "reference_sha256": "3bf810714cedcd90bcfbb12dcba9916850333347a27d01818648dff0ad58a5f8",
+      "replay_sha256": "3f9e26f89cba3e2fdfb7222e82cc7d1f17e84c915d49cde6cbbacb7d7bc5b97e",
+      "array_count": 126,
+      "max_absolute_difference": 2.000888343900442e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03271_w2_predictions.npz",
+      "reference_sha256": "9eaf74449a644ae588277a850c436c612338d87c0f6214e93c24ec2268804266",
+      "replay_sha256": "da3b818fcb4010ef93019c957e70e76b440d72847507ec0664d5ff9e12484a24",
+      "array_count": 126,
+      "max_absolute_difference": 3.637978807091713e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6B03271_w3_predictions.npz",
+      "reference_sha256": "277f6c3d613c2e43b044625e4a836a7adb5091752dd5ddfa4e45626f771243c2",
+      "replay_sha256": "6346cf30303cb62d6e06d68cc1b204abca6b98490518498e0c9dcbaff2d26dfd",
+      "array_count": 126,
+      "max_absolute_difference": 5.093170329928398e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02057_w0_predictions.npz",
+      "reference_sha256": "1fbf84a70b2822474e986f5fd2c1411cec23bd086be0142f2ac57aa1ab8c20ac",
+      "replay_sha256": "754f278b630c56a43cb10a764bd9889377078acf3ddc2163258091ac0a555876",
+      "array_count": 126,
+      "max_absolute_difference": 4.3655745685100555e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02057_w1_predictions.npz",
+      "reference_sha256": "3c4eb24dafbf9418d0d012d445f1907387336b06c0a06dcce2490cab6b5a8a6d",
+      "replay_sha256": "b900ece6f965811d91d8e952ce44ee9f9f40d8e6f947165d434cf172e7239ade",
+      "array_count": 126,
+      "max_absolute_difference": 9.458744898438454e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02057_w2_predictions.npz",
+      "reference_sha256": "a27004f7ac9e0e40f91a18fb6584530cbeb632c6d38f9dda68b0dfb8964f91cf",
+      "replay_sha256": "0f27968d4be2d2b15ffa0021c3c85752f50ec8b11151f91b0644fbb9bd06c0d6",
+      "array_count": 126,
+      "max_absolute_difference": 5.093170329928398e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02057_w3_predictions.npz",
+      "reference_sha256": "f65df731deb22ecf79a160a23f184ad572f85cb3135affc9148840710b97e19e",
+      "replay_sha256": "de14a8f39fa66eff62b571c31e891fe222aa1e0ded48fea2a9623e461c8e4eec",
+      "array_count": 126,
+      "max_absolute_difference": 7.275957614183426e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02058_w0_predictions.npz",
+      "reference_sha256": "6c7899758401addcc85fc1f95157fc1d758e3ee3589a34102c93e4fe2fc29ca5",
+      "replay_sha256": "ad7da395e5386e4b1258b9025d8ba2d97947764edf1f7787e9e779d53b072fa3",
+      "array_count": 126,
+      "max_absolute_difference": 4.3655745685100555e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02058_w1_predictions.npz",
+      "reference_sha256": "9166eed4b347b0115c813fd64c9e2e928bf7c80850075a15d7575d479e0b6703",
+      "replay_sha256": "e94a342621bc9a2b78899f5437290778008506d708a098b748f8c6a259204181",
+      "array_count": 126,
+      "max_absolute_difference": 1.382431946694851e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02058_w2_predictions.npz",
+      "reference_sha256": "d2b92a931c92f620a3148d02900bea19266af2193a4b33d1fbb1790823283b89",
+      "replay_sha256": "b238e9b0c9528c738780cc8335d1498c78f71887ad81755279590d3b41fd6794",
+      "array_count": 126,
+      "max_absolute_difference": 2.4010660126805305e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02058_w3_predictions.npz",
+      "reference_sha256": "a6d43ee95318c10bf7f5259298c09da350225185591bbe44c0cd59f3ceaee24d",
+      "replay_sha256": "4bac166ece67e33abf271381aaefe0d3afa546cc2d1e620fb1942521f5ce5fe3",
+      "array_count": 126,
+      "max_absolute_difference": 1.0186340659856796e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02059_w0_predictions.npz",
+      "reference_sha256": "b87f5c407b2ef73c51c622092dd797e54987610c3ad8cb2b1702f142cffb4a20",
+      "replay_sha256": "4895f431f7d9ac87c199f4079ef09929bd0395a8af3621c130f0d309975a2f1e",
+      "array_count": 126,
+      "max_absolute_difference": 5.093170329928398e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02059_w1_predictions.npz",
+      "reference_sha256": "668b3a8d3d05e910c8df3c4907d1ebd2f6e24a9641f01e31c0f59996d64c1a11",
+      "replay_sha256": "3222f8dc6ea35366e6c864b4ba304f69129aa106bf0cad492cf4300f0464ef7a",
+      "array_count": 126,
+      "max_absolute_difference": 4.3655745685100555e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02059_w2_predictions.npz",
+      "reference_sha256": "a093db325a4a56f87352e4a9b5a3ab28c61a9048c1bf71d1017ec3362c683a27",
+      "replay_sha256": "f044ebca2954a7acdde7f014bdf3fc98e09768f273020945eadc80841c46eae6",
+      "array_count": 126,
+      "max_absolute_difference": 4.511093720793724e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02059_w3_predictions.npz",
+      "reference_sha256": "89bfb3b28c4c45425b71113144526b7069a27826efe85f41d4a26f65f2365f21",
+      "replay_sha256": "c33f5a89af65c349151c380ac1ba8b82849ae180cc0ee70dec34e328c038c64b",
+      "array_count": 126,
+      "max_absolute_difference": 5.093170329928398e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02060_w0_predictions.npz",
+      "reference_sha256": "e1e2f3dd1df1f891e3f865f48e3ebca544e94f706e8073db1efd7447c8019a68",
+      "replay_sha256": "2e637494149ad47e61e943c2123d551c58fa61e52112a609559e8df326971af9",
+      "array_count": 126,
+      "max_absolute_difference": 3.637978807091713e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02060_w1_predictions.npz",
+      "reference_sha256": "18f2276274b4144e7f43f63769d469a323fb55b2f96a57f8ed998f2c61d37b1f",
+      "replay_sha256": "714e54cc956da46a5cd0e248ab7efa297de25dcedded3eb2a4d3bcb28ce5b2ab",
+      "array_count": 126,
+      "max_absolute_difference": 6.548361852765083e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02060_w2_predictions.npz",
+      "reference_sha256": "c85215aa17e42bc0eb11494995683e36aafc95d8b2db55031fec83caa00535b6",
+      "replay_sha256": "a43739bae65d67562c833c92f0fdffa1db734cc3f3d607bd46daedc33caa2eb3",
+      "array_count": 126,
+      "max_absolute_difference": 1.5279510989785194e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02060_w3_predictions.npz",
+      "reference_sha256": "f82412850b71d6b68974e1fa0286ad31832762a6e51f75efe63920b322558b62",
+      "replay_sha256": "b6e84cb2b19420ef2eba90f5c9870d06a530657032ac7d2bb65495dceedbf25f",
+      "array_count": 126,
+      "max_absolute_difference": 1.0186340659856796e-10
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02107_w0_predictions.npz",
+      "reference_sha256": "6f2772ab2cf5fab78ccd9824040aa0e5741f6244526cce2a355831556c0022b0",
+      "replay_sha256": "0bc041defb7bd96b4023da2397871ff84f6a64f0a94eeed471bb1eecc878766f",
+      "array_count": 126,
+      "max_absolute_difference": 5.820766091346741e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02107_w1_predictions.npz",
+      "reference_sha256": "0c903dd49efe373d0abafcc38c6abd0fd106341251c340629e043915c610cfcf",
+      "replay_sha256": "e4991efea855ea2653523facdffad5c5c22f7f3789d9b7005edf3046845dafd2",
+      "array_count": 126,
+      "max_absolute_difference": 3.637978807091713e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02107_w2_predictions.npz",
+      "reference_sha256": "c0e85149afc995cf578c776e52137c53e0c1730c2bb2dd2bbc0c4e925adb38fb",
+      "replay_sha256": "4c66ee2f139bdceb9707766b83ed8eb1bc481231f07a8e3cc472d8e7cda314f1",
+      "array_count": 126,
+      "max_absolute_difference": 6.548361852765083e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02107_w3_predictions.npz",
+      "reference_sha256": "29ba43d834d49d2b2c59b4da7ce0a91c7c4ecf67b17adde6d5702212a3a6fac8",
+      "replay_sha256": "49ba6b4cd999b8e9de4a27aca8516df7a0ec88c6c1f0b8f8466d3cfc50d69d33",
+      "array_count": 126,
+      "max_absolute_difference": 5.093170329928398e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02108_w0_predictions.npz",
+      "reference_sha256": "b2434dc795a2f553bbfc97cfc3f2dff48cbf452e7d548107b83b9dc9a37b3c54",
+      "replay_sha256": "941204d84b7178a9c95132fd73514bbed6881ed188ffe6dd96131362c99d8872",
+      "array_count": 126,
+      "max_absolute_difference": 4.3655745685100555e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02108_w1_predictions.npz",
+      "reference_sha256": "1f02029b6241120b1aaeac6150fbcc75f05b7dfcf66e937f9bbbffe7260ece11",
+      "replay_sha256": "f01bf3c5462096b5ab488f7fc409f8ba3647e5fe6ea75c81549516fd15353a3d",
+      "array_count": 126,
+      "max_absolute_difference": 3.637978807091713e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02108_w2_predictions.npz",
+      "reference_sha256": "dd3f079835d0138642de59df674d3b59f14094dd6fb9eda213a9a77cb97adc03",
+      "replay_sha256": "354e4d75d0fd0d70f22d6bae1294a7ed67000a8e76ff04e58fcbc32a8facdf55",
+      "array_count": 126,
+      "max_absolute_difference": 2.9103830456733704e-11
+    },
+    {
+      "replay": "competition/paper/full10_final_draft_20261129/runs/spectral_validation_full/cases_6C02108_w3_predictions.npz",
+      "reference_sha256": "d3074a6fa2116ff9b7a8434c024bbfc7cb8786820e5c8f20ea8919d996bba3a8",
+      "replay_sha256": "22fae5844bc1f3e0baf1dc7fa3b55d6a3fe31860d87eb97f7726bf761dc0fc5e",
+      "array_count": 126,
+      "max_absolute_difference": 7.275957614183426e-11
+    }
+  ],
+  "relative_tolerance": 1e-09,
+  "absolute_tolerance": 1e-08,
+  "scope": "Numerical reproduction of retained outputs, not new independent validation data."
+}

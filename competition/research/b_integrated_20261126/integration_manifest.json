@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "record_type": "integrated_delivery_freeze",
+  "created_utc": "2026-11-27T01:43:35.980757+00:00",
+  "scope": "Incremental integration; Q1/Q2 inherited evidence, new bounded Q3 computation; no new scientific figures",
+  "acceptance": "Independent QA receipts in qa bind their own scopes and are not included in this freeze",
+  "artifacts": [
+    {
+      "path": "logs\\B_integrated_notation_notation_contract_v2.md",
+      "sha256": "a47821cc20bfacbde6ca365f59024b4b5d5cb9639f0246a97ab50f6bac3077fc",
+      "bytes": 2353
+    },
+    {
+      "path": "logs\\B_integrated_solution_integrated_v3.md",
+      "sha256": "e2de2190c462a74cf9e8451f7dc565981a89b8e3fcd8290fcd19d5d24db3110f",
+      "bytes": 19693
+    },
+    {
+      "path": "logs\\model_contract_accepted_v7.md",
+      "sha256": "51175f58e328dab84f6968872a20c89ab2f6f2aecfda9628972746e9de14683f",
+      "bytes": 10169
+    },
+    {
+      "path": "logs\\render_adaptation_integrated_v3.json",
+      "sha256": "745bbdf2a4193b741e04ab279154f713518d01dd6e0232801627b589ee66b10c",
+      "bytes": 1899
+    },
+    {
+      "path": "logs\\render_adaptation_notation_contract_v2.json",
+      "sha256": "4903e75bee6fa66d18766af4ecd903b4e8b3392d1632e9c6488333d6ff77d1fa",
+      "bytes": 1908
+    },
+    {
+      "path": "logs\\render_command_integrated_v3.log",
+      "sha256": "6de7b6981bb2dc9f448fc9ef1f5fa6a500329ca5011721869eee6b576218cc59",
+      "bytes": 564
+    },
+    {
+      "path": "logs\\render_command_notation_contract_v2.log",
+      "sha256": "d8b1b7b2e068963888954be4f4a1446a5438fcf9733a7a840d11b06bf926a412",
+      "bytes": 572
+    },
+    {
+      "path": "logs\\render_driver_integrated_v3.py",
+      "sha256": "25910e96b744c92fea031ebd54facc874a2e900f76d69bdbd82e05d55d7c767a",
+      "bytes": 3813
+    },
+    {
+      "path": "logs\\render_driver_notation_contract_v2.py",
+      "sha256": "82759f74d865eb7e40febdd18d65e77d1b04340bd7bbef459dcb912955c5d218",
+      "bytes": 3807
+    },
+    {
+      "path": "logs\\render_integrated_v3.json",
+      "sha256": "bc54b07ffd8229dc665a2e262d74eafa64b33c8a10320802af4581010e99e791",
+      "bytes": 1484
+    },
+    {
+      "path": "logs\\render_notation_contract_v2.json",
+      "sha256": "54525b0961958853b338221c7c2a29d1b4318b1302fa7b8a241fd94e6143cd07",
+      "bytes": 1506
+    },
+    {
+      "path": "results\\full_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd",
+      "bytes": 28691
+    },
+    {
+      "path": "results\\full_v1\\executed_integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435",
+      "bytes": 12044
+    },
+    {
+      "path": "results\\full_v1\\inference_checks.json",
+      "sha256": "77441f96e3611ddcb5ad69c7af651be97e9e9d55fba6bcd086df41718dcf5b39",
+      "bytes": 324
+    },
+    {
+      "path": "results\\full_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7",
+      "bytes": 9597
+    },
+    {
+      "path": "results\\full_v1\\new_heat_models.joblib",
+      "sha256": "6212c553f0dd0c816e2e65c17a1e75ec8b9da63d757f2d94974d1307a79a41b6",
+      "bytes": 880870
+    },
+    {
+      "path": "results\\full_v1\\per_heat_metrics.csv",
+      "sha256": "3257f7147646338274f922344110c2cf6fa80a4767158d17dd2c7fa87ef211f1",
+      "bytes": 70530
+    },
+    {
+      "path": "results\\full_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c",
+      "bytes": 31556177
+    },
+    {
+      "path": "results\\full_v1\\replay.json",
+      "sha256": "131bd3c2838c37a48203c53afa198b5739459c7521bf15fb7cfa4b371f40d490",
+      "bytes": 345
+    },
+    {
+      "path": "results\\full_v1\\run.json",
+      "sha256": "8395f9b04c97f87a2f591747b31d1505fe31bdec99112688b7b45481af81330d",
+      "bytes": 2485
+    },
+    {
+      "path": "results\\reports\\B_integrated_notation_notation_contract_v2.pdf",
+      "sha256": "b77593dcd24456e24b40054772ea5e513b605a484cf4f743b42f01998976f2ea",
+      "bytes": 147018
+    },
+    {
+      "path": "results\\reports\\B_integrated_solution_integrated_v3.pdf",
+      "sha256": "de1eefb09001e3d4acd8e748ed9a3b4588a1cbaab7021070f823d655d69f4354",
+      "bytes": 377269
+    },
+    {
+      "path": "results\\summary_v1\\all_macro_metrics.csv",
+      "sha256": "6555584c2f46fe4cdb74226c4bc7d1a066583eea5a02da41e4a0c646d6f0f2af",
+      "bytes": 10107
+    },
+    {
+      "path": "results\\summary_v1\\inherited_integrity.json",
+      "sha256": "932eca32d7163f6d5eb4a89f396adcc57dfecd451b504c78da69b5c8eac566fb",
+      "bytes": 543
+    },
+    {
+      "path": "results\\summary_v1\\paired_oxygen_comparison.csv",
+      "sha256": "32d7b88733696a065d6241ccb9d7e881b63ac3e4932bb2b2975eecc66e339798",
+      "bytes": 618
+    },
+    {
+      "path": "results\\summary_v1\\primary_metrics.csv",
+      "sha256": "4d78f9e1d40875c3ad247e24003a3e4cb161533a3fca8f25ec21bd3161071597",
+      "bytes": 1912
+    },
+    {
+      "path": "results\\summary_v1\\primary_per_heat.csv",
+      "sha256": "f828978fed028fe4fa9363492c61fd1b64ca16375a1a55392bef01cd57ba2707",
+      "bytes": 16827
+    },
+    {
+      "path": "results\\summary_v1\\q2_apparent_delay_scenarios.csv",
+      "sha256": "a3adf96b884e66d9a25f2e76aedcb5d1a8d7138cca1ea73f7a1487d639263235",
+      "bytes": 326
+    },
+    {
+      "path": "results\\summary_v1\\q2_relationship_ranges.csv",
+      "sha256": "5d41945a15bb3c2e6711d702e8692d9b014bc15d055d8c9b143865b95ee85caf",
+      "bytes": 371
+    },
+    {
+      "path": "results\\summary_v1\\q2_totals_by_heat.csv",
+      "sha256": "6ea7d677acedec4a33b81677a7ecf54899f255c85c0eed856b4a707fc33f189f",
+      "bytes": 939
+    },
+    {
+      "path": "results\\summary_v1\\selected_inputs.csv",
+      "sha256": "b4d94f207f611cbaac722ca823bdaf133d209d3a34f57874e15daa466aec8eca",
+      "bytes": 499
+    },
+    {
+      "path": "results\\summary_v1\\summary.json",
+      "sha256": "4b44ed5564a2b525116f7aaef87f9a13df8790e344c1b0624e7b37b7ebf57a36",
+      "bytes": 1169
+    },
+    {
+      "path": "results\\复现清单.json",
+      "sha256": "852635699b503133e0dc38292eeaf4a27fb4c23a13a117a53373a97baa264d79",
+      "bytes": 3284
+    },
+    {
+      "path": "src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3",
+      "bytes": 756
+    },
+    {
+      "path": "src\\inspect_research_pdf.py",
+      "sha256": "d5adfd9bb3f37237df9588040d6a3c2252bce4893f86f5c236ff32d48b0b1e5d",
+      "bytes": 2474
+    },
+    {
+      "path": "src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435",
+      "bytes": 12044
+    },
+    {
+      "path": "src\\package_integration.py",
+      "sha256": "a2fa578d450292a8d6391ec4ef7da8d6fdcff0496f95b364443e9c19c40f9535",
+      "bytes": 1937
+    },
+    {
+      "path": "src\\render_research.py",
+      "sha256": "a91658779fb06246d74c6711c853bce8c82321f361806802c6af77d5408a1916",
+      "bytes": 2455
+    },
+    {
+      "path": "src\\reproduce_integration.py",
+      "sha256": "d4202083df3cc84ffc0fb5649c92b8b9acbc989451043900f0f3f846388af8bf",
+      "bytes": 712
+    },
+    {
+      "path": "src\\summarize_integration.py",
+      "sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62",
+      "bytes": 5110
+    },
+    {
+      "path": "术语表格.md",
+      "sha256": "a67a80c08d361a92126dece67ecbb5c111d4147bc577974471e1d24e1850415e",
+      "bytes": 2325
+    },
+    {
+      "path": "模型与结果使用说明.md",
+      "sha256": "6dfa9c479b9487b4a9d3d80823e48d12a748e09883bf45248f1ed763a98c985f",
+      "bytes": 3269
+    },
+    {
+      "path": "题目分析报告.md",
+      "sha256": "9241042dc3fc5196641043835b07d33d4f6a0c8390e709417b5acc54ff46d530",
+      "bytes": 18121
+    }
+  ],
+  "inherited_manifests": [
+    {
+      "path": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+      "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\research_manifest.json",
+      "sha256": "6c4ee77f24b06db4e4cb5ac1a356721fa2854d6c8f2a3eee632d72e0f8f1277b"
+    }
+  ]
+}

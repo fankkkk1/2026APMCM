@@ -1,0 +1,105 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewed_at_utc": "2026-11-26T13:29:13.261599+00:00",
+  "seconds": 9.301497000000381,
+  "source_sha256": "0384b1adc29997bae296db2bc0a9ec282c3a6bc24d7e4fecaceac24baacaeeb6",
+  "plan_command": [
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\reproduce_research.py",
+    "--refit",
+    "--plan"
+  ],
+  "plan_exit_code": 0,
+  "plan_jobs": 12,
+  "no_replay_directory_created": true,
+  "actual_bound_sources_by_gate": [
+    {
+      "gate": "M1",
+      "receipt_sha256": "8433c47785bce5980f568504ce31931073a142a7eae17376902359093b6b51e3",
+      "bound_sources_checked": 0
+    },
+    {
+      "gate": "P1",
+      "receipt_sha256": "251d5b106f4a9571563473c364cc6e7383cce4ba4dccef14af4b0e1579097cf3",
+      "bound_sources_checked": 9
+    },
+    {
+      "gate": "M1_delta2",
+      "receipt_sha256": "bd2aa6ad8a12e522b9036990c870afff8f8cbeb722fd548bfec5d3153c97a87c",
+      "bound_sources_checked": 0
+    },
+    {
+      "gate": "P1_delta2",
+      "receipt_sha256": "1ed90fb7d2c92a95c215a1bd15ebe57f030b1025cf9d9b641cfdc87e0bf32e70",
+      "bound_sources_checked": 14
+    },
+    {
+      "gate": "M1_deltaD",
+      "receipt_sha256": "a0fdde35845ec5566a02ed10752cb20434ffff5efaf256befe32b16d21b67bfa",
+      "bound_sources_checked": 0
+    },
+    {
+      "gate": "P1_deltaD",
+      "receipt_sha256": "debe07aff17fc75b7d9c4997d39bc63025deee3b4cf0cb7233009e20e51c85e5",
+      "bound_sources_checked": 2
+    },
+    {
+      "gate": "P1_deltaD_runner",
+      "receipt_sha256": "3b24325b23c90611c98491a012c7e4a726a275d1227c433ad1529419e0f3b591",
+      "bound_sources_checked": 1
+    },
+    {
+      "gate": "M1_deltaE",
+      "receipt_sha256": "e416ab4ebcbe5344cbeddf6372dce93cb9d6c4a0faa7dffd02eae77fd4ebdf99",
+      "bound_sources_checked": 0
+    },
+    {
+      "gate": "P1_deltaE",
+      "receipt_sha256": "2e2cba8f88438dd660be76bb1c9a60e51b194fad7b01217111a76556f81abfe8",
+      "bound_sources_checked": 1
+    }
+  ],
+  "read_only_digest_faults": [
+    {
+      "field": "source_snapshots",
+      "gate": "P1_deltaD",
+      "path": "competition/research/b_deep5h_20261126/src/clock_hgb.py",
+      "rejected": true
+    },
+    {
+      "field": "source_snapshot",
+      "gate": "P1_deltaE",
+      "path": "competition/research/b_deep5h_20261126/src/q1_lowrank.py",
+      "rejected": true
+    },
+    {
+      "field": "inherited_source_snapshots",
+      "gate": "P1",
+      "path": "competition/src/b/full10/refinement_featurebank.py",
+      "rejected": true
+    },
+    {
+      "field": "inherited_first_batch_source_snapshots",
+      "gate": "P1_delta2",
+      "path": "competition/research/b_deep5h_20261126/src/common.py",
+      "rejected": true
+    },
+    {
+      "field": "additional_inherited_dependency_snapshots",
+      "gate": "P1_delta2",
+      "path": "competition/src/b/full10/refinement_counter.py",
+      "rejected": true
+    }
+  ],
+  "author_files_modified": false,
+  "scopes": [
+    "Plan lists numerical jobs only and performs no fit/copy; with-figures is a separate flag, not a promise that this plan executed figures.",
+    "Default non-fast audit re-scores saved prediction CSVs and checks frozen/source provenance; it does not refit models, identify physical truth or independently revalidate all non-prediction study metrics.",
+    "Full --refit has been statically inspected, not executed in this QA. It writes a new sibling, copies source/contracts/gates and marks gates as inherited; it is not a new independent acceptance.",
+    "The current fixed implementation rejects singular, plural and declared inherited source drift; no author file was corrupted to run these probes."
+  ]
+}

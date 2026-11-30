@@ -1,0 +1,62 @@
+[
+  {
+    "before": "Figures 4 and 5 display all ten surfaces on their own wavelength grids. Intensity is shown as log10(I+1) to expose the time evolution across its large dynamic range. The surface labels use log10(1+J/I*) with the same I*=1 convention as Equation (1). The full repaired matrices define the model. Surface display sampling keeps every fifth frame and eighth channel, together with endpoints, all capped frames, repair rows and columns, and the complete Na/K feature windows. Magenta markers identify capped observations. Their plotted level is a marker convention, not an inferred peak height.",
+    "after": "Figures 4 and 5 show all ten native-grid surfaces as $\\log_{10}(1+J/I_*)$, using the same intensity reference as Equation (1). The full repaired matrices define the model. Display sampling keeps every fifth frame and eighth channel, all endpoints and capped frames, repaired rows and columns, and complete Na/K windows. Magenta markers locate capped records at a fixed display level; their latent peak heights remain unknown.",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "Q1's broadband coherence motivates brightness histories, while Q2 motivates oxygen progress and cautions against treating an apparent lag as calibrated transport. Neither establishes an optimal prediction lead. Online features are recomputed from raw prefixes without centered Q1 repair or offline Q2 derivatives. Within 350–1006 nm, 41 adjacent 16 nm bins collect native-channel mean intensities. Each uses a trailing five-frame median, padding initially with the first known frame. The mean bin intensity is divided by I*, floored at one and logged to form dimensionless brightness ℓ, an empirical feature rather than an absolute temperature.",
+    "after": "Q1's continuous reconstruction preserves broadband coherent changes and motivates brightness histories; Q2 supplies oxygen progress and tests predictive time alignment. The alignment comparison in Section 4.5 is retained even though oxygen alone performs better on that support. Online features are computed from raw prefixes, because centered Q1 repair and Q2 spline derivatives require future observations. Within 350–1006 nm, each of 41 adjacent 16 nm bins first averages its native-channel intensities. A trailing five-frame median is applied separately to each bin, initially padding with the first known frame. The 41 filtered bin values are then averaged equally. Dividing this arithmetic mean by $I_*$, flooring it at one and taking its natural logarithm gives dimensionless brightness $\\ell$; it is an empirical feature rather than an absolute temperature.",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "Brightness histories use exponential moving averages with time constants 4, 20 and 60 s and a fall relative to the previously attained running peak:",
+    "after": "At sampling interval $\\Delta t=0.5\\,\\mathrm{s}$, brightness histories use exponential moving averages with time constants $T$ of 4, 20 and 60 s, and a fall from the running peak:",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "\\alpha_T=1-e^{-0.5/T}",
+    "after": "\\alpha_T=1-e^{-\\Delta t/T}",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "x_5=[C/1000,x_b],\\qquad x_6=[x_b,C/1000,q_{10}/10].",
+    "after": "x_5=[C/(1000\\,\\mathrm{m}^3),x_b],\\qquad x_6=[x_b,C/(1000\\,\\mathrm{m}^3),q_{10}/(10\\,\\mathrm{m}^3/\\mathrm{s})].",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "The oxygen-only control uses C/1000.",
+    "after": "The oxygen-only control uses the same dimensionless counter scaling.",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "$N/(|\\mathcal S|n_h)$",
+    "after": "$N/(|\\mathcal S|n_h^{\\mathrm{train}})$",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "\\frac{1}{n_h}\\sum_{i=1}^{n_h}",
+    "after": "\\frac{1}{n_h^{\\mathrm{test}}}\\sum_{i=1}^{n_h^{\\mathrm{test}}}",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "$n_h$ is the scored frame count",
+    "after": "$n_h^{\\mathrm{test}}$ is the scored frame count",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "spectra and oxygen with source-fitted tree/reference predictors. Target gas enters scoring only; offline repairs and derivatives are not online inputs.",
+    "after": "spectra and oxygen with source-fitted tree/reference predictors. Target gas enters scoring only; centered offline repairs and spline derivatives are excluded from online inputs.",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "The gas records retain the problem's stated volumetric-flow unit, m3/s; oxygen volume is in m3. Their absolute scale has not been reconciled by an independent carbon–oxygen balance. Consequently, reported gas totals are receiving-window integrals under the stated unit convention. They are not presented as a verified mass balance or silently reinterpreted as concentrations.",
+    "after": "Although the source labels call the gas variables concentrations, the problem explicitly defines them as instantaneous volume flows in m3/s; oxygen volume is in m3. We follow that definition. Reported gas totals are integrals over the receiving window, and their absolute scale has not been independently reconciled by a carbon–oxygen balance.",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  },
+  {
+    "before": "$n_h$ counts that heat's training rows",
+    "after": "$n_h^{\\mathrm{train}}$ counts that heat's training rows",
+    "classification": "Equivalent notation or evidence-grounded clarification; no changed fit."
+  }
+]

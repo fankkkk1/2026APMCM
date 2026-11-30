@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_RESCORING",
+  "created_utc": "2026-11-28T02:41:31.195755+00:00",
+  "source_sha256": "0b4e04c7cb6b012ee7febca5cdc5445eca1768f49cb9fc634ad28cfe8790150c",
+  "frozen_prediction_sha256": "24c0a185faf145cbcdae788e60c6925dfafaaa2a4bb972548c2f8bed4a2d2377",
+  "total_native_frames": 13589,
+  "broad_cap_frames": 25,
+  "predeclared_states": {
+    "current_cap": [
+      "zero",
+      "positive below 0.1",
+      "at least 0.1"
+    ],
+    "time_since_broad_cap_s": [
+      4,
+      20,
+      60
+    ],
+    "oxygen_cutpoints_m3": [
+      500,
+      1500,
+      2500
+    ]
+  },
+  "predictive_models_refitted": 0,
+  "figures_drawn": 0,
+  "limitations": "Exploratory error localization on reused heats. Within a stratum the two predictors use identical targets; strata have different heat/time support and must not be compared as randomized interventions. Sparse broad-frame counts, process stage and flow/domain differences are confounded. No causal cap effect, fault diagnosis, threshold selection, algorithmic improvement or independent-test claim is made. No integration bridges disjoint stratum samples."
+}

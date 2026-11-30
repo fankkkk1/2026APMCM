@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "gate": "P1_F",
+  "reviewed_at_utc": "2026-11-26T13:32:08.707872+00:00",
+  "seconds": 5.510155700001633,
+  "actual_author_minimal_exit_code": 0,
+  "actual_author_minimal_scalar_fits": 48,
+  "actual_independent_scalar_refits": 48,
+  "prediction_rows_independently_matched": 14448,
+  "independent_prediction_max_abs_difference": 0.0,
+  "held_label_mutation_heat": "6B03205",
+  "held_label_invariance_rows": 3612,
+  "held_label_prediction_max_difference": 0.0,
+  "literal_prefix_feature_checks": 8,
+  "fit_ledger_rows": 24,
+  "raw_rows": 1444,
+  "raw_heats": 4,
+  "scope": "Actual same-function four-heat prefix P1 only. No full ten-heat fit or F performance accepted. FullC-only control must replay old identical-support curves, not be treated as an independent replicate."
+}

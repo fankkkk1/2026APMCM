@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "not_competition_evidence": true,
+  "checks": {
+    "interchange_run1": {
+      "exact_variables": 8,
+      "all_utc_values_match": true,
+      "nan_mask_match": true,
+      "v73_hdf5_header": true
+    },
+    "qa_interchange_run1": {
+      "exact_variables": 8,
+      "all_utc_values_match": true,
+      "nan_mask_match": true,
+      "v73_hdf5_header": true
+    },
+    "v73_existing_h5py_numeric_check": "PASS"
+  },
+  "coverage_report_rows_checked": 9,
+  "hashes": {
+    "research\\modeling_learning_20261123\\时间可用性与数据交换.md": "53912ae7db648700d1756f9a367757b9ee57d6fb610c70c196958f231c4f5c66",
+    "research\\modeling_learning_20261123\\覆盖率模拟结果.md": "5b1e5009b8b374f6e6239b1905b879088e4ce13712dd6bb67d5e530897828ed1",
+    "research\\modeling_learning_20261123\\experiments\\temporal_contract_checks.py": "20289ea4518050ad449f5275d26130ec6987401acdd7c432c5cf193e0406f4d5",
+    "research\\modeling_learning_20261123\\experiments\\interchange_checks.py": "e742035f7ab2c270ae236226d60bf0d41e79321d59400a88ab1d83110ca0c5d6",
+    "research\\modeling_learning_20261123\\experiments\\run_interchange_checks.m": "5b90ad5dc3b7f723c4ced16c11fb195815f53557ce7bc866281912105833fe0a",
+    "research\\modeling_learning_20261123\\experiments\\results\\temporal_contract_run1\\results.json": "e19abf02fee3ad285bef8e29965807a147b43d2641db242c798a93ac50eae1e9",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_temporal_contract_run1\\results.json": "e19abf02fee3ad285bef8e29965807a147b43d2641db242c798a93ac50eae1e9",
+    "research\\modeling_learning_20261123\\experiments\\results\\interchange_run1\\python_verification.json": "4e663bfb6badf69318ce33f1a13e7867ee5739eb890d0bef1ef98192bbf9ad02",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_interchange_run1\\python_verification.json": "8e0e6ea5911b0d72fc0d3df610e17710ccc3150d043c98f482b73a2df58744a4",
+    "research\\modeling_learning_20261123\\experiments\\results\\cluster_main_run1\\results.json": "959e24d58393a6f2e9fe484d7da2f31a01466908cacf91d00d7d8a9d44652166"
+  }
+}

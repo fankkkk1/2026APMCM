@@ -1,0 +1,482 @@
+[
+  {
+    "horizon_s": 0,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "oxygen",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "process2",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "process16",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "optical93",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "fusion95",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "oxygen",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "process2",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "process16",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "optical93",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 0,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "fusion95",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "oxygen",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "process2",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "process16",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "optical93",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "fusion95",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "oxygen",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "process2",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "process16",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "optical93",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 20,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "fusion95",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "oxygen",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "process2",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "process16",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "optical93",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6B",
+    "target_domain": "6C",
+    "bank": "fusion95",
+    "source_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "target_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "oxygen",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "process2",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "process16",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "optical93",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  },
+  {
+    "horizon_s": 60,
+    "source_domain": "6C",
+    "target_domain": "6B",
+    "bank": "fusion95",
+    "source_heats": [
+      "6C02057",
+      "6C02059"
+    ],
+    "target_heats": [
+      "6B03205",
+      "6B03206"
+    ],
+    "training_rows": 360,
+    "test_rows": 360
+  }
+]

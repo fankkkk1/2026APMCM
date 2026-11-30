@@ -1,0 +1,23 @@
+﻿figure,priority,question,pdf_pages,source_figure,evidence_question,recommendation,references,calculation_scope,native_fig_audit,new_plot_status,paper_change_status
+1,P1,Q1/Q2/Q3,3,competition\figures\full10_second_paper_q1_closed_20261127\flow_overall_model.png,测量对象与信息可用时间,测量链与实际计算依赖分为关联面板；不引入未实际使用的预测节点,"R1,R9",新示意图；不新增模型计算,completed,not_created,not_modified
+2,P2,Q1,6,competition\figures\full10_second_paper_q1_closed_20261127\raw_q1_coherent_change.png,光谱剖面和事件背景联系,直接标注事件；与二维谱图的时间和波段选择关联,"R1,R2",可复用数据；新增展示计算,completed,not_created,not_modified
+3,P2,Q1,7,competition\figures\full10_second_paper_q1_closed_20261127\process_q1_gain_stress.png,倍率与扰动长度的层级不直观,对 1/5 帧分组；倍率独立标注；明确两个指标方向,"R6,R7",重排现有结果,completed,not_created,not_modified
+4,P1,Q1,8,competition\figures\full10_second_paper_q1_closed_20261127\result_q1_surfaces_1.png,三维曲面难定位细节,完整保留 A1–A5；主文二维谱图加切片，三维位置可按版面调整,"R1,R2,R10",从原生矩阵重新组织展示；不改变修补模型,completed,not_created,not_modified
+5,P1,Q1,9,competition\figures\full10_second_paper_q1_closed_20261127\result_q1_surfaces_2.png,三维曲面难定位宽带饱和,完整保留 A6–A10；饱和位置与峰高含义分开,"R1,R2,R10",从原生矩阵重新组织展示；不作峰高外推,completed,not_created,not_modified
+6,P1,Q1,11,competition\figures\full10_second_paper_q1_closed_20261127\result_q1_lowrank_blocks.png,不等间距缺口设置与两套注入试验,真实坐标或明确离散设置；53→46 分解与配对试验各自保留,"R6,R8",重排既有记录；不混合不同试验,completed,not_created,not_modified
+7,P2,Q2,13,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6B03270.png,实测与派生曲线的区别,仅 C 和两种气体展示实测更新点；统一时间标签,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+8,P1,Q2,14,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6C02057.png,高流量尾段事件在全程图中较小,增加 376.0 s 局部窗或直接标记；主口径保留尾段,R5,局部展示；不更改屏蔽决策或平滑参数,completed,not_created,not_modified
+9,P2,Q2,15,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_progress_relations.png,高流量炉和九炉曲线联系,保留灰色背景组，直接标 A5；不把累计相关画成守恒证据,R5,标签与层次调整,completed,not_created,not_modified
+10,P1,Q2,16,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_onset.png,唯一高流量点和样本空白,实测流量分布条/局部窗；描述曲线虚线；移除 A5 重训对照保留,"R5,R8",只重排现有事件与 MAE,completed,not_created,not_modified
+11,P1,Q2,18,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_clock_profiles.png,不等间距候选矩阵及近优含义,保留离散网格或真实坐标；5% 近优不标作置信区间,"R7,R8",重排现有参数剖面,completed,not_created,not_modified
+12,P1,Q3,21,competition\figures\full10_second_paper_q1_closed_20261127\result_q3_lowdim_comparison.png,宏平均隐藏逐炉差异,逐炉误差差值加宏平均；点态、窗口、整炉结果范围明确,R6,冻结逐炉记录已核对，可直接重画,completed,not_created,not_modified
+13,P1,Q3,22,competition\figures\full10_second_paper_q1_closed_20261127\result_q3_oof_examples.png,曲线相近时难辨局部误差,原值保持可见；按需加 30 s 积分残差或残差小面板,"R4,R5",新增展示统计；不重训,completed,not_created,not_modified
+14,P1,Q3,23,competition\figures\full10_second_paper_q1_closed_20261127\process_q3_horizons.png,固定伴随模型与新融合的身份,图内明确固定伴随模型，保留三个实际 H 标记及共同目标支持,"R5,R8",只改标签；密集 H 或新融合 H 曲线需要另做实验,completed,not_created,not_modified
+15,P2,Q2,27,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6B03205.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+16,P2,Q2,27,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6B03206.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+17,P2,Q2,28,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6B03271.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+18,P2,Q2,28,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6C02058.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+19,P2,Q2,29,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6C02059.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+20,P2,Q2,29,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6C02060.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+21,P2,Q2,30,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6C02107.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified
+22,P2,Q2,30,competition\figures\full10_second_paper_q1_closed_20261127\result_q2_six_6C02108.png,附录六曲线模板,同步图 7/8 样式；保留整炉、原始记录和已有尾段标记,"R5,R8",重画相同冻结曲线,completed,not_created,not_modified

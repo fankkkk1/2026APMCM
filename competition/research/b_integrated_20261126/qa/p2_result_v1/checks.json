@@ -1,0 +1,1231 @@
+{
+  "status": "PASS_INDEPENDENT_FULL_RESULTS",
+  "created_utc": "2026-11-27T01:42:57.419160+00:00",
+  "seconds": 29.69763500000022,
+  "direct_full_budget_single_gas_fits": 336,
+  "prediction_rows": 259780,
+  "per_heat_metric_rows": 400,
+  "macro_metric_rows": 60,
+  "maximum_direct_prediction_difference": 0.0,
+  "raw_full_feature_banks": "Exactfloat32equalityforalltenheats",
+  "selection_checks": [
+    {
+      "protocol": "full_H0",
+      "held": "6B03205",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          1.0539380775385598,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          1.0301647827022784,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "training_rows": 8407,
+          "validation_rows": 3703
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03271",
+            "6C02057",
+            "6C02059",
+            "6C02060",
+            "6C02107"
+          ],
+          "validation_heats": [
+            "6B03270",
+            "6C02058",
+            "6C02108"
+          ],
+          "training_rows": 7893,
+          "validation_rows": 4217
+        },
+        {
+          "training_heats": [
+            "6B03270",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6B03271",
+            "6C02107"
+          ],
+          "training_rows": 7920,
+          "validation_rows": 4190
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6B03206",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9751984439773437,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9674254824208267,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02058",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03270",
+            "6C02057",
+            "6C02059"
+          ],
+          "training_rows": 8535,
+          "validation_rows": 3743
+        },
+        {
+          "training_heats": [
+            "6B03270",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02060"
+          ],
+          "training_rows": 8006,
+          "validation_rows": 4272
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03270",
+            "6B03271",
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 8015,
+          "validation_rows": 4263
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6B03270",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9424053122126409,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9198657382190366,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03271",
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "training_rows": 8473,
+          "validation_rows": 3703
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6C02057",
+            "6C02059",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02058"
+          ],
+          "training_rows": 7934,
+          "validation_rows": 4242
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 7945,
+          "validation_rows": 4231
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6B03271",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          1.009072677501095,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9882955403119043,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "training_rows": 8466,
+          "validation_rows": 3703
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6C02057",
+            "6C02059",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03270",
+            "6C02058"
+          ],
+          "training_rows": 7934,
+          "validation_rows": 4235
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03270",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 7938,
+          "validation_rows": 4231
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6C02057",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9794578607754333,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9698921761518757,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02058",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02059"
+          ],
+          "training_rows": 8535,
+          "validation_rows": 4279
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02058",
+            "6C02059",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02060"
+          ],
+          "training_rows": 8542,
+          "validation_rows": 4272
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 8551,
+          "validation_rows": 4263
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6C02058",
+      "selected": "C_brightness5",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9607856603219467,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.971315234871899,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03271",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03270",
+            "6C02057",
+            "6C02059"
+          ],
+          "training_rows": 8503,
+          "validation_rows": 3743
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02057",
+            "6C02059",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02060"
+          ],
+          "training_rows": 7974,
+          "validation_rows": 4272
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03270",
+            "6B03271",
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 8015,
+          "validation_rows": 4231
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6C02059",
+      "selected": "C_brightness5",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.8742099505600807,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.8848732198598378,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02057",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6C02058",
+            "6C02060"
+          ],
+          "training_rows": 7839,
+          "validation_rows": 4195
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02060",
+            "6C02107"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02108"
+          ],
+          "training_rows": 7849,
+          "validation_rows": 4185
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6C02058",
+            "6C02060",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03271",
+            "6C02057",
+            "6C02107"
+          ],
+          "training_rows": 8380,
+          "validation_rows": 3654
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6C02060",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9987244591982534,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9846865640670943,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03271",
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03270",
+            "6C02057",
+            "6C02059"
+          ],
+          "training_rows": 8473,
+          "validation_rows": 3743
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02057",
+            "6C02059",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02058"
+          ],
+          "training_rows": 7974,
+          "validation_rows": 4242
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03270",
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02059"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 7985,
+          "validation_rows": 4231
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6C02107",
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9871080724840091,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9725985885339331,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02058",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "training_rows": 8427,
+          "validation_rows": 3703
+        },
+        {
+          "training_heats": [
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270"
+          ],
+          "training_rows": 7927,
+          "validation_rows": 4203
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6B03271",
+            "6C02058",
+            "6C02108"
+          ],
+          "training_rows": 7906,
+          "validation_rows": 4224
+        }
+      ]
+    },
+    {
+      "protocol": "full_H0",
+      "held": "6C02108",
+      "selected": "C_brightness5",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          1.010092010096205,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          1.0117682582060643,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02058",
+            "6C02107"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "training_rows": 8425,
+          "validation_rows": 3703
+        },
+        {
+          "training_heats": [
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02060",
+            "6C02107"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270"
+          ],
+          "training_rows": 7925,
+          "validation_rows": 4203
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6C02057",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6B03271",
+            "6C02058",
+            "6C02107"
+          ],
+          "training_rows": 7906,
+          "validation_rows": 4222
+        }
+      ]
+    },
+    {
+      "protocol": "6B_to_6C",
+      "held": null,
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9644449101762697,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9642009281085938,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6B03271"
+          ],
+          "validation_heats": [
+            "6B03205"
+          ],
+          "training_rows": 3784,
+          "validation_rows": 1359
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270"
+          ],
+          "validation_heats": [
+            "6B03271"
+          ],
+          "training_rows": 3843,
+          "validation_rows": 1300
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03271"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6B03270"
+          ],
+          "training_rows": 2659,
+          "validation_rows": 2484
+        }
+      ]
+    },
+    {
+      "protocol": "6C_to_6B",
+      "held": null,
+      "selected": "fusion_brightness6",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          1.0014758870285947,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9864243163465646,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6C02058",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02059"
+          ],
+          "training_rows": 5156,
+          "validation_rows": 2090
+        },
+        {
+          "training_heats": [
+            "6C02057",
+            "6C02059",
+            "6C02060",
+            "6C02107"
+          ],
+          "validation_heats": [
+            "6C02058",
+            "6C02108"
+          ],
+          "training_rows": 4682,
+          "validation_rows": 2564
+        },
+        {
+          "training_heats": [
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6C02060",
+            "6C02107"
+          ],
+          "training_rows": 4654,
+          "validation_rows": 2592
+        }
+      ]
+    },
+    {
+      "protocol": "all_ten_for_new_heat",
+      "held": null,
+      "selected": "C_brightness5",
+      "independent_trials": [
+        [
+          "C_brightness5",
+          0.9458035907073281,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          0.9828572788679544,
+          6
+        ]
+      ],
+      "inner_groups": [
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02057",
+            "6C02058",
+            "6C02060",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02059"
+          ],
+          "training_rows": 9310,
+          "validation_rows": 4279
+        },
+        {
+          "training_heats": [
+            "6B03206",
+            "6B03270",
+            "6C02057",
+            "6C02058",
+            "6C02059",
+            "6C02107",
+            "6C02108"
+          ],
+          "validation_heats": [
+            "6B03205",
+            "6B03271",
+            "6C02060"
+          ],
+          "training_rows": 9317,
+          "validation_rows": 4272
+        },
+        {
+          "training_heats": [
+            "6B03205",
+            "6B03206",
+            "6B03270",
+            "6B03271",
+            "6C02059",
+            "6C02060"
+          ],
+          "validation_heats": [
+            "6C02057",
+            "6C02058",
+            "6C02107",
+            "6C02108"
+          ],
+          "training_rows": 8551,
+          "validation_rows": 5038
+        }
+      ]
+    }
+  ],
+  "final_input": "C_brightness5",
+  "all_data_model_prediction_differences": [
+    {
+      "model": "oxygen",
+      "gas": "CO2",
+      "max_difference": 0.0
+    },
+    {
+      "model": "oxygen",
+      "gas": "CO",
+      "max_difference": 0.0
+    },
+    {
+      "model": "contrasts6",
+      "gas": "CO2",
+      "max_difference": 0.0
+    },
+    {
+      "model": "contrasts6",
+      "gas": "CO",
+      "max_difference": 0.0
+    },
+    {
+      "model": "C_brightness5",
+      "gas": "CO2",
+      "max_difference": 0.0
+    },
+    {
+      "model": "C_brightness5",
+      "gas": "CO",
+      "max_difference": 0.0
+    }
+  ],
+  "old_anchor_prediction_rows": 81534,
+  "old_anchor_maximum_difference": 0.0,
+  "summary_csv_tables_checked": 8,
+  "old_frozen_artifacts_unchanged": 2827,
+  "author_entry": {
+    "status": "PASS_FULL_ENTRY_REPLAY",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "full",
+      "--output",
+      "full_qc_v1"
+    ],
+    "exit_code": 0,
+    "seconds_including_freeze_checks": 32.38219619999995,
+    "completed_utc": "2026-11-27T01:39:16.820478+00:00",
+    "frozen_listed_artifacts_unchanged_before_after": 2827,
+    "source_sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435",
+    "actual_run": {
+      "status": "complete",
+      "seconds": 27.143201899999895,
+      "rows": 13589,
+      "heats": 10,
+      "chosen_for_new_heat": "C_brightness5",
+      "config": {
+        "max_iter": 150,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 20261126
+      },
+      "source_sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435",
+      "feature_source_sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d",
+      "inputs": [
+        {
+          "path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+          "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+          "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+          "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+          "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+          "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+          "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+          "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+          "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+          "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+        },
+        {
+          "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+          "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+        }
+      ],
+      "versions": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "pandas": "2.3.3",
+        "sklearn": "1.9.1"
+      },
+      "final_model_roundtrip": "exact",
+      "scope": "Developmental, not new blind evaluation"
+    }
+  },
+  "inputs": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p2_result_v1\\author_entry_checks.json",
+      "sha256": "457fbaa8e0a4b672fd90742b786e79fd98c355ecf7dbf0234cd7b75ac1291cc4"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\P1.json",
+      "sha256": "bec7553be234f5858c68b629485dec17d8252d88321b7bb0f5d6c7116feedc5b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\feasibility.py",
+      "sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\run.json",
+      "sha256": "8395f9b04c97f87a2f591747b31d1505fe31bdec99112688b7b45481af81330d"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\executed_integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\inference_checks.json",
+      "sha256": "77441f96e3611ddcb5ad69c7af651be97e9e9d55fba6bcd086df41718dcf5b39"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\new_heat_models.joblib",
+      "sha256": "6212c553f0dd0c816e2e65c17a1e75ec8b9da63d757f2d94974d1307a79a41b6"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\per_heat_metrics.csv",
+      "sha256": "3257f7147646338274f922344110c2cf6fa80a4767158d17dd2c7fa87ef211f1"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\replay.json",
+      "sha256": "131bd3c2838c37a48203c53afa198b5739459c7521bf15fb7cfa4b371f40d490"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_qc_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_qc_v1\\per_heat_metrics.csv",
+      "sha256": "3257f7147646338274f922344110c2cf6fa80a4767158d17dd2c7fa87ef211f1"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_qc_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_qc_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\check_P1_independent.py",
+      "sha256": "b574e858384f8aa4f5ad1acb01eed82db4ff0a5ff28681c4e960f4a10d9f1d4f"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_qc_v1\\new_heat_models.joblib",
+      "sha256": "6212c553f0dd0c816e2e65c17a1e75ec8b9da63d757f2d94974d1307a79a41b6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\predictions.csv",
+      "sha256": "c2c506e03cf6968b400d5c118fd50f0216c1096db13381e4548120a3dbd1ce3f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\summary.json",
+      "sha256": "4b44ed5564a2b525116f7aaef87f9a13df8790e344c1b0624e7b37b7ebf57a36"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\all_macro_metrics.csv",
+      "sha256": "6555584c2f46fe4cdb74226c4bc7d1a066583eea5a02da41e4a0c646d6f0f2af"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_metrics.csv",
+      "sha256": "4d78f9e1d40875c3ad247e24003a3e4cb161533a3fca8f25ec21bd3161071597"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_per_heat.csv",
+      "sha256": "f828978fed028fe4fa9363492c61fd1b64ca16375a1a55392bef01cd57ba2707"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\paired_oxygen_comparison.csv",
+      "sha256": "32d7b88733696a065d6241ccb9d7e881b63ac3e4932bb2b2975eecc66e339798"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\selected_inputs.csv",
+      "sha256": "b4d94f207f611cbaac722ca823bdaf133d209d3a34f57874e15daa466aec8eca"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\oxygen_gas_correlations.csv",
+      "sha256": "7065361c0f9f74ec13a24352eaf644140def90de6ae8b5ed5b4020d325747438"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_relationship_ranges.csv",
+      "sha256": "5d41945a15bb3c2e6711d702e8692d9b014bc15d055d8c9b143865b95ee85caf"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\continuous_signals_10heats.csv",
+      "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_totals_by_heat.csv",
+      "sha256": "6ea7d677acedec4a33b81677a7ecf54899f255c85c0eed856b4a707fc33f189f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_apparent_delay_scenarios.csv",
+      "sha256": "a3adf96b884e66d9a25f2e76aedcb5d1a8d7138cca1ea73f7a1487d639263235"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\inherited_integrity.json",
+      "sha256": "932eca32d7163f6d5eb4a89f396adcc57dfecd451b504c78da69b5c8eac566fb"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+      "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\research_manifest.json",
+      "sha256": "6c4ee77f24b06db4e4cb5ac1a356721fa2854d6c8f2a3eee632d72e0f8f1277b"
+    }
+  ],
+  "limits": [
+    "Theall-datafinalmodelswerecomparedbypredictionequalityonly;theirtrainingaccuracywasnotcomputedorreinterpretedasvalidation.",
+    "These are developmental low-dimensional results; inheritedQ1/Q2figureswerenotredrawnandfinalintegratedreport/PDFstillrequiresseparatereview."
+  ]
+}

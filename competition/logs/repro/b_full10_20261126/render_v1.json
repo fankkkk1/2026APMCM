@@ -1,0 +1,36 @@
+[
+  {
+    "source": "题目分析报告.md",
+    "source_sha256": "5cc9571d58d88893c1bf9fad2b2843adaacd3dac634e8bb9765ef2b8714e7643",
+    "derived": "competition/logs/repro/b_full10_20261126/B_full10_detailed_solution_v1.md",
+    "derived_sha256": "c665db7cad8a9e647bc4dba3829564fa9535b144b84143ea96fc45dd195e7d7b",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\logs\\repro\\b_full10_20261126\\B_full10_detailed_solution_v1.md",
+      "--standalone",
+      "--pdf-engine=E:\\texlive\\2023\\bin\\windows\\xelatex.exe",
+      "-H",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\logs\\repro\\b_full10_20261126\\typeset_header.tex",
+      "-V",
+      "mainfont=Arial",
+      "-V",
+      "CJKmainfont=Microsoft YaHei",
+      "-V",
+      "geometry:margin=15mm",
+      "-V",
+      "papersize=a4",
+      "-V",
+      "fontsize=10pt",
+      "-o",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\results\\b_full10_20261126\\B_full10_detailed_solution_v1.pdf"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₀ (U+2080) (U+2080) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₀ (U+2080) (U+2080) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n[WARNING] Missing character: There is no ₂ (U+2082) (U+2082) in font Arial/OT:script=latn;language\n",
+    "figures": 32,
+    "short_tables": 19,
+    "output": "competition/results/b_full10_20261126/B_full10_detailed_solution_v1.pdf",
+    "output_sha256": "d8bd039c4da12aeaa8bad8f26838470b0f81d9a037a6e498c949604633fc4209",
+    "pages": 26
+  }
+]

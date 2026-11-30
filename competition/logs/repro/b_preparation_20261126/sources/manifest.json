@@ -1,0 +1,390 @@
+[
+  {
+    "id": "scipy_pchip",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html",
+    "final_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html",
+    "http_status": 200,
+    "bytes": 33141,
+    "sha256": "a50ba24d90cf47ee4fb8af9a403721aad5ad4c14848bf6ceb9e28916ac31cd13",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\scipy_pchip.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:49.069976+00:00"
+  },
+  {
+    "id": "scipy_spline",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.make_smoothing_spline.html",
+    "final_url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.make_smoothing_spline.html",
+    "http_status": 200,
+    "bytes": 39267,
+    "sha256": "63fa81da65c0ecc1ee38b4a43d93e47d8d993a215e54acbda459e97c6da91c12",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\scipy_spline.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:49.045955+00:00"
+  },
+  {
+    "id": "sklearn_pls",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.cross_decomposition.PLSRegression.html",
+    "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.cross_decomposition.PLSRegression.html",
+    "http_status": 200,
+    "bytes": 170247,
+    "sha256": "d646f8cea9628a8cec6de3393cae10a4109a23343bd384a87ab5e1aa92597b32",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\sklearn_pls.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:48.685409+00:00"
+  },
+  {
+    "id": "sklearn_groups",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html",
+    "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html",
+    "http_status": 200,
+    "bytes": 130719,
+    "sha256": "d768aecd75639ec207fe7ac40b0fd3621b0d9156dae6dfe18d1fc3b4311e6b7f",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\sklearn_groups.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:48.683689+00:00"
+  },
+  {
+    "id": "sklearn_leakage",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "final_url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "http_status": 200,
+    "bytes": 109748,
+    "sha256": "21fac11c181ab35624dcf8673f0475d403d4f6ecf0f9bead01a573d7642b515c",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\sklearn_leakage.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:48.586476+00:00"
+  },
+  {
+    "id": "official_rules",
+    "url": "https://www.apmcm.org/uploads/files/20261020/1792484391858628.pdf",
+    "final_url": "https://files.apmcm.org/uploads/files/20261020/1792484391858628.pdf",
+    "http_status": 200,
+    "bytes": 2656950,
+    "sha256": "f50d011b6aa99c6ecff3877973fc1f67e95ceb87ff86c1e9db5eb589cf318fa8",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\official_rules.pdf",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:53.763080+00:00"
+  },
+  {
+    "id": "official_ai_notice",
+    "url": "https://m.saikr.com/contest/notice_detail/50212",
+    "final_url": "https://m.saikr.com/contest/notice_detail/50212",
+    "http_status": 200,
+    "bytes": 34876,
+    "sha256": "3daf91e52250b6c43469628a5a3e35358ed618771d9b4c699a4e6a74550b1aab",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\official_ai_notice.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:49.468171+00:00"
+  },
+  {
+    "id": "flame_paper_metadata",
+    "url": "https://api.crossref.org/works/10.3390/app16063059",
+    "final_url": "https://api.crossref.org/works/10.3390/app16063059",
+    "http_status": 200,
+    "bytes": 12582,
+    "sha256": "2cc971a9ab2fb7b82b1b5218be465804bb7d39630c21b2cd89cdd2e1cb237cdd",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\flame_paper_metadata.json",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:49.503283+00:00",
+    "metadata": {
+      "title": [
+        "A Physics-Aware and Interpretable Framework for Predicting Cumulative Decarburization in Basic Oxygen Furnace (BOF) Steelmaking"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0003-8638-4243",
+          "authenticated-orcid": false,
+          "given": "Jiazhe",
+          "family": "An",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yuxin",
+          "family": "Tan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yicheng",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xuezhi",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Metallurgy and Energy, North China University of Science and Technology, Tangshan 063210, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yang",
+          "family": "Han",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Metallurgy and Energy, North China University of Science and Technology, Tangshan 063210, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Aimin",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Science, North China University of Science and Technology, Tangshan 063210, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            22
+          ]
+        ]
+      },
+      "container-title": [
+        "Applied Sciences"
+      ],
+      "volume": "16",
+      "issue": "6",
+      "page": "3059",
+      "DOI": "10.3390/app16063059",
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/2076-3417/16/6/3059/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    }
+  },
+  {
+    "id": "savgol_metadata",
+    "url": "https://api.crossref.org/works/10.1021/ac60214a047",
+    "final_url": "https://api.crossref.org/works/10.1021/ac60214a047",
+    "http_status": 200,
+    "bytes": 2168,
+    "sha256": "a28e3a159d0a778fee46c4ada89ad561bd7d3e1f94adba6d2a6ca3828d565f2b",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\savgol_metadata.json",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:49.824824+00:00",
+    "metadata": {
+      "title": [
+        "Smoothing and Differentiation of Data by Simplified Least Squares Procedures."
+      ],
+      "author": [
+        {
+          "given": "Abraham.",
+          "family": "Savitzky",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M. J. E.",
+          "family": "Golay",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1964,
+            7,
+            1
+          ]
+        ]
+      },
+      "container-title": [
+        "Analytical Chemistry"
+      ],
+      "volume": "36",
+      "issue": "8",
+      "page": "1627-1639",
+      "DOI": "10.1021/ac60214a047",
+      "link": [
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/ac60214a047",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pls_metadata",
+    "url": "https://api.crossref.org/works/10.1016/S0169-7439(01)00155-1",
+    "final_url": "https://api.crossref.org/works/10.1016/S0169-7439(01)00155-1",
+    "http_status": 200,
+    "bytes": 14260,
+    "sha256": "96dbfdeccbc2538b1aeb5cabe0fa08fed92eeb61cda4b421a91936e25379fb77",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\pls_metadata.json",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:50.020526+00:00",
+    "metadata": {
+      "title": [
+        "PLS-regression: a basic tool of chemometrics"
+      ],
+      "author": [
+        {
+          "given": "Svante",
+          "family": "Wold",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Michael",
+          "family": "Sjöström",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lennart",
+          "family": "Eriksson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2001,
+            10
+          ]
+        ]
+      },
+      "container-title": [
+        "Chemometrics and Intelligent Laboratory Systems"
+      ],
+      "volume": "58",
+      "issue": "2",
+      "page": "109-130",
+      "DOI": "10.1016/s0169-7439(01)00155-1",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0169743901001551?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0169743901001551?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ]
+    }
+  },
+  {
+    "id": "procedure_skill_record",
+    "url": "https://arxiv.org/abs/2609.00065",
+    "final_url": "https://arxiv.org/abs/2609.00065",
+    "http_status": 200,
+    "bytes": 41709,
+    "sha256": "67cc1bf1d1a285943f563765900dcd3bd12c7ecf884903c05468e261b94068ce",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\procedure_skill_record.html",
+    "verified_content": true,
+    "accessed_at": "2026-11-26T00:07:49.811193+00:00"
+  },
+  {
+    "id": "usb4000_manual",
+    "url": "https://www.oceanoptics.com/wp-content/uploads/2024/12/USB4000-Operating-Instructions.pdf",
+    "http_status": 200,
+    "bytes": 856060,
+    "sha256": "e96abf89dc1794207502546a49a8f08adc10626a2a557d9309e6df08caa58172",
+    "path": "competition\\logs\\repro\\b_preparation_20261126\\sources\\usb4000_official_manual.pdf",
+    "accessed_at": "2026-11-26T00:33:31.154170+00:00",
+    "reading_scope": "Manufacturer electrical specifications and wavelength calibration description; not an installation authorization",
+    "verified_content": true
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER_Q3_blind_predictions",
+  "question_ids": [
+    "Q2",
+    "Q3"
+  ],
+  "figure_kind": "prediction",
+  "research_question": "How do three input budgets differ on the unlabeled heat?",
+  "supported_claim": "Descriptive paper display; interpretation and limits in caption",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "instantaneous supply",
+      "evidence_description": "oxygen q",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "cumulative supply",
+      "evidence_description": "oxygen C",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "gas flow",
+      "evidence_description": "CO2",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "gas flow",
+      "evidence_description": "CO",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "e",
+      "evidence_role": "gas window integral",
+      "evidence_description": "CO2 integral",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "f",
+      "evidence_role": "gas window integral",
+      "evidence_description": "CO integral",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/results/b_refinement_20261126/blind_6B03205_all_candidates.csv",
+      "sha256": "e56a2c344442f3f3c401c0a8773849f28a2597f81d9cbe186dd25a0ebd153000",
+      "source_reference": "Original study data or frozen experimental outputs",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded instrument scale"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition/logs/repro/b_preparation_20261126/oxygen_smoothing_cv_v1/selected_oxygen_signals.csv",
+      "sha256": "64fdb1c65cb9f19ee48352674603b0c1faea1bbc3c77ff9ccfed62bf9e9bb8fb",
+      "source_reference": "Original study data or frozen experimental outputs",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded instrument scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_display",
+      "script": "competition/src/b/paper_figure_data.py",
+      "script_sha256": "1a62df589f20555d07abaaa9853ce7704a3a39259e2825f100beffd2bb54309e",
+      "parameters": {
+        "Q1_display_strides": [
+          5,
+          8
+        ],
+        "Q2_all_original_times": true,
+        "blind_candidates": "three full-training row-weighted H0"
+      },
+      "run_record": "competition/paper/first_draft_20261126/figure_data_run.json"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": "competition/src/b/plot_first_paper.m",
+    "script_sha256": "1862403ada1eaa3a643ddd1e846e1e50efda897952874c2a863f2ba93d73e007",
+    "inputs": [
+      "competition/results/b_refinement_20261126/blind_6B03205_all_candidates.csv",
+      "competition/logs/repro/b_preparation_20261126/oxygen_smoothing_cv_v1/selected_oxygen_signals.csv"
+    ],
+    "run_record": "competition/paper/first_draft_20261126/matlab_figures_v3.log",
+    "target_width_mm": 160,
+    "target_height_mm": 125,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/first_draft_20261126/Q3_blind_predictions.png",
+      "sha256": "8467f29ca11a9c000137171dd36a410202eb5546e9b8d77563b126427b339c43",
+      "pixels": [
+        1890,
+        1477
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/first_draft_20261126/Q3_blind_predictions.svg",
+      "sha256": "2f84baf7adb436aa79bed52f16524b45906971aba0809130d6ddabef41a5acbf"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/first_draft_20261126/Q3_blind_predictions.pdf",
+      "sha256": "ae9f5819bb7809eb0c3fbff21d1685a437c9bc03222e8028fe2ddacc7cc96c8e"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/first_draft_20261126/Q3_blind_predictions.fig",
+      "sha256": "0d2431417cc1983e0fe1d44c2d2b634948a60d937a307af49eca73038e00e6c7"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/first_draft_20261126/_qa/Q3_blind_predictions_grayscale.png",
+      "sha256": "5145527788be76d7f717fc85ca14034b8765ee7842287c8ca6f3d99f7cae5ac2"
+    }
+  ],
+  "caption": {
+    "text": "Heat 6B03205: (a,b) oxygen flow and cumulative oxygen reconstructed from its observed counter; (c–f) predicted gas flows and cumulative receiver-window volumes. Three frozen full-training, equal-row input settings are shown. Gas curves are predictions throughout. Their spread measures model/input sensitivity and is not a calibrated interval.",
+    "uncertainty_definition": "None; no calibrated intervals",
+    "sample_size_and_replication_unit": "Ten heat-specific surfaces, nine labeled heats or one blind heat as applicable",
+    "statistical_method": null
+  },
+  "manuscript_claims": [
+    {
+      "figure_number": 10,
+      "manuscript": "manuscript_v1.docx",
+      "embedded_width_cm": 16
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 clean-signal and cap peak truth unavailable",
+    "Q2 time axis is the receiving sensor clock",
+    "Blind model spread is not a prediction interval"
+  ],
+  "reviews": {
+    "data_consistency": "PASS for saved data selection; Q1 cleaning independently checked in qa/P1_figure_data.json",
+    "automated_precheck": "PASS at MATLAB export; dense-surface vector-output performance warning recorded separately",
+    "final_size_visual": "PENDING",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final embedded-page visual acceptance pending"
+  ]
+}

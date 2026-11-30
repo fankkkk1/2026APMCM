@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER28_V3_result_q3_oof_examples",
+  "question_ids": [
+    "q3"
+  ],
+  "figure_kind": "result",
+  "research_question": "A1 CO2 curves and signed window residual; A1 CO curves and signed window residual; A5 CO2 curves and signed window residual; A5 CO curves and signed window residual",
+  "supported_claim": "Outer predictions and signed 30 s volume errors for A1 and A5. Gray: observed; blue: optical fusion; dashed orange: matched process. Residual strips integrate prediction minus observation over [v−30,v] and start at 30 s, plotted at the window end. Dotted vertical lines mark A5's retained 376.0 s boundary. Target gas is used only for scoring.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "A1 CO2 curves and signed window residual",
+      "evidence_description": "A1 CO2 curves and signed window residual",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "A1 CO curves and signed window residual",
+      "evidence_description": "A1 CO curves and signed window residual",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "A5 CO2 curves and signed window residual",
+      "evidence_description": "A5 CO2 curves and signed window residual",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "A5 CO curves and signed window residual",
+      "evidence_description": "A5 CO curves and signed window residual",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_example_curves.csv",
+      "sha256": "26b5d62e7bfa2f4a56e3f2cf6395c700c2e038234ca27f112d872c5128170b17",
+      "source_reference": "Frozen ten-heat results, saved native observations, or measurement/task definition",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "problem-stated recorded scale; log10(I+1) where labeled"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1"
+      ],
+      "script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_details/plot_figures_v3.m",
+      "script_sha256": "a054b7ff091146b5d6630904343f341c9703a9fea0743c463b7781a3e04c58fb",
+      "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_details_final.log",
+      "run_record_sha256": "0d1f764b755044ad12c75427f2d0e286450daaf810273c1e53ec7ada1163daff",
+      "random_seed": null,
+      "parameters": {
+        "panels": [
+          "A1 CO2 curves and signed window residual",
+          "A1 CO curves and signed window residual",
+          "A5 CO2 curves and signed window residual",
+          "A5 CO curves and signed window residual"
+        ],
+        "model_refit": false
+      },
+      "exclusions_and_counts": "All ten heats retained in primary comparisons; only the explicitly labeled A1/A5 example panels select two heats. No statistical interval added.",
+      "output_path": "competition/figures/full10_third_paper_20261128/result_q3_oof_examples.png",
+      "output_sha256": "a333201fd7e79f4faea02a723e57b3d075f0b1e176883c3d6ce19a275a79b757"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+    "script_sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+    "inputs": [
+      "competition/paper/full10_third_draft_20261128/figure_inputs/v3_example_curves.csv"
+    ],
+    "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_details_final.log",
+    "target_width_mm": 146,
+    "target_height_mm": 108,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5,
+    "run_record_sha256": "0d1f764b755044ad12c75427f2d0e286450daaf810273c1e53ec7ada1163daff",
+    "actual_executed_script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_details/plot_figures_v3.m",
+    "actual_executed_script_sha256": "a054b7ff091146b5d6630904343f341c9703a9fea0743c463b7781a3e04c58fb",
+    "revision_scope": "Two final local corrections change only count labels and example-axis positions/ticks; frozen input and metric arrays are unchanged."
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_third_paper_20261128/result_q3_oof_examples.png",
+      "sha256": "a333201fd7e79f4faea02a723e57b3d075f0b1e176883c3d6ce19a275a79b757",
+      "width_mm": 146.05029210058422,
+      "height_mm": 108.01371602743205,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_third_paper_20261128/result_q3_oof_examples.svg",
+      "sha256": "7c9355f5d4386cc4f8f2a172488e7fd8888955e0adbd57a73ee6d71747cf29ef",
+      "width_mm": 146.05029210058422,
+      "height_mm": 108.01371602743205,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_third_paper_20261128/result_q3_oof_examples.pdf",
+      "sha256": "532535e0fd52a6ef15648c5c6061e9e6561376eda9b87ae7ab5060872239783b",
+      "width_mm": 146.05029210058422,
+      "height_mm": 108.01371602743205,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_third_paper_20261128/result_q3_oof_examples.fig",
+      "sha256": "a6c234c80d15d0d52b3335fd93854f495bf3080828ffa070aaeb456718eed40b",
+      "width_mm": 146.05029210058422,
+      "height_mm": 108.01371602743205,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Outer predictions and signed 30 s volume errors for A1 and A5. Gray: observed; blue: optical fusion; dashed orange: matched process. Residual strips integrate prediction minus observation over [v−30,v] and start at 30 s, plotted at the window end. Dotted vertical lines mark A5's retained 376.0 s boundary. Target gas is used only for scoring.",
+    "uncertainty_definition": "No confidence interval; near-optima are discrete objective diagnostics.",
+    "sample_size_and_replication_unit": "Heat is the transfer and equal-weight aggregation unit; sampled frames are correlated.",
+    "statistical_method": "Frozen paired comparisons and native-coordinate visualization as stated in caption and MATLAB source."
+  },
+  "manuscript_claims": [
+    {
+      "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+      "figure_number": 13,
+      "actual_pdf_pages": [
+        22
+      ],
+      "claim": "Outer predictions and signed 30 s volume errors for A1 and A5. Gray: observed; blue: optical fusion; dashed orange: matched process. Residual strips integrate prediction minus observation over [v−30,v] and start at 30 s, plotted at the window end. Dotted vertical lines mark A5's retained 376.0 s boundary. Target gas is used only for scoring."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Developmental reuse of ten heats; no independent external test or invented confidence interval.",
+    "Recorded-domain spectra do not infer uncapped peak heights.",
+    "Clock and lead diagnostics retain their explicitly different companion-model identities."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_P2",
+    "automated_precheck": "PASS_WITH_DOCUMENTED_WARNINGS",
+    "final_size_visual": "PENDING_FINAL_PAGE_REVIEW",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING_EXPORT",
+    "records": [
+      {
+        "checked_at_utc": "2026-11-28T01:25:10.412480+00:00",
+        "method": "Actual PNG/PDF checker; automatic format checks do not establish visual/scientific correctness.",
+        "evidence": "competition/paper/full10_third_draft_20261128/qa/figure_format_checks.json"
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation": {
+    "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_preparation.json",
+    "sha256": "81cf31bf3525e65aa20d7523e2a42189125dc56ec037f77bce270bdafeeec4dc",
+    "script": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+    "script_sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+    "upstream_saved_preparation": "competition/paper/full10_third_draft_20261128/figure_inputs/preparation.json",
+    "role": "Plot-ready arrays and their bound original/result sources. The drawing itself does not fit a model."
+  },
+  "manuscript_embedding": {
+    "width_mm": 146,
+    "manuscript": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.docx",
+    "pdf": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.pdf",
+    "pdf_sha256": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+    "actual_pdf_pages": [
+      22
+    ],
+    "source_png_sha256": "a333201fd7e79f4faea02a723e57b3d075f0b1e176883c3d6ce19a275a79b757",
+    "lossless_pixel_report": "competition/paper/full10_third_draft_20261128/Bapmcm26308942.fidelity.json"
+  }
+}

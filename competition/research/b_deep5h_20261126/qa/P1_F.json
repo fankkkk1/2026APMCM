@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P1_elapsed_time_baseline_implementation_receipt",
+  "gate": "P1_F",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:32:54.771162+00:00",
+  "scope": "Actual four-heat real-prefix minimal run through the same F evaluate function, direct independent estimator fits and held-label isolation. This is not full ten-heat F performance, a new blind test or overall P2 acceptance.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "M1_F": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_F.json",
+    "sha256": "add723c74f2eefbfa3590c5eb89203a3e27a5f7fd34f7d2f649f2a12b4f35a1a"
+  },
+  "source_snapshots": [
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_time_baseline.py",
+      "sha256": "8001f1a63270de68fc88e546fa013d046180e7c521958e3d5103306eb825afdf"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    }
+  ],
+  "inherited_source_snapshots": [
+    {
+      "path": "competition/src/b/full10/refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    }
+  ],
+  "source_snapshot_copy": {
+    "path": "competition/research/b_deep5h_20261126/results/minimal_time_baseline_v1/executed_sources/q3_time_baseline.py",
+    "sha256": "8001f1a63270de68fc88e546fa013d046180e7c521958e3d5103306eb825afdf"
+  },
+  "actual_author_run": {
+    "path": "competition/research/b_deep5h_20261126/results/minimal_time_baseline_v1/run.json",
+    "sha256": "9a156b77d56ef70a72101b92b8fe2665961059afdc2b32d703f91146902ede2a"
+  },
+  "actual_author_log": {
+    "path": "competition/research/b_deep5h_20261126/logs/minimal_time_baseline_v1.log",
+    "sha256": "4fd9431326eecdd86bfad7a4fe15b52d718924aa94bd21566a35c3f696737450"
+  },
+  "independent_checks": {
+    "path": "competition/research/b_deep5h_20261126/qa/independent_time_F_v1/checks.json",
+    "sha256": "5302bda6eb57aa8d64090ec6798dac330e26d11a195a136c0500e52f82ddcf98"
+  },
+  "bound_input_manifest": {
+    "path": "competition/research/b_deep5h_20261126/qa/independent_time_F_v1/input_hashes.json",
+    "sha256": "3f1030df20124749e9d86c87417f6c1a69dda8224257b7686f06eeed9cd136be"
+  },
+  "independent_script": {
+    "path": "competition/research/b_deep5h_20261126/qa/check_time_baseline_p1.py",
+    "sha256": "3551628fcaa355c1352c5e2a086555bd887fa2814b8d6c7b0f448dca7ea7a174"
+  },
+  "actual_execution": {
+    "command": ".venv\\Scripts\\python.exe -B -X utf8 competition/research/b_deep5h_20261126/qa/check_time_baseline_p1.py",
+    "exit_code": 0,
+    "seconds": 5.510155700001633,
+    "scalar_direct_refits": 48,
+    "prediction_rows": 14448,
+    "maximum_prediction_difference": 0.0
+  },
+  "confirmed": [
+    "Read the entire F implementation. Inputs are literal current C/1000, elapsed t/1000, and ordered [C/1000,t/1000] float32 arrays. No final heat duration, target label, endpoint-normalized progress or future row enters the input banks.",
+    "The actual author minimal execution uses four real heats through t<=180 s, two declared H0 supports, all three inputs and 20 fixed HGB iterations. It completed 48 single-gas fits and exported 14,448 predictions with 24 disjoint source/held fit-ledger rows.",
+    "All 48 minimal single-gas models were independently fit using raw-index t/C/CO2/CO data and direct sklearn calls with the exact saved configuration. Every saved key, truth, origin t/C, raw prediction and nonnegative prediction matches; maximum difference is 0.",
+    "Every ledger has exactly the other three prefix heats, correct full/common counts and fixed feature order. Literal isolated prefixes at t0 and t60 for each heat give the identical input rows as the full supplied prefix, eight checks in total.",
+    "Actual held-heat label mutation changes 6B03205 targets only. Input banks and other-heat training arrays remain unchanged. The same evaluate function was rerun into qa; all 3,612 predictions for that held heat remain exactly unchanged, while its recorded truth changes.",
+    "Full mode retains the same evaluate function and replaces only the 20-iteration minimal override with the frozen 150-iteration HGB configuration. It adds the explicit all-key same-support C-only replay check against the preserved accepted ablation output at tolerance 1e-10.",
+    "All candidates and both raw/full and declared sensitivity scoring states remain parallel. No tuning, test-winner selection or claimed causal/independent validation is implemented."
+  ],
+  "qa_rework_history": [
+    {
+      "issue": "The first QA launch had a compact conditional-expression spacing typo (else1/else241), caught at Python parsing before any execution or output directory creation.",
+      "resolution": "QA syntax corrected; actual independent execution then passed. Author source/results were not changed."
+    }
+  ],
+  "next_required": "Full run may now execute the fixed F contract. Verify 155,868 gas prediction rows, 240 per-heat and 24 macro rows, source hashes, whole-heat supports, all same-support C-only replay curves and final report interpretation before F empirical P2 acceptance.",
+  "not_accepted": [
+    "Full ten-heat F outcomes",
+    "Any post-cutoff additional candidate",
+    "Final report",
+    "Overall P2"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "completed_utc": "2026-11-27T16:07:11.643787+00:00",
+  "completed_china": "2026-11-28T00:07:11.643787+08:00",
+  "elapsed_window_seconds": 5480.643787,
+  "time_accounting": "The work window was approximately 91 minutes, including waiting. It did not reach two hours; waiting is not counted as active research.",
+  "status": "RECOMMENDATIONS_COMPLETED",
+  "scope": "Recommendations only; no formal manuscript or figure changes.",
+  "paper_checks": {
+    "docx": {
+      "path": "competition\\paper\\full10_second_draft_20261127_q1_resolved\\Bapmcm26308942.docx",
+      "sha256": "8ebd8899170f1321b9cd9ccbea8ce48e47d577c75e8e0eadf8eabd6df9c2abea",
+      "matches_initial": true
+    },
+    "pdf": {
+      "path": "competition\\paper\\full10_second_draft_20261127_q1_resolved\\Bapmcm26308942.pdf",
+      "sha256": "29759cc0261d83ad92a9fbecab436db5b48ecb428681e0dd0329685519dda692",
+      "matches_initial": true
+    }
+  },
+  "source_registry_entries": 10,
+  "figure_matrix_rows": 22,
+  "frozen_metric_summaries": 6,
+  "outputs": [
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_nature_figure_review_20261127\\插图修改建议.md",
+      "bytes": 22605,
+      "sha256": "6086e8376b5b340a85a76c6aff73437e8f78a36d8cb1e977767bdfc953841aa8"
+    },
+    {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_nature_figure_review_20261127\\逐图修改清单.csv",
+      "bytes": 6283,
+      "sha256": "4cd6a50dffe15a9666c3ffdf88c3cf68e60654a21a82dd44371fdd542f6031cc"
+    }
+  ]
+}

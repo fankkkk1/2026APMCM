@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_packaging_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T14:08:22.693177+00:00",
+  "scope": "Actual per-figure-template, runtime manifest, MATLAB clock execution receipt and immutable old-delivery integration; future research-manifest freeze is verified separately.",
+  "evidence": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\package_final_v1\\checks.json",
+      "sha256": "fec5f5ef7ae55c813c5809aa313c4b9fb5042225002937a86dabbcbac8eece76"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\component_integration_v1\\checks.json",
+      "sha256": "d9a73585c37c3d04af9c4408870594b496b654c1434606bf9ba67c30b11a82a7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\component_integration_v1\\clock_execution_checks.json",
+      "sha256": "3f24055341105ca5eedbc1b1e2eb15c8692e4e6e69e2d3b79ca49808cd8617fd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\check_final_package.py",
+      "sha256": "0613cd5e998f6c9e03d9a9f1d50277a413d5c7733345bd0f57ebb368ad0fbcda"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\check_component_integration.py",
+      "sha256": "0227570a26e2c6125ef55de9fcaa1cb09e65bf83bb06c6a0431a600ffa92549b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\package_evidence.py",
+      "sha256": "5bfeaca6bdc0e48e69e5d785b5d083de56d873fc6bf1e3ebceb04e285c7592f7"
+    }
+  ],
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "counts": {
+    "figure_records": 15,
+    "actually_embedded_figures": 13,
+    "candidates_not_embedded_by_design": 2,
+    "nested_hash_bindings": 404,
+    "runtime_inputs": 16,
+    "runtime_dependency_versions": 7,
+    "previous_frozen_artifacts": 462,
+    "component_unique_input_files": 924,
+    "component_input_references": 1511,
+    "direct_receipt_bindings": 77
+  },
+  "confirmed": [
+    "All15records use the actual projectfiguretemplate and bind scientificquestion,panelroles,originalsources,actualdataunits/columnorder,preparation/actualMATLABsource,exports,caption/claimand separate acceptance states.",
+    "All15data/finalsize reviews trace to actual independent receipts;13research-report embeddings/captions accepted;2notembeddedbydesign remaincandidate-contractonly. No automatedprecheck is promoted to scientificacceptance.",
+    "Actualruntime-manifest skillcommand exit0,16inputhashes,Python/runtime and7dependencyversions independently verified. This wasmanifestgeneration, notrefitting.",
+    "Clockactualexecution receipt records the observed MATLABsession48599exit0 and binds6inputs/5outputs. Emptyconsolelogs are disclosed rather than used as exitevidence; start/duration were not invented.",
+    "All924uniqueinputfiles in eight componentmanifests rehashed. Only the explicitly accepted q^a-clarificationaddendum differs from its earlier manifest; no unexplaineddrift. All462oldfrozenartifactsremainunchanged."
+  ],
+  "closed_findings": [
+    {
+      "item": "SpecificCSVunitmetadata",
+      "resolution": "Actualoxygen/gas/totalvariation/factor/flag/frame/categorydefinitions added; recordsregenerated and allcolumnunitschecked"
+    },
+    {
+      "item": "Emptyclockconsolelog",
+      "resolution": "Actualobservedterminalcompletionreceipt added and bound; no newdrawor fabricatedduration"
+    }
+  ],
+  "limitations": [
+    "This packaging receipt confers no new model fitting, physical calibration, future manuscript embedding or competition submission approval.",
+    "The research manifest must be created after finalP2 and checked read-only against every listed hash; that later integrity result is a distinct appended receipt."
+  ]
+}

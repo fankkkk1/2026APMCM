@@ -1,0 +1,784 @@
+PDF PAGE 1
+       Article                                                                                     https://doi.org/10.1038/s41467-024-54708-x
+   Chip-scale sensor for spectroscopic
+  metrology
+
+
+
+
+        Received: 18 August 2024               Chunhui Yao    1,2,3, Wanlu Zhang1,3, Peng Bao1, Jie Ma2, Wei Zhuo2,
+                                                 Minjia Chen    1, Zhitian Shi1, Jingwen Zhou2, Yuxiao Ye2, Liang Ming2, Ting Yan2,
+       Accepted: 19 November 2024                                                                         1,2                                             Richard Penty1 & Qixiang Cheng
+
+
+          Check for updates                     Miniaturized spectrometers hold great promise for in situ, in vitro, and even
+                                                 in vivo sensing applications. However, their size reduction imposes vital per-
+                                       formance constraints in meeting the rigorous demands of spectroscopy,
+                                             including ﬁne resolution, high accuracy, and ultra-wide observation window.1234567890():,;                 1234567890():,;                                  The prevailing view in the community holds that miniaturized spectrometers
+                                             are most suitable for coarse identiﬁcation of signature peaks. Here, we present
+                                       an integrated reconstructive spectrometer that enables near-infrared (NIR)
+                                            spectroscopic metrology, and demonstrate a fully packaged sensor with
+                                                  auxiliary electronics. Such a sensor operates over a 520 nm bandwidth toge-
+                                             ther with a resolution below 8 pm, yielding a record-breaking bandwidth-to-
+                                              resolution ratio of over 65,000. The classiﬁcation of different types of solid
+                                           substances and the concentration measurement of aqueous and organic
+                                              solutions are performed, all achieving approximately 100% accuracy. Notably,
+                                           the detection limit of our sensor matches that of commercial benchtop
+                                             counterparts, which is as low as 0.1% (i.e. 100 mg/dL) for identifying the con-
+                                              centration of glucose solution.
+
+
+
+
+         Near-infrared (NIR; 780–2500 nm) spectrometry, one of the most   or interferometric elements, which fundamentally bound their band-
+         essential vibrational spectroscopy techniques, is widely applied in   width and resolution4,5. In recent years, the emergence of reconstruc-
+       numerous ﬁelds such as biomedicine, chemistry, and material science.   tive spectrometers (RSs) with compressive sensing algorithms has
+       Over the past decade, the surging demand for in situ, in vitro, and   paved a new way for miniaturized spectrometers6. In principle, RSs
+         in vivo NIR spectroscopic analysis, including wearable devices for  employ a global sampling strategy to resolve the entire incident
+         healthcare monitoring, portable tools for chemical detection, and   spectrum, generally by forming an underdetermined matrix for
+       compact optical systems for hyperspectral imaging, has driven the   extensive information acquisition. This feature makes them appealing
+       development of miniaturized spectrometers towards smaller sizes and   to be implemented on chip, given their simplicity. However, the
+        higher performance. Leveraging the compatibility with mature CMOS   notable dispersion effects in the integration platform impose sub-
+         technologies, silicon photonics offers a low-cost platform for devel-   stantial constraints, especially on the operational bandwidth, either for
+        oping chip-size spectrometers1. Additionally, the broad transparency   passive devices7–9, or active designs10–13.
+       windows of Si (from 1.1 to 8 µm) and SiN (from 370 to 5 µm) perfectly        In contrast, NIR spectroscopy applications necessitate ﬁne reso-
+        cover the spectral range for NIR detection2. Currently, most on-chip   lution, high accuracy, and wide working bandwidth for capturing
+        spectrometer designs adhere to the same principles as traditional   informative spectral features14. Figure 1a summarizes the overtone
+         dispersive or Fourier transform (FT) spectrometers but leverage pho-   absorption bands of typical functional groups in the NIR range15. The
+         tonic integration technologies to obtain a millimeter scale footprint3.   results clearly show that: (1) a functional group typically exhibits
+       The size reduction, however, in return sets limitations to the dispersive   multiple overtone bands that span over hundreds of nanometers, and
+
+
+
+           1Electrical Engineering Division, Department of Engineering, University of Cambridge, Cambridge, UK. 2GlitterinTech Limited, Xuzhou, China. 3These authors
+         contributed equally: Chunhui Yao, Wanlu Zhang.    e-mail: qc223@cam.ac.uk
+
+
+
+        Nature Communications| (2024)15:10305                                                                                                       1
+
+PDF PAGE 2
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+   a        Ultraviolet  Visible    Near-Infrared       Mid-Infrared     b
+                                                                                                                                                                                           Ref. 29               Biomedical sensing
+                                                                                                                                                                                                    Ref. 27
+             10 nm       380 nm    780 nm              2500 nm             25 μm                                                                                                                                                                                                            Ref. 20       Glucose
+                                                                1000       Dual chiplets                               Ref. 32          Lactate
+                                                                                                                                                                                             Ref. 28                Urea
+                 Second Overtone Region      Combination Band Region                                                            Glutamine
+                                                                500       This work                               Ref. 30          Ammonia
+        Third Overtone Region        First Overtone Region                                                                                        Ref. 24      Ref. 23   Ref. 21
+                                                                                                                                                                                              Ref. 22     Ref. 26     Chemical detection
+                                                                                                                                           Pharmaceutical                                                                                                                                          (nm)                    Ref. 13         Ref. 31                Ref. 25             H2O       H2O                H2O                  H2O                                                                                                Agriculture
+                                                                                                                                             Fuel
+          ROH    ROH               ROH           RCO2H RCO2R’ ROH                                                                 Ref. 12                                Ref. 37        Atmospheric
+                                                                 100     Ref. 11           Ref. 39           ArOH RNH2 ArOH RNH2       ArOH CONH2 RNH2         POH       RNH2                                                                    Bandwidth                                                   Passive RSs
+                                                                                                                                                                 Ref. 40
+                                                                                                                                                                                     Ref. 35                 Ref. 33
+                                                                                                                                           Active RSs
+          ArCH RNHR’ ArCH   ArCH          CONHR ArCH SH     CONH2  CONH2(H)                 50
+                                                                                                                                                              Ref. 36
+
+           CH    CH        CH       CH        CH              CHO   CH                                                                       Ref. 8
+
+                                                                                                                                                                                                 Ref. 7
+
+             CH2    CH2         CH2       CH2          CH2              CC    CH2                                                                       Ref. 10
+
+                                                                                                                                                                                          Ref. 38
+            CH3    CH3        CH3       CH3         CH3                        CH3
+                                                                                                                                                                 Ref. 34
+                                                                 10
+      700  900  1100 1300 1500 1700 1900 2100 2300 2500              0.01        0.1        1        10
+                          Wavelength (nm)                                                 Resolution (nm)
+
+Fig. 1 | Near-infrared spectroscopy needs vs. reconstructive spectrometer       waveguide-based reconstructive spectrometers. The colored dots represent spe-
+performance. a Overtone absorption bands of typical functional groups in the      ciﬁc application scenarios. The dashed arrow indicates that sensor performance
+near-infrared spectrum range. b Performance requirements of various near-        can be further enhanced by co-packaging two or even more chiplets (see “Dis-
+infrared spectroscopy applications compared with the metrics of state-of-the-art     cussion” for details).
+
+
+
+
+
+(2) the overtone bands of different functional groups overlap. The   detection limit of our sensor is examined using glucose solution with
+above attributes could largely complicate spectroscopic analysis, due   concentrations as low as 0.1% (i.e. 100 mg/dL or 5.55 mmol/L) identi-
+to potential data underﬁtting16. For instance, the metrological mea-   ﬁed. Such level of detectability is already comparable to that of com-
+surement of typical biomarkers such as glucose, lactate, and urea,   mercial benchtop spectrometers, establishing a new benchmark for
+demands tracking various organic functional groups, including -OH,   NIR spectroscopy with miniaturized sensors.
+-CH, and -CH2, thus requiring an ultra-wide observation window of
+hundreds of nanometers17,18. Likewise, the spectroscopic analysis of  Results
+solid, liquid or gas substances for pharmaceutical, agriculture, fuel,   Principle and design
+and atmospheric monitoring may even need a functional bandwidth of  The working principle of RSs is elaborated in “Methods”. As revealed
+over a thousand nanometers19. Figure 1b summarizes the bandwidth  by the compressive sensing theory, an RS necessitates a sufﬁcient
+and resolution speciﬁcations adopted in various NIR applications for  number of sampling channels with rapid and random spectral per-
+biomedical sensing20–26 and industrial chemical detection27–32, along   turbations, also known as spectral speckles42. To achieve this, we
+with  the  performance  metrics  of   state-of-the-art  chip-scale   propose an ultra-broadband single-bus RS based on a cascade of dis-
+RSs7,8,10–13,33–40, where there remains a clear gap. It is thus commonly   persion engineered MRRs, as illustrated by Fig. 2a. By opting for the
+accepted that miniaturized spectrometers are more for the identiﬁ-   SiN platform, our device beneﬁts from a material dispersion that is
+cation of signature spectral peaks rather than quantitative metrology41.   over four times lower than that of the Si-on-insulator (SOI)2. Figure 2b
+     In this work, we present an ultra-high-performance integrated RS   presents the MRR’s structural diagram in a vertical racetrack style. The
+that empowers NIR spectroscopic metrology. Our design simply con-   transmission spectrum of such an MRR can be generally written as43:
+sists of a cascade of tunable micro-ring resonators (MRRs) equipped
+with curved directional couplers (DCs). These MRRs are dispersion-                         α2 + r2   2αrcos φi + δi
+                                                                                             Ti =                                                      ð1Þ
+engineered to operate under an over coupling state by balancing their                              1 + α2r2   2αrcos φi + δi
+wavelength-dependent  round-trip  loss  and  coupling  efﬁciency,
+thereby creating efﬁcient sampling responses across an ultra-wide  where r is the self-coupling coefﬁcient, α denotes the loss coefﬁcient,
+wavelength range. Meanwhile, the sampling response is temporally   φi is the single-pass phase shift of the ring, and δi represents the
+decorrelated by manipulating the phase of each MRR. The RS chip is   external phase tuning. Based on Eq. 1, the transmission intensity at
+implemented on a SiN integration platform, and gets fully packaged   resonance wavelength Tres can be derived as:
+into a chip-scale sensor with auxiliary electronics, demonstrating an
+over 520 nm operational bandwidth from 1180 to 1700 nm, as well as a                                             ðr   αÞ2
+superior resolution of below 8 pm. This corresponds to a bandwidth-                                 Tres = ð1   rαÞ2                           ð2Þ
+to-resolution ratio exceeding 65,000, which, to the best of our
+knowledge, is signiﬁcantly higher than any reported miniaturized
+spectrometer. A series of NIR spectroscopic applications is demon-       Instead of operating under the stringent critical coupling condi-
+strated, including the classiﬁcation of plastic and coffee samples and   tion as high-Q narrowband ﬁlters, the MRRs in our design are tailored
+the concentration measurement of aqueous and organic solutions, all   to be over-coupled, targeting to feature resonance peaks with large full
+achieving approximately 100%  accuracy. Most  importantly,  the   widths at half maximum (FWHMs) and moderate extinction ratios (i.e.
+
+
+
+Nature Communications| (2024)15:10305                                                                           2
+
+PDF PAGE 3
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+   a                                               b
+                                               G        Wbus
+                                                                                                         Wring
+
+                                                                           R1
+
+                                                                                                            Li
+           SiO2
+                             nm
+              SiN
+                                            300                                                          R2                 1100 nm
+
+
+   c                                  d
+                                                                      1.0
+                                                                                           Cross
+         0.95
+   α                                                             0.8                                 Bar
+                                                                                          Loss
+                                                                      0.6         0.85
+
+                                                                      0.4                            coefficient         0.75                                                                                                                                                                                                                                                                             Transmission
+                                                                      0.2          Loss
+         0.65                                                        0.0
+             0.3    0.4    0.5    0.6    0.7    0.8    0.9    1.0      1200   1300    1400    1500    1600    1700
+                       Self-coupling coefficient                              Wavelength (nm)
+   e
+                      λ = 1200 nm                    λ = 1450 nm                    λ = 1700 nm
+         5                                                                                                       1.0
+          (μm)  0                                                                                                       0.5
+   y −5
+                                                                                                0
+            −20        0        20     −20        0        20     −20        0        20
+                                                  x (μm)
+     f         1.0
+
+         0.8
+
+         0.6
+
+         0.4                              Transmission 0.2
+         0.0
+               1200           1300            1400            1500            1600            1700
+                                           Wavelength (nm)
+
+Fig. 2 | Spectrometer design and simulations. a Conceptual Schematic of the      coupler, showing an increasing cross-coupling efﬁciency over wavelength to match
+proposed ultra-broadband spectrometer featuring multiple stages of micro-ring     the rising round-trip loss on the ring. e Simulated light propagation proﬁles in the
+resonators on a single bus. The inset shows the mode ﬁeld distribution on the bus   curved directional coupler at different wavelengths, shown as normalized electric
+waveguide. b Structural diagram of a dispersion engineered ring resonators with a   ﬁeld intensities. f Simulated spectral response for one of the cascaded ring reso-
+curved directional coupler. c Calculated values of Tres under different combina-     nators, showing the targeted over coupling state across an ultra-wide wave-
+tions of α and r. The insets highlight the target region of α and r for the micro-ring   length range.
+resonators. d Simulated coupling efﬁciency of the optimized curved directional
+
+
+moderate values of Tres). This yields substantial spectral perturbations   loss dominate the losses on the ring, so that the round-trip loss natu-
+in the overlaid response to ensure high sampling efﬁciency, while    rally increases with longer wavelengths. Meanwhile, we adopt a curved
+introducing minimal excess loss. Figure 2c shows the calculated Tres  DC structure for greater wavelength stability, thanks to its enhanced
+under different combinations of α and r. The inset highlights the broad   phase-matching capability44. Its structural parameters are globally
+design space where an MRR can sustain an effective over-coupling   optimized using the particle swarm optimization (PSO) algorithm to
+state, while keeping the Tres in a preferable range. Therefore, the key of   obtain a gradually increasing cross-coupling efﬁciency over wave-
+our MRR design lies in maintaining a balance between the loss and   length, thereby matching the rising on-ring loss. Detailed design pro-
+coupling efﬁciency across a widest possible wavelength range.         cess  is described in “Methods”. Figure 2d, e presents the ﬁnite-
+    For this purpose, we strategically deploy a pair of waveguide   difference time-domain (FDTD) simulated coupling efﬁciency and light
+bends with a ﬁxed but relatively smallradius (R2) to ensure the bending   propagation proﬁles of the tailored curved DC, respectively, showing a
+
+
+Nature Communications| (2024)15:10305                                                                       3
+
+PDF PAGE 4
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+   a                                      b
+
+
+                                                                                   Fiber
+                                                                                      collimator                                       Thermistor & TEC
+
+
+                                       Amplification
+                                             circuits
+                   MCU
+
+                                     RS chip      Cuvette      c
+
+
+
+                                                                                                                 100μm
+                      DAC
+                                                               MRR 1        MRR 3        MRR 6
+
+          cm                                                                   Fiber
+     1                                                                    collimator
+            1 cm
+                                                                      TO phase shifter
+
+   d      -2
+
+               -6
+                  (dB)
+             -10
+
+             -14                    Channel 1                                                -10                         SLD sources
+                                        Channel 512                                              -20
+                                             1024             -18                     Channel                                                                                                      -30
+                                        Channel 2048                                                      Transmission                                        Channel 4096                                                                                                                                                                                                                                                  P.D.(dBm/nm) -40
+             -22                                                                        1200                1450                1700
+                 1200       1250       1300       1350       1400       1450       1500       1550       1600       1650       1700
+   e      -2                                                  Wavelength (nm)
+                  (dB)
+               -6
+
+             -10
+
+             -14                                                      Transmission -18
+                1222               1224       1368               1370      1535               1537      1675               1677
+                                                               Wavelength (nm)
+
+Fig. 3 | Device images and measured channel spectral responses. a Photograph   with six stages of tunable micro-ring resonators. The insets provide enlarged views
+of the miniaturized near-infrared spectrometric sensor. The insets show the optical   of MRRs with different circumferences. TO: thermo-optic. d Representative
+sampling interfaces for measuring reﬂection and transmission spectra, respec-      examples of the measured channel spectral responses between 1180 nm and
+tively. MCU microcontroller unit. DAC digital-to-analog converter. b Enlarged      1700 nm. The inset depicts the emission spectra of the four superluminescent
+image of the fully packaged spectrometer chip. PMF polarization-maintaining ﬁber.   diode (SLD) sources. P.D.: power density. e Channel responses at different obser-
+TEC thermoelectric cooler. c Microscope image of the fabricated spectrometer      vation windows.
+
+
+
+
+rising cross-coupling ratio over wavelength. Besides, each MRR is   enlarge two optical sampling interfaces that are tailored for reﬂective
+equipped with a pair of straight waveguides with varying lengths (Li) to  and transmissive measurements, respectively. More details regarding
+not only achieve small FSRs for rapid spectral roll-offs, but also to   the driving board and sampling interfaces are provided in “Methods”.
+break any periodicities in the overlaid response. For example, Fig. 2f  The RS chip is designed to incorporate six cascaded MRRs as a
+plots the FDTD simulated spectral response for one of the cascaded   balanced choice between device performance, system footprint/
+MRRs, demonstrating that the desired over-coupling state is well   complexity, and the consumption of sampling channels. Figure 3b
+maintained over an ultra-broad wavelength range from around 1160 to   details the device packaging, where the chip is wire-bonded for elec-
+1740 nm. Additionally, the MRRs incorporate thermo-optic (TO) phase    trical  fanout  and  optically  accessed  via  lensed  polarization-
+shifters to temporally decorrelate the sampling responses. By tuning   maintaining ﬁbers (PMFs). A microscope image of the RS chip is
+the MRR’s phase (i.e. δi) into multiple states between 0 and 2π, the  shown in Fig. 3c, with the insets magnifying three tunable MRRs with
+cascading system yields an exponentially scalable number of sampling   curved DC. The MRRs each occupies a footprint of  less than
+channels, which equals to the cumulative product of phase states at  80 × 150 µm2 and are laterally spaced by 200 µm to minimize thermal
+each MRR. This design, therefore, effectively produces spectral sam-   crosstalk. We set four phase states per MRR, creating a total of 4096
+pling matrices with thousands of temporal channels.                 temporal sampling channels. The power consumption of each MRR
+                                                                    experimentally measures around 34 mW/rad, resulting in an average
+Experimental characterization                                  system power consumption of 240 mW. This can be further enhanced
+Figure 3a presents our fully packaged NIR spectroscopic sensor at  by incorporating deep trenches or undercuts in the waveguide to
+centimeters scale, incorporating the SiN RS chip and a high-speed   improve thermal efﬁciency. For the calibration of RS chip, four
+driving board with a microcontroller unit (MCU) integrated. The insets   superluminescent diodes (SLDs) centered at different wavelengths are
+
+
+
+Nature Communications| (2024)15:10305                                                                    4
+
+PDF PAGE 5
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+
+      a
+              1.0
+
+              0.8
+                                        intensity 0.6
+
+              0.4
+                                             Normalized 0.2                 ε = 0.0721          ε = 0.0742          ε = 0.0618        ε = 0.078            ε = 0.053            ε = 0.0704           ε = 0.0814           ε = 0.0774           ε = 0.0427          ε = 0.0470           ε = 0.0628           ε = 0.0581            ε = 0.0690
+
+              0.0
+                     1240         1275          1310         1345          1452          1477          1502          1527          1552         1577          1602          1627          1651
+                                                                                                      Wavelength (nm)
+     b
+              1.0
+
+              0.8
+                                          intensity 0.6
+
+              0.4                       Δλ = 100 pm                          Δλ = 50 pm                          Δλ = 30 pm                          Δλ = 20 pm                          Δλ = 10 pm                           Δλ = 8 pm                                               Normalized 0.2                         ε = 0.0726                               ε = 0.0656                              ε = 0.0767                               ε = 0.0831                              ε = 0.0891                               ε = 0.0878
+
+              0.0
+                   1541.9               1542.1      1541.9               1542.1      1541.9               1542.1      1541.9               1542.1      1541.9               1542.1      1541.9               1542.1
+                       Wavelength (nm)                 Wavelength (nm)                 Wavelength (nm)                  Wavelength (nm)                 Wavelength (nm)                 Wavelength (nm)
+       c
+              1.0       Reconstruc                                on                                                       1.0       Reconstruc                                                                                                       on                                                      1.0       Reconstruc                                                                                                                                                                              on                                      1.0
+                         Reference                                                                                                           Reference                                                                                                                                                                                            Reference
+              0.8                                                                         0.8                                                                         0.8                                                            0.7                                          intensity 0.6                                                                                                                                                                                                                                                                          intensity 0.6                                                                                                                                                                                                                                                                         intensity 0.6
+              0.4              1310 nm                          1480 nm        1610 nm              0.4              1310 nm                    1452 nm            1550 nm               0.4               1310 nm                    1452 nm          0.0
+                                                                                                                                                                                                                                         1451.95  1452.05                                               Normalized 0.2                                                   ε = 0.1127                                                             Normalized 0.2                                                           ε = 0.0807                             Normalized 0.2                                                    ε = 0.094
+              0.0                                                                         0.0                                                                         0.0
+                    1300          1400          1500         1600                  1300          1400          1500          1600                  1300          1400          1500          1600
+                                     Wavelength (nm)                                                   Wavelength (nm)                                                   Wavelength (nm)
+     d
+              1.0     Reconstruc on                                     1.0       Reconstruc on                                    1.0      Reconstruc on                                    1.0     Reconstruc on
+                                                                                                                                                                                                               Reference
+                                                                                                                                                                                          0.8              0.8                                                                        0.8                                                                                                                                 0.8                                                                                                                                                   Reference                                                                                                                                             intensity                                           intensity                                                                                      Reference                                                                                                                                            intensity                        Reference                                                                                                                                                intensity                                                                                                                                                                                          0.6              0.6                                                                        0.6                                                                                                                                 0.6
+
+              0.4                                                      0.4                                                       0.4                                                      0.4
+                                               Normalized 0.2                                         ε = 0.0945                     Normalized 0.2                                         ε = 0.0951                      Normalized 0.2                                        ε = 0.0873                      Normalized 0.2                                        ε = 0.0921
+
+              0.0                                                      0.0                                                       0.0                                                      0.0
+               1500    1520    1540    1560    1580            1500    1520    1540    1560    1580            1500    1520    1540    1560    1580            1500    1520    1540    1560    1580
+                             Wavelength (nm)                                   Wavelength (nm)                                   Wavelength (nm)                                   Wavelength (nm)
+      e
+              1.0              Reconstruc on                                30                  1.0      Reconstruc on                              30                   1.0     Reconstruc on                              30
+              0.8
+
+                                                                                                                                                                                                                      15                                           intensity 0.6              Reference                                    15                                                           intensity 0.80.6      Reference                                  15                                                           intensity 0.80.6     Reference
+
+              0.4                                                          0                   0.4                                                0                   0.4                                                0
+                                                                                1310                                                                   1532                                                                  1566                                               Normalized 0.2                                                                                 ε = 0.1041                        Normalized 0.2                                                        ε = 0.1027                            Normalized 0.2                                                                    ε = 0.1265
+              0.0                                                                                0.0                                                                     0.0
+                   1310       1510       1530       1550       1570       1590        1500       1520       1540       1560       1580             1500       1520       1540       1560       1580
+                                        Wavelength (nm)                                                     Wavelength (nm)                                              Wavelength (nm)
+         f                                                                                                   g                                                                                                                                                            0.25                                                                                                                                                                                                                        103             0.20                                                                                            1.0
+                                                                                                  128                                                                                                 Ch                                                                                                                                                                                                           Single-peak
+                                                                                                  256                                                                                                 Ch                                                                            103
+                                                                                                                                                                                                Dual-peaks                                                                                            0.8                                                                                                                                                            0.20                                                                                                  512                                                                                                 Ch
+                                                                                                                                                                             Broadband                                                                                                                                                                                   ASE             0.15                                                                                                  1024                                                                                                  Ch                                                                                                                                                                                                                                                                                                                                                intensity                                                                                                                                                                                                                                                          Computa                                                                                                                                                                                                                        102  Computa                                                                                                                                                                                                                                                                                                                                                   error                       error                                                                                            0.6                                                                                                  2048                                                                                                  Ch                                                                            102                                                                                                                                       ve         ve                                                                                                                                                            0.15                                                                       on                                                                                                                                                                                                      on                                                                                                  4096                                                                                                  Ch
+                                                                                                                                                                                                                        101 me                                                                                                                                                                                                                                                                               Rela                   Rela 0.10                                                                          0.4                                                                           Single-peak      101 me                                                                                                                                                            0.10                                                                                                                                                                                                                                                                                                                                                                                     Normalized 0.2
+                                                                       Dual-peaks                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                (sec)                                                                                                                                                                                   (sec)
+             0.05                                              Broadband ASE   100       0.0                                                                  0.05                                                           100
+             128       256       512       1024      2048      4096             1500      1520      1540      1560      1580              10        20        50        100       250       520
+                            Number of channels (2N)                                                    Wavelength (nm)                                          Reconstruc on window width (nm)
+
+Fig. 4 | Performance characterization of the RS. a Reconstructed spectra for a    The inset shows the reconstruction of the narrowband laser peaks at different
+series of single-peak laser signals. The black dashed lines indicating their center      wavelengths. f Left: investigation of reconstruction accuracy and computing time
+wavelengths. b Reconstructed spectra for dual-peak laser signals with decreasing    versus sampling channel number. The solid lines represent the reconstruction
+spectral spacing from 100 pm down to 8 pm. c Reconstructed spectra for triple-      accuracies, while the dashed lines denote the computational costs. Right: the
+peak laser signals at different wavelength positions, with the spectral spacings       reconstructed broadband spectra using different numbers of sampling channels.
+between peaks ranging from as close as 10 pm to over 200 nm. d Reconstructed    g Relationship between the reconstruction accuracy and computing time versus
+broadband signals generated by an Erbium-doped ﬁber ampliﬁer, ﬁltered by a       the width of reconstruction window for various types of input signals (with channel
+commercial waveshaper with various spectral patterns. e Reconstructed spectra of   number ﬁxed at 512). Note that the minimal window width for the broadband signal
+hybrid signals containing both broadband and narrowband spectral components.      is restricted to 100 nm to prevent any information loss.
+
+
+
+
+introduced as light sources (see more discussions in “Methods”). Fig-   processes are detailed in “Methods”. The reconstruction accuracies are
+ure 3d plots representative measured sampling channels over a   quantiﬁed  by  the  L2-norm   relative   errors   ε,  deﬁned  as
+520 nm bandwidth between 1180 and 1700 nm (Supplementary Fig. S1   ε = jjΦ0   Φjj2=jjΦ0jj2 where Φ0 and Φ denote the reference and
+shows the whole sampling matrix). The inset shows the emission   reconstructed spectra, respectively. As shown in Fig. 4a–c, our RS
+spectra of the four SLDs. Figure 3e further displays the channel   precisely resolves the intensities and locations for all peaks, exhibiting
+responses at four different observation windows, highlighting the   low relative errors ranging from 0.04 to 0.11. The minor non-zero
+random spectral ﬂuctuations.                                     peaks apart from the laser signals can be attributed to the recon-
+   To characterize the RS performance, we ﬁrst test a variety of   struction errors caused by inevitable measurement inaccuracies,
+discrete incident spectra, including single-, dual-, and triple-peak laser   which can be further suppressed by enhancing the system’s signal-to-
+signals at different wavelengths. The reconstruction algorithm and   noise ratio and applying more advanced reconstruction algorithms.
+
+
+
+Nature Communications| (2024)15:10305                                                                         5
+
+PDF PAGE 6
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+
+Notably, the spectral spacing of dual-peak signals is gradually reduced   detailed strategies on adjusting the reconstruction window). Further-
+down to 8 pm, marking its resolution according to the Rayleigh cri-   more, we examine the temperature stability of our RS. Measurements
+terion. Rigorous simulations further show that such a sensing resolu-   reveal that the sampling response redshifts by only 0.32 nm when the
+tion can be well achieved across the entire operational bandwidth (see   ambient temperature increases from 10 to 30 °C, which can be easily
+Supplementary Fig. S2). Subsequently, various continuous, broadband   handled by tweaking the reconstruction matrix and potentially enables
+spectra that are generated by a benchtop waveshaper are tested. Fig-   a cooling-free operation. This is also translated into a temperature
+ure 4d depicts that all complex waveform features are well recon-   tolerance of around ± 0.75 °C (see Supplementary Fig. S3).
+structed. Hybrid incident spectra have also been measured, with
+different locations of a laser peak combining the ampliﬁed sponta-   Applications for NIR spectrometric sensing
+neous emission (ASE) spectra of an Erbium-doped ﬁber ampliﬁer   With  the  fully-packaged NIR  sensor, we showcase a  series  of
+(EDFA). Figure 4e shows that both the broadband and narrowband   bandwidth-demanding spectroscopic applications for material classi-
+spectral components are well distinguished for all cases.               ﬁcation and solution concentration monitoring, addressing typical
+    The global sampling feature of our RS offers the ﬂexibility to   industrial requirements1. We examine ten different types of plastics
+customize the number of sampling channels in any individual mea-  commonly used in chemical manufacturing and ten varieties of coffee
+surement, allowing a trade-off between the reconstruction accuracy,   powers originated from diverse regions. These samples are visually
+measurement time, and computational complexity to enable user-   indistinguishable, but exhibit subtle spectral differences over the NIR
+deﬁnable performance  metrics13. Accordingly, we investigate the   range. We repeatedly measure each sample for 60 times over the
+impact of the channel number on reconstruction performance, cov-   entire 520 nm bandwidth, and randomly split the data into training and
+ering all cases of single-peak, dual-peak, and broadband inputs. Here,   testing sets in a 7:3 ratio. Note that for all these measurements, we
+the spectral resolution is scaled down in accordance with the decrease   downsize the sampling channel number to 312 as a balanced choice
+of sampling channels to maintain a consistent compression ratio.   between computational cost and reconstruction performance (please
+Figure 4f plots the reconstruction error and computing time as a   see Fig. 4f, g), given that the spectra under test exhibit modest roll-off
+function of the channel number (using a Xeon 10980 CPU with 64 GB   ratios. Figure 5a, b shows the measured reﬂectance of two repre-
+of memory), and highlights the reconstructed broadband spectra   sentative samples, respectively, for the plastic and coffee. The reﬂec-
+under different channel numbers. As can be seen, while reducing the   tance spectra for all remaining samples are provided in Supplementary
+channel number gradually induces a higher relative error, it sharply   Fig. S4. The average spectral relative errors for these plastic and coffee
+lowers the computational cost. On the other hand, the impact of   samples range between 0.026 and 0.056, as shown by Supplementary
+spectral window width is explored, as shown by Fig. 4g, revealing that   Table S1. The minor discontinuities in the measured spectra are due to
+reducing the redundant bandwidth in reconstruction leads to clear   the low SLD power density at those wavelength regions (see Fig. 3d).
+accuracy enhancement. This is attributed to the noise accumulated   Corresponding classiﬁcation models are trained on the basis of sup-
+over the signal bandwidth that does not carry inputs (see Methods for   port vector machine (SVM)45 to identify plastic or coffee samples.
+
+    a                                                1.00                        c
+                                                                                       Label: PC
+           Plastic particles:
+                                                          0.75
+
+
+                                                          0.50      Reconstruction                                                                                                                                                                                                                                                                            Reflectance
+                                                                Reference                                                                            label                                                          0.25
+                                                          1.00
+                                                                                     Label: PVA           True
+                                                          0.75
+                                                                                                                                                                                                                                                                            Reflectance 0.50      Reconstruction
+                                                                Reference
+                                                          0.25
+                                                     1200    1300    1400    1500    1600    1700
+                                                               Wavelength (nm)                                    Predicted label
+
+   b                                                1.00                      d
+                                                                     Reconstruction           Label: HHZ
+         Coffee powders:                               Reference
+                                                          0.75
+
+
+                                                          0.50                                                                                                                                                                                                                                                                            Reflectance
+                                                          0.25                                                                                                               label
+                                                          1.00
+                                                                     Reconstruction           Label: LWD          True
+                                                                Reference
+                                                          0.75
+                                                                                                                                                                                                                                                                            Reflectance 0.50
+
+                                                          0.25
+                                                     1200    1300    1400    1500    1600    1700
+                                                               Wavelength (nm)                                    Predicted label
+
+Fig. 5 | Classiﬁcation of various solid substances. a, b Reﬂectance measurement    lines represent the references measured using a commercial benchtop spectro-
+of ten different types of plastic and coffee samples (labeled by various names),      meter. One of the repetitions is highlighted to indicate the high reconstruction
+respectively. The insets show the measured reﬂectance spectra of two repre-        accuracy. c, d Confusion matrix of the classiﬁcation results for various plastic or
+sentative plastic or coffee samples (each repeated for 60 times), respectively,       coffee samples, respectively.
+revealing superior measurement repeatability of our sensor. The orange dashed
+
+
+
+Nature Communications| (2024)15:10305                                                                     6
+
+PDF PAGE 7
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+Figure 5c, d presents the classiﬁcation results for the plastic and coffee      ^yi denote the true and predicted concentration value of sample i in the
+samples, respectively, all demonstrating 100% accuracy. A detailed   testing set, respectively, and y represents the mean of the true value.
+investigation into the relationship between model prediction accuracy   As a result, our RF model achieves a coefﬁcient of determination (R2)
+and reconstruction errors is also conducted via simulations, as shown   of 1.000 on the testing sets, indicating an excellent ﬁt. Figure 6b pre-
+by Supplementary Fig. S5. The analysis reveals that the 100% accuracy   sents a scatter plot of the measured and predicted ethanol con-
+begins to decline when relative errors exceed certain thresholds, with   centrations. The calculated mean absolute error (MAE) and root mean
+turning points for plastic and coffee samples occurring at around 0.08   squared error (RMSE) for the testing sets are only 0.057% and 0.074%,
+and 0.06, respectively.                                                   respectively. Figure 6c presents the measured absorptance spectra for
+    The concentration monitoring for various aqueous and organic  EG solutions in ISO, showing clear concentration-induced variations in
+solutions is further performed. We test the ethanol aqueous solutions,   absorption. It is worth noting thatdistinguishing EG from ISO is crucial,
+solutions of ethylene glycol (EG) in isopropanol (ISO), and glucose   since EG can cause severe renal failure and is thus more hazardous than
+aqueous solutions. Figure 6a shows the measured absorptance spectra    ISO48,49. For instance, across the broad wavelength range between
+of ethanol solutions, which, despite the strong water absorption   around 1400 nm to 1680 nm, a signiﬁcant rise in absorptance can be
+bands, display the unique NIR features of ethanol. For example, from   observed as the concentration of EG increases, which is attributed to
+1640 to 1700 nm, the measured absorptance ﬁrst decreases and then   that EG has one more -OH group than ISO. Figure 6d shows the pre-
+increases as the ethanol concentration rises, with a turning point at   diction results using our RF model, with the MAE and RMSE being only
+around 1675 nm. This distinctive signature matches the results from   0.029% and 0.058%, respectively. The measured absorptance spectra
+reported studies46, and can be explained by the absorption of the C-H   of various glucose solutions are shown in Fig. 6e. As can be seen, the
+bonds in ethanol (see Fig. 1a). Accordingly, we train a prediction model   spectral variations are more pronounced in the wavelength ranges of
+using the random forest (RF) algorithm (see “Methods” for modeling   below 1400 nm and above 1600 nm, where the water absorption is
+details)47. Here, the coefﬁcient of determination (R2) is used to assess   minor and the overtone vibrations of glucose molecule’s C-H bonds
+                    P
+                                                                                                                 ^yiÞ2                                                                                Figure 6f                                                                              compares                                                                                                  the actual                                                                                                           glucose concentrations                                                                    dominate50.model’s ﬁtting performance, deﬁned as R2 = 1 Piðyi                                                                                            , where yi and                                                                                    yÞ2                                                                       against the predictions                                                                             from                                                                                      our model.                                                                                        The calculated                                                                                   MAE and RMSE                                                                                                iðyi
+
+
+
+
+
+Fig. 6 | Concentration testing of various solutions. a Measured absorptance       at low concentrations. c Measured absorptance spectra for solutions of ethylene
+spectra for ethanol aqueous solutions with concentrations decreasing from 40 to    glycol in isopropanol with concentrations decreasing from 40 to 0.5%. d Predicted
+0.5% (each repeated for 60 times). The inset shows the test tubes containing the    concentrations using our random forest model. e Measured absorptance spectra
+respective solutions. The red arrows denote the trend of absorptance variation with    for glucose aqueous solutions with concentrations decreasing from 40% down to
+increasing solution concentration. b Predicted ethanol concentrations using our     0.1%. f Predicted glucose concentrations using our random forest model.
+random forest model. The inset provides an enlarged view of the prediction results
+
+
+
+Nature Communications| (2024)15:10305                                                                                7
+
+PDF PAGE 8
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+
+Table 1 | Performance comparison based on the concentration   dioxide top cladding layer. The chip is diced, polished, and wire-
+test of glucose solutions                                  bonded to customized PCB broad for electrical fan-out (see Fig. 3b).
+                                                             Lensed PMFs are used to match the waveguide edge couplers on both
+ Principle             Spectral window  Detection limit MAE RMSE
+                                                              edges for efﬁcient optical assessment. UV-curable adhesive is applied
+ Dispersion          900–1700 nm     0.1%          0.022%  0.029%
+                                                                   to mechanically secure the PMFs for stable optical alignment, mea- (IdeaOptics NIR17+Px)
+                                                                     suring a coupling loss of around 2.5 dB per facet.
+ Fourier transform     866–2500 nm    0.05%        0.002%  0.011%
+ (Bruker MPA II)
+                                                                       Electrical control and thermal stabilization
+ Dispersion           1180–1700 nm     0.1%          0.026%  0.035%
+ (IdeaOptics NIR17+Px)                                       An automatic electrical driving board is developed to enable the swift
+ Fourier transform     1180–1700 nm     0.1%          0.013%  0.024%   modulation of channel sampling responses, as shown by Fig. 3a. The
+ (Bruker MPA II)                                   MCU is programmed to produce the initial control signals and send
+ Reconstruction       1180–1700 nm     0.1%          0.053%  0.073%   them to a high-resolution multi-channel digital-to-analog converter
+ (this work)                                                         (DAC). The output analog signals from the DAC are then ampliﬁed by
+                                                                  ampliﬁcation circuits and injected into the spectrometer chip for
+                                                               temporal channel sweeping. This system allows for a sampling speed
+are 0.053% and 0.073%, respectively, illustrating the system detection   of over 500 Hz, such that the measurement for each spectrum can be
+limit of at-least 0.1% (i.e. 100 mg/dL or 5.55 mmol/L).                 completed within a few seconds.
+                                                     A thermistor is attached to the top surface of the chip, while a
+Discussion                                                       thermoelectric cooler (TEC) is placed underneath it (see Fig. 3b),
+We replicate the glucose concentration tests using benchtop dis-   jointly forming a negative feedback mechanism to facilitate the tem-
+persive and FT spectrometers (IdeaOptics NIR17+Px and Bruker MPA   perature stabilization during experimental testing.
+II), in tandem with commercial broadband NIR sources based on
+tungsten-halogen lamps. Note that here we construct different pre-   Optical testbed and sampling interfaces
+diction models using their full or partial operational bandwidth for fair  To calibrate our ultra-broadband RS chip, we sequentially introduce
+comparisons (see Supplementary Fig. S6 for more details). Table 1   four SLDs with different center wavelengths as inputs and measure the
+details that our NIR sensor reaches the detection limit and accuracy   corresponding output spectra using a commercial benchtop spectrum
+comparable to those of commercial counterparts.The relatively higher   analyzer. The results are then compiled to form the full-band spectral
+MAE and RMSE can be attributed to the difference in measurement   response. Likewise, during the NIR spectrometric sensing for various
+stability, which can be improved by optimizing the chip control system   substances, these SLDs are also sequentially turned on to illuminate
+and employing a more stable broadband light source.                 the samples. The reﬂected or transmitted power is then collected by
+    Since only MRRs are used to shape the channel sampling   photodiodes (PDs) and used for spectral reconstruction. After nor-
+response, our design allows the ﬂexible migration of operational   malization with standard references (e.g., a fully reﬂective whiteboard
+wavelength band. For instance, MRRs with dispersion-engineered DC   or an unloaded cuvette), the reﬂectance or absorptance of the samples
+targeting the waveguide range of between 700 and 1200 nm are   across the full bandwidth can be obtained. Supplementary Fig. S8
+readily optimized, as shown by Supplementary Fig. S7. Hence, simply   details the schematic of the testbed workﬂow.
+by co-packaging two or more RS chiplets, a miniaturized NIR sensor      To efﬁciently collect the reﬂected or transmitted light from
+with over one thousand nanometer bandwidth can be easily achieved.   samples, we develop two free-space optical sampling interfaces, as
+     In summary, we present an RS-based NIR spectroscopic sensor,  shown in the insets in Fig. 3a. Supplementary Fig. S9 details their
+achieving an >520 nm operational bandwidth with a <8 pm resolution.   structure and working principles, respectively. The ﬁrst interface
+Various spectroscopic applications are examined, achieving accuracies   measures the reﬂectance of solid substances using a single-mode ﬁber
+of approximately 100%. We also demonstrate the detection limit of our   collimator with multiple 2 mm photodiodes (PDs). The sample  is
+sensor to be at-least 0.1% (i.e. 100 mg/dL), which is comparable to the   positioned above the collimator, ensuring the emitted light reaches
+results obtained from commercial benchtop spectrometers, repre-  and reﬂects off the sample before being collected by the PDs This
+senting a big leap towards spectroscopic metrology with miniaturized   process allows a coupling loss of less than 8 dB. The second interface is
+spectrometers.                                                   designed for measuring the absorptance of liquid samples, where the
+                                                                 single-mode ﬁber collimator is aligned with a cuvette that contains the
+Methods                                                       sample. The transmitted light through the solution is captured using
+Parameter optimization of curved DC                              surface PDs. When the cuvette is empty, this interface exhibits a cou-
+We utilize ANSYS Lumerical FDTD to perform the physical simulations of   pling loss of less than 1 dB.
+the curved DC and employ a custom PSO algorithm script to globally
+optimize the DC geometry51. In speciﬁc, we ﬁrst conduct a coarse sweep   Reconstruction algorithm and process
+of all structural parameters to identify a relatively optimal combination,   Mathematically, the underlying principle of RSs can be described using
+which serves as the initial parameter set. The power intensities at both   an undetermined equation, written as1,41:
+output ports of the DC are used to calculate the objective function,
+aiming to achieve a gradually increasing cross-coupling efﬁciency over                            IM × 1 = SM × NΦN × 1                          ð3Þ
+the widest possible wavelength range while maintaining a minimal
+insertion loss. Based on this, the PSO algorithm continuously iterates to   where ΦN × 1 denotes the discretized vector of an unknown incident
+obtain the optimal parameter set. The detailed structural parameters of   spectrum with N spectral pixels, SM × N represents the sampling matrix
+our curved DC are listed in Supplementary Table S2.                   with a channel number of M, and IM × 1 is the corresponding output
+                                                         power intensities for each sampling channel. Using regression algo-
+Chip fabrication and packaging                                     rithms, the incident spectrum Φ can be accurately retrieved even when
+The spectrometer chip is fabricated via a CORNERSTONE SiN multi-  M is considerably smaller than N, following:
+project wafer run, employing standard deep ultraviolet (DUV) litho-
+graphy with a feature size of 250 nm. It consists of a 300 nm thick SiN                Minimize jjI   SΦjj2 subject to 0 ≤Φ ≤1             ð4Þ
+layer sandwiched between a 3 µm buried oxide layer and a 2 µm Silicon
+
+
+
+Nature Communications| (2024)15:10305                                                                      8
+
+PDF PAGE 9
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+
+    Equation (4) is suitable for solving discrete signals (e.g., laser   overﬁtting. The trained model is then used to classify the plastic
+signals). For continuous signals, additional regularization terms can be   samples in the testing set.
+added to mitigate the ill-conditioning of the undetermined problem,       Regarding the absorptance spectra of solution samples, RF algo-
+such as the modiﬁed Tikhonov regularization52, modifying Eq. (4) to:    rithm is adopted to train prediction models. RF is an ensemble learning
+                                                       method that constructs multiple decision trees to make predictions,
+         Minimize jjI   SΦjj2 + αjjΓΦjj2 subject to 0 ≤Φ ≤1         ð5Þ  where each tree is trained on random subsets of the data to enhance
+                                                                           overall predictive performance. Here, we employ the random forest
+                                                                     regressor from the Scikit-Learn library in Python for model construc-
+where Γ is a difference-operator that calculates the derivative of Φ, and
+                                                                               tion. RMSE is used as the criterion to optimize model’s key hyper-
+α  is the regularization weight that helps suppress noise-induced
+                                                                   parameters, such as the number of decision trees and the maximum
+reconstruction errors. For more complex hybrid incidence (i.e. with
+                                                             depth of each tree. By ﬁne-tuning these hyperparameters, we ensure a
+both discrete and continuous signals), the Eq. (5) should be further
+                                                                  balance between model complexity and generalization. The optimized
+modiﬁed by introducing segmented regularization terms, as:
+                                                         model is then applied to predict the concentrations of test samples.
+
+  Minimize jjI  TðΦ1 + Φ2Þjj2 + αjjΦ1jj1 + βjjΓ2Φ2jj2 subject to 0 ≤Φ1, Φ2 ≤1    Reporting summary
+                                                                       ð6Þ   Further information on research design is available in the Nature
+                                                                          Portfolio Reporting Summary linked to this article.
+where Φ1 and Φ2 denote the narrowband and broadband spectral
+components, respectively; α and β are the corresponding weight  Data availability
+coefﬁcients. In our study, all spectra reconstruction are performed   All data needed to evaluate the conclusions in the paper are present in
+based on the above equations using the CVX regression algorithm53.    the paper and/or the Supplementary Materials. A collection of the
+    While our RS demonstrates ultra-high resolution and bandwidth,   spectra data in Fig. 6 is available in the University of Cambridge
+it is not always suitable to perform every reconstruction using its full   Repository at https://doi.org/10.17863/CAM.110905. Additional inqui-
+capabilities considering not only the computational burden (see   ries regarding the data can be directed to the corresponding author.
+Fig. 4f, g), but also the fact that practical incident signals usually only
+occupy a certain spectral range. Therefore, we adopt a progressive  Code availability
+strategy for spectral reconstruction, starting with a coarse recon-  The spectra reconstruction algorithm, i.e. the CVX convex optimiza-
+struction over the entire bandwidth and moving to a ﬁne reconstruc-   tion tool, is available at: https://cvxr.com/cvx/. The code for the SVM
+tion within a selected spectral window. Speciﬁcally, an initial low-  and RF models is available from the corresponding author upon
+resolution, full-band reconstruction is conducted to locate the main   request.
+energy distribution of the unknown incident spectrum. After identi-
+fying its general spectral range, we then narrow the reconstruction  References
+window and increase the resolution until the optimalresult is achieved.    1.    Li, A. et al. Advances in cost-effective integrated spectrometers.
+On the other hand, prior knowledge about the incident spectra can be        Light Sci. Appl. 11, 174 (2022).
+also used to enhance the reconstruction efﬁciency. For instance, in our   2.   Su, Y., Zhang, Y., Qiu, C., Guo, X. & Sun, L. Silicon photonic platform
+NIR sensing experiments, all samples are sequentially illuminated by a        for passive waveguide devices: Materials, fabrication, and applica-
+group of SLDs, which allows us to adjust the reconstruction window         tions. Adv. Mater. Technol. 5, 1901153 (2020).
+according to the coverage of the corresponding SLD.                     3.   Zhu, A. Y. et al. Ultra-compact visible chiral spectrometer with
+                                                                          meta-lenses. Apl Photonics 2, 036103 (2017).
+Sample preparation                                                     4.  Souza, M. C. M. M., Grieco, A., Frateschi, N. C. & Fainman, Y. Fourier
+The solid samples used in the experiments include ten different types       transform spectrometer on silicon with thermo-optic non-linearity
+of plastic and coffee. The ten plastic samples cover a range of      and dispersion correction. Nat. Commun. 9, 665 (2018).
+commonly-used polymer and copolymer materials with different   5.   Velasco, A. V. et al. High-resolution Fourier-transform spectrometer
+chemical compositions and physical properties, such as polycarbonate       chip with microphotonic silicon spiral waveguides. Opt. Lett. 38,
+(PC), polyvinyl alcohol (PVA), acrylonitrile styrene (AS), and others.      706 (2013).
+The ten coffee samples are produced from various regions, such as   6.  Yang, Z. et al. Single-nanowire spectrometers. Science 365,
+East Java, Rwanda, and Yunnan, and also vary in tree species and       1017–1020 (2019).
+roasting methods. During our testing, all samples are ground and    7.   Redding, B. Compact spectrometer based on a disordered photo-
+sieved to ensure uniformity in particle size. The processed particles are        nic chip. Nat. Photonics 7, 6 (2013).
+then placed into glass containers for reﬂectance testing.                 8.   Hadibrata, W., Noh, H., Wei, H., Krishnaswamy, S. & Aydin, K.
+    The liquid samples include the aqueous solutions of glucose and      Compact, High‐resolution Inverse‐Designed On‐Chip Spectro-
+ethanol, and the organic solutions of EG in ISO, all carefully prepared at       meter Based on Tailored Disorder Modes. Laser Photonics Rev. 15,
+varying concentrations. The glucose solutions are made by mass per-      2000556 (2021).
+centage, while the ethanol solutions and EG solutions are prepared by   9.   Yao, C. et al. Benchmarking reconstructive spectrometer with
+volume percentage. The solutions are then transferred into cuvettes,        multi-resonant cavities. ACS Photonics 11, 3730–3740 (2024).
+sealed, and tested for absorptance.                                       10.  Sun, C. et al. Scalable on-chip microdisk resonator spectrometer.
+                                                                           Laser Photonics Rev. 17, 2200792 (2023).
+Modeling of NIR spectrometric sensing                                       11.  Xu, H., Qin, Y., Hu, G. & Tsang, H. K. Cavity-enhanced scalable
+For the reﬂectance spectra of solid samples, we employ the SVM        integrated temporal random-speckle spectrometry. Optica 10,
+algorithm to develop classiﬁcation models. SVM  is a supervised        1177–1188 (2023).
+learning technique that ﬁnds the optimal hyperplane in the feature    12.  Yao, C. et al. Broadband picometer-scale resolution on-chip spec-
+space to separate data points of different classes. The model perfor-       trometer with reconﬁgurable photonics. Light Sci. Appl. 12, 156
+mance is evaluated based on classiﬁcation accuracy, with the model’s        (2023).
+hyperparameters tuned to achieve optimal average results in cross-   13.  Yao, C. et al. Integrated reconstructive spectrometer with pro-
+validation on the  training  set, thereby minimizing the  risk of      grammable photonic circuits. Nat. Commun. 14, 6376 (2023).
+
+
+
+Nature Communications| (2024)15:10305                                                                     9
+
+PDF PAGE 10
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+
+14.  Maruo, K., Tsurugi, M., Tamura, M. & Ozaki, Y. In vivo noninvasive    35. Sun, C. et al. Integrated microring spectrometer with in-hardware
+    measurement of blood glucose by near-infrared diffuse-reﬂectance      compressed sensing to break the resolution-bandwidth limit for
+    spectroscopy. Appl. Spectrosc. 57, 1236–1244 (2003).                   general continuous spectrum Analysis. Laser Photonics Rev. 17,
+15.  Eldin, A. B. Near infra red spectroscopy. in Wide Spectra of Quality      2300291 (2023).
+    Control (IntechOpen, 2011).                                       36.  Lin, Z. et al. High-performance, intelligent, on-chip speckle spec-
+16.  Ying, X. An overview of overﬁtting and its solutions. J. Phys. Conf.        trometer using 2D silicon photonic disordered microring lattice.
+     Ser. 1168, 022022 (2019).                                            Optica 10, 497–504 (2023).
+17.  Lafrance, D., Lands, L. C. & Burns, D. H. In vivo lactate measurement   37. Hartmann, W. et al. Broadband spectrometer with single-photon
+     in human tissue by near-infrared diffuse reﬂectance spectroscopy.         sensitivity exploiting tailored disorder. Nano Lett. 20, 2625–2631
+     Vib. Spectrosc. 36, 195–202 (2004).                                     (2020).
+18.  Brown, C. et al. Clinical assessment of near-infrared spectroscopy   38. Zhang, J., Cheng, Z., Dong, J. & Zhang, X. Cascaded nanobeam
+     for noninvasive diabetes screening. Diabetes Technol. Ther. 7,           spectrometer with high resolution and scalability. Optica 9, 517
+    456–466 (2005).                                                          (2022).
+19.  Pasquini, C. Near infrared spectroscopy: A mature analytical tech-   39. Xu, H., Qin, Y., Hu, G. & Tsang, H. K. Breaking the resolution-
+    nique with new perspectives – A review. Anal. Chim. Acta 1026,         bandwidth limit of chip-scale spectrometry by harnessing a
+    8–36 (2018).                                                          dispersion-engineered photonic molecule. Light Sci. Appl. 12, 64
+20.  Jintao, X., Liming, Y., Yufei, L., Chunyan, L. & Han, C. Noninvasive         (2023).
+    and fast measurement of blood glucose in vivo by near infrared     40. Dai, D. et al. Ultra-compact monolithically-integrated silicon single-
+     (NIR) spectroscopy. Spectrochim. Acta. A. Mol. Biomol. Spectrosc.        microring spectrometer breaking the free-spectral-range limitation.
+     179, 250–254 (2017).                                                      Preprint at https://doi.org/10.21203/rs.3.rs-3562753/v1 (2023).
+21.  Burmeister, J. J., Arnold, M. A. & Small, G. W. Noninvasive blood      41.  Yang, Z., Albrow-Owen, T., Cai, W. & Hasan, T. Miniaturization of
+    glucose measurements bynear-infrared transmission spectroscopy        optical spectrometers. Science 371, eabe0722 (2021).
+    across human tongues. Diabetes Technol. Ther. 2, 5–16 (2000).      42. He, X. et al. A microsized optical spectrometer based on an organic
+22.  Zuo, P., Li, Y., Ma, J. & Ma, S. Analysis of noninvasive measurement       photodetector with an electrically tunable spectral response. Nat.
+     of human blood glucose with ANN-NIR spectroscopy. in vol. 3            Electron. 7, 694–704 (2024).
+    1350–1353 (IEEE, 2005).                                          43. Bogaerts, W. et al. Silicon microring resonators. Laser Photonics
+23.  Lafrance, D., Lands, L. C. & Burns, D. H. Measurement of lactate in        Rev. 6, 47–73 (2012).
+    whole human blood with near-infrared transmission spectroscopy.   44. Morino, H., Maruyama, T. & Iiyama, K. Reduction of wavelength
+     Talanta 60, 635–641 (2003).                                    dependence of coupling characteristics using Si optical waveguide
+24. Ramasahayam, S. & Chowdhury, S. R. Non invasive estimation of        curved directional coupler. J. Light. Technol. 32, 2188–2192 (2014).
+    blood urea concentration using near infrared spectroscopy. Int. J.    45. Devos, O., Ruckebusch, C., Durand, A., Duponchel, L. & Huvenne, J.-
+    Smart Sens. Intell. Syst. 9, 449–467 (2016).                                  P. Support vector machines (SVM) in near infrared (NIR) spectro-
+25. Chung, H., Arnold, M. A., Rhiel, M. & Murhammer, D. W. Simulta-         scopy: Focus on parameters optimization and model interpretation.
+    neous measurement of glucose and glutamine in aqueous solutions      Chemom. Intell. Lab. Syst. 96, 27–33 (2009).
+    by near infrared spectroscopy. Appl. Biochem. Biotechnol. 50,       46. Dong, Q. et al. Near-infrared spectroscopic study of molecular
+    109–125 (1995).                                                            interaction in ethanol-water mixtures. Spectrochim. Acta. A. Mol.
+26.  Rhiel, M., Cohen, M. B., Murhammer, D. W. & Arnold, M. A. Non-          Biomol. Spectrosc. 222, 117183 (2019).
+     destructive near‐infrared spectroscopic measurement of multiple    47.  Lee, S., Choi, H., Cha, K. & Chung, H. Random forest as a potential
+     analytes in undiluted samples of serum‐based cell culture media.         multivariate method for near-infrared (NIR) spectroscopic analysis
+     Biotechnol. Bioeng. 77, 73–82 (2002).                                    of complex mixture samples: Gasoline and naphtha. Microchem. J.
+27.  Jamrógiewicz, M. Application of the near-infrared spectroscopy in        110, 739–748 (2013).
+    the pharmaceutical technology. J. Pharm. Biomed. Anal. 66,         48.  Kraut, J. A. & Kurtz, I. Toxic alcohol ingestions: Clinical features,
+    1–10 (2012).                                                              diagnosis, and management. Clin. J. Am. Soc. Nephrol. 3, 208
+28.  Wiercigroch, E. et al. Raman and infrared spectroscopy of carbo-         (2008).
+     hydrates: A review. Spectrochim. Acta. A. Mol. Biomol. Spectrosc.    49. Bodo, E., Merlo, S. & Bello, V. Spectral ﬁngerprint investigation in
+    185, 317–335 (2017).                                                  the near infra-red to distinguish harmful ethylene glycol from iso-
+29.  Li, M., Xue, J., Du, Y., Zhang, T. & Li, H. Data fusion of Raman and        propanol in a microchannel. Sensors 22, 459 (2022).
+     near-infrared spectroscopies for the rapid quantitative analysis of    50. Yadav, J., Rani, A., Singh, V. & Murari, B. M. Prospects and limitations
+    methanol content in methanol–gasoline. Energy Fuels 33,                of non-invasive blood glucose monitoring using near-infrared
+    12286–12294 (2019).                                                  spectroscopy. Biomed. Signal Process. Control 18, 214–227 (2015).
+30. Balabin, R. M. & Saﬁeva, R. Z. Gasoline classiﬁcation by source and   51.  Yao, C., Cheng, Q., Roelkens, G. & Penty, R. Bridging the gap
+    type based on near infrared (NIR) spectroscopy data. Fuel 87,          between resonance and adiabaticity: A compact and highly tolerant
+    1096–1101 (2008).                                                             vertical coupling structure. Photonics Res. 10, 2081–2090 (2022).
+31.  Grifﬁth, D. W. T. et al. Long open-path measurements of green-      52. Golub, G. H., Hansen, P. C. & O’Leary, D. P. Tikhonov regularization
+    house gases in air using near-infrared Fourier transform spectro-        and total least squares. SIAM J. Matrix Anal. Appl. 21, 185–194 (1999).
+    scopy. Atmospheric Meas. Tech. 11, 1549–1563 (2018).               53.  Grant, M. C. & Boyd, S. P. CVX: Matlab software for disciplined
+32. Druckenmüller, K., Günther, K. & Elbers, G. Near-infrared spectro-       convex programming, version 2.2. http://cvxr.com/cvx. (2020).
+    scopy (NIRS) as a tool to monitor exhaust air from poultry opera-
+     tions. Sci. Total Environ. 630, 536–543 (2018).              Acknowledgements
+33. Cheng, Z. et al. Generalized modular spectrometers combining a    This research was supported by the UK EPSRC through project QUDOS
+    compact nanobeam microcavity and computational reconstruc-     (EP/T028475/1) and the European Union’s Horizon 2020 Research and
+     tion. ACS Photonics 9, 74–81 (2022).                                Innovation program through project INSPIRE (101017088), and also
+34. Zhang, Z. et al. Compact high resolution speckle spectrometer by   received support from GlitterinTech Limited. The authors thank Mr. Tao
+    using linear coherent integrated network on silicon nitride platform   Zhang, Mr. Bobo Liu and Ms. Mengting Wu, Mr. Yanlong Liang, and Mr.
+     at 776 nm. Laser Photonics Rev. 15, 2100039 (2021).              Yahang Chen for the help in experiments.
+
+
+
+Nature Communications| (2024)15:10305                                                                             10
+
+PDF PAGE 11
+Article                                                                                   https://doi.org/10.1038/s41467-024-54708-x
+
+Author contributions                                     Peer review information Nature Communications thanks Jianji Dong and
+C.Y. conceived the spectrometer design, performed the optical simu-    Darshan Parmar for their contribution to the peer review of this work. A
+lations (with P.B.’s contribution), and drawn the chip layout. W.Zhang    peer review ﬁle is available.
+performed the characterization of spectrometer performance and ana-
+lyzed the data with C.Y.’s help. C.Y. designed and conducted the NIR     Reprints and permissions information is available at
+spectroscopic sensing experiments with J.M., W.Zhuo, J.Z., L.M. and      http://www.nature.com/reprints
+T.Y.’s assistance. J.M., M.C., and T.Y. developed the electrical driving
+broads. C.Y. drafted the manuscript, with W.Zhang, Z.S., Y.Y. and Q.C.’s   Publisher’s note Springer Nature remains neutral with regard to jur-
+input. R.P. and Q.C. supervised the project.                                 isdictional claims in published maps and institutional afﬁliations.
+
+Competing interests                                Open Access This article is licensed under a Creative Commons
+GlitterinTech Limited declares a pending patent application ﬁled with     Attribution 4.0 International License, which permits use, sharing,
+the China National Intellectual Property Administration (inventors: C.Y.    adaptation, distribution and reproduction in any medium or format, as
+and Q.C., application number: CN2023107701923), pertaining to the     long as you give appropriate credit to the original author(s) and the
+spectrometer design presented in this manuscript. The authors declare   source, provide a link to the Creative Commons licence, and indicate if
+no other competing interests.                                     changes were made. The images or other third party material in this
+                                                                                   article are included in the article’s Creative Commons licence, unless
+Additional information                                        indicated otherwise in a credit line to the material. If material is not
+Supplementary information The online version contains                included in the article’s Creative Commons licence and your intended
+supplementary material available at                                 use is not permitted by statutory regulation or exceeds the permitted
+https://doi.org/10.1038/s41467-024-54708-x.                            use, you will need to obtain permission directly from the copyright
+                                                                         holder. To view a copy of this licence, visit http://creativecommons.org/
+Correspondence and requests for materials should be addressed to      licenses/by/4.0/.
+Qixiang Cheng.
+                                        © The Author(s) 2024
+
+
+
+
+
+Nature Communications| (2024)15:10305                                                                                                        11

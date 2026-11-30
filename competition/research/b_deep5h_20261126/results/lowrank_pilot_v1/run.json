@@ -1,0 +1,24 @@
+{
+  "status": "pilot_complete",
+  "source_sha256": "0e006a7fe5cc0bc64af37e23bd6649431c5796993b1c7a9094d66e4e99150bfa",
+  "seconds": 4.898616300000867,
+  "windows": 1,
+  "sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\spectral_blocks_v1\\block_metrics.csv",
+      "sha256": "56c263055ec40c634de2db0dac3a5e192ab861b4f9e5d8e2fbf34a034256dec6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\injection_v1\\cases_6B03205_w0.npz",
+      "sha256": "956b6053d706c555eeabc089a5478f50ccdeb80a1b85a61a1405234a942fc04a"
+    }
+  ],
+  "max_projection_identity_error": 3.694822225952521e-11,
+  "ranks": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "scope": "Recorded-domain projection/interpolation; no latent peak reconstruction"
+}

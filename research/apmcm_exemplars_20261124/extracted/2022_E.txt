@@ -1,0 +1,1365 @@
+===== 2022_E PHYSICAL PAGE 1 =====
+                亚太地
+
+                       Team E apmcm2213503
+
+
+
+                                      Team Number :       apmcm2213503                          亚太地区大学生数学建                                          Problem Chosen :          E
+
+
+
+                                              2022 APMCM summary sheet
+                           Analysis and Prediction of Global Nuclear Weapon                                亚太地区大学生数学建模竞赛
+                                                           Abstract
+                           Nuclear weapons are the most powerful weapons ever developed in the history of mankind,
+                      and it is because of the power of nuclear weapons that countries want to protect themselves
+                       through the deterrent effect of nuclear weapons. Although nuclear weapons are powerful, when
+                        they explode, they release enormous energy and cause serious damage to the ecological                        environment.                        亚太地区大学
+                              In response to question one, this paper makes a basic data analysis based on the relevant亚太地区大学生数学建模竞赛组委会data on nuclear weapons of various countries given in the question. First, visualize the status of
+                         nuclear weapons owned by all countries, the number of nuclear weapons stored and the number
+                         of nuclear tests conducted. Use python to traverse relevant data and complete descriptive
+                            statistical analysis. Build a critical weight scoring model, select seven indicators to score the
+                            attitude of different countries towards nuclear weapons, and judge that North Korea is the most
+                          active country towards nuclear weapons.      亚太地区大学生数学建模竞赛组委会
+                           For the second question, in order to predict the number and trend of nuclear weapons in
+                         the future, this paper constructs a prediction model based on ARIMA time series analysis.
+                              First, the data is preprocessed, and the ADF stability test and white noise test are performed.
+                    Then we evaluate and test the model to find the most appropriate super parameter to bring
+                           into the prediction model. Next, the data of possession status and storage of nuclear weapons            亚太地区大学生数学建模竞赛组委会
+                         of each country are brought in, and the prediction and numerical analysis are carried out. Finally,
+                  we get that the total number of nuclear weapons in 2123 will reach 2152 and the number of
+                         nuclear weapons in each country.
+                           For the third question, this paper gives two definitions of destroying the earth. One is to
+                     blow the earth to pieces with nuclear weapons. Through the calculation of the gravitational                      binding energy of the earth and亚太地区大学生数学建模竞赛组委会the explosive capacity of nuclear weapons, it is found that
+                         the current number of nuclear weapons is far from enough. The second definition is to destroy
+                         the majority of living things on the earth with nuclear weapons and its radiation. We convert
+                         the world map into a grayscale image, build the DBSCAN clustering model, and set the
+                        explosion radius and propagation radius of nuclear weapons to obtain the total number of建模竞赛组委会 nuclear bombs that destroyed the earth finally.  亚太地区大学生数学建模竞赛组委会
+                              In response to question four，we submitted a non-technical article to the United Nations,
+                        explained our team's views on nuclear weapons and related findings with the previous model
+                          analysis results, and made several suggestions for all countries. We believe that the ultimate
+                        goal of developing nuclear weapons is to eliminate nuclear weapons.
+                  Key words：Critical weight method; ADF stability test; ARIMA time series analysis; DBSCAN                              亚太地区大学生数学建模竞赛组委
+                          clustering model 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 2 =====
+                亚太地
+
+                       Team E apmcm2213503
+
+
+                                                              Contents
+
+
+                     1 Introduction                                                              1                          亚太地区大学生数学建
+                           1.1 Background ..................................................................................................................... 1
+                           1.2 Problem Restatement ....................................................................................................... 1
+
+                     2 Analysis of Question                                                       2
+                           2.1 Analysis of Question One ................................................................................................ 2                                亚太地区大学生数学建模竞赛                           2.2 Analysis of Question Two ............................................................................................... 2
+                           2.3 Analysis of Question Three ............................................................................................. 3
+                           2.4 Analysis of Question Four ............................................................................................... 3
+
+                     3 General Assumptions and Notations                                          4                                   亚太地区大学
+                     4 Model and Solution of Question One                                          4
+                           4.1 Data Collection ................................................................................................................ 4亚太地区大学生数学建模竞赛组委会
+                           4.2 Problem Solving .............................................................................................................. 5
+                               4.2.1 The Solution of Problem a ........................................................................................ 5
+                               4.2.2 The Solution of Problem b ....................................................................................... 5
+                                  4.2.2.1 Data Visualization ............................................................................................. 5
+                                  4.2.2.2 Problem Solving ................................................................................................ 6      亚太地区大学生数学建模竞赛组委会
+                               4.2.3 The Solution of Problem c ........................................................................................ 7
+                               4.2.4 The Solution of Problem d ....................................................................................... 8
+                                  4.2.4.1 Data Processing ................................................................................................. 8
+                                  4.2.4.2 Establishment and Solution of the Model.......................................................... 9
+                               4.2.5 The Solution of Problem e ...................................................................................... 11            亚太地区大学生数学建模竞赛组委会
+                     5 Model and Solution of Question Two                                        12
+                           5.1 Prediction Model of Nuclear Weapon Number Based on ARIMA Time Series Analysis
+                                              ............................................................................................................................................. 12
+                               5.1.1 Prediction Model Based on ARIMA Time Series .................................................. 12
+                               5.1.2 Stationarity Test ..................................................................................................... 12                  亚太地区大学生数学建模竞赛组委会
+                               5.1.3 White Noise Test .................................................................................................... 13
+                               5.1.4 Model Estimation and Test ..................................................................................... 14
+                           5.2 The Number of Nuclear Weapons and National Projections......................................... 15
+
+                     6 Model and Solution of Question Three                                       17建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                           6.1 Measurement of Nuclear Weapon Energy..................................................................... 17
+                           6.2 Definition of Earth Destruction ..................................................................................... 17
+                           6.3 Model Establishment and Solution ................................................................................ 17
+                               6.3.1 Model Establishment and Solution Based on Definition ① .................................. 17
+                               6.3.2 Model Establishment and Solution Based on Definition ② .................................. 19                              亚太地区大学生数学建模竞赛组委                                  6.3.2.1 Main Components of Nuclear Weapon Damage Radius ................................. 19 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 3 =====
+                亚太地
+
+                       Team E apmcm2213503
+
+
+                                  6.3.2.2 Nuclear Weapon Detonation Location Model Based on DBSCAN Clustering
+                             Algorithm .................................................................................................................... 20                          亚太地区大学生数学建                     7 A Non-Technical Article                                                   24
+
+                     8 Model Evaluation and Further Discussion                                    25
+                           8.1 Strengths ........................................................................................................................ 25
+                           8.2 Weaknesses ................................................................................................................... 25
+                           8.3 Further Discussion ......................................................................................................... 25                                亚太地区大学生数学建模竞赛
+
+                      Reference                                                                 25
+
+                    Appendix                                                                 26                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 4 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 1 of 32
+
+
+                1 Introduction                          亚太地区大学生数学建                    1.1 Background
+
+                           Nuclear weapons, including neutron bomb, atomic bomb and hydrogen bomb, are related
+                           to nuclear reaction and have great destruction. Among all the weapons invented in human
+                            history, nuclear weapons are one of the most powerful weapons. It is because of the power of                         nuclear weapons that many countries hope to protect their homeland from invasion亚太地区大学生数学建模竞赛through the
+                          deterrent of nuclear weapons.
+                 A single atomic bomb has the power to destroy a city. Considering the specific explosion
+                         parameters, the temperature of the explosion moment of the atomic bomb can reach tens of
+                         millions of degrees, and the explosive yield is similar to tens of thousands to hundreds of
+                       thousands of tons of TNT. But although nuclear weapons are very powerful, but the destruction                                   亚太地区大学
+                         of the ecological environment is extremely serious. The detonation of a nuclear weapon can
+                   make it difficult for the ecological environment of the explosion area to recover for many years.亚太地区大学生数学建模竞赛组委会
+                    1.2 Problem Restatement
+
+                          Question one：Basic data analysis
+
+                          According to the requirements of the title, data analysis should be conducted on the      亚太地区大学生数学建模竞赛组委会acquired data. Firstly, it needs to determine which countries the nuclear weapons have existed
+                           in the past. The countries that have reduced their stockpiles the most in the last 20 years and
+                         those that have increased their stockpiles the most; Taking five years as a span, the time period
+                         of the most nuclear weapon tests from 1945 to 2019 is calculated, and the most active countries
+                           in the research of nuclear weapons in the recent 10 years are selected. Finally, the countries that
+                      have changed from "not considering nuclear weapons" to "possessing nuclear weapons" are            亚太地区大学生数学建模竞赛组委会
+                         analyzed.
+
+                          Question two：Forecast nuclear weapons
+
+                           Mathematical models are built from the data to predict the number of nuclear weapons and
+                          predict which countries will have nuclear weapons within the next 100 years. A mathematical                  亚太地区大学生数学建模竞赛组委会                     model is used to predict the number of nuclear weapons in the next 100 years, the total number
+                         of nuclear weapons in the world in 2123, and the total number of nuclear weapons possessed
+                     by each country.
+
+                          Question three：Protect our planet
+
+                                                             weapon will detonate, and calculate how建模竞赛组委会      Build a mathematical model of where a nuclear亚太地区大学生数学建模竞赛组委会
+                   many nuclear bombs it will take to destroy the Earth. From the perspective of the individual
+                         nuclear weapon, the mathematical model is established to determine the maximum destructive
+                     power of the current nuclear bomb and analyze whether it can destroy the Earth. The above
+                        study is about the destructive power of nuclear weapons, while the protection of the ecological
+                       environment  is a topic of constant human research. In order to protect the ecological                              亚太地区大学生数学建模竞赛组委
+                        environment, the limit of the total number of nuclear bombs in the world and the theoretical
+                           limit of nuclear weapons of the states possessing nuclear weapons should be analyzed. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 5 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 2 of 32
+
+
+                          Question four：Complete a non-technical essay
+
+                         Combining the team's findings and writing to the UN in a non-technical article, it makes                          亚太地区大学生数学建                          several recommendations for all countries.
+
+                2 Analysis of Question
+
+                    2.1 Analysis of Question One                                亚太地区大学生数学建模竞赛
+                        The primary purpose of Question 1 is to conduct a basic analysis of the data, which
+                         contains five small questions:
+                          Question a: status=3 in the data (country-position-nuclear-weapons.csv) indicates that the
+                        country possessed nuclear weapons in that year. Therefore, by traversing the data, we can find
+                            that the country with status=3 is the country that once possessed nuclear weapons.                          Question b: In order to analyze the problem more accurately, we will first visualize the 亚太地区大学
+                         data of nuclear weapons stockpile (nuclear-chirf-stock.csv), and then analyze which country's亚太地区大学生数学建模竞赛组委会nuclear weapons stockpile has decreased or increased the most. Since there are different
+                        measures, two methods have been developed  in order  to analyze  the problem more
+                        comprehensively. The first is the difference between the number of nuclear weapons in each
+                          country's last year and the number in each country's earliest year. The second approach is to
+                       look at the very different number of nuclear weapons in each country. Then the results of the
+                     two methods are compared. If they are consistent, the accuracy of the results can be better      亚太地区大学生数学建模竞赛组委会
+                         explained.
+                          Question c: Firstly, the number of nuclear weapon tests in each year is obtained by
+                        processing the number-of-nuclear-weapons-weapons  tests. Then, the number of nuclear
+                    weapon tests occurring in each "5-year" is calculated, and the five years with the highest number
+                         of nuclear weapon tests can be obtained after comparison.            亚太地区大学生数学建模竞赛组委会                          Question d: By establishing CRITIC model and combining with nuclear weapon test data,
+                  we scored each country's nuclear weapon research activity, so as to get the most active country
+                           in nuclear weapon research.
+                          Question e: We will analyze the selected countries that once possessed nuclear weapons,
+                          subtract the earliest year when status=3 and the latest year when status=0 to get the time interval                           for these countries to change from亚太地区大学生数学建模竞赛组委会"not considering nuclear weapons" to "possessing nuclear
+                      weapons", and then compare them to get the result.
+
+                    2.2 Analysis of Question Two
+
+                        The main objective of question two is the projection of nuclear weapons, including the建模竞赛组委会                          projection of the future nuclear-weapon States and亚太地区大学生数学建模竞赛组委会the projection of the future number of
+                         nuclear weapons. Based on the data analysis, we choose to establish the nuclear weapon number
+                          prediction model based on ARIMA, and the establishment flow chart is as follows                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 6 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 3 of 32                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+                                                 Figure 1 ARIMA model building flowchart
+
+                      As can be seen from the figure, we need to preprocess the time series data first. Due to the
+                          prerequisite requirements of ARIMA model establishment, we need to conduct stationarity test      亚太地区大学生数学建模竞赛组委会and white noise test. After passing the stationarity test and white noise test, the model estimation
+                      and test are carried out, and finally the ARIMA model can be successfully established.
+                        The number of nuclear weapons forecast model based on ARIMA is established to predict
+                         the countries with nuclear weapons in the next 100 years and the change trend of the number
+                         of nuclear weapons, and to predict the total number of nuclear weapons in the world and the
+                    number of nuclear weapons in each country in 2123.            亚太地区大学生数学建模竞赛组委会
+                    2.3 Analysis of Question Three
+
+                          There are different definitions of destroying the earth. In order to analyze the problem
+                    more comprehensively, we set up two definitions of destroying the earth. The first definition is
+                           to tear the earth apart, and on the basis of the first definition a proper analysis is carried out.                  亚太地区大学生数学建模竞赛组委会
+                    The second definition is to cause serious damage to the ecological environment on the earth
+                          surface. Based on this definition, we will establish the detonation location model of nuclear
+                     weapons through DBSCAN clustering algorithm based on the population density as the
+                          standard, and then analyze and solve the problem, judge how many nuclear weapons are needed
+                           to destroy the earth, and calculate the limit of nuclear weapons in the world.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                    2.4 Analysis of Question Four
+
+                         Based on the results of the above solution and our findings, we will write a non-technical
+                             article to the United Nations with our recommendations for all countries.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 7 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 4 of 32
+
+                3 General Assumptions and Notations
+
+                        To simplify our modeling, we make the following assumptions:                          亚太地区大学生数学建
+
+                         1)    It is assumed that the collected data ignores the influence of information disclosure degree.
+                         2)  Suppose that the standard for the earth to be destroyed is not the earth to shatter, but the
+                              ecological environment on the earth surface to be seriously damaged.
+                         3)  The analysis of the number of nuclear weapons in this paper is limited to the countries in
+                              the collected data, and other countries are not analyzed.                                亚太地区大学生数学建模竞赛
+
+                            Furthermore, we have a list of the main notations we define during our modeling, as shown
+                           in Table 1.
+
+                                                           Table 1 notations                                  Symbol                                 Description      亚太地区大学
+
+                                                           The number of nuclear bombs that thei亚太地区大学生数学建模竞赛组委会ijx
+                                                                             country has in the j year
+
+                                                           The number of nuclear bombs that the  i
+                                      i                      country has possessed in the last 20 years is
+                                                                                extremely low
+                                       score                        CRITIC review score      亚太地区大学生数学建模竞赛组委会
+                        U                                Gravitational binding energy
+
+                                                           The damage range of a nuclear weapon
+                            R
+                                                                                     explosion
+
+                                      Eps                  The minimum distance between two points            亚太地区大学生数学建模竞赛组委会
+                                                          The minimum number of points that form a
+                                       minPoints
+                                                                                dense area
+
+                4 Model and Solution of Question One                    4.1 Data Collection  亚太地区大学生数学建模竞赛组委会
+
+                           Question one requires a quantitative analysis of the situation related to nuclear weapons,
+                       so we study the question by collecting sufficient data. The data include four aspects: (1) data
+                     on the proliferation of nuclear weapons. This part contains two data, one is the annual
+                           proliferation of nuclear weapons in the world (nuclear-weapons.csv), and the other is the建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                           proliferation of nuclear weapons in each country (country-position-nuclear-weapons.csv). In
+                         the latter, "proliferation" is a description of the status of countries' possession of nuclear
+                      weapons. In the data, the number of states of countries' nuclear weapons has four different
+                          values, each of which has its own significance. status=0 means not considering nuclear weapons,
+                         status=1 means considering nuclear weapons, status=2 means pursuing nuclear weapons, and                         status=3 means possessing nuclear weapons. (2) Storage data of nuclear亚太地区大学生数学建模竞赛组委weapons (nuclear-
+                      warhead- stock.csv). To some extent, the stockpile of nuclear weapons can fully reflect the 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 8 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 5 of 32
+
+
+                           distribution of nuclear weapons. (3) number of nuclear weapon tests (number-of-nuclear-
+                         weapons-tests.csv). To some extent, the number of nuclear weapons tests can reflect a country's
+                            activity in nuclear weapons research and the degree of demand for nuclear weapons.                          亚太地区大学生数学建
+                    4.2 Problem Solving
+
+                        4.2.1 The Solution of Problem a
+
+                              In order to determine which country has ever possessed nuclear weapons, we look for data                                亚太地区大学生数学建模竞赛
+                        (country position-nuclear-weapons.csv) on the number of states of possession of nuclear
+                     weapons by different countries from 1938 to 2022, and traverse all the years with python. A
+                            state of 3 indicates that the country had nuclear weapons in that year. As is shown below, a total
+                         of ten countries have possessed nuclear weapons.
+
+                                          Table 2 Countries that once possessed nuclear weapons                                   亚太地区大学
+
+                                    China         France          India            Israel      North Korea亚太地区大学生数学建模竞赛组委会
+                        Country
+                                                                                 United
+                                        Pakistan        Russia      South Africa                 United States
+                                                                   Kingdom
+                          South Africa, in particular, only had nuclear weapons between 1979 and 1991. Nine other
+                          countries still have nuclear weapons by 2022.      亚太地区大学生数学建模竞赛组委会
+                        4.2.2 The Solution of Problem b
+
+                        4.2.2.1 Data Visualization
+
+                                   Firstly, we searched the data of nuclear weapons storage (nuclear-kit-stock.csv), and
+                          visualized the data to show the changing trend from 2003 to 2022 with the help of python            亚太地区大学生数学建模竞赛组委会
+                        drawing, as shown in the figure below.                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委
+                                                         Figure 2 Nuclear growth 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 9 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 6 of 32
+
+
+                        The image shows that the number of nuclear weapons in the United States and Russia far
+                      exceeded that of other countries in the past 20 years, and showed a rapidly decreasing trend.
+                    The number of nuclear weapons in other countries during this period was basically no more                          亚太地区大学生数学建
+                        than 500.
+                            Since the number of nuclear weapons of the United States and Russia is far more than that
+                         of other countries, in order to make the trend of the change of the number of nuclear weapons
+                         of other countries clearer, we have made the chart of the change of the number of nuclear
+                     weapons of other countries except the United States and Russia, as shown in the figure below.                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会
+
+
+                                                      Figure 3 Nuclear growth(others)
+
+                      As can be seen from the chart, the general trend of changes in the number of nuclear
+                     weapons varies from country to country. There are countries that are on an overall downward                           trend, and there亚太地区大学生数学建模竞赛组委会are countries that are on an overall upward trend.
+
+                        4.2.2.2 Problem Solving
+
+                        To find out which country's nuclear weapons stockpile has decreased or increased the most
+                       over the past 20 years, we objectively divide it into two parts.                      Method one：Will ever have亚太地区大学生数学建模竞赛组委会nuclear weapons by the first letter sorting, respectively
+                      x1 , x2   x10 , might as well  t  for years, is the first  i  country in the first   j  the number of
+                         years the bomb for   ijx , 20 years of this variable for change , among them   j = t − 2003 ,
+                    change = xi 20 − xi1 , Calculate the final result by plugging in the following formula. If the建模竞赛组委会 change is greater than 0, then       亚太地区大学生数学建模竞赛组委会
+                                                    in = max( xi 20 − xi1 ), i = 1,2  10                            (1)
+                                     If the change is less than 0, then
+                                            de = min( xi 20 − xi1 ), i = 1,2  10                            (2)
+                              in Represents the maximum increase, de represents the maximum decrease.                              亚太地区大学生数学建模竞赛组委                      Method two：Note that the difference between the most and least number of nuclear 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 10 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 7 of 32
+
+                   bombs possessed by  i  countries in the past 20 years is i, which is calculated as
+                    =i  max{ xij } − min{ xij }, i = 1,2  10, j = 1,2  20                  (3)                          亚太地区大学生数学建
+                      And compare the results with Method one, as shown in the following table.
+
+                                                  Table 3 Variation of nuclear weapons
+
+                               Country            Variation（Method one）     Range（Method two）
+                              United States                   -6319                      6319                                亚太地区大学生数学建模竞赛                                China                      115                       115
+                                 France                        -60                        60
+                                     India                      132                       132
+                                         Israel                      12                        12
+                             North Korea                   20                        35                                   亚太地区大学                                  Pakistan                     133                       133
+                                  Russia                      -4599                      4776亚太地区大学生数学建模竞赛组委会
+                             South Africa                    0                         0
+                            United Kingdom                  -100                       100
+
+                                        It is easy to see that according to Method one, the stockpile of nuclear weapons in the
+                       United States has been reduced the most, by 6319, or 60.43%. Pakistan's nuclear weapons
+                          stockpile increased by the most, by 516%, with 133 weapons. According to Method two,      亚太地区大学生数学建模竞赛组委会                     America has the largest range in the past 20 years. Combined with the visual chart, it is not
+                             difficult to see that America has the largest reduction during this period. The second is Pakistan,
+                     which has the largest increase in the past 20 years.
+                     By comparing the two methods, it can be seen that the results are consistent: the United
+                          States is the country with the largest reduction in nuclear weapons inventory, while Pakistan is                         the country with亚太地区大学生数学建模竞赛组委会the largest increase in nuclear weapons inventory, which can better illustrate
+                         the accuracy of the results.
+
+                        4.2.3 The Solution of Problem c
+
+                     By adding the test times of each country in the same year in the data table of nuclear                    weapon test times (number-of-nuclear-weapons-tests)亚太地区大学生数学建模竞赛组委会through python, we get the number of
+                         nuclear weapon test times of each year in the world. Then, taking each year as the basis, we
+                       extend back for five years, respectively. Each "five years" is regarded as a group, and the
+                    number of nuclear weapon test occurrence of each group is calculated. To better visualize the
+                      change in the data, the graph below shows the change in the number of nuclear weapons tests.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 11 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 8 of 32                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+                                           Figure 4 Changes in the number of nuclear weapon tests
+
+                      Due to limited space, only some groups are shown in the abscissa annotations in the figure.
+                    The figure can intuitively observe the changes in the number of nuclear weapon tests, and it      亚太地区大学生数学建模竞赛组委会                      can be known that over time, the number of nuclear weapon tests in the world is gradually
+                          declining.
+                 A comparison of the total number of tests in each group gives the five years with the
+                         highest number of nuclear weapons tests, as shown in the table below.
+
+                                   Table 4 The five years with the highest number of nuclear weapons tests            亚太地区大学生数学建模竞赛组委会
+                                              Year             Number of nuclear weapons tests
+
+                                          1962                         178
+
+                                          1963                          50
+
+                                          1964                          60                  亚太地区大学生数学建模竞赛组委会
+                                          1965                          58
+
+                                          1966                          76
+
+                                                   Total                         422
+
+                                        It can be seen from the table that the five years with the largest number of nuclear weapon建模竞赛组委会                             tests were 1962, 1963, 1964, 1965 and 1966, with a亚太地区大学生数学建模竞赛组委会total of 422 times.
+
+                        4.2.4 The Solution of Problem d
+
+                        4.2.4.1 Data Processing                        The valid data is obtained by secondary processing of the data found亚太地区大学生数学建模竞赛组委on the previous web
+                          address. Firstly, the following indicators are selected as the criteria to judge whether a country 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 12 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 9 of 32
+
+
+                               is active in nuclear weapons, namely "nuclear weapons status", "nuclear weapons stockpile"
+                      and "nuclear weapons tests". "the difference over ten years", "deployed strategic", "centrally
+                       deployed nonstrategic", "centrally deployed non deployed", "retired warhead". There are 8                          亚太地区大学生数学建
+                          indicators in total, which are respectively denoted as  s1 , s2   sn , n = 8 .
+                       Where  1s  is the state of nuclear weapons, respectively 0,1,2,3 according to the meaning
+                         of the question to represent different degrees of state. Since  2s and  3s were given data in
+                           different years, we added the average value of the data into the table. In order to describe the                                亚太地区大学生数学建模竞赛                            activity degree of a country more objectively, From the initial data itself, we construct a new
+                                  list of indicators called 4s , representing the difference before and after the decade. A table with
+                     10 rows and 8 columns can be obtained by adding the following 4 indicators.
+                            Since the order of magnitude of each index is different, we need to compare them in the
+                    same range, that is to say, all indexes need to be normalized. For convenience, we will directly                                   亚太地区大学                         standardize them here. There are m objects to be evaluated and n evaluation indicators, which
+                                                                                                                . Let the elements in the data matrix be   ijx'  after                      can constitute the data matrix X = ( xij ) m n亚太地区大学生数学建模竞赛组委会
+                         the positive and standardized processing of indicators. All the selected elements in this paper
+                         are positive indicators, so there is no need for positive processing.
+
+                        4.2.4.2 Establishment and Solution of the Model      亚太地区大学生数学建模竞赛组委会Here, the CRITIC method is adopted to evaluate and score these countries, and the country
+                       with the highest score is selected as the most active country. This method considers the
+                      comparison  intensity  of  evaluation  indicators and  the  conflict between  indicators  to
+                       comprehensively measure the weight of indicators, while taking into account the correlation
+                      between indicators. In essence, it means that the larger the number is, the greater the weight is
+                        not assigned. Instead, it makes full use of the attributes of data to evaluate projects, which is an            亚太地区大学生数学建模竞赛组委会
+                         objective and scientific weighting method.
+                        The first point to be considered here is comparison intensity, which refers to the value gap
+                      between the same index and other evaluation schemes, that is, to consider the variability
+                      between different indicators, which is expressed by standard deviation. In other words, the
+                        higher the standard deviation, the greater the fluctuation, the higher the weight should be. The                  亚太地区大学生数学建模竞赛组委会                           specific calculation is as follows:
+                                                  1  n                                                                                    x j =                                                      x ij                                                                                                                                 =1                                                   n i
+                                                                                           n             2                                   (4)                                                                                             
+                                                  ( x ij − x j )
+                                              S j =      i =1建模竞赛组委会                                                      n −亚太地区大学生数学建模竞赛组委会1
+                            Next, we consider the conflicts among indicators, which can be expressed by the
+                          correlation coefficient R j . The calculation method is as follows:
+
+                                                                                            p
+                                                                                                                        (5)                                    R j = (1 − rij )                                                                                                                                                                    i =1                              亚太地区大学生数学建模竞赛组委                     When there is a strong positive correlation between two indicators, the smaller the conflict
+                                  is, the lower the weight will be. For the CRITIC method, when the standard deviation is constant, 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 13 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 10 of 32
+
+
+                   when the degree of positive correlation between the two indicators is greater, that is, when the
+                          correlation coefficient is close to 1, the conflict will reach the minimum, which indicates that
+                         the information reflected by the two indicators in the evaluation scheme has great similarity.                          亚太地区大学生数学建
+                                 Finally, calculate the amount of information C j , which takes the product of the conflict
+                      and variability of the previously calculated indicators and actually represents the objective
+                         proportion of the   j  evaluation indicator subchild in the whole evaluation system. The larger
+                         the value, the more weight should be assigned, so it is positively correlated with the final weight.
+
+                                                                                       p                                亚太地区大学生数学建模竞赛                                                                                                                        (6)                                 C j = S j (1 − rij ) = S j  R j                                                                                                                                                           i =1
+                                 Finally, the objective weight is calculated as follows:
+                                         C j
+                              W j =  p                                           (7)
+                                       C j
+                                                                                                                                                                        j =1                                   亚太地区大学
+                      Add the weights and indices here to get the final score亚太地区大学生数学建模竞赛组委会           score =                                         w j  xij                                    (8)                         
+                                                                                                                                                                     j =1
+                         Here we use MATLAB calculation to write corresponding programs to solve this problem,
+                         the final score is as follows      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会
+
+
+
+
+                                                     Figure 5 CRITIC score bar chart建模竞赛组委会     The figure above intuitively shows the rating of亚太地区大学生数学建模竞赛组委会countries by CRITIC, among which three
+                          countries have significant scores and others have low scores. The table below shows the specific
+                         scores of these countries.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 14 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 11 of 32
+
+
+                                                     Table 5 CRITIC rating result
+
+                             Country          Evaluation score         Country          Evaluation score                          亚太地区大学生数学建
+                           North Korea           100.0000               Indian              27.8934
+
+                             China              92.1177                  Israel              27.8865
+
+                              France              61.7613               Russia              27.8156
+
+                                  Britain              30.3602           United States           26.6016                                亚太地区大学生数学建模竞赛
+
+                                Pakistan             29.7192           South Africa           15.9810
+
+                          According to the table, North Korea received the highest score of 100.0. Although North
+                     Korea has a small stockpile of nuclear weapons,  it has increased  its nuclear weapons
+                           significantly in recent years, has a large stockpile of nuclear weapons, has tested more nuclear                      weapons, and scored the highest score of 100.0. So overall, North Korea has been the most 亚太地区大学
+                          active in nuclear weapons research over the past decade.亚太地区大学生数学建模竞赛组委会
+                        4.2.5 The Solution of Problem e
+
+                   We searched the data of different countries' possession states of nuclear weapons from
+                     1938 to 2022 (country-position-nuclear-weapons.csv), screened out 10 countries from 3.2.1 for
+                           analysis, and iterated all the years through python. When the status quantity is 0, it means that      亚太地区大学生数学建模竞赛组委会the country does not consider researching nuclear weapons in that year (status=0); when the
+                           status quantity is 3, it means that the country has possessed nuclear weapons in that year
+                           (status=3). In these countries, we subtract the earliest year when status=3 appears from the latest
+                        year when status=0 to obtain the time interval for these countries to change from "no
+                         consideration of nuclear weapons" to "possessing nuclear weapons", and the results are shown
+                           in the table below            亚太地区大学生数学建模竞赛组委会
+
+                                               Table 6 The time interval of transformation
+
+                                Country                      Year               Experience time（year）
+                                China                  1954~1964                    10
+                                  France                  1953~1960                    7                  亚太地区大学生数学建模竞赛组委会
+                                      India                  1963~1987                    24
+                                          Israel                  1954~1967                    13
+                              North Korea               1979~2006                    27
+                                   Pakistan                 1971~1987                    16
+                                   Russia                  1942~1949                    7建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              South Africa               1973~1979                    6
+                             United Kingdom              1940~1952                    12
+                               United States               1941~1945                    4
+                      As can be seen from the table, the United States experienced the fastest transition from
+                         "not considering nuclear weapons" to "possessing nuclear weapons" in only four years, from                     1941 to 1945.                  亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 15 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 12 of 32
+
+                5 Model and Solution of Question Two                    5.1 Prediction Model of Nuclear Weapon Number亚太地区大学生数学建Based on ARIMA
+               Time Series Analysis
+
+                        5.1.1 Prediction Model Based on ARIMA Time Series
+
+                 A time series is a sequence of numbers in chronological order that shows the values of                                亚太地区大学生数学建模竞赛
+                           different periods of time. ARIMA model is an analysis of random time series, its core is the
+                          probability analysis of the sequence itself, that is, the random attribute. ARIMA(p,d,q) model
+                               is used to establish a stationary sequence, where d  is the order of difference, AR  is
+                          autoregressive, and p is the corresponding autoregressive term. MA is the moving average and
+                     q is the number of moving average terms.                                   亚太地区大学                        The ARIMA model will capture a series of different standard time structures in the time
+                             series, and the ARIMA model can separate noise and signal, and deduce them, so as to obtain亚太地区大学生数学建模竞赛组委会                         accurate prediction results, especially suitable for the fitting of non-stationary data. The
+                       mathematical expression of ARIMA model is as follows:
+                                                     p          i          d                 q          i 
+                                                            L  t                     (9)                                                1 − i                                       L  (1 − L ) X t = 0 +  1 + i
+                                                        i =1                                i =1     
+
+                                               p                                                                                                 i                                                                 q          i       亚太地区大学生数学建模竞赛组委会                                                                            L  t                               1 − i                           L  isAR( p ) ,(1 − L )d X t ,(1 − L )d X t isd Degree Differential,  1 + i
+                                       i =1                                                                        i =1     
+                 isMA( q ) .The ARIMA model is X t ~ ARIMA( p, d , q ) .
+
+                        5.1.2 Stationarity Test            亚太地区大学生数学建模竞赛组委会
+                           Before constructing the ARIMA model, the stationarity test of the sequence should be
+                          carried out, and the following three conditions should be met to determine that tx    is
+                        covariance stationarity:
+                             1)  E ( xt ) = E ( xt − s ) = u ( The mean is a constant)                  亚太地区大学生数学建模竞赛组委会
+                                                                              2 ( The variance is constant)                             2)  Var ( xt ) = Var ( xt − s ) = 
+                             3)  cov ( xt , xt − s ) = s ( The covariance is only somewhat related to the interval s)
+
+                                     If any  t1 , t 2 ,    , t k  (k is an arbitrary value) and h are satisfied, the multidimensional建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                    random  variables                                                       and                                                                                  have  the  same  joint                                                    (                                                                               (                                       xt1 , xt 2 ,    , xt k )                                                           xt1 + h , xt 2 + h ,    , xt k + h )
+                            distribution, then tx   can be considered to be in a strictly stationary condition.
+                            Logarithmic sequence of the number of nuclear weapons of each country is taken for ADF
+                                test, and the results are shown in the table below.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 16 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 13 of 32
+
+
+                                                        Table 7 ADF test results
+
+                           Variable                                                                    Inspection
+                                                       t statistic    1%      5%      10%      p value                      name               亚太地区大学生数学建result
+
+                   Num       -2.2912     -3.8724     -3.3958     -3.2132     0.1379      unstable
+
+                   ΔNum     -12.3285     -2.6123     -1.8921     -1.6037     0.0000      steady
+
+                      As can be seen from the table, the test statistics after the difference of the sequence show
+                          significance at the level of 1%. Therefore, the sequence is stable, and the ARIMA model can be                                亚太地区大学生数学建模竞赛
+                       used to predict the number of nuclear weapons in each country.
+
+                        5.1.3 White Noise Test
+
+                              In this part, we carry out white noise test on the sequence to further explore the rationality
+                         of the model. If it is white noise, it means that the sequence is extremely random, and the                                   亚太地区大学                            historical situation has nothing to do with the future development, so there is no need for more
+                          research. If the sequence is not white noise, the model can be used for quantitative prediction.亚太地区大学生数学建模竞赛组委会
+                         In order to prevent the data from being full of randomness, this paper must detect the white
+                         noise of the residual sequence. Its essence is to judge whether the data has autocorrelation, and
+                       use autocorrelation graph to further test whether the sequence data has validity.      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                                           Figure 6 White noise                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委
+
+                                       Figure 7 Autocorrelation(left) and Partial Autocorrelation(right) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 17 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 14 of 32
+
+
+                           Autocorrelates and partial autocorrelates are bounded by light blue bars in the
+                       graph, and the length of the sequence may be denoted as L. Since the data follows the
+                     normal distribution, it can be considered that the data is autocorrelated. Meanwhile, it                          亚太地区大学生数学建
+                             is found that the characteristics of the data and white noise are inconsistent in many
+                        places. Therefore, the data successfully passes the white noise test, so the ARIMA
+                    model can be established.
+
+                        5.1.4 Model Estimation and Test                                亚太地区大学生数学建模竞赛
+                   We substituted the data set into the model for repeated training, so as to obtain the results
+                       meeting the error requirements, as shown in the figure below
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+                                                      Figure 8 Error analysis diagram
+
+                      As can be seen from the figure, the errors are generally within a reasonable range and are
+                      always distributed around 0, which indicates that the model has high accuracy and can obtain
+                           effective analysis results. After repeated experiments, the optimal model is determined. In the
+                     ARIMA(2,1,2) model, AIC and BIC were the smallest, and the best model ARIMA(2,1,2) with                  亚太地区大学生数学建模竞赛组委会
+                           better fitting effect was obtained after experimental comparison. The specific model is as
+                         follows:
+                     Numt = 1.3124ΔNum t −1 − 0.6524ΔNum t − 2 − 1.0058t −1 + 0.4632t − 2     (10)
+                         Where, Numt  represents the sequence of the number of nuclear weapons after logarithm.建模竞赛组委会                    t  indicates the random error term.     亚太地区大学生数学建模竞赛组委会
+                      Because of
+                               ΔNum = dNum = Num − Num ( −1)
+                                                                                                                  (11)
+                                   ΔNum = (1 − L ) Numt
+                         namely                              亚太地区大学生数学建模竞赛组委
+                            (1 − L ) Numt = 1.3124(1 − L ) Numt −1 − 0.6524(1 − L ) Numt − 2 − 1.0058t −1 + 0.4632t − 2 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 18 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 15 of 32
+
+                 Numt = 2.3121Numt −1 − 1.8947 Numt − 2 + 0.6524 Numt − 3 − 1.0079t −1 + 0.4632t − 2
+                              In order to ensure the correctness and applicability of the model, the correlation test of                          residual error is carried out in this paper. By running python,亚太地区大学生数学建it is known that the values of AC
+                      and PAC both tend to be close to 0, indicating that the residual sequence of ARIMA(2,1,2)
+                   mode has no autocorrelation, which means that the residual is white noise.
+
+                    5.2 The Number of Nuclear Weapons and National Projections                             After the time series successfully passed the stationarity test and white亚太地区大学生数学建模竞赛noise test, this
+                       paper established the nuclear weapon number prediction model based on ARIMA. By building
+                       a good model to predict the countries possessing nuclear weapons in the next 100 years, the
+                           specific results are shown in the figure below:                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会            亚太地区大学生数学建模竞赛组委会
+                                              Figure 9 The predictions of nuclear-weapon states
+
+                      As can be seen from the figure, with the passage of years, the number of states possessing
+                         nuclear weapons gradually rose to 9.62 and then leveled off, no longer increasing significantly,
+                     which is also related to the current environment of nuclear non-proliferation.It is easy to know
+                            that under the Nuclear Ban treaty, nine of the future nuclear weapon states should be the same                  亚太地区大学生数学建模竞赛组委会
+                         as the current nine nuclear weapon states: China, France, India, Israel, North Korea, Pakistan,
+                         Russia, South Africa, United Kingdom, United States. Because of 9.62>9.5, hence the
+                           possibility of a tenth nuclear-weapon state in the future. Based on data analysis, it is presumed
+                           to be one of three countries: Brazil, Iran and South Africa. Brazil and Iran are pursuing nuclear
+                      weapons, so the possibility is high. There is also a strong possibility that South Africa has a建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                           certain research base because it once possessed nuclear weapons.
+                   We built a good model to predict the number of nuclear weapons in the next 100 years, the
+                             total number of nuclear weapons in 2121. In order to more intuitively show the change of the
+                    number of nuclear weapons in the next 100 years, python is used to draw a graph to show the
+                      change trend of the number of nuclear weapons in the next 100 years, as shown in the figure                        below.                    亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 19 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 16 of 32                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+
+                                             Figure 10 Trends in the number of nuclear weapons
+
+                        The model predicts a total of 2,152 nuclear weapons in 2123. As can be seen from the
+                            figure, the real value is close to the predicted value, which indicates that the prediction effect      亚太地区大学生数学建模竞赛组委会
+                         of the model is good. As you can see from the graph, the number of nuclear weapons over the
+                        next 100 years will go up and down, but overall it will go down. The ban on nuclear weapons
+                           testing promoted in the Comprehensive Nuclear-Test-Ban Treaty adopted by the United Nations
+                       General Assembly has limited the growth in numbers to some extent, while the total number of
+                         nuclear weapons will continue to decline as nuclear weapons are decommissioned and            亚太地区大学生数学建模竞赛组委会                         dismantled, which is consistent with our model.
+                            Since these countries have the same forecasting methods, we will use China as an example
+                           to analyze the number of nuclear weapons in China in the next 100 years.                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委
+
+                                            Figure 11 China's nuclear weapons numbers forecast 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 20 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 17 of 32
+
+
+                      As can be seen from the figure, the number of nuclear weapons in China will generally
+                    show a downward trend in the next 100 years and gradually stabilize to 323.                          亚太地区大学生数学建                6 Model and Solution of Question Three
+
+                    6.1 Measurement of Nuclear Weapon Energy
+
+               （1）A brief introduction to nuclear Weapons                                亚太地区大学生数学建模竞赛                           Nuclear bombs, also known as nuclear weapons, essentially use nuclear radiation, thermal
+                           radiation, shock waves and pulses to create enormous damage and radiation to the surrounding
+                        environment.
+                           Nuclear weapons can be divided into tactical and strategic nuclear weapons. The use of
+                             tactical nuclear weapons is to detonate nuclear weapons in the strategic vanguard area of the                            target enemy, while the strategic nuclear weapons are to detonate intercontinental missiles in 亚太地区大学
+                         the important places far away from the enemy. The modes of occurrence are generally divided亚太地区大学生数学建模竞赛组委会into sea, land and air. In contrast, launching in the sea is the most effective, directly reflected in
+                         the sea can reduce the likelihood of enemy detection.
+
+                     （2）Nuclear weapon power measure
+
+                             Equivalent is an important unit that reflects the power of nuclear weapons. It means the
+                       energy of nuclear weapons explosion is equivalent to the energy of TNT explosion. The most      亚太地区大学生数学建模竞赛组委会
+                       powerful nuclear weapon ever developed was the Soviet Czar Bomb, which had a yield of 50
+                      megatons of TNT. So far, the total yield of nuclear weapons possessed by all countries adds up
+                           to about 15 billion tons. That's still a far cry from the 250 trillion tons produced when the planet
+                             hit Earth.                    6.2 Definition亚太地区大学生数学建模竞赛组委会of Earth Destruction
+
+                   We currently define the destruction of the planet in two ways:
+
+            ① Rocks were gravitationally bound together to form the Earth, so destroying the
+                                Earth would mean breaking  it up into pieces of rock that would not be                                    gravitationally bound back亚太地区大学生数学建模竞赛组委会together.
+            ② From the point of view of biological survival, the destruction of the earth means
+                                     that the ecological environment and living conditions on the surface of the earth
+                              have been seriously destroyed, even can be said to be razed to the ground,
+                                    resulting in the destruction of the earth is impossible to have biological survival.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                    6.3 Model Establishment and Solution
+
+                        6.3.1 Model Establishment and Solution Based on Definition ①
+
+                            Matter in nature is held together by its attraction to each other. If a body contains more
+                        than one part, the parts form a whole because of the gravitational interaction between them. If                              亚太地区大学生数学建模竞赛组委
+                     you want to separate the parts, you need to do external work. And the work needed to overcome 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 21 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 18 of 32
+
+
+                          gravity increases as the force of gravity increases. Binding energy means the total energy of the
+                           different parts of an object bound together.
+                              In the nucleus as a whole, protons and neutrons are bound together by the strong nuclear                          亚太地区大学生数学建
+                           force, and the binding energy of these microscopic particles together is the nucleus binding
+                         energy. Similar to that is the gravitational binding energy, which holds the Earth together from
+                        matter in a stable state. So to blow up the Earth, the energy from the explosion has to be greater
+                        than the binding energy of gravity. The gravitational binding energy of the earth is calculated
+                     by the following formula.                                亚太地区大学生数学建模竞赛                                                      3       2                                   GM
+                                                     5                                  U =                                           (12)
+                                                                        r
+                 G stands for gravity constant, 6.67  10 -11 N  m 2 / kg 2 ; M is the mass of the earth, is
+                      5.97  10 24 kg ; r is the radius of the Earth, which is 6371 km. Through calculation, the                                   亚太地区大学
+                           gravitational binding energy of the earth can be known 2.24  1032 J .亚太地区大学生数学建模竞赛组委会The total number of nuclear weapons currently in existence is about 9,440, of which the
+                       atomic bomb is the main. According to the literature, the yield of the atomic bomb is relatively
+                          small, only a few tons, while the yield of the hydrogen bomb is measured in megatons. If all
+                         the nuclear bombs in the world exploded at the same time, it would generate the energy of
+                      3.14  1019 J , and it would take at least 7 trillion times more energy to destroy a planet on the      亚太地区大学生数学建模竞赛组委会basis of definition ①.
+                          According to the descriptive statistical analysis of the data above, it can be known that
+                          there are 9,440 nuclear weapons in the world at present. The most powerful nuclear weapon
+                   known to have ever been developed was the Soviet Czar Bomb, which had an explosive yield
+                         of about 5 kilotons. Since the emphasis in the title is on the minimum number of nuclear
+                     weapons needed, we can assume that all existing nuclear weapons are the strength of Czar            亚太地区大学生数学建模竞赛组委会
+                     bombs. Based on this assumption, the formula for calculating the sum of the current explosive
+                       energy of all nuclear weapons is as follows
+                           W =Num  mTNT  WTNT                              (13)
+                              In the formula, Num represents the total number of existing nuclear weapons; mTNT                          represents the yield of the assumed亚太地区大学生数学建模竞赛组委会nuclear weapons; WTNT  represents the energy released
+                   when one ton of TNT is exploded.
+                            Since the current total number of nuclear weapons is 9440, the yield of Czar bomb is 5000
+                           tons, and the energy released by one ton of TNT explosive is about 4.18  109 J, the total energy
+                         of nuclear weapons in the world can be obtained by substituting  it into the formula:建模竞赛组委会                         17          亚太地区大学生数学建模竞赛组委会32           W = 1.97296  10  J. The earth's gravitational binding energy 2.24  10   J, by comparison,
+                  we can see that the total energy of global nuclear weapons and the earth's gravitational binding
+                       energy is far from each other, so it is not possible to destroy the earth on the basis of the
+                           definition of ①. From another point of view, if the Earth's gravitational binding energy is
+                        converted into the energy of the Czar bombs, a total of 316 trillion Czar bombs would be needed,                     which is far from enough given the current level of human technology.亚太地区大学生数学建模竞赛组委Therefore, on the basis
+                         of definition 1, it is impossible to blow the earth apart, and the ARIMA model predicts that 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 22 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 19 of 32
+
+
+                         nuclear weapons will not blow the Earth up as the number of nuclear weapons is decreasing.
+
+                        6.3.2 Model Establishment and Solution Based on Definition ②                          亚太地区大学生数学建
+                        6.3.2.1 Main Components of Nuclear Weapon Damage Radius
+
+                         Based on the center of the explosion, the closest distance to the center is the radius of the
+                              fireball, that is, the central circle of the damage, followed by the detonation radius, radiation
+                           radius, and the first region of the shock wave. The power of a nuclear weapon decreases as its                                亚太地区大学生数学建模竞赛
+                         radius increases.
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+                                                    Figure 12 Nuclear explosion radius
+
+                         1)  The radius of the fireball is the central part of the explosion. Within this radius, the nuclear
+                      bomb is hot enough to evaporate everything. In other words, the nuclear weapon is      亚太地区大学生数学建模竞赛组委会energetic enough to burn everything within this radius.
+                         2)  The detonation radius is the second range circle outward from the central explosion point.
+                        The energy released by a nuclear weapon can severely destroy all buildings within the
+                             detonation radius. Since the radius of the fireball and the radius of the detonation are very
+                            small from the center of the explosion, the death rate of the creatures in it would be a
+                               horrible 100% if they were not hidden deep underground.            亚太地区大学生数学建模竞赛组委会
+                         3)  The radiation radius is the third circle of range outward from the center of the explosion.
+                                          It's called the radius because the main thing that causes damage to living things in this area
+                                     is radiation. Most living things will be seriously affected if they are exposed to severe
+                                radiation.
+                         4)  The first region of the shock wave is the fourth circle of range outward from the center of                  亚太地区大学生数学建模竞赛组委会                              the explosion. An important component of the shock wave is atmospheric pressure, which
+                                     is caused by the rapid expansion of the fireball and expands outward at a staggering speed
+                             of 200m/s, releasing the energy of a nuclear weapon explosion. After the shock wave, the
+                           expansion creates a vacuum, and the atmospheric pressure causes the atmosphere to
+                                backfill rapidly, which can cause serious damage.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                        The specific damage range of a nuclear weapon explosion is calculated by the following
+                        formula:
+                                       R = C  3 mTNT                                  (14)
+                         Where, C is the fixed value of 1.493885, and mTNT  is the explosive equivalent.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 23 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 20 of 32
+
+                        6.3.2.2 Nuclear Weapon  Detonation  Location  Model  Based  on DBSCAN
+
+                     Clustering Algorithm                          亚太地区大学生数学建
+                           (1)Establishment of model
+                         Based on the definition ② of destroying the Earth, we construct the DBSCAN clustering
+                     model to further judge the number of nuclear weapons destroying the earth. Since there are a
+                          large number of human beings living in areas with ecological environment and living conditions,
+                  we will perform DBSCAN clustering based on population density to obtain the total number of                                亚太地区大学生数学建模竞赛
+                          clustering categories, and the number of clustering is the number of nuclear weapons that
+                         destroy the earth. In order to visually display the situation of population density, we make the
+                        following figure to show.                                   亚太地区大学亚太地区大学生数学建模竞赛组委会      亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                                    Figure 13 Global population density            亚太地区大学生数学建模竞赛组委会
+
+                        The above figure is the distribution of global population density. We converted the above
+                          figure into a gray scale of 60000*10000 by using python as follows                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+
+
+
+
+
+                                                         Figure 14 Grayscale map                        The above figure is the gray level after the population density distribution亚太地区大学生数学建模竞赛组委map is converted,
+                     from which the general situation of population density distribution can be seen. Because we 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 24 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 21 of 32
+
+
+                        consider irreversible damage to the human and much of the ecological environment of the Earth
+                         as a way to destroy the planet, we need to calculate the range and number of nuclear explosions
+                      needed to cover the entire planet.                          亚太地区大学生数学建
+                   DBSCAB is a density-based spatial clustering method. It does not need to determine the
+                    number of clusters in advance, and the number of clusters generated is random. The algorithm
+                        adopts density-based clustering method, and the number of targets must be contained in the
+                          clustering space should not be lower than the preset threshold. Even if there are noise points in
+                         the spatial database, the algorithm can still find clusters of arbitrary shapes. Large density areas                                亚太地区大学生数学建模竞赛                         close to each other can be connected by this algorithm, which can improve the effectiveness of
+                         data processing.
+                  DBSCAN clustering algorithm has three types of data points:
+                         Core points: With the core point as the center of a circle and Eps as the radius, the number
+                         of points in Eps is not less than minPoints                         Boundary points: With boundary points as the center of the circle and Eps as the radius, 亚太地区大学
+                         the number of points in Eps is less than minPoints, but they are in the Eps neighborhood of the亚太地区大学生数学建模竞赛组委会first type of data points
+                          Noise points: With noise points as the center of the circle and Eps as the radius, the number
+                         of points in Eps is less than minPoints, and they are not in the Eps neighborhood of the first
+                        type of data points
+                         Eps represents the minimum distance between two points. When the distance between two
+                         points is d  Eps , they are considered to be adjacent. Eps selection is based on data sets.      亚太地区大学生数学建模竞赛组委会
+                       minPoints indicates the minimum number of points to form a dense area.
+                        The flowchart of DBSCAN clustering algorithm is as follows            亚太地区大学生数学建模竞赛组委会                  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委
+                                             Figure 15 DBSCAN clustering algorithm flowchart 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 25 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 22 of 32
+
+
+                         Based on DBSCAN clustering algorithm, this paper combined with the idea of density
+                         detection for analysis.
+                            Density:                          亚太地区大学生数学建
+                         Step1：Density formula of node i:
+                                                                                                                                    | Pts (i ) |
+                         i =           2                                   (15)                            Eps
+
+                       Where Eps is the radius, Pts(i) is the point set with center i and radius Eps, and Pts (i ) is                         the number of elements.                 亚太地区大学生数学建模竞赛
+                            k is other points in the neighborhood of node i, whose density is defined as
+                     k = get − ( Ptsk ), Pt sk  Pt s (i )                         (16)
+                              In the circle neighborhood, k is the center of the circle and Eps is the radius
+                      Step2：Mean density                                   亚太地区大学                                                                                                           Pts ( i )
+                             k                         亚太地区大学生数学建模竞赛组委会                                k =1                         i =                                           (17)
+                                                                                                                                  | Pts (i ) |
+
+                       Step3： Density variance reflects the degree of deviation between each point in the Eps
+                      neighborhood and the mean value
+                                                                  2    1          2             2                                                s =        i −n ( i )  ,  n =| Pts (i ) |                    (18)                                                                               亚太地区大学生数学建模竞赛组委会n − 1
+                           Step4：Coefficient of density variation, labeled in the neighborhood. The value of node
+                         density decreases with increasing number of points.
+                                                                  s            2
+                                                     cvi =     , s =  s                                  (19)
+                           i                         Automatic亚太地区大学生数学建模竞赛组委会Eps parameter setting for each partition:
+                        The Eps of each region is defined as the average distance between each point and the
+                        previous point within its neighborhood
+
+          ① Determine the value of minPoints
+          ②   | Pts (i ) |= i     Eps 2 Calculate the number of nodes in the Eps neighborhood of each                  亚太地区大学生数学建模竞赛组委会
+                             point
+                                                                         | Pts (i ) |
+          ③  Eps (i ) =                Eps
+                               MinPts
+
+                                                                                                      n
+                                                             Eps (i )建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+          ④  Eps(i) is averaged after summation， E ( Eps ) =   i =1
+                                                             n
+
+                                (2) Solution of model
+
+                        The nuclear weapon detonation location model based on DBSCAN clustering algorithm                    was established to solve the problem, and the results as shown in the亚太地区大学生数学建模竞赛组委following figure were
+                        obtained 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 26 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 23 of 32                          亚太地区大学生数学建                                亚太地区大学生数学建模竞赛
+                                   亚太地区大学亚太地区大学生数学建模竞赛组委会
+
+
+                                                     Figure 16 DBSCAN Cluster result
+
+                        The graph above shows the population density of one of these countries. The same color
+                          represents the range of nuclear weapons and the range of nuclear radiation. According to the      亚太地区大学生数学建模竞赛组委会                       program, 5752 categories of clustering are obtained. Therefore, it is equivalent to 5752 Czar
+                   bombs or 14300 ordinary nuclear bombs are needed to destroy the earth on the basis of
+                           definition ②, which is not enough to completely radiate and contaminate the whole earth with
+                         the current scientific and technological level. With the development of science and technology,
+                         the power of nuclear weapons will continue to increase in the future, and the total number of                         nuclear weapons亚太地区大学生数学建模竞赛组委会destroyed by the earth will decrease. Therefore, according to the results of the
+                       model, we believe that the total number of nuclear weapons in the world should be limited to
+                       5,000 in theory, which is conducive to protecting the ecological environment. Russia and the
+                       United States have far more nuclear weapons than other countries, and the number of nuclear
+                     weapons in other countries is relatively small. Therefore, Russia and the United States are
+                        important factors in destroying the earth. Therefore, the first thing we should do is strictly limit                  亚太地区大学生数学建模竞赛组委会
+                       Russia and the United States to 2000, and the rest of the countries cannot grow any more. Only
+                     on this basis can human beings further promote sustainable development and effectively protect
+                         the ecological environment.建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 27 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 24 of 32
+
+                7 A Non-Technical Article                     Nuclear Weapons, Restriction 亚太地区大学生数学建or Development
+
+
+                   Our findings:
+                            In the 1960s, many countries conducted
+                      simultaneous high-volume  nuclear  tests  to                       consolidate their dominance. Currently, there        亚太地区大学生数学建模竞赛
+                        are about 10 countries with nuclear weapons in
+                       the world, and the number of nuclear bombs is
+                        negligible except for the P5, of which the
+                     United States and Russia have the most. To this                       day, many countries are still pursuing vigorous development of nuclear weapons.  亚太地区大学
+                     From the prediction results of our model, even if all the harsh criteria are met, the亚太地区大学生数学建模竞赛组委会                     energy generated by the explosion of all the existing nuclear bombs in the world will
+                      not be able to completely destroy the whole earth. However, if countries are allowed to
+                     develop nuclear weapons, once a large-scale war breaks out, it will cause enormous
+                  damage to the ecology of the entire planet. Therefore, it is imperative that we limit the
+                   number of nuclear weapons in the countries that possess them and change the direction      亚太地区大学生数学建模竞赛组委会
+                       of their development and competition.
+                   Our suggestions:
+                     From a military perspective, a nuclear threat policy is usually a policy that uses
+                       the power of nuclear weapons to threaten other countries. In the last century, countries
+                    have developed nuclear weapons to protect their territories. However, in the future, if            亚太地区大学生数学建模竞赛组委会
+                       countries still have conflicting interests, nuclear weapons will continue to exist due to
+                          their deterrent effect. Nuclear weapons will become the core military power of countries
+                    and promote the formation of mutual checks and balances among them. Therefore, in
+                       order to reduce the threat of nuclear weapons to human beings and the ecological
+                      environment, it is necessary to conclude agreements between countries to reduce the                  亚太地区大学生数学建模竞赛组委会
+                   number of nuclear weapons in each country within a certain limit and to limit the use
+                       of nuclear weapons.
+                     From the point of view of technological development, nuclear weapons are a great
+                       technological breakthrough in the history of mankind. In the 21st century, we should
+                    change the direction of its development and devote ourselves to the use of this highly建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                        sophisticated technology in agriculture, industry and medicine for the benefit of
+                    mankind. In order to achieve a sustainable planet and better use of resources in the
+                         future, we should also continue to study the theory and application of nuclear
+                     technology with the primary responsibility of protecting the ecological environment.
+               We have always believed that the ultimate goal of developing nuclear weapons is to                              亚太地区大学生数学建模竞赛组委
+                       eliminate them. 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 28 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 25 of 32
+
+                8 Model Evaluation and Further Discussion                    8.1 Strengths            亚太地区大学生数学建
+
+                     1   Time series is a series of numbers obtained by arranging the total changes of a variable in
+                            time based on the sequence of time. All the information of the historical behavior that
+                          produced the sequence is included in the sequence, and the historical information can be
+                           used to predict the development trend through the time series model, so the prediction of                                亚太地区大学生数学建模竞赛                              the number of nuclear weapons in this paper is more accurate.
+                     2   The ARIMA model, which requires only endogenous variables and does not require
+                          exogenous variables, is adopted in this paper, so it has a good effect on the long-term
+                              prediction of the number of nuclear weapons.
+
+                    8.2 Weaknesses                                   亚太地区大学
+
+                     1   As the degree of information disclosure has certain limitations on model building, the亚太地区大学生数学建模竞赛组委会
+                            accuracy of prediction will be affected to some extent.
+
+                    8.3 Further Discussion
+
+                        To limit the number of nuclear weapons, we can analyze from the living standards of
+                           residents, especially ecological and environmental carrying capacity and other factors. These      亚太地区大学生数学建模竞赛组委会
+                           factors are important constraints on the number of nuclear weapons. We can do further analysis
+                        using the Vensim cause-and-effect flow chart to get a limit on the number of nuclear weapons.
+
+                 Reference
+
+                           [1]  Hargreaves, Ben. Nuclear explosion.[J]. Professional Engineering, 2010.            亚太地区大学生数学建模竞赛组委会
+                           [2]  Thurber C ,  Trabant C ,  Haslinger F , et al. Nuclear explosion locations at the Balapan,
+                           Kazakhstan, nuclear  test  site: the effects of high-precision arrival times and three-
+                            dimensional structure[J]. Physics of the Earth & Planetary Interiors, 2001, 123(2):283-301.
+                           [3]  C, H, Thurber, et al. Accurate locations of nuclear explosions in Balapan, Kazakhstan,
+                         1987 to 1989[J]. GEOPHYSICAL RESEARCH LETTERS, 1993, 20(5):399-402.                  亚太地区大学生数学建模竞赛组委会
+                           [4]  Latter R ,  Karzas W J . Electromagnetic Radiation from a Nuclear Explosion in Space[J].
+                         Phys Rev, 1962, 126(6):40.
+                           [5]  Karzas W J  ,   Latter R  . Detection of the Electromagnetic Radiation from Nuclear
+                            Explosions in Space.  1964.
+                           [6]  KeylisBorok, V.I, Malinovskaya, et al. DETECTION OF NUCLEAR EXPLOSIONS[J].建模竞赛组委会                         Trudy Instituta Fiziki Zemli Akademiya Nauk 亚太地区大学生数学建模竞赛组委会Sssr, 1962, vol: no. 20.
+                           [7]  Lars, Nielsen, Hans, et al. Origin of upper-mantle seismic scattering – evidence from
+                           Russian peaceful nuclear explosion data[J]. Geophysical Journal International, 2003.                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 29 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 26 of 32
+
+                Appendix
+
+                     Appendix 1：Python program for problem a                          亚太地区大学生数学建
+                         import pandas as pd
+
+
+                          def CountriesThatHaveNuclearBombs():
+                               data = pd.read_csv('../data/country-position-nuclear-weapons.csv').values.tolist()
+                                countries = {}                                亚太地区大学生数学建模竞赛
+                                 for i in data:
+                                                if i[3] == 3:
+                                            countries[i[0]] = i[2]
+                                return countries                                   if __name__ == '__main__':                   亚太地区大学
+                                 res = CountriesThatHaveNuclearBombs()亚太地区大学生数学建模竞赛组委会for item in res:
+                                     print(item + ' has nuclear until ' + str(res[item]) + ' year')
+                     Appendix 2：Python program for problem b
+                         import pandas as pd
+                         import matplotlib.pyplot as plt      亚太地区大学生数学建模竞赛组委会
+                          def draw(countries, years, datas):
+                                    plt.title('Nuclear Growth')
+                                    plt.xlabel('years')
+                                  plt.ylabel('num')
+                                 for data in datas:            亚太地区大学生数学建模竞赛组委会
+                                        plt.plot(years, data, marker='o', markersize=3)
+                                 plt.legend(countries)
+                                plt.show()
+
+
+                                   if __name__ == '__main__':                  亚太地区大学生数学建模竞赛组委会                               data = pd.read_csv('../data/nuclear-warhead-stockpiles.csv').values.tolist()
+                                datas=[]
+                                countries = []
+                          temp = []
+                               years=[]建模竞赛组委会        for i in range(2003, 2023):      亚太地区大学生数学建模竞赛组委会
+                                    years.append(i)
+                                 for i in data:
+                                     countries.append(i[0])
+                                                if i[2] > 2002:
+                                        temp.append(i[3])                              亚太地区大学生数学建模竞赛组委
+                                                        if i[2] == 2022: 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 30 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 27 of 32
+
+
+                                           datas.append(temp)
+                                      temp = []
+                               countries_data = list(set(countries))                          亚太地区大学生数学建
+                                countries_data.sort(key=countries.index)
+                               draw(countries_data,years,datas)
+                                del countries_data[-4]
+                                del countries_data[-1]
+                                del datas[-4]                                亚太地区大学生数学建模竞赛                                del datas[-1]
+                               draw(countries_data,years,datas)
+                     Appendix 3：Python program for problem c
+                         import pandas as pd
+                      from matplotlib import pyplot as plt                         import plotly.express as px                    亚太地区大学
+                      from matplotlib import pyplot as plt亚太地区大学生数学建模竞赛组委会import seaborn as sns
+                         import statsmodels.api as sm
+
+
+                          data = pd.read_csv('../data/number-of-nuclear-weapons-tests.csv').values.tolist()
+
+
+                            res = []      亚太地区大学生数学建模竞赛组委会
+                      temp = []
+                          years = []
+                            for i in range(1945, 2020):
+                               years.append(i)
+                      # print(years)            亚太地区大学生数学建模竞赛组委会
+                            for i in years:
+                                 for item in data:
+                                                if item[2] == i:
+                                       temp.append(item[3])
+                      num = 0                                 for j in temp:    亚太地区大学生数学建模竞赛组委会
+                         num += j
+                             res.append(num)
+                      num = 0
+                          temp = []建模竞赛组委会   print(res)             亚太地区大学生数学建模竞赛组委会
+
+                            res = pd.DataFrame(res, columns=['num'])
+                      # res.index=pd.Index(sm.tsa.datetools.dates_from_range('1945', '2019'))
+                             print(res)
+                           fiveyears = []                              亚太地区大学生数学建模竞赛组委                        fiveyearsnum = [] 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 31 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 28 of 32
+
+
+                            print(len(res.index))
+                            for index in range(0, len(res.index) - 4):
+                              fiveyearsnum.append(res[index:index   +    5].values.transpose().tolist()[0][0]   +                          亚太地区大学生数学建
+                          res[index:index + 5].values.transpose().tolist()[0][
+                                    1] + res[index:index + 5].values.transpose().tolist()[0][2] + \
+                                      res[index:index +  5].values.transpose().tolist()[0][3] +  res[index:index +
+                             5].values.transpose().tolist()[0][
+                                              4])                                亚太地区大学生数学建模竞赛                      # +'to'+str(i+4)
+                            [fiveyears.append(str(i)) for i in range(1945,2016)]
+                            print(fiveyears)
+                          print(fiveyearsnum)
+                            plt.figure(figsize=(15, 10))                           plt.plot(fiveyears,fiveyearsnum)                  亚太地区大学
+                            plt.xticks(rotation=90)亚太地区大学生数学建模竞赛组委会# Control chart notes
+                           plt.annotate('The     Max       value         is    %d        in      %s'    %
+                         (max(fiveyearsnum),fiveyears[fiveyearsnum.index(max(fiveyearsnum))]),  # Control the
+                          content of comments
+                                       xy=(fiveyearsnum.index(max(fiveyearsnum)),  max(fiveyearsnum)),    #
+                     The point to comment, y1.index(max(y1)): The index of the maximum value in y1，      亚太地区大学生数学建模竞赛组委会
+                                   # max(y1)：The maximum value in y1
+                                         xytext=(20, 400),  # The location of the comment display
+                                          fontsize=30,
+                                          arrowprops=dict(facecolor='black', width=0.5, headwidth=5)   # Control
+                       arrow color, width, arrow width            亚太地区大学生数学建模竞赛组委会
+                                   # arrowprops=dict(arrowstyle=''<->'') # Try this
+                                                    )
+                           plt.show()
+                     Appendix 4：MATLAB program for problem d
+             % Import data data1                  亚太地区大学生数学建模竞赛组委会                          function [Score,quan3]=CRITIC(data1) % comparability
+                           the=std(data1);
+             %% contradiction
+                         r=corr(data1);% Calculate the correlation coefficient between indicators
+                          f=sum(1-r);建模竞赛组委会   c=the.*f; %% Calculate information carrying capacity亚太地区大学生数学建模竞赛组委会
+             % For each indicator
+                        w=c/sum(c); % weight
+                      quan3=w;
+                          [n,m]=size(data1); % Calculate the score for each item
+                        data= data1 ./ repmat(sum(data1.*data1) .^ 0.5, n, 1); % The matrix is normalized                              亚太地区大学生数学建模竞赛组委
+             % data=mapminmax(data1',0.002,1);% Standardize to a given interval interval 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 32 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 29 of 32
+
+
+             % data=data'; transpose
+                         s=data*w';
+                       Score=100*s/max(s);% Gain vector                          亚太地区大学生数学建
+                       end
+                     Appendix 5：Python program for problem e
+                         import pandas as pd
+
+
+                          data = pd.read_csv('../data/country-position-nuclear-weapons.csv').values.tolist()                                亚太地区大学生数学建模竞赛
+                       countryname = 'none'
+                        htime = -1
+                                start = 0
+                       end = 0
+                            for item in range(0, len(data)):                                           if htime == 3 and data[item + 1][0] != countryname:           亚太地区大学
+                                       print(data[item][0], str(start) + 'to' + str(end), 'consume', end - start, 'years')亚太地区大学生数学建模竞赛组委会htime = -1
+                                           start = 0
+                               end = 0
+                                   continue
+                                           if data[item][0] != countryname:
+                               countryname = data[item][0]      亚太地区大学生数学建模竞赛组委会
+                                 htime = -1
+                                           start = 0
+                               end = 0
+
+
+                                           if data[item][3] > htime:            亚太地区大学生数学建模竞赛组委会
+                                                if data[item][3] == 1 or data[item][3] == 2:
+                                                 start = data[item - 1][2]
+                                                if data[item][3] == 3:
+                                   end = data[item][2]
+                                 htime = data[item][3]                     Appendix 6：ARIMA model亚太地区大学生数学建模竞赛组委会python program code
+                         import datetime
+                         import time
+                         import tsod
+                         import statsmodels.api as sm建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                         import pandas as pd
+                         import pmdarima as pm
+                         import matplotlib.pyplot as plt
+                      from pmdarima.arima import auto_arima
+                      from statsmodels.tsa.arima_model import ARIMA                              亚太地区大学生数学建模竞赛组委
+                      from statsmodels.tsa.stattools import adfuller 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 33 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 30 of 32
+
+
+                      from sklearn.metrics import mean_absolute_error
+                      from sklearn.metrics import explained_variance_score
+                      from sklearn.metrics import mean_squared_error                          亚太地区大学生数学建
+                      from sklearn.metrics import r2_score
+
+
+                      # get data
+                           stockpiles = pd.read_csv('../data/nuclear-warhead-stockpiles.csv').values.tolist()
+                      #   countriesindex=['China','France','India','Israel','North   Korea','Pakistan','Russia','South                                亚太地区大学生数学建模竞赛                             Africa',
+                      # 'United Kingdom','United States']
+                         yearindex = [i for i in range(1945, 2023)]
+                      # print(yearindex)
+                            for j in yearindex:                          temp = []                       亚太地区大学
+                                 for i in stockpiles:亚太地区大学生数学建模竞赛组委会if i[2] == j:
+                                        temp.append(i[3])
+                               yearindex[yearindex.index(j)] = sum(temp)
+                      # print(yearindex)
+                           dta = pd.DataFrame(yearindex)
+                           dta.index = pd.Index(pd.date_range('1945', '2023', freq='1Y'))      亚太地区大学生数学建模竞赛组委会
+                            dta.plot(figsize=(12, 8))
+                                  plt.title('dta')
+                                 print('dta:', dta)
+
+
+                      model = pm.auto_arima(dta, start_p=1, start_q=1,            亚太地区大学生数学建模竞赛组委会                                           max_p=8, max_q=8, m=1,
+                                                     start_P=0, seasonal=False,
+                                           max_d=3, trace=True,
+                                                        information_criterion='aic',
+                                                        error_action='ignore',                                                 suppress_warnings=True,亚太地区大学生数学建模竞赛组委会
+                                                   stepwise=False)
+                            forecast = model.predict(110)  # Forecast data for the next 10 years
+                             print(forecast)
+
+
+                      # Add the value of 2090 as the PredicValue first element for plot continuity建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会
+                         PredicValue = []
+                          PredicValue.append(dta.values[-1])
+                            for i in range(len(forecast)):
+                               PredicValue.append(forecast[i])
+                         PredicValue = pd.Series(PredicValue)                              亚太地区大学生数学建模竞赛组委
+                         PredicValue.index = pd.Index(sm.tsa.datetools.dates_from_range('2023', '2133')) 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 34 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 31 of 32
+
+
+                          PredicValue=PredicValue.astype(float)
+
+
+                                fig, ax = plt.subplots(figsize=(12, 8))                          亚太地区大学生数学建
+                       ax = dta.loc['1945':].plot(ax=ax, label='train')
+                          PredicValue.plot(ax=ax, label='pred')
+                               plt.legend(['train','pred'])
+                           plt.show()
+                           print(PredicValue)                                亚太地区大学生数学建模竞赛
+                     Appendix 7：DBSCAN clustering algorithm MATLAB program code
+                            clear all
+                           A=xlsread('xian','B2:C1475');
+                          B=xlsread('data','A2:B182807');
+                          X=xlsread('data','C2:C182807');                       k=612;                         亚太地区大学
+                          opts = statset('Display','final');亚太地区大学生数学建模竞赛组委会[cidx,ctrs]=dbscan(B,k, 'Distance','city', ...
+                                                                      'Replicates',5, 'Options',opts);
+                          X_Cent=ctrs(:,1);Y_Cent=ctrs(:,2);
+                        X_Old=A(:,1);Y_Old=A(:,2);
+             %% Drawing code
+                            for i=1:k      亚太地区大学生数学建模竞赛组委会
+                                 plot(B(cidx==i,1),B(cidx==i,2),'k.')
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end
+                        hold on            亚太地区大学生数学建模竞赛组委会
+                            for i=1:50
+                                 plot(B(cidx==i,1),B(cidx==i,2),'r.')
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end                        hold on       亚太地区大学生数学建模竞赛组委会
+                            for i=101:150
+                                 plot(B(cidx==i,1),B(cidx==i,2),'g.')
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on建模竞赛组委会  end               亚太地区大学生数学建模竞赛组委会
+                        hold on
+                            for i=201:250
+                                 plot(B(cidx==i,1),B(cidx==i,2),'b.')
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on                              亚太地区大学生数学建模竞赛组委                       end 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会
+
+===== 2022_E PHYSICAL PAGE 35 =====
+                亚太地
+
+                       Team E apmcm2213503                                                        Page 32 of 32
+
+
+                        hold on
+                            for i=301:350
+                                 plot(B(cidx==i,1),B(cidx==i,2),'c.')                          亚太地区大学生数学建
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end
+                        hold on
+                            for i=401:450                                亚太地区大学生数学建模竞赛                                plot(B(cidx==i,1),B(cidx==i,2),'m.')
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end
+                        hold on                            for i=501:550                       亚太地区大学
+                                 plot(B(cidx==i,1),B(cidx==i,2),'y.')亚太地区大学生数学建模竞赛组委会Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end
+                        hold on
+                            for i=601:650
+                                 plot(B(cidx==i,1),B(cidx==i,2),'k.')      亚太地区大学生数学建模竞赛组委会
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end
+                        hold on
+                            for i=701:750            亚太地区大学生数学建模竞赛组委会                                 plot(B(cidx==i,1),B(cidx==i,2),'r.')
+                              Point(i)=sum(X(cidx==i,1));
+                             hold on
+                       end
+                        hold on                         plot(X_Cent,Y_Cent,'ko')  亚太地区大学生数学建模竞赛组委会建模竞赛组委会                 亚太地区大学生数学建模竞赛组委会                              亚太地区大学生数学建模竞赛组委 区大学生数学建模竞赛组委会          数学建模竞赛组委会                  组委会

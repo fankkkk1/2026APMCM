@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER_Q2_progress_relations",
+  "question_ids": [
+    "Q2"
+  ],
+  "figure_kind": "relationship",
+  "research_question": "How do gas flows and window volumes vary with oxygen progress?",
+  "supported_claim": "Descriptive paper display; interpretation and limits in caption",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "progress relationship",
+      "evidence_description": "CO2 vs C",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "progress relationship",
+      "evidence_description": "CO vs C",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "progress relationship",
+      "evidence_description": "G_CO2 vs C",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "progress relationship",
+      "evidence_description": "G_CO vs C",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/logs/repro/b_refinement_20261126_1011/gas_offline_v1/offline_signals.csv",
+      "sha256": "ba202a5dc4afc271045b11a82c5e880d19a4a440aba9609eb543e2f59ed399f0",
+      "source_reference": "Original study data or frozen experimental outputs",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded instrument scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_display",
+      "script": "competition/src/b/paper_figure_data.py",
+      "script_sha256": "1a62df589f20555d07abaaa9853ce7704a3a39259e2825f100beffd2bb54309e",
+      "parameters": {
+        "Q1_display_strides": [
+          5,
+          8
+        ],
+        "Q2_all_original_times": true,
+        "blind_candidates": "three full-training row-weighted H0"
+      },
+      "run_record": "competition/paper/first_draft_20261126/figure_data_run.json"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": "competition/src/b/plot_first_paper.m",
+    "script_sha256": "1862403ada1eaa3a643ddd1e846e1e50efda897952874c2a863f2ba93d73e007",
+    "inputs": [
+      "competition/logs/repro/b_refinement_20261126_1011/gas_offline_v1/offline_signals.csv"
+    ],
+    "run_record": "competition/paper/first_draft_20261126/matlab_figures_v3.log",
+    "target_width_mm": 160,
+    "target_height_mm": 126,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/first_draft_20261126/Q2_progress_relations.png",
+      "sha256": "5e86b5cbd8086ef3de3ad83cdd3dd94b4a2105ea61357001cfad6e937b4fb37a",
+      "pixels": [
+        1890,
+        1489
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/first_draft_20261126/Q2_progress_relations.svg",
+      "sha256": "a770afe7f8164c762fe1bea2959c716d58fce63c6767cea31ef837949d306ed7"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/first_draft_20261126/Q2_progress_relations.pdf",
+      "sha256": "27d811e1d203e746a58b1f49bbb992556cdf57f42b83eb511b0ee17d8454054a"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/first_draft_20261126/Q2_progress_relations.fig",
+      "sha256": "591c1376795e7b7f2389bf198b52292808e73c8ee567718b77ec49a5603cfcb0"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/first_draft_20261126/_qa/Q2_progress_relations_grayscale.png",
+      "sha256": "0d544c10d63d6bd5315039d84dc13c763442d69537d595dac3de9f7e158d76bf"
+    }
+  ],
+  "caption": {
+    "text": "Four oxygen-progress relationships for all nine labeled heats. The high-flow heat is orange and the other eight are gray. Curves retain their receiver-time ordering, including plateaus and the full questionable tails. High cumulative correlations partly reflect common progression and should not be read as independent causal evidence.",
+    "uncertainty_definition": "None; no calibrated intervals",
+    "sample_size_and_replication_unit": "Ten heat-specific surfaces, nine labeled heats or one blind heat as applicable",
+    "statistical_method": null
+  },
+  "manuscript_claims": [
+    {
+      "figure_number": 7,
+      "manuscript": "manuscript_v1.docx",
+      "embedded_width_cm": 16
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 clean-signal and cap peak truth unavailable",
+    "Q2 time axis is the receiving sensor clock",
+    "Blind model spread is not a prediction interval"
+  ],
+  "reviews": {
+    "data_consistency": "PASS for saved data selection; Q1 cleaning independently checked in qa/P1_figure_data.json",
+    "automated_precheck": "PASS at MATLAB export; dense-surface vector-output performance warning recorded separately",
+    "final_size_visual": "PENDING",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final embedded-page visual acceptance pending"
+  ]
+}

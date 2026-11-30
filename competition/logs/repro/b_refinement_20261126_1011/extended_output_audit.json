@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "Saved output replay, no full model refits",
+  "prediction_replays": [
+    {
+      "run": "clock_expanded_v2",
+      "rows": 19234,
+      "score_records": 72,
+      "prediction_sha256": "a10953b98fa6a0c47b274a06aeaea90f9ccb3b255a6dce638df88cda47c8389c"
+    },
+    {
+      "run": "fusion_fixed_v1",
+      "rows": 193760,
+      "score_records": 576,
+      "prediction_sha256": "d823d403290314b6c5e2324fe5ab8ab570a85b8a99af300d5ffaf0b795334f32"
+    }
+  ],
+  "same_pooled_predictions_max_difference": {
+    "process2": 0.0,
+    "optical93": 0.0,
+    "fusion93_process2": 0.0
+  },
+  "clock_numeric_recheck": {
+    "same_selected_candidates": true,
+    "fits": 666,
+    "maximum_iterations_observed": 323
+  },
+  "Q1_saved_case_replay": {
+    "score_rows": 900,
+    "per_heat_rows": 240,
+    "lowrank_fits": 150,
+    "unconverged": 91
+  },
+  "blind_candidates_checked": 6,
+  "blind_oxygen_baselines_checked": 4,
+  "saturation_budget_replay": {
+    "checkpoint_rows": 18,
+    "twenty_iteration_scores_matched": 4,
+    "unconverged_at_300": 6,
+    "all_final_bounds_satisfied": true
+  },
+  "figures": [
+    {
+      "id": "B_REF_Q1",
+      "width_px": 2126,
+      "height_px": 1063,
+      "svg_raster_images": 0,
+      "pdf_pages": 1,
+      "actual_vector_width_mm": 180.26944444444445,
+      "actual_vector_height_mm": 90.3111111111111,
+      "vector_canvas_tolerance": "One point due to MATLAB integer-point outer bounding box",
+      "sha256": "491eb5f3d03095bca0477c8a332d527c7a691495d04028487c25fcc22b276531"
+    },
+    {
+      "id": "B_REF_Q2",
+      "width_px": 2126,
+      "height_px": 1182,
+      "svg_raster_images": 0,
+      "pdf_pages": 1,
+      "actual_vector_width_mm": 180.26944444444445,
+      "actual_vector_height_mm": 100.18888888888888,
+      "vector_canvas_tolerance": "One point due to MATLAB integer-point outer bounding box",
+      "sha256": "6c93c24c8bb05b35c0733df5c19821bd56acd6c7912d20ae4b7bc7a754ed6f41"
+    },
+    {
+      "id": "B_REF_Q3",
+      "width_px": 2126,
+      "height_px": 1182,
+      "svg_raster_images": 0,
+      "pdf_pages": 1,
+      "actual_vector_width_mm": 180.26944444444445,
+      "actual_vector_height_mm": 100.18888888888888,
+      "vector_canvas_tolerance": "One point due to MATLAB integer-point outer bounding box",
+      "sha256": "ab6bfef1351d7d24b3f6d372d980cb2c7458193aac3e96d1d50c8aa06eed4969"
+    }
+  ]
+}

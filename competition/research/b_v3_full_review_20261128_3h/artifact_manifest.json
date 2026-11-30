@@ -1,0 +1,495 @@
+{
+  "created_beijing": "2026-11-28T12:47:15.960341+08:00",
+  "files": [
+    {
+      "path": "checks\\branch_recovery_contract.json",
+      "bytes": 2494,
+      "sha256": "8a5cd6e8364b587fa9757c0cd2e326edfcc64b6566c7e0893f103b8ea5b2dac5"
+    },
+    {
+      "path": "checks\\clock_expanded_v2_independent_macro.csv",
+      "bytes": 432,
+      "sha256": "71990b77ed5ee57f0fc9f701402ed1693a9775872a63544c6ff13b7bfd8f3b75"
+    },
+    {
+      "path": "checks\\clock_expanded_v2_independent_per_heat.csv",
+      "bytes": 4180,
+      "sha256": "0f9448c7d77fbbd06ff5504b46bb8f477337a921e3569a76f9cd3c0cb538fa8f"
+    },
+    {
+      "path": "checks\\coherent_variation_wording_note.json",
+      "bytes": 3068,
+      "sha256": "74ab89413978552c03a42df8769a8b215c112f534731e7c1c689ea6e1b49a3ec"
+    },
+    {
+      "path": "checks\\delivered_oxygen_settings.json",
+      "bytes": 1671,
+      "sha256": "41bbfbef7017b3b1a12ea1a758e4d937a3caa9dd54fc71b7ca0824a88b76a59e"
+    },
+    {
+      "path": "checks\\english_argument_review.json",
+      "bytes": 10648,
+      "sha256": "5bb021d8202ce471d1035e724481ac43230dffc37eb02d2a879814693cdbab80"
+    },
+    {
+      "path": "checks\\environment_module_imports.log",
+      "bytes": 187,
+      "sha256": "89239898b57a6d5b4c911063ba4ff82158ff61d6ffbeabb241cc41eb61fd842a"
+    },
+    {
+      "path": "checks\\events_and_execution_receipt.json",
+      "bytes": 835,
+      "sha256": "d2def165d86f5bbb26faf1d51a843dc612f017c14e1091d8126caa669f5159c5"
+    },
+    {
+      "path": "checks\\existing_component_horizon_study_binding.json",
+      "bytes": 918,
+      "sha256": "9ab544912fe838bd398a73e1e0d0c987c04ab1223db5d285602c8f6b5632a550"
+    },
+    {
+      "path": "checks\\existing_flow_guard_contract.json",
+      "bytes": 2790,
+      "sha256": "8ba1a6cb4f6b6115b437d203ec5c586a59b48be8e2bb00fce9a4d9750c7f9ac4"
+    },
+    {
+      "path": "checks\\existing_flow_guard_macro.csv",
+      "bytes": 205,
+      "sha256": "661c147fd589f60c03d8f0d3644e46bd741b8719842118a156b23f346320a1df"
+    },
+    {
+      "path": "checks\\existing_flow_guard_per_heat.csv",
+      "bytes": 1807,
+      "sha256": "a3a468b269e827d7979ecabee8f4ab196ca361ff594e1ac27ea76e1aaef9fee7"
+    },
+    {
+      "path": "checks\\final_report_quality_review.json",
+      "bytes": 12950,
+      "sha256": "774ef3488904dccc4e0427ad128c27e56ca228585d0ea85c13742f4755003b69"
+    },
+    {
+      "path": "checks\\fixed_prediction_weight_grid_macro.csv",
+      "bytes": 1799,
+      "sha256": "2e7e56cfc52f4bf72cfd70d5c5379670cc84b0e1f1021b9370fe273c77e4aa4f"
+    },
+    {
+      "path": "checks\\fixed_prediction_weight_grid_per_heat.csv",
+      "bytes": 23201,
+      "sha256": "cd44176208b25f5efeecdf306db40fa6ba6a3d9259054abaa0a8524574846535"
+    },
+    {
+      "path": "checks\\frozen_scoring_sensitivity_contract.json",
+      "bytes": 503,
+      "sha256": "9723d1111c33e2e64f4c6c32153be8e1ef5233a3aadb518d50e9dcc4d87f7882"
+    },
+    {
+      "path": "checks\\frozen_scoring_sensitivity_macro.csv",
+      "bytes": 740,
+      "sha256": "75ed23c6cae4d47dc1aa33b75a8ada716b7b0aa9e521016040969b5920110190"
+    },
+    {
+      "path": "checks\\frozen_scoring_sensitivity_per_heat.csv",
+      "bytes": 9749,
+      "sha256": "cbde24e8a00d9c470fe2b3a15ceffce17aacb8886848747f789806ef85aa6e07"
+    },
+    {
+      "path": "checks\\fusion_fixed_v1_independent_macro.csv",
+      "bytes": 974,
+      "sha256": "68fb0d789e315a4b4ccad558b5e89bf2c0d46381a8aa7bd7a44c9dbdd63c96ae"
+    },
+    {
+      "path": "checks\\fusion_fixed_v1_independent_per_heat.csv",
+      "bytes": 9811,
+      "sha256": "54ec736f02c5a317cb087fcde1ba12ee7c0d69b662ed9552e2d55916241544c0"
+    },
+    {
+      "path": "checks\\independent_numeric_summary.json",
+      "bytes": 469,
+      "sha256": "4ac52c6037cef9fa51cbfbda024465d089d01140fe61aed1310210c866e0a0fd"
+    },
+    {
+      "path": "checks\\independent_relation_summary.json",
+      "bytes": 1632,
+      "sha256": "8ec69e5a76d2d342fe110400df9a3d88bedc3b8076ebd6d0014109ef3bd54742"
+    },
+    {
+      "path": "checks\\independent_review_pass1.json",
+      "bytes": 13780,
+      "sha256": "b078c40ed85a28b81720ccd09a9c5a0dd8d4c10d780a7c9afed8633b9bce8cce"
+    },
+    {
+      "path": "checks\\independent_review_pass2.json",
+      "bytes": 25794,
+      "sha256": "1d06a302237be530669af0bb2b12433533cb57a170f2411c908922b61a6068f4"
+    },
+    {
+      "path": "checks\\narrative_locator_correction.json",
+      "bytes": 813,
+      "sha256": "7e1a8a9dde53e592206b61ab38f1d9d75a0ad5e730184e3e82c3aa5dc0b297d8"
+    },
+    {
+      "path": "checks\\narrative_word_scan.json",
+      "bytes": 1279,
+      "sha256": "531ee9d0289681563c35e540a1d1d4218c133018ebd1ae3ee33b155a1abf635a"
+    },
+    {
+      "path": "checks\\onset_independent_events.csv",
+      "bytes": 2704,
+      "sha256": "a4a0acde3d9b997c876166a3c21d7e0c18109327827e407a95fa905d91543dcb"
+    },
+    {
+      "path": "checks\\onset_independent_macro.csv",
+      "bytes": 1328,
+      "sha256": "a95a06e274af3efec2cdc0d0bdeb01a9da51d5d02698fd673c59fcec518414f6"
+    },
+    {
+      "path": "checks\\onset_independent_predictions.csv",
+      "bytes": 18117,
+      "sha256": "45b132c973d65332fb9f284fe1146d9688edf2975159bee6bb944eec96ecc040"
+    },
+    {
+      "path": "checks\\optical_quality_all_point_metrics.csv",
+      "bytes": 30194,
+      "sha256": "ce9bb28556a8aa3397adf6f13430704ef5c30f4f7b9b608cec0b204996e9987e"
+    },
+    {
+      "path": "checks\\optical_quality_frame_states.csv",
+      "bytes": 715431,
+      "sha256": "7dda1a5268804b2df330dede8296ea78ac5dac17932dc34b437691f52537c4ae"
+    },
+    {
+      "path": "checks\\optical_quality_paired_rmse_macro.csv",
+      "bytes": 2257,
+      "sha256": "eda272a27b35e41b0735aae29916df517f55e69bcd261850fc2561596112f4c9"
+    },
+    {
+      "path": "checks\\optical_quality_paired_rmse_per_heat.csv",
+      "bytes": 17127,
+      "sha256": "e3338ff0e66727941340c06359ed280fe0b13a5ea31f28d6146cb272399e337b"
+    },
+    {
+      "path": "checks\\optical_quality_stratification_contract.json",
+      "bytes": 1160,
+      "sha256": "10ce079f52da522b1d9498d3eaa4e90572744fd739fc178aeba0971f962732ce"
+    },
+    {
+      "path": "checks\\oxygen_independent_solver.json",
+      "bytes": 11479,
+      "sha256": "d1dec9d4cd301a3ef0b7ae739b5c2a20394256ffef4634419ce5a65877c5d8e1"
+    },
+    {
+      "path": "checks\\phase_alternative_contract.json",
+      "bytes": 575,
+      "sha256": "31db4b9472ee363b8e756b4c6a3b667184113a5f7b01c0f9f9947d484e9e60fa"
+    },
+    {
+      "path": "checks\\phase_component_metrics_macro.csv",
+      "bytes": 8691,
+      "sha256": "c09fbe4c52ddbd0fc2e5bd9f2f0008b1506521cbba20d5eda4c1e946f527e2b8"
+    },
+    {
+      "path": "checks\\phase_component_metrics_per_heat.csv",
+      "bytes": 89031,
+      "sha256": "3ea348ebb6055e24e0234d44c30c7ebad6a843d32befa146aec704016e59caf7"
+    },
+    {
+      "path": "checks\\phase_paired_sensitivity.csv",
+      "bytes": 16377,
+      "sha256": "fc9769e948ce741bbc165de14e4fbd1964a70250f2de6c5742c529535f4f5ed4"
+    },
+    {
+      "path": "checks\\phase_paired_sensitivity_macro.csv",
+      "bytes": 1668,
+      "sha256": "ab89bed57d069d13a712fe63aa7f24bf95e7c63814ba93aec5c3e7ce474e5084"
+    },
+    {
+      "path": "checks\\pls_and_expert_score_receipt.json",
+      "bytes": 960,
+      "sha256": "f16c9fe332a8cc76ca217633f92480829ccc629bb16e9172fa97a1dff67692e1"
+    },
+    {
+      "path": "checks\\q1_ridge_conditioning.csv",
+      "bytes": 12443,
+      "sha256": "590f6fc87aa58e751dc81060416d17d2e872275629b14dbfe085d2d8125645b2"
+    },
+    {
+      "path": "checks\\q1_ridge_independent_cases.csv",
+      "bytes": 151351,
+      "sha256": "8d330beddd7063b0ce94396e1e729dbf706de6ec2857ad505c93a1328403fca7"
+    },
+    {
+      "path": "checks\\q1_ridge_independent_macro.csv",
+      "bytes": 612,
+      "sha256": "96f354a1a7aca5f24d6ff1a0ab44439a3bec890805b0210036b89b492f82dbda"
+    },
+    {
+      "path": "checks\\q1_ridge_independent_receipt.json",
+      "bytes": 881,
+      "sha256": "8d0c48db6452075143842fccdee5e8c738c4a15e37998ee93a31fea0dc9fa324"
+    },
+    {
+      "path": "checks\\q1_saved_array_audit.json",
+      "bytes": 5145,
+      "sha256": "d408ebd72021f9dff73bb9406aadc942b4878742411c4958626ba15c87c07bfa"
+    },
+    {
+      "path": "checks\\q2_independent_positive_integrals.json",
+      "bytes": 8992,
+      "sha256": "1eedebd99e6548d4aaec92022a5534dfa593a6a3ec5de53faf2e7bf3a63547b2"
+    },
+    {
+      "path": "checks\\q2_oxygen_objective_and_KKT.json",
+      "bytes": 6742,
+      "sha256": "a9fde980fd104f4149336731216b57100458383df976bbd51fe8456d461b92d0"
+    },
+    {
+      "path": "checks\\q3_independent_metrics.json",
+      "bytes": 74177,
+      "sha256": "d39200e2e1971275d6c53b85cd9f300e7d8c5eb7705ccd12995ee96d6b01f749"
+    },
+    {
+      "path": "checks\\recovered_branch_error_algebra.csv",
+      "bytes": 8076,
+      "sha256": "a24e814ba67f90b87e96d991e18c4136ebe1738a2f20e37cf93ce232ad742f64"
+    },
+    {
+      "path": "checks\\recovered_branch_macro.csv",
+      "bytes": 1136,
+      "sha256": "b60bb896c38c3c6215c57e6720684bfcc9d5c0051792178567636cf9e0ddd790"
+    },
+    {
+      "path": "checks\\recovered_branch_per_heat.csv",
+      "bytes": 14354,
+      "sha256": "821fa0e933aad27a7c125ab108109f628f7719b4e5d5334dafc5c79306c73523"
+    },
+    {
+      "path": "checks\\recovered_branch_predictions.csv",
+      "bytes": 4462252,
+      "sha256": "fccf99326be03283359bad9f32941817693e96ce78be26a1b33dc8e151ef3051"
+    },
+    {
+      "path": "checks\\reference_source_weight_summary.csv",
+      "bytes": 1904,
+      "sha256": "f2b5d12bd8b8d951d4a96a1f7d52763b0ff3349c4b73ffc97ef6cd3c94d81aca"
+    },
+    {
+      "path": "checks\\remaining_q3_control_metrics_macro.csv",
+      "bytes": 6315,
+      "sha256": "a4447eacd8d055e3b0dbb0cd72a1632fd1ed570962b8c04b0d5be7d973d8c092"
+    },
+    {
+      "path": "checks\\remaining_q3_control_metrics_per_heat.csv",
+      "bytes": 56381,
+      "sha256": "0c8a74778ae43e805ece96e63d11e548c290b6038beeec1bb697b5748ee50c3e"
+    },
+    {
+      "path": "checks\\remaining_q3_controls_receipt.json",
+      "bytes": 1540,
+      "sha256": "014fa699d91b8c7217b88896a620301bb2db8548c081524a5fde42bef2d90c18"
+    },
+    {
+      "path": "checks\\report_post_QC_delta.json",
+      "bytes": 2996,
+      "sha256": "e8a8e2461bc2389a4fe7c17d9bbe39ef1845b1136bb362dde9dcde4b83161898"
+    },
+    {
+      "path": "checks\\safe_execution_map.json",
+      "bytes": 5120,
+      "sha256": "866de68a2712cf11a90d6d05e680b0ecdf5150399c2aff03472690707cdae172"
+    },
+    {
+      "path": "checks\\source_entrypoint_inventory.json",
+      "bytes": 69274,
+      "sha256": "a31b8d07eb47c3b88b6f4b3f51985c145b43ff981a15e9fe03e4cd9362af5a67"
+    },
+    {
+      "path": "evidence\\main_paper_pages.txt",
+      "bytes": 57473,
+      "sha256": "c5f982254a85b97ec474cdcf13805dbf82237e20f9b0aa45eb2f2f511c685171"
+    },
+    {
+      "path": "evidence\\narrative_paragraphs.json",
+      "bytes": 82576,
+      "sha256": "de36a43b47b9f9f6a270167fc754516263f94111bbf6c730948277c57b68f845"
+    },
+    {
+      "path": "evidence\\narrative_paragraphs_v2.json",
+      "bytes": 127556,
+      "sha256": "189aa3b804c22965117206a8d1b7754a2261be00df04674bdd372f226ed36eab"
+    },
+    {
+      "path": "evidence\\pdf_pages.json",
+      "bytes": 547474,
+      "sha256": "542011f59ac7aec0e4c7b92905854b25c172ae46cd632187d6cfe04a1444a031"
+    },
+    {
+      "path": "evidence\\report_post_QC_clarifications.diff",
+      "bytes": 5642,
+      "sha256": "309597832d6df6357e177cabf68864a03d1822fb1239c859f3742680cfdc4936"
+    },
+    {
+      "path": "evidence\\report_reviewed_snapshot.md",
+      "bytes": 35835,
+      "sha256": "c762417455175a9f8fcd9b367915b22e53ceec14ee4ee7a3f617916ebb547ec7"
+    },
+    {
+      "path": "notes\\issue_register_draft.json",
+      "bytes": 16363,
+      "sha256": "c6ebe3753418ebec453810470f487707f1ba86510a810666bd65f31939b70966"
+    },
+    {
+      "path": "notes\\task_coverage_and_scope.md",
+      "bytes": 2950,
+      "sha256": "236890e4b2ff2890e4044308b150bb69ade4fcbd0d4f94939078d836033d1822"
+    },
+    {
+      "path": "sources\\10.1038_s41598-023-41751-9_crossref.json",
+      "bytes": 17385,
+      "sha256": "c9790d1fd57326161f0ded3e00015716d0e41a2f809357d320c01dc8f9f7e39a"
+    },
+    {
+      "path": "sources\\10.1038_s41598-023-41751-9_publisher.html",
+      "bytes": 345514,
+      "sha256": "4b8b20a9923a8ea33e1686d9e89e4d9819286a006f37c3b8a780cd097ee66147"
+    },
+    {
+      "path": "sources\\10.1177_03019233241273473_crossref.json",
+      "bytes": 10377,
+      "sha256": "70d297e02a3d65f16f93b6829313590d2d79c9fd97b5558bb50f6a4275d16a1d"
+    },
+    {
+      "path": "sources\\10.1177_03019233251382772_crossref.json",
+      "bytes": 16917,
+      "sha256": "599ec097c8eaca42ef11aae65f9a7ad049e9597d472a4f26c6542be71795551d"
+    },
+    {
+      "path": "sources\\10.3390_app16063059_crossref.json",
+      "bytes": 16600,
+      "sha256": "df7681276de014158cc2922959398e60b919496a89302c99bbe5f29ba790b8ab"
+    },
+    {
+      "path": "sources\\domain_citation_metadata.json",
+      "bytes": 3528,
+      "sha256": "edec9b60ec2123fbc05316a08cee58e57d15beb492738dd548843908bcaa62f3"
+    },
+    {
+      "path": "sources\\hybrid_search.json",
+      "bytes": 18415,
+      "sha256": "7ce5972931ebc4ed41327ed9c3977bf3bc18eeae8de5e7d453d83387eb460e5b"
+    },
+    {
+      "path": "sources\\primary_literature_registry.json",
+      "bytes": 13833,
+      "sha256": "3e05dd2b50bbfc41ea1601ffe8db058d48e5d9ec93f3d912d503956bb97e20b7"
+    },
+    {
+      "path": "sources\\reading_scope.json",
+      "bytes": 2675,
+      "sha256": "0e448dc629677560938124e178c8ea8363beecfbc4cf37f5863fb459db7e7a95"
+    },
+    {
+      "path": "sources\\scirep_2023_primary_text.json",
+      "bytes": 49221,
+      "sha256": "4fecdcc4bf20c9859b77bb6a00a51fca368c128cbd89931b5a5de21b62241aca"
+    },
+    {
+      "path": "src\\audit_events_and_execution.py",
+      "bytes": 8385,
+      "sha256": "9ef34e413df5e6ac282fbdd6deed33f069979f85b3c36e69097ee5bb559a8b49"
+    },
+    {
+      "path": "src\\audit_numeric_contracts.py",
+      "bytes": 10493,
+      "sha256": "836d55568933fb9d8155f8bc0909df8001f64672a3377b15ceb39fb14436b569"
+    },
+    {
+      "path": "src\\audit_optical_quality_support.py",
+      "bytes": 4532,
+      "sha256": "0b4e04c7cb6b012ee7febca5cdc5445eca1768f49cb9fc634ad28cfe8790150c"
+    },
+    {
+      "path": "src\\audit_oxygen_solver_accuracy.py",
+      "bytes": 5243,
+      "sha256": "36bc77759009abd631cab930d9dfd49135313dcae5f5db0228a85898008e88e9"
+    },
+    {
+      "path": "src\\audit_phase_alternatives.py",
+      "bytes": 2909,
+      "sha256": "b3873bda65a6e2805727f2095985eb305159ddb10d40c964d9027b097da040f9"
+    },
+    {
+      "path": "src\\audit_pls_and_experts.py",
+      "bytes": 3124,
+      "sha256": "435da6674c4e250b0bc308e52911824f11e7f53a525077165a61533f2e03dca9"
+    },
+    {
+      "path": "src\\audit_q1_ridge_independent.py",
+      "bytes": 6154,
+      "sha256": "a2d6677c133dd1a969c3662a610c68a67e9d2bd605f92c0503486495406e81e8"
+    },
+    {
+      "path": "src\\audit_q1_saved_arrays.py",
+      "bytes": 11362,
+      "sha256": "08c004212bc9880617ab9dfb0ed81770cadd902c10ee6fb181effe30f48e4e8a"
+    },
+    {
+      "path": "src\\audit_remaining_q3_controls.py",
+      "bytes": 5882,
+      "sha256": "9db947a111eb999637262d778559068152b3f25e8effb16ab8ae37668e0384e9"
+    },
+    {
+      "path": "src\\audit_sensitivity_and_sources.py",
+      "bytes": 6359,
+      "sha256": "f28699abef070152b253957c63dc968748a585e37f87914db489cb8bc34bb468"
+    },
+    {
+      "path": "src\\bind_report_clarifications.py",
+      "bytes": 3883,
+      "sha256": "b9ea2eae4f88b39b2fc6ace99709804f3adf416ded6dbdcd71a310441e4d89ab"
+    },
+    {
+      "path": "src\\build_review_locator.py",
+      "bytes": 2467,
+      "sha256": "3bf8fb0f94a6016d0253326d2a6848ac58b2e1a87e2755c0e3af2db31c71ee9f"
+    },
+    {
+      "path": "src\\close_review.py",
+      "bytes": 6499,
+      "sha256": "a3202731a9b575b9f1f13339936e3f3a15950c44e86e91dafee6813ac4070aca"
+    },
+    {
+      "path": "src\\fetch_primary_literature.py",
+      "bytes": 3828,
+      "sha256": "864792fc13bb548f0fe236366383501bd46c82221118400ec53fac2abd3e4f82"
+    },
+    {
+      "path": "src\\recover_frozen_branches.py",
+      "bytes": 9510,
+      "sha256": "8f1e462828401cc86538182bd6a082b8063244b96eb08f54c57bc3702592a0bc"
+    },
+    {
+      "path": "src\\rescore_existing_flow_guard.py",
+      "bytes": 2869,
+      "sha256": "7283b0fb0b8ba0c5c2a02c35a5980b5fe7580698dea9ea9f1a6f20e6aa2cdac8"
+    },
+    {
+      "path": "src\\update_review_register.py",
+      "bytes": 13718,
+      "sha256": "76f1744f01bf8e5d6e38b30ac7e4f44c013ddcd0e29133d485014755cc3cefbb"
+    },
+    {
+      "path": "下一版修改执行单.md",
+      "bytes": 3189,
+      "sha256": "c376b595e8a37d35c260cd5e41052fd27fd3ce5c99de5566223e7b6ef5fc3d5c"
+    },
+    {
+      "path": "后续方案验证设计.md",
+      "bytes": 5288,
+      "sha256": "63ffa9fb3cb9cde12a846d28f1336043a6f642ba82648f497d8ff5b936759daa"
+    },
+    {
+      "path": "第三版全文审阅与提升建议.md",
+      "bytes": 35992,
+      "sha256": "57bb4ca83cdb72f422a10f6ca6bd95139eb606b9c8fa12c7b319c9b2f9e7fa02"
+    }
+  ]
+}

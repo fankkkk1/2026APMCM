@@ -1,0 +1,148 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewed_at_utc": "2026-11-26T12:56:26.110659+00:00",
+  "seconds": 1.6816719000053126,
+  "measurement": {
+    "heats": 10,
+    "wavelength_rows": 20470,
+    "unique_axes": 2,
+    "axis_ranges": [
+      {
+        "first": 340.535,
+        "last": 1027.963,
+        "step_min": 0.2849999999998545,
+        "step_max": 0.37700000000000955
+      },
+      {
+        "first": 339.39,
+        "last": 1023.303,
+        "step_min": 0.28499999999996817,
+        "step_max": 0.37400000000002365
+      }
+    ],
+    "cap_nodes": 14805,
+    "broad_frame_threshold_channels": 205,
+    "broad_frames": 25,
+    "capped_nodes_in_broad_frames": 12767,
+    "broad_share_of_all_cap_nodes": 0.8623438027693346,
+    "scope": "Exact supplied nonuniform axes and recorded cap values; no calibration/hardware/censoring-cause proof"
+  },
+  "onset": {
+    "actual_independent_event_rows": 150,
+    "actual_independent_prediction_rows": 450,
+    "macro_rows": 45,
+    "early_flow_origins": [
+      5,
+      10,
+      15
+    ],
+    "thresholds": [
+      0.5,
+      1,
+      2,
+      3,
+      5
+    ],
+    "models": [
+      "constant",
+      "progress",
+      "offset_progress"
+    ],
+    "independent_fit_method": "Closed-form1D and enumerated2D nonnegative least-squares candidates; centered-covariance early slopes. Raw target onset is firstCO2threshold crossing.",
+    "source_fits": "Each prediction trained on the other nine heats only",
+    "scope": "Fixed-origin developmental onset prediction, not physical transport identification"
+  },
+  "inherited": {
+    "byte_identical_copies": 4,
+    "local_trend_pairs": 20,
+    "maximum_tau_change_s": 70.0,
+    "gain_sign_changed_pairs": 7,
+    "saturation_budget_rows": 18,
+    "saturation_cases": 6,
+    "saturation_budgets": [
+      20,
+      100,
+      300
+    ],
+    "saturation_actual_reruns_in_this_QA": 0,
+    "all300_not_converged": true,
+    "natural_model_peak_growth": [
+      {
+        "heat": "6C02057",
+        "peak20": 103024.47664342483,
+        "peak100": 185332.62606119635,
+        "peak300": 393480.3050778425,
+        "converged300": false,
+        "quantity": "Inherited model maximum, not observed/verified latent true peak"
+      },
+      {
+        "heat": "6C02058",
+        "peak20": 147680.25874524857,
+        "peak100": 1557825.7211279,
+        "peak300": 2584169.4955694624,
+        "converged300": false,
+        "quantity": "Inherited model maximum, not observed/verified latent true peak"
+      }
+    ],
+    "misnamed_field": "clipped_only_relative_l2 is reconstruction error on artificially censored target nodes, not a clipped-only baseline. Natural truth is unknown/NA.",
+    "scope": "Copied frozen FOPDT, saturation budget and prelabel tables; no new FOPDT/saturation replication claimed"
+  },
+  "conditional_derivations": [
+    {
+      "section": 1,
+      "status": "PASS_CONDITIONAL",
+      "basis": "min(M+A,M)=M for all A>=0; finite isolated samples allow continuous nonnegative local tents of arbitrary height. Node lower bound does not imply interpolation-surface lower bound."
+    },
+    {
+      "section": 2,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Missing factor rows are unconstrained by observed rows; if observed rank>r exact preservation is infeasible. Linear W distributes across the retained-row SVD factor product; clipping/observed-node restoration can raise complete rank."
+    },
+    {
+      "section": 3,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Nonnegative B-spline basis and coefficients imply q>=0. A triangular pulse of area dC and peakA has width2*dC/A; asA grows its support fits inside an observation interval without changing cumulative endpoints."
+    },
+    {
+      "section": 4,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Inverse progress identity integrates q=dCa/dt; constant positive q gives delay=tau0+k/q. Requires the same cumulative curve/derivative, available history and stated generalized inverse; raw-counter clock is not automatically identical to a smoothed-q clock."
+    },
+    {
+      "section": 5,
+      "status": "PASS_CONDITIONAL",
+      "basis": "For kprime=k+delta and Fprime(z)=F(z+delta), substitution yields identical output on common feasible support. Translation-closed free response assumption and optical-model non-extension are explicit."
+    },
+    {
+      "section": 6,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Transfer ratio phase is -w*tau-atan(w*Tg)+atan(w*Tf). Advancing target byH adds+w*H, yielding low-frequencyH=tau+Tg-Tf; no nonlinear-regression optimum theorem is claimed."
+    },
+    {
+      "section": 7,
+      "status": "PASS_CONDITIONAL",
+      "basis": "Chain rule gives dG/dC=g/q whereq>0 and inverse is meaningful. Uniform[0,1] moment calculation yieldscorr(t,t²)=sqrt(15)/4. Full-period sine has zero integral but RMS|A|/sqrt2."
+    },
+    {
+      "section": 8,
+      "status": "PASS_SCOPE",
+      "basis": "Recorded changes, independent units, nested selection, historical one-heat frozen scores and new-method developmental status remain distinct."
+    },
+    {
+      "section": 9,
+      "status": "PASS_SCOPE",
+      "basis": "Uses problem-definedm³/s gas andm³ oxygen units; missing physical balance/calibration variables and lack of validated control performance are explicit."
+    }
+  ],
+  "constructed_checks": {
+    "projection_identity_max_error": 1.3322676295501878e-15,
+    "uniform_t_t2_correlation": 0.9682458365518544
+  },
+  "boundaries": [
+    "Useq=dCa/dt from the same clock cumulative curve for the integral identity; do not substitute a separately smoothedq without declaring a model change.",
+    "Inherited fields/iterations are not new empirical runs; observed bounds and numerical convergence are not latent-truth validation.",
+    "No new independent test set; all new ten-heat methods are developmental."
+  ],
+  "scope": "Measurement-domain/context and clarification component only; no new figures, final report, fullD or overallP2 accepted."
+}

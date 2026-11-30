@@ -1,0 +1,38 @@
+{
+  "scope": "development ablations after observed-block and baseline findings; not untouched final test",
+  "filter_time_constants_s": [
+    0,
+    5,
+    15
+  ],
+  "filter": "causal exponential average of per-row log spectrum; initialized from first available row",
+  "features": "same instantaneous shape/mean/spread/current saturation representation for all three filter variants",
+  "PLS_component_grid": [
+    4,
+    8,
+    12
+  ],
+  "inner_cv": "3 training-heat folds",
+  "outer_cv": "9 held-out heats",
+  "horizons_s": [
+    0,
+    20
+  ],
+  "label_smoothing": false,
+  "warmup": "initial filter transient retained in primary full-window scores",
+  "HGB_inputs": [
+    "5s optical PLS scores",
+    "current/past oxygen and clock only",
+    "5s optical PLS scores plus oxygen/clock"
+  ],
+  "HGB_parameters": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "extra_information_declared": true,
+  "code_sha256": "cd069b40cb2ac00525bcda5919396aee478d0b042922af1a631378f48fa8dfed"
+}

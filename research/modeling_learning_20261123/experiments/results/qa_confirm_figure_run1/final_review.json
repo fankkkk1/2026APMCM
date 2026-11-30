@@ -1,0 +1,36 @@
+{
+  "status": "PASS_WITH_P2_NOTES",
+  "not_competition_evidence": true,
+  "native_fig_artist_rows_match_csv_and_source": true,
+  "manual_visual_review": {
+    "color_preview": "Read supplied 681x333 approx 96dpi image: all three panels, axes, title and legend readable; no clipping or text collision observed.",
+    "grayscale_preview": "Read downsampled existing grayscale export at same 681x333 size; marker and line-style identities retained.",
+    "limitation": "Near-nominal methods overlap at their actual data positions; the overview does not support precise method separation by eye. Source table and pointwise intervals remain available.",
+    "manuscript_embedding": "not_applicable: learning figure has no formal manuscript position",
+    "SVG_text": "Outlined paths; not editable SVG text; native FIG text objects independently loaded."
+  },
+  "P0": [],
+  "P1": [],
+  "P2": [
+    {
+      "kind": "pending_record_completion",
+      "file": "figures/coverage_v2/L001.figure_record.json",
+      "detail": "At audit time export list empty, MATLAB version/font fields unset and review states not_checked. Fill with actual export hashes and audit evidence before claiming record completion."
+    },
+    {
+      "kind": "optional_scope_clarification",
+      "file": "评价与降维方法学习.md",
+      "detail": "First perfectly consistent positive reciprocal matrix has ratio 198. Algebra is correct; if teaching the usual bounded 1-9 AHP judgment scale, explicitly distinguish this unrestricted matrix example or choose a bounded example."
+    }
+  ],
+  "audit_script_note": "Initial native FIG audit failed on MATLAB normalized marker aliases square/diamond; only independent audit script was fixed; failed log retained. Retry exit 0.",
+  "duration_certification": false,
+  "evidence_sha256": {
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_confirm_figure_run1\\audit.json": "e27f4f4f7ebbe0fd128d7faf5f8391fd6beb1f578710a9ba2f6527cc0e5748b4",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_confirm_figure_run1\\native_fig_audit.json": "fa1b8ee4757dde8e7a9c544f3e13d3b267176928bf79ffd84e28a90aa005f991",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_confirm_figure_run1\\source_diff.txt": "c0aa06b1a66bfa089d2274721f757502e888aeef5137e197455bbc4e95573570",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_confirm_figure_run1\\independent_audit.py": "94190d534adf3d8e6b538c1af7697379c6e9746fd85c68f139b1e7795c685931",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_confirm_figure_run1\\audit_native_figure.m": "8a0c28063b37360a279e6550073293c364b9d1b88c88ecd2469e8d34e5b13d51",
+    "research\\modeling_learning_20261123\\experiments\\results\\qa_confirm_figure_run1\\grayscale_96dpi.png": "da8dd9bf74bb2844c09c854a2b5e90932113818038a9e12271ec425b715ab8b7"
+  }
+}

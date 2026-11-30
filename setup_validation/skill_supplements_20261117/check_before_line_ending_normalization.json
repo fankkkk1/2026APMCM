@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-11-17T23:04:04.363636+08:00",
+  "interpreter": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+  "scope": "Pinned file integrity, skill metadata, licenses, and Python CLI help.",
+  "skills": [
+    {
+      "name": "scientific-critical-thinking",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\SKILL.md"
+    },
+    {
+      "name": "scientific-brainstorming",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\SKILL.md"
+    },
+    {
+      "name": "matlab-solve-optimization",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\SKILL.md"
+    },
+    {
+      "name": "matlab-use-symbolic-math",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\SKILL.md"
+    },
+    {
+      "name": "matlab-read-documentation",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation",
+      "status": "FAIL",
+      "error": "AssertionError: C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation\\SKILL.md"
+    }
+  ],
+  "helper_checks": [
+    {
+      "script": "session_scaffold.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "validate_register.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "script": "evaluate_matrix.py",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ],
+  "matlab_mcp": "Not installed; native MATLAB -batch smoke tests are recorded separately.",
+  "status": "FAIL"
+}

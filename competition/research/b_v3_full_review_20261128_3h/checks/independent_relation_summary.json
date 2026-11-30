@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "input_sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c",
+  "pearson_ranges": [
+    {
+      "variable": "G_co2_m3",
+      "min": 0.9916799633197712,
+      "max": 0.9986514776415151
+    },
+    {
+      "variable": "G_co_m3",
+      "min": 0.9575145751288072,
+      "max": 0.9845865414423058
+    },
+    {
+      "variable": "co2_fit",
+      "min": -0.1994252859703227,
+      "max": 0.24892228185549783
+    },
+    {
+      "variable": "co_fit",
+      "min": 0.5373593666065334,
+      "max": 0.9296755415024417
+    }
+  ],
+  "CO_fraction_range": [
+    0.6380216412426388,
+    0.7267526813010424
+  ],
+  "fractions": [
+    {
+      "heat": "6B03205",
+      "CO_fraction": 0.7267526813010424
+    },
+    {
+      "heat": "6B03206",
+      "CO_fraction": 0.6380216412426388
+    },
+    {
+      "heat": "6B03270",
+      "CO_fraction": 0.6997909173099868
+    },
+    {
+      "heat": "6B03271",
+      "CO_fraction": 0.6383997894186342
+    },
+    {
+      "heat": "6C02057",
+      "CO_fraction": 0.69488266318631
+    },
+    {
+      "heat": "6C02058",
+      "CO_fraction": 0.7091330375481122
+    },
+    {
+      "heat": "6C02059",
+      "CO_fraction": 0.6724611182394751
+    },
+    {
+      "heat": "6C02060",
+      "CO_fraction": 0.702895025334085
+    },
+    {
+      "heat": "6C02107",
+      "CO_fraction": 0.6608292218447596
+    },
+    {
+      "heat": "6C02108",
+      "CO_fraction": 0.6509035205205879
+    }
+  ],
+  "scope": "Relationships among the saved fitted receiving-window curves, not a causal or material-balance validation."
+}

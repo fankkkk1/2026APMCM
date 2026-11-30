@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "not_competition_evidence": true,
+  "not_original_paper_reproduction": true,
+  "executed_at_utc": "2026-11-24T12:16:32.716232+00:00",
+  "source_sha256": "14f4ec8dc3fd1d9450dd8e4dfb8dd1d5868e06e5050464c94c5cc4d724ce732f",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3"
+  },
+  "checks": [
+    {
+      "id": "image_dtype",
+      "source": "2024_A physical29–30",
+      "wrapped_mse": 1.0,
+      "float_mse": 65025.0,
+      "wrapped_psnr_dB": 48.1308036086791,
+      "correct_psnr_dB": 0,
+      "lesson": "Cast before subtraction and squaring; cast afterwards is too late."
+    },
+    {
+      "id": "pandas_alignment",
+      "source": "2024_C physical34",
+      "input": {
+        "2019": 100.0,
+        "2020": 110.0,
+        "2021": 121.0
+      },
+      "flawed_index": [
+        2019,
+        2020,
+        2021
+      ],
+      "flawed_percent": [
+        null,
+        0.0,
+        null
+      ],
+      "correct_index": [
+        2020,
+        2021
+      ],
+      "correct_percent": [
+        10.000000000000009,
+        10.000000000000009
+      ],
+      "lesson": "iloc slices preserve labels; use explicit year/lag alignment."
+    },
+    {
+      "id": "startup_truth_table",
+      "source": "2025_D physical17 Eq27",
+      "truth_table": [
+        {
+          "previous": 0,
+          "current": 0,
+          "difference": 0,
+          "startup": 0,
+          "shutdown": 0,
+          "start_equals_difference_valid": true
+        },
+        {
+          "previous": 0,
+          "current": 1,
+          "difference": 1,
+          "startup": 1,
+          "shutdown": 0,
+          "start_equals_difference_valid": true
+        },
+        {
+          "previous": 1,
+          "current": 0,
+          "difference": -1,
+          "startup": 0,
+          "shutdown": 1,
+          "start_equals_difference_valid": false
+        },
+        {
+          "previous": 1,
+          "current": 1,
+          "difference": 0,
+          "startup": 0,
+          "shutdown": 0,
+          "start_equals_difference_valid": true
+        }
+      ],
+      "lesson": "Separate startup and shutdown indicators; check all four transitions."
+    },
+    {
+      "id": "squared_hinge_not_automatically_quadratic",
+      "source": "2025_D physical18–20",
+      "function": "max(0,x1+x2+x3-1)^2 on binary inputs",
+      "values": [
+        {
+          "bits": [
+            0,
+            0,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "bits": [
+            0,
+            0,
+            1
+          ],
+          "value": 0
+        },
+        {
+          "bits": [
+            0,
+            1,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "bits": [
+            0,
+            1,
+            1
+          ],
+          "value": 1
+        },
+        {
+          "bits": [
+            1,
+            0,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "bits": [
+            1,
+            0,
+            1
+          ],
+          "value": 1
+        },
+        {
+          "bits": [
+            1,
+            1,
+            0
+          ],
+          "value": 1
+        },
+        {
+          "bits": [
+            1,
+            1,
+            1
+          ],
+          "value": 4
+        }
+      ],
+      "third_mixed_difference": 1,
+      "lesson": "A squared hinge is not generally QUBO on the same bits; require an explicit auxiliary-variable reformulation and verify equivalence."
+    },
+    {
+      "id": "range_does_not_verify_field",
+      "source": "2023_B physical7,9",
+      "field_A": [
+        0.0,
+        1.0
+      ],
+      "field_B": [
+        1.0,
+        0.0
+      ],
+      "range_overlap": 1.0,
+      "pointwise_RMSE": 1.0,
+      "lesson": "Identical ranges can coexist with reversed spatial values; align coordinates and compare the field."
+    },
+    {
+      "id": "printed_arithmetic",
+      "source": "2023_B physical9 Eq6; source render checked",
+      "printed_LHS_exact": "16/15",
+      "printed_RHS_percent": "89.84%",
+      "LHS_percent": 106.66666666666667,
+      "scope": "Checks displayed arithmetic only; intended interval endpoints and underlying data are unknown."
+    },
+    {
+      "id": "algorithm_dispersion_not_prediction_interval",
+      "source": "2024_D physical27,30",
+      "listed_mean": "1324847/125",
+      "listed_SD": "14858/25",
+      "lower_half_width": "148579/250",
+      "upper_half_width": "148581/250",
+      "scope": "Arithmetic of supplied table only; does not derive or endorse a replacement95% interval from ten algorithm runs."
+    },
+    {
+      "id": "time_stretch_energy_condition",
+      "source": "2025_A physical19–23",
+      "synthetic_model": "One rest-to-rest joint; P=J*alpha*omega+P_idle, J=.05kg m2, P_idle=1W; signed inertial power",
+      "original_duration_s": 2,
+      "stretched_duration_s": 3,
+      "original_energy_J": "2",
+      "stretched_energy_J": "3",
+      "lesson": "Time scaling changes duration and idle cost; slower motion is not a universal energy-saving theorem.",
+      "scope": "Analytic counterexample to a universal slogan; not a reproduction or numeric rejection of the paper trajectory."
+    }
+  ],
+  "limits": [
+    "Only self-authored synthetic arrays, truth tables and exact arithmetic executed.",
+    "No downloaded/appendix code, original datasets, simulators or quantum services were run.",
+    "A demonstrated fragment risk does not establish that all published results used that fragment unchanged."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "not_competition_evidence": true,
+  "design": "normal random intercept with fixed equal cluster size",
+  "target": "unconditional marginal mean=0; independent unit=cluster",
+  "started_at_utc": "2026-11-23T12:33:36.532180+00:00",
+  "seed": 20261123,
+  "cluster_size": 20,
+  "nominal_coverage": 0.95,
+  "repetitions_requested_per_case": 20,
+  "bootstrap_resamples": 1999,
+  "bootstrap_batch": 128,
+  "groups": [
+    10,
+    30,
+    100
+  ],
+  "rho": [
+    0.0,
+    0.5,
+    0.9
+  ],
+  "max_seconds": 300.0,
+  "methods": [
+    "iid_row_percentile",
+    "cluster_percentile",
+    "group_mean_t",
+    "known_variance_normal"
+  ],
+  "script_sha256": "f9efe916a1b3d18209127ec9289891fbc9460f657fe81e73a67dc1fa839c682c",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "cases": []
+}

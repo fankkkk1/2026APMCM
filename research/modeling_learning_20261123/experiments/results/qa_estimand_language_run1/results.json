@@ -1,0 +1,67 @@
+{
+  "not_competition_evidence": true,
+  "status": "PASS",
+  "script_sha256": "1a9d574f86111490750b996a6b52fc42573288e09583c38ce11092d6797cf8a9",
+  "different_means": {
+    "group_sizes": [
+      1,
+      9
+    ],
+    "group_means": [
+      0,
+      10
+    ],
+    "equal_group_target": 5.0,
+    "individual_target": 9.0
+  },
+  "conditional_marginal_odds": {
+    "same_stratum_weights_in_both_groups": [
+      0.5,
+      0.5
+    ],
+    "baseline_probabilities": [
+      0.1,
+      0.8
+    ],
+    "comparison_probabilities": [
+      0.18181818181818182,
+      0.8888888888888888
+    ],
+    "within_stratum_or": [
+      2,
+      2
+    ],
+    "marginal_or_exact": "583/414",
+    "marginal_or": 1.4082125603864735,
+    "limit": "Probabilities define a constructed population; no real causal inference"
+  },
+  "lognormal_targets": {
+    "assumed_log_mean": 0,
+    "assumed_log_variance": 1,
+    "median": 1,
+    "mean": 1.6487212707001282,
+    "limit": "Known lognormal distribution only; not a universal inverse-transform correction"
+  },
+  "linear_gaussian_intervals": {
+    "n": 30,
+    "degrees_of_freedom": 28,
+    "x0": [
+      1.0,
+      0.5
+    ],
+    "estimated_mean": 2.040866650258508,
+    "estimated_noise_variance": 0.23022565504797812,
+    "leverage": 0.033333333333333326,
+    "mean_confidence_interval_95": [
+      1.861421174742934,
+      2.2203121257740825
+    ],
+    "new_independent_observation_prediction_interval_95": [
+      1.041756526611806,
+      3.0399767739052104
+    ],
+    "mean_half_width": 0.17944547551557433,
+    "prediction_half_width": 0.999110123646702,
+    "assumptions": "fixed full-rank design; iid normal homoskedastic errors; future observation independent with same variance; target x0 fixed"
+  }
+}

@@ -1,0 +1,211 @@
+MATLAB 26.2.0.3386108 (R2026b)
+
+HELP imagesc
+ imagesc - 使用缩放颜色显示图像
+
+    语法
+      imagesc(C)
+      imagesc(x,y,C)
+      imagesc('CData',C)
+      imagesc('XData',x,'YData',y,'CData',C)
+
+      imagesc(___,Name,Value)
+      imagesc(___,clims)
+      imagesc(ax,___)
+
+      im = imagesc(___)
+
+    输入参数
+      C - 图像颜色数据
+        向量或矩阵
+      x - 沿 x 轴放置
+        [1 size(C,2)] (默认值) | 二元素向量 | 标量
+      y - 沿 y 轴放置
+        [1 size(C,1)] (默认值) | 二元素向量 | 标量
+      clims - 颜色范围
+        [cmin cmax] 形式的二元素向量
+      ax - Axes 对象
+        Axes 对象
+
+    名称-值参数
+      AlphaData - 透明度数据
+        1 (默认值) | 标量 | 大小与 CData 相同的数组
+      AlphaDataMapping - AlphaData 值的解释
+        'none' (默认值) | 'scaled' | 'direct'
+
+    输出参数
+      im - Image 对象
+        Image 对象
+
+    示例
+      openExample('graphics/DisplayImageOfMatrixData2Example')
+      openExample('graphics/ControlImagePlacement2Example')
+      openExample('graphics/ControlScalingOfDataValuesIntoColormapExample')
+      openExample('graphics/ModifyImageAfterCreation2Example')
+      openExample('graphics/AddImageToAxesIn3DView2Example')
+
+    另请参阅 colormap, colorbar, clim, imread, imwrite, imshow, image,
+      imfinfo, Image 属性
+
+    已在 R2006a 之前的 MATLAB 中引入
+    imagesc 的文档
+       doc imagesc
+
+
+
+HELP pcolor
+ pcolor - 伪彩图
+
+    语法
+      pcolor(C)
+      pcolor(X,Y,C)
+      pcolor(___,Name=Value)
+      pcolor(ax,___)
+      s = pcolor(___)
+
+    输入参数
+      C - 颜色矩阵
+        矩阵
+      X - x 坐标
+        矩阵 | 向量
+      Y - y 坐标
+        矩阵 | 向量
+      ax - 绘图所用的坐标区
+        Axes 对象 | PolarAxes 对象
+
+    名称-值参数
+      FaceColor - 面颜色
+        'flat' (默认值) | 'interp' | 'none' | 'texturemap' | RGB 三元组 |
+        十六进制颜色代码 | 'r' | 'g' | 'b' | ...
+      EdgeColor - 边缘线条颜色
+        "none" | "flat" | "interp" | RGB 三元组 | 十六进制颜色代码 | "r" | "g" |
+        "b" | ...
+      LineStyle - 线型
+        "-" (默认值) | "--" | ":" | "-." | "none"
+
+    示例
+      openExample('graphics/PcolorCustomColormapExample')
+      openExample('graphics/PseudocolorPlotOfHadamardMatrixExample')
+      openExample('graphics/PcolorModifyBordersExample')
+      openExample('graphics/PcolorInterpolateColorsExample')
+      openExample('graphics/PcolorSemilogExample')
+      openExample('graphics/PcolorParametricExample')
+      openExample('graphics/PcolorTiledLayoutExample')
+
+    另请参阅 image, imagesc, colormap, surface, Surface 属性
+
+    已在 R2006a 之前的 MATLAB 中引入
+    pcolor 的文档
+       doc pcolor
+
+
+
+HELP surf
+ surf - 曲面图
+
+    语法
+      surf(X,Y,Z)
+      surf(X,Y,Z,C)
+
+      surf(Z)
+      surf(Z,C)
+
+      surf(ax,___)
+      surf(___,Name,Value)
+      s = surf(___)
+
+    输入参数
+      X - x 坐标
+        矩阵 | 向量
+      Y - y 坐标
+        矩阵 | 向量
+      Z - z 坐标
+        矩阵
+      C - 颜色数组
+        矩阵 | RGB 三元组的 m×n×3 数组
+      ax - 绘图所用的坐标区
+        Axes 对象 | PolarAxes 对象
+
+    名称-值参数
+      EdgeColor - 边缘线条颜色
+        "none" | "flat" | "interp" | RGB 三元组 | 十六进制颜色代码 | "r" | "g" |
+        "b" | ...
+      LineStyle - 线型
+        "-" (默认值) | "--" | ":" | "-." | "none"
+      FaceColor - 面颜色
+        'flat' (默认值) | 'interp' | 'none' | 'texturemap' | RGB 三元组 |
+        十六进制颜色代码 | 'r' | 'g' | 'b' | ...
+      FaceAlpha - 面透明度
+        1 (默认值) | 范围 [0,1] 中的标量 | 'flat' | 'interp' | 'texturemap'
+      FaceLighting - 光源对象对面的影响
+        'flat' | 'gouraud' | 'none'
+
+    示例
+      openExample('graphics/CreateSurfacePlotsExample')
+      openExample('graphics/SpecifyColorsForSurfacePlotExample')
+      openExample('graphics/SurfacePlotWithTrueColorsExample')
+      openExample('graphics/ModifySurfacePlotAppearanceExample')
+
+    另请参阅 colormap, pcolor, meshgrid, imagesc, shading, view, mesh,
+      Surface 属性
+
+    已在 R2006a 之前的 MATLAB 中引入
+    surf 的文档
+       doc surf
+
+
+
+HELP exportgraphics
+ exportgraphics - 导出图窗或图
+
+    语法
+      exportgraphics(obj,filename)
+      exportgraphics(obj,filename,Name,Value)
+
+    输入参数
+      obj - 图形对象
+        坐标区 | 图窗 | 独立可视化 | 分块图布局 | ...
+      filename - 文件名
+        字符向量 | 字符串标量
+
+    名称-值参数
+      ContentType - 内容的类型
+        "auto" (默认值) | "vector" | "image"
+      Resolution - 分辨率 (DPI)
+        150 (默认值) | 整数
+      BackgroundColor - 背景色
+        "current" (默认值) | "none" | RGB 三元组 | "r" | "g" | "b" | ...
+      Append - 将内容追加到现有文件
+        false (默认值) | true
+      Colorspace - 颜色空间
+        "rgb" (默认值) | "gray" | "cmyk"
+      Width - 保存的图形的宽度
+        "auto" (默认值) | 正数
+      Height - 保存的图形的高度
+        "auto" (默认值) | 正数
+      Padding - 保存的图形周围的填充
+        "tight" (默认值) | "figure" | 正数
+      Units - 宽度、高度和填充的单位
+        "auto" (默认值) | "pixels" | "inches" | "centimeters" | "points"
+      PreserveAspectRatio - 保留原始纵横比
+        "auto" (默认值) | "on" | "off"
+
+    示例
+      openExample('graphics/ExportgraphicsAxesAsImageExample')
+      openExample('graphics/ExportgraphicsResolutionExample')
+      web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/exportgraphics.html#mw_908f4c6c-20be-45b4-95ff-625e338eaefa')
+      openExample('graphics/ExportgraphicsFigureExample')
+      openExample('graphics/ExportgraphicsPDFVectorExample')
+      openExample('graphics/ExportgraphicsMultipagePDFExample')
+      openExample('graphics/ExportgraphicsAnimatedGifExample')
+      openExample('graphics/ExportgraphicsTiledlayoutExample')
+      openExample('graphics/ExportgraphicsHeatmapExample')
+      web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/exportgraphics.html#mw_97582b88-df53-4499-96ea-10cf93338e79')
+
+    另请参阅 copygraphics, exportapp
+
+    已在 R2020a 中的 MATLAB 中引入
+    exportgraphics 的文档
+       doc exportgraphics
+
+

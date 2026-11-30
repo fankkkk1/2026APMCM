@@ -1,0 +1,63 @@
+PDF PAGE 1
+                                                                      THIS MONTH
+
+                                                                      produce a continuous curve over all cycles while also supporting the
+       POINTS OF VIEW                                         comparison of patterns across multiple cycles. However, as plots that
+                                                                          use radial layouts are harder to interpret owing to distortion, choose
+                                                                                        linear layouts unless there is a compelling reason to show a continuous    Temporal data                               curve for aligned cyclic patterns.
+                                                                                   Sparklines2 are another technique to show temporal data in a high­         Use inherent properties of time to create effective visualizations.
+                                                                                          ly condensed form that still allows pattern comparison (Fig. 1d).
+        Time plays a central role in most studies of living things. When pre­   Because they are designed to show qualitative aspects of the data,
+           senting and exploring temporal data, scientists can employ the unique    sparklines do not require scales or axes, which enables effective
+           properties of time to design compelling visualizations. Time is uni­    visualization of large numbers of measurements over time that can
+            directional, provides a natural order for events and has an inherent   be integrated into tables or directly into the text. Note that jour­
+          semantic structure. Temporal data are often cyclic and exhibit repeat­    nals might have style constraints that prevent such applications of
+          ing patterns. The visualization challenge is that time, unlike spatial    sparklines.
+          dimensions, cannot be directly perceived by humans.                           If all spatial dimensions are mapped to other variables, such as in
+            In general, there are three common approaches for visualizing tem­   a scatter plot, time can be represented for a selection of the items as
+           poral data: time is encoded using position, brightness or saturation,    traces that show the location over time by plotting all time points for
+          and/or animation. Position, which is a very effective visual variable,    the selected items and connecting them with lines in their temporal
+          should be considered first. Examples are line charts and bar charts, in    order (e.g., the “Trails” feature of GapMinder, http://www.gapminder.
+         which time is mapped to the horizontal axis. The bar chart in Figure 1a    org/world). These traces can be enhanced by additionally encoding
+        shows the confirmed influenza cases from the World Health   time in the brightness or saturation of the data points to emphasize
+          Organization FluNet database (http://who.int/flunet) for the United    the temporal order. Traces are an efficient visualization of trends, but
+            States between 2010 and 2014. Although a recurring seasonal pattern    identifying the position of items in their respective traces at a given reserved.
+          with a peak in the winter months is clearly visible, it is hard to judge   time point is difficult.
+          the shift in the influenza season onset across different years. When     Animation maps time to time and is an alternative approach if rights           dealing with recurring patterns, take into account the cyclicity inher­    visual variables such as position and saturation or brightness are
+All       ent in the data by breaking the time dimension into corresponding    already in use. Animation is an encoding that is intuitively under­
+ Inc.        intervals and aligning these intervals to emphasize the recurring pat­    stood, but it limits our ability to detect recurring patterns and com­
+            tern. To show aligned data, consider a layered or grouped bar chart1   pare across multiple time points. As it is expected that interactive
+          or a superimposed line chart, which support simultaneous compari­    plots will become more prevalent in scientific publications, the use America,      son of peak location and peak height (Fig. 1b). Because of the cyclic    of animation to convey temporal patterns must be carefully judged
+          nature of the data, the horizontal axis can be shifted to emphasize the    against alternatives such as small multiples3.
+           recurring pattern. If the cycle length is changing over time, break the    COMPETING FINANCIAL INTERESTS Nature           data into intervals of variable length and normalize them to a uniform    The authors declare no competing financial interests.
+ 2015       cycle length to emphasize the recurring pattern, or leave the intervals   Marc Streit & Nils Gehlenborg
+©      unchanged to illustrate the difference in cycle lengths.                                                                                                        1.   Streit, M. & Gehlenborg, N. Nat. Methods 11, 117 (2014).
+        A common alternative to line charts and bar charts for cyclic data     2.   Tufte, E.R. Beautiful Evidence (Graphics Press, 2006).
+          with recurring patterns are radar charts that use polar coordinates to     3.   Gehlenborg, N. & Wong, B. Nat. Methods 9, 315 (2012).
+npg       project the data onto a circular plane (Fig. 1c). Radar charts are often    Marc Streit is an assistant professor of computer science at Johannes Kepler University
+           applied because of their visual appeal and have the advantage that they     Linz. Nils Gehlenborg is a research associate at Harvard Medical School.
+
+           a                                                2010                             2011                             2012                             2013                            2014
+                               6,000                                   cases
+                               4,000
+                               2,000
+                               0                                                              Confirmed       1    10    20    30    40    50 1    10    20    30    40    50 1    10    20    30    40    50 1    10    20    30    40    50 1    10    20    30    40    50
+                                                                                  Week
+          b                              c                                                          d                                                                                                                                                         Confirmed cases 2012     Confirmed cases 2013                                                                                                       50                                                                                                              1     Week
+                                                                                                                                                                Per week      Total       Per week      Total                               6,000
+                                                                                                                             10                  Argentina                   3,039                      6,847
+                                                                                                                                                                                          Australia                    4,798                      2,002                                   cases 4,000
+                                                                                                                                        Canada                   17,410                    25,239                                                                                            40
+                                                                                                                                                        China                     44,371                    33,004
+                               2,000                                                                                          2,000                          Ecuador                   410                      1,264                                                               Confirmed
+                                                                                                                              4,000                        Germany                   716                      2,203
+                               0                                                                                           20                                                                                                                                    Sweden                    5,496                      8,554                                    30       40       50 1      10       20                                          6,000
+                                       Week                                            30     Confirmed cases             USA                      52,079                    63,341
+
+            Figure 1 | Alternative representations of confirmed cases of influenza types A and B. (a) Bar chart plotting confirmed cases in the United States from week 1
+             in 2010 to week 50 in 2014. (b) Superimposed line chart showing the data from a as individual curves. The position of week 1 on the horizontal axis was
+           chosen to emphasize the annual peak. Start and end point of the time series are indicated by filled and hollow circles, respectively. (c) Radar chart showing
+            the data from a as a single continuous curve. (d) Sparklines depicting the overall influenza patterns of different countries for the years 2012 and 2013.
+
+
+                                                                                   NATURE METHODS | VOL.12 NO.2 | FEBRUARY 2015 | 97

@@ -1,0 +1,19 @@
+MAE seconds at unit threshold method    counter_alarm  median_clock  ten_second_fixed_rate  ten_second_volume_forecast
+gas set                                                                                 
+CO  nine          4.778         5.722                 11.136                      53.119
+    ten           5.100        12.800                 11.408                      48.575
+CO2 nine          2.111         1.694                  3.384                       3.857
+    ten           2.050         4.850                  3.214                       3.523
+Full CO2 rate/online-volume sensitivity method     counter_alarm  median_clock  ten_second_fixed_rate  ten_second_volume_forecast
+threshold                                                                                
+0.5                 2.30          5.05                  3.602                       4.270
+1.0                 2.05          4.85                  3.214                       3.523
+2.0                 2.00          5.20                  2.763                       2.875
+3.0                 1.70          5.20                  3.086                       3.229
+5.0                 4.55          8.45                  5.289                       5.547
+All test events observed and alarm after 10-s prediction origin True 10.0
+on-line volume alarms, full ten, threshold 1; a negative signed lead means an alarm after the true event
+      min  median  max
+gas                   
+CO  -18.0   -0.25  6.5
+CO2  -8.0   -0.75  3.0

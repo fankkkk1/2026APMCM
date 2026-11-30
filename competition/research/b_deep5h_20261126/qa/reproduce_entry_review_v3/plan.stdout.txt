@@ -1,0 +1,73 @@
+{
+  "mode": "PLAN_ONLY",
+  "jobs": [
+    [
+      "run_studies.py",
+      "signals"
+    ],
+    [
+      "run_studies.py",
+      "predictions"
+    ],
+    [
+      "summarize_phase1.py"
+    ],
+    [
+      "run_second.py",
+      "signals"
+    ],
+    [
+      "run_second.py",
+      "representations"
+    ],
+    [
+      "q1_lowrank.py",
+      "evaluate",
+      "--output",
+      "lowrank_blocks_v1"
+    ],
+    [
+      "audit_sample_clock.py",
+      "--output",
+      "sample_clock_v1"
+    ],
+    [
+      "audit_measurement_domain.py",
+      "--output",
+      "measurement_domain_v1"
+    ],
+    [
+      "inherit_context.py",
+      "--output",
+      "inherited_context_v1"
+    ],
+    [
+      "clock_hgb.py",
+      "--output",
+      "clock_pilot_v1",
+      "--pilot",
+      "--budgets",
+      "state686",
+      "state_process688"
+    ],
+    [
+      "run_clock_remaining.py",
+      "evaluate",
+      "--output",
+      "clock_hgb_full_v1"
+    ],
+    [
+      "q3_time_baseline.py",
+      "evaluate",
+      "--output",
+      "time_baseline_v1"
+    ],
+    [
+      "summarize_second.py",
+      "--output",
+      "phase2_summary_v3"
+    ]
+  ],
+  "with_figures": false,
+  "note": "No refit or file copying performed; full refit costs hours and writes a new sibling directory"
+}

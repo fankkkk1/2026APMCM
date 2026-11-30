@@ -1,0 +1,43 @@
+{'event': 'outer', 'held': np.str_('6B03205'), 'selected': 'fusion_brightness6', 'seconds': 2.7017512999998416}
+{'event': 'outer', 'held': np.str_('6B03206'), 'selected': 'fusion_brightness6', 'seconds': 4.565141399999902}
+{'event': 'outer', 'held': np.str_('6B03270'), 'selected': 'fusion_brightness6', 'seconds': 6.24752629999989}
+{'event': 'outer', 'held': np.str_('6B03271'), 'selected': 'fusion_brightness6', 'seconds': 8.001329799999894}
+{'event': 'outer', 'held': np.str_('6C02057'), 'selected': 'fusion_brightness6', 'seconds': 9.824803499999916}
+{'event': 'outer', 'held': np.str_('6C02058'), 'selected': 'C_brightness5', 'seconds': 11.68892199999982}
+{'event': 'outer', 'held': np.str_('6C02059'), 'selected': 'C_brightness5', 'seconds': 13.470399699999916}
+{'event': 'outer', 'held': np.str_('6C02060'), 'selected': 'fusion_brightness6', 'seconds': 15.184522000000015}
+{'event': 'outer', 'held': np.str_('6C02107'), 'selected': 'fusion_brightness6', 'seconds': 16.903115800000023}
+{'event': 'outer', 'held': np.str_('6C02108'), 'selected': 'C_brightness5', 'seconds': 18.709623599999986}
+{'event': 'domain', 'source': '6B', 'selected': 'fusion_brightness6', 'seconds': 20.46538939999982}
+{'event': 'domain', 'source': '6C', 'selected': 'fusion_brightness6', 'seconds': 22.17886569999996}
+            study protocol              model  horizon_s evaluation gas      rmse       mae        r2  worst_rmse  volume_error  heats     n
+integrated_lowdim 6B_to_6C      C_brightness5          0       full  CO  8.549858  6.622526  0.648897   10.376481      0.064684      6  7246
+integrated_lowdim 6B_to_6C      C_brightness5          0       full CO2  3.235123  2.439527  0.176439    4.747404      0.134269      6  7246
+integrated_lowdim 6B_to_6C         contrasts6          0       full  CO 16.639076 12.748194 -0.263297   20.245615      0.315786      6  7246
+integrated_lowdim 6B_to_6C         contrasts6          0       full CO2  4.957707  4.038158 -1.041931    5.815397      0.188766      6  7246
+integrated_lowdim 6B_to_6C fusion_brightness6          0       full  CO  8.537888  6.589182  0.651750   10.188843      0.066175      6  7246
+integrated_lowdim 6B_to_6C fusion_brightness6          0       full CO2  3.256793  2.466252  0.162988    4.783547      0.136851      6  7246
+integrated_lowdim 6B_to_6C             oxygen          0       full  CO  7.417806  5.765225  0.728770    9.265271      0.099953      6  7246
+integrated_lowdim 6B_to_6C             oxygen          0       full CO2  2.838746  1.944834  0.383487    4.687514      0.093299      6  7246
+integrated_lowdim 6B_to_6C    selected_fusion          0       full  CO  8.537888  6.589182  0.651750   10.188843      0.066175      6  7246
+integrated_lowdim 6B_to_6C    selected_fusion          0       full CO2  3.256793  2.466252  0.162988    4.783547      0.136851      6  7246
+integrated_lowdim 6C_to_6B      C_brightness5          0       full  CO  7.569443  5.780342  0.850835    9.236640      0.110668      4  5143
+integrated_lowdim 6C_to_6B      C_brightness5          0       full CO2  3.366772  2.618079  0.476417    3.746366      0.109649      4  5143
+integrated_lowdim 6C_to_6B         contrasts6          0       full  CO 16.693795 12.719624  0.233981   24.895998      0.311042      4  5143
+integrated_lowdim 6C_to_6B         contrasts6          0       full CO2  4.864558  3.982363 -0.213853    6.775553      0.111682      4  5143
+integrated_lowdim 6C_to_6B fusion_brightness6          0       full  CO  7.799519  5.914669  0.842329    9.345892      0.108364      4  5143
+integrated_lowdim 6C_to_6B fusion_brightness6          0       full CO2  3.165438  2.497134  0.537750    3.417073      0.104007      4  5143
+integrated_lowdim 6C_to_6B             oxygen          0       full  CO  8.139614  6.412791  0.822286   11.129610      0.104453      4  5143
+integrated_lowdim 6C_to_6B             oxygen          0       full CO2  2.487289  1.998827  0.703311    3.021117      0.064743      4  5143
+integrated_lowdim 6C_to_6B    selected_fusion          0       full  CO  7.799519  5.914669  0.842329    9.345892      0.108364      4  5143
+integrated_lowdim 6C_to_6B    selected_fusion          0       full CO2  3.165438  2.497134  0.537750    3.417073      0.104007      4  5143
+integrated_lowdim  full_H0      C_brightness5          0       full  CO  6.235025  4.642114  0.884052   10.970119      0.099203     10 13589
+integrated_lowdim  full_H0      C_brightness5          0       full CO2  2.150101  1.553650  0.839553    3.290174      0.058150     10 13589
+integrated_lowdim  full_H0         contrasts6          0       full  CO 11.154776  7.992750  0.600157   20.348459      0.152973     10 13589
+integrated_lowdim  full_H0         contrasts6          0       full CO2  3.581100  2.688926  0.532616    6.136222      0.088756     10 13589
+integrated_lowdim  full_H0 fusion_brightness6          0       full  CO  6.306593  4.665766  0.880639   10.771550      0.094926     10 13589
+integrated_lowdim  full_H0 fusion_brightness6          0       full CO2  2.199755  1.591427  0.826666    3.798648      0.064754     10 13589
+integrated_lowdim  full_H0             oxygen          0       full  CO  6.151816  4.415571  0.879616   10.562026      0.089142     10 13589
+integrated_lowdim  full_H0             oxygen          0       full CO2  2.243392  1.615584  0.825290    3.137000      0.078877     10 13589
+integrated_lowdim  full_H0    selected_fusion          0       full  CO  6.193402  4.627108  0.885639   10.771550      0.092921     10 13589
+integrated_lowdim  full_H0    selected_fusion          0       full CO2  2.194703  1.599650  0.829004    3.290174      0.063959     10 13589

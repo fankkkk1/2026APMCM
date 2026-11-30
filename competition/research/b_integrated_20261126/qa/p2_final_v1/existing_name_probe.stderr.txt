@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\competition\research\b_integrated_20261126\src\integrated_q3.py", line 236, in <module>
+    out=STAGE/'results'/a.output;out.mkdir(exist_ok=False)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\MathModeling\Python\cpython-3.12.16-windows-x86_64-none\Lib\pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [WinError 183] 当文件已存在时，无法创建该文件。: 'C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\results\\full_v1'
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\competition\research\b_integrated_20261126\src\reproduce_integration.py", line 15, in <module>
+    subprocess.run([sys.executable,'-B','-X','utf8',str(source/script),*args],cwd=ROOT,check=True)
+  File "C:\Users\DELL\AppData\Local\Programs\MathModeling\Python\cpython-3.12.16-windows-x86_64-none\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe', '-B', '-X', 'utf8', 'C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\integrated_q3.py', 'full', '--output', 'full_v1']' returned non-zero exit status 1.

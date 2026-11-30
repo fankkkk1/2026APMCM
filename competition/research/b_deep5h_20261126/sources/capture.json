@@ -1,0 +1,35 @@
+{
+  "captured_utc": "2026-11-26T09:53:53.880949+00:00",
+  "sources": [
+    {
+      "url": "https://www.mdpi.com/2076-3417/16/6/3059",
+      "status": "RETRIEVAL_FAILED",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "downloaded_content_executed": false
+    },
+    {
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2.htm",
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\sources\\nist_potassium.html",
+      "status": 200,
+      "bytes": 32156,
+      "sha256": "59177746aca04eab9056263646c3715056bf3037a3ba41cb88fdf142415d04a5",
+      "downloaded_content_executed": false
+    },
+    {
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2.htm",
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\sources\\nist_sodium.html",
+      "status": 200,
+      "bytes": 35361,
+      "sha256": "2eb43b095e0ef45cd98dbb8c3f163e6af0ddf0f32778075031b39eddc11fa276",
+      "downloaded_content_executed": false
+    },
+    {
+      "url": "https://files.apmcm.org/uploads/files/20261020/1792484391858628.pdf",
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\sources\\official_2026_rules.pdf",
+      "status": 200,
+      "bytes": 2656950,
+      "sha256": "f50d011b6aa99c6ecff3877973fc1f67e95ceb87ff86c1e9db5eb589cf318fa8",
+      "downloaded_content_executed": false
+    }
+  ]
+}

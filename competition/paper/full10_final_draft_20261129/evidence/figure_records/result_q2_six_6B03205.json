@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_FINAL_20261129_result_q2_six_6B03205",
+  "question_ids": [
+    "q2"
+  ],
+  "figure_kind": "reconstruction",
+  "research_question": "What are the six continuous receiver-window curves?",
+  "supported_claim": "Six continuous signals for A1 (6B03205). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "Oxygen flow",
+      "evidence_description": "Oxygen flow",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "Oxygen volume",
+      "evidence_description": "Oxygen volume",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "CO2 flow",
+      "evidence_description": "CO2 flow",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "CO flow",
+      "evidence_description": "CO flow",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "e",
+      "evidence_role": "CO2 volume",
+      "evidence_description": "CO2 volume",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "f",
+      "evidence_role": "CO volume",
+      "evidence_description": "CO volume",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\continuous_signals.csv",
+      "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c",
+      "source_reference": "Competition observations or independently checked saved numerical results",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded scale"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\raw_process.csv",
+      "sha256": "d22c5bc8d403ee5fb7c5de0b6ba26ff9cf2bee59d92db7c64eab1652ceb451c6",
+      "source_reference": "Competition observations or independently checked saved numerical results",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded scale"
+      }
+    },
+    {
+      "source_id": "saved_figure",
+      "path": "competition/figures/full10_fourth_paper_20261128/result_q2_six_6B03205.fig",
+      "sha256": "6fe2d75f02ddb16974c786d3bfa8a2b00f2beb00f1f80e901bc492bedd5d866e",
+      "source_reference": "MATLAB native FIG; original numerical plotting objects retained",
+      "variables_and_units": {}
+    },
+    {
+      "source_id": "final_native_fig",
+      "path": "competition/figures/full10_sixth_paper_20261128/result_q2_six_6B03205.fig",
+      "sha256": "2654999c48a5ab0040d9418876721d62152666d35a1889122cf4214d7103bd17",
+      "source_reference": "Accepted native MATLAB figure, numerical plotting arrays unchanged",
+      "variables_and_units": {}
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "final_matlab_label_export",
+      "inputs": [
+        "final_native_fig"
+      ],
+      "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+      "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+      "parameters": {
+        "numerical_refit": false,
+        "physical_width_cm": 14.6
+      },
+      "exclusions_and_counts": "No numerical observations or plotted arrays added/removed"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+    "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+    "inputs": [
+      {
+        "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\continuous_signals.csv",
+        "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c"
+      },
+      {
+        "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\raw_process.csv",
+        "sha256": "d22c5bc8d403ee5fb7c5de0b6ba26ff9cf2bee59d92db7c64eab1652ceb451c6"
+      },
+      {
+        "path": "competition/figures/full10_fourth_paper_20261128/result_q2_six_6B03205.fig",
+        "sha256": "6fe2d75f02ddb16974c786d3bfa8a2b00f2beb00f1f80e901bc492bedd5d866e"
+      }
+    ],
+    "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+    "target_width_mm": 146,
+    "target_height_mm": 103.06070612141225,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.8,
+    "run_record_sha256": "1ed5939afbe82c0c9e0da0624e4b54a98b712cd9d275f76a54502fcc7d53f5c6",
+    "continuation_log": {
+      "path": "competition/paper/iterations_v5_v6_20261128/matlab_resume.log",
+      "sha256": "e0f293e74b8cc2eb1441108b3be47c4d05dbde88ba0ca6920c9b366d258bbbf6"
+    },
+    "actual_action": "Text/unit labels re-exported, arrays unchanged"
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03205.png",
+      "sha256": "ed05a93f0fae237e9d1c9726fdd1fa514e6ebac4fd303c2a2b1328c705b9736b",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03205.svg",
+      "sha256": "df4ee8c9253940df2c07ae6328baf51d9f7963a941959adee97c4f103323e167",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03205.pdf",
+      "sha256": "9f26ade1b79d6e5f912445ff01abd32fc62c7d82cf47cdd8697230494afe6531",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03205.fig",
+      "sha256": "39bc82490a13a33b20e233a526b1d8a43009859f78ac223deb11fa9532437bec",
+      "width_mm": 146.05029210058422,
+      "height_mm": 103.06070612141225,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Six continuous signals for A1 (6B03205). The raw/fitted distinction, receiver timeline, nonnegative flow and integral definitions are the same as Figure 7. The complete recorded window is retained.",
+    "uncertainty_definition": "No confidence bands or independent-repeat error bars are introduced",
+    "sample_size_and_replication_unit": "Ten heats; paired interventions/windows do not add independent heats.",
+    "statistical_method": "The quantities, aggregation and validation scope are specified by this caption and its bound numerical results; no confidence interval is added in drawing."
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Q1 is a recorded-domain representation with capped-node markers",
+    "Gas values retain problem-defined m3/s units",
+    "H0 is analyzer-readout soft sensing, not independently verified furnace-state recovery",
+    "Auxiliary vector-PDF font warnings and any160→146mm placement are explicitly assessed in the bound warning-disposition record; final manuscript embeds unchanged MATLAB PNG pixels."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_INDEPENDENT_P2",
+    "automated_precheck": "PENDING_FINAL_AUDIT",
+    "final_size_visual": "PENDING_ACTUAL_MANUSCRIPT",
+    "manuscript_embedding": "PENDING_FINAL_EXPORT",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final P2/W2 and actual manuscript embedding review pending.",
+    "Auxiliary SVG glyph outlines and source raster components require individual disposition; final PDF mix is reported separately."
+  ],
+  "manuscript_embedding": {
+    "status": "PENDING_FINAL_EXPORT"
+  },
+  "upstream_preparation": {
+    "path": "competition/paper/full10_first_draft_20261127/figure_inputs/preparation.json",
+    "sha256": "eae3e40ff9dfa16e8301e938606bb16685d01d784952ea63504ba280830d56c8",
+    "input_source_list": "sources in the bound preparation record",
+    "script": "competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py",
+    "script_sha256": "ba595f61433b8a56e2b2527ecf442af7d69cb258fe85ba5f949901b7f9bafcf2",
+    "role": "The current sources are plot-ready outputs. This upstream record binds the actual raw/result inputs used to prepare them; it is not claimed that the preparation script reads its own outputs."
+  },
+  "inheritance": {
+    "record_path": "competition/logs/repro/B_PAPER27_result_q2_six_6B03205.json",
+    "record_sha256": "d0629c11c0e0931bcc233c8138fc7cd48ebdf66c68f741256fa64e64666c08fb",
+    "export_sha256": "873b9d8ba2fd5a62f76a8142386b15f41e9d05c5762d9d0a8cc6dee0a3015b21",
+    "action": "Byte-identical MATLAB exports copied to third-draft directory; original plotting/preparation provenance retained."
+  },
+  "format_limitations": {
+    "raw_generic_audit": "competition/paper/full10_third_draft_20261128/qa/figure_audit.json",
+    "disposition": "competition/paper/full10_third_draft_20261128/qa/figure_audit_disposition.json",
+    "note": "Some auxiliary SVG labels are vector outlines, and some dense surfaces contain raster content; native editable FIG and all plotting inputs remain available. Individual figure PDFs are auxiliary; manuscript embeds verified MATLAB PNG pixels."
+  },
+  "reviewed_base_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/figure_records/result_q2_six_6B03205.json",
+    "sha256": "e158f03a7316dc6bbb5d9bd4fa4690e39f96ca2f1f728c008b4e3b97dc367303"
+  },
+  "record_version": "delivery_review_metadata",
+  "inheritance_v4": {
+    "record": "competition/paper/full10_third_draft_20261128/evidence/final_figure_records/result_q2_six_6B03205.json",
+    "sha256": "91f78253158d76eb5358c42f340c8769ae55487345a21e33f8c85e62e7e072e7",
+    "image_unchanged": true,
+    "scientific_acceptance": "Inherited byte-identical MATLAB image; caption reviewed in current manuscript."
+  },
+  "auxiliary_format_limitations": {
+    "disposition": "qa/final_figure_format_disposition.json",
+    "note": "Verified MATLAB PNG pixels are embedded. Some SVG glyphs are outlines; auxiliary single-figure PDFs may have font warnings. Native FIG/source/input retained."
+  },
+  "parent_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/final_figure_records/result_q2_six_6B03205.json",
+    "sha256": "fd9bd414388d8f0f98cecf2460ea993adc9e98659db8130391d61b10cd84317a"
+  },
+  "processing_note": "MATLAB typography-only export of native FIG",
+  "inherited_transformations": [
+    {
+      "step_id": "paper_input",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "script": "competition/paper/full10_first_draft_20261127/executed_sources/full_v2/plot_paper_figures.m",
+      "script_sha256": "de7a09d6cf904d413018f6cba05db71f5018d70f492fe629647fcbb09916dfc1",
+      "run_record": "competition/paper/full10_first_draft_20261127/logs/matlab_full_v2.log",
+      "operation": "Plot-ready data selection, coordinate/display transforms and ratios exactly as implemented in the actual MATLAB drawing source. No model is refitted in drawing.",
+      "parameters": {
+        "panels": [
+          "Oxygen flow",
+          "Oxygen volume",
+          "CO2 flow",
+          "CO flow",
+          "CO2 volume",
+          "CO volume"
+        ]
+      },
+      "random_seed": null,
+      "output_path": "competition/figures/full10_paper_20261127/result_q2_six_6B03205.png",
+      "output_sha256": "873b9d8ba2fd5a62f76a8142386b15f41e9d05c5762d9d0a8cc6dee0a3015b21"
+    }
+  ],
+  "accepted_pre_export_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/figure_records/result_q2_six_6B03205.json",
+    "sha256": "7ae0ad27bb3388a90699ec4412cc3961234eedb31c6c0b08ff49fdb9068ad854"
+  },
+  "inherited_accepted_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/final_figure_records/result_q2_six_6B03205.json",
+    "sha256": "9e8a9ba974db5221122f998db02145fe078cc9ab8448906bb8bfc95fff22b9a3"
+  },
+  "parent_transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1",
+        "s2",
+        "saved_figure"
+      ],
+      "script": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "script_sha256": "5f7cd4ba5419ec12a6660318eefbc027a137b2867bc763b702bea121bd2ee093",
+      "run_record": "competition/paper/iterations_v5_v6_20261128/matlab_resume.log",
+      "parameters": {
+        "generation": 6,
+        "width_cm": 14.6,
+        "refitting": false
+      },
+      "exclusions_and_counts": "No numerical observations excluded or added; original primary predictions are fixed.",
+      "output_path": "competition/figures/full10_sixth_paper_20261128/result_q2_six_6B03205.png",
+      "output_sha256": "386a0646495dde3c6f89e7aec1a9266d11680341f3ce7dcdc3c79e9c3cd78034"
+    }
+  ]
+}

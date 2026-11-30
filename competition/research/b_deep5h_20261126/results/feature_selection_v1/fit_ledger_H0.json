@@ -1,0 +1,4306 @@
+[
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7687
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "process2",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "process16",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "optical93",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "shape82",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7173
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7200
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 11030
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11030
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11030
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11030
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7815
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7286
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process2",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process16",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical93",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape82",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7295
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11198
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11198
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11198
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7753
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7214
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process2",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process16",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical93",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape82",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7225
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11096
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11096
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11096
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7746
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process2",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process16",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical93",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape82",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7218
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11089
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11089
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11089
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7822
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process2",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process16",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical93",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape82",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7831
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11734
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11734
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 11734
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11734
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7783
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7254
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11166
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11166
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 11166
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11166
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7119
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "process2",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "process16",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "optical93",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "shape82",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7129
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02058",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7660
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 10954
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 10954
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 10954
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 10954
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "process2",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "process16",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "optical93",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "shape82",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7265
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11136
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11136
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11136
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7707
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "process2",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "process16",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "optical93",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "shape82",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7207
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process2",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "process16",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical93",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape82",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02059",
+      "6C02060"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7186
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11050
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11050
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion95",
+    "training_rows": 11050
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11050
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "process2",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "process16",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "optical93",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "shape82",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02107"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7705
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "oxygen",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "process2",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "process16",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "optical93",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "shape82",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "brightness4",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "shape_brightness86",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "optical_no_caps92",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion95",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_shape84",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 7205
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "oxygen",
+    "training_rows": 11048
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "contrasts6",
+    "training_rows": 11048
+  },
+  {
+    "kind": "direct_model",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "bank": "fusion_brightness6",
+    "training_rows": 11048
+  }
+]

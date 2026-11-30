@@ -1,0 +1,93 @@
+optimization_problem_based: true
+symbolic_to_numeric: true
+Read E:\Program Files\MATLAB\R2026b\help\optim\helpfuncbycat.xml
+Found 112 functions in 12 categories
+Filtered to 61 functions matching "linear"
+
+=== Problem-Based Nonlinear Optimization (7 functions) ===
+  evaluate                                 Evaluate optimization expression or objectives and constrain
+  fcn2optimexpr                            Convert function to optimization expression
+  infeasibility                            Constraint violation at a point
+  optimproblem                             Create optimization problem
+  optimvar                                 Create optimization variables
+  prob2struct                              Convert optimization problem or equation problem to solver f
+  solve                                    Solve optimization problem or equation problem
+
+=== Solver-Based Nonlinear Optimization (8 functions) ===
+  fminbnd                                  Solve single-variable local minimization problem on a fixed 
+  fmincon                                  Solve constrained nonlinear multivariable minimization probl
+  fminsearch                               Solve unconstrained multivariable local minimization problem
+  fminunc                                  Solve unconstrained multivariable nonlinear minimization pro
+  fseminf                                  Solve semi-infinitely constrained multivariable nonlinear mi
+  checkGradients                           Check first derivative function against finite-difference ap
+  optim.coder.infbound                     Infinite bound support for code generation
+  optimget                                 Optimization options values
+
+=== Linear Programming and Mixed-Integer Linear Programming (13 functions) ===
+  evaluate                                 Evaluate optimization expression or objectives and constrain
+  findiis                                  Find irreducible infeasible subset of linear constraints
+  findindex                                Find numeric index equivalents of named index variables
+  infeasibility                            Constraint violation at a point
+  optimproblem                             Create optimization problem
+  optimvar                                 Create optimization variables
+  prob2struct                              Convert optimization problem or equation problem to solver f
+  solve                                    Solve optimization problem or equation problem
+  findiis                                  Find irreducible infeasible subset of linear constraints
+  integerConstraint                        Indices of extended integer variables
+  intlinprog                               Mixed-integer linear programming (MILP)
+  linprog                                  Solve linear programming problems
+  mpsread                                  Read MPS file for LP and MILP optimization data
+
+=== Linear Least Squares (10 functions) ===
+  evaluate                                 Evaluate optimization expression or objectives and constrain
+  infeasibility                            Constraint violation at a point
+  optimproblem                             Create optimization problem
+  optimvar                                 Create optimization variables
+  solve                                    Solve optimization problem or equation problem
+  lsqlin                                   Solve constrained linear least-squares problems
+  lsqnonneg                                Solve nonnegative linear least-squares problem
+  optim.coder.infbound                     Infinite bound support for code generation
+  mldivide, \                              Solve systems of linear equations for
+  optimwarmstart                           Create warm start object
+
+=== Nonlinear Least Squares (Curve Fitting) (9 functions) ===
+  evaluate                                 Evaluate optimization expression or objectives and constrain
+  infeasibility                            Constraint violation at a point
+  optimproblem                             Create optimization problem
+  optimvar                                 Create optimization variables
+  solve                                    Solve optimization problem or equation problem
+  lsqcurvefit                              Solve nonlinear curve-fitting (data-fitting) problems in lea
+  lsqnonlin                                Solve nonlinear least-squares (nonlinear data-fitting) probl
+  checkGradients                           Check first derivative function against finite-difference ap
+  optim.coder.infbound                     Infinite bound support for code generation
+
+=== Systems of Nonlinear Equations (14 functions) ===
+  eqnproblem                               Create equation problem
+  evaluate                                 Evaluate optimization expression or objectives and constrain
+  infeasibility                            Constraint violation at a point
+  optimeq                                  Create empty optimization equality array
+  optimvar                                 Create optimization variables
+  prob2struct                              Convert optimization problem or equation problem to solver f
+  show                                     Display information about optimization object
+  solve                                    Solve optimization problem or equation problem
+  write                                    Save optimization object description
+  fsolve                                   Solve system of nonlinear equations
+  fzero                                    Root of nonlinear function
+  lsqlin                                   Solve constrained linear least-squares problems
+  lsqnonlin                                Solve nonlinear least-squares (nonlinear data-fitting) probl
+  checkGradients                           Check first derivative function against finite-difference ap
+documentation_local_catalog: true
+MATLAB R2026b — fetching: https://www.mathworks.com/help/releases/R2026b/optim/index.html
+Section links found:
+  https://www.mathworks.com/help/releases/R2026b/optim/getting-started-with-optimization-toolbox.html  Get Started with Optimization Toolbox
+  https://www.mathworks.com/help/releases/R2026b/optim/problem-based-approach.html  Problem-Based Optimization Setup
+  https://www.mathworks.com/help/releases/R2026b/optim/optimization-problem-setup-solver-based.html  Solver-Based Optimization Problem Setup
+  https://www.mathworks.com/help/releases/R2026b/optim/nonlinear-programming.html  Nonlinear Optimization
+  https://www.mathworks.com/help/releases/R2026b/optim/linear-programming-and-mixed-integer-linear-programming.html  Linear Programming and Mixed-Integer Linear Programming
+  https://www.mathworks.com/help/releases/R2026b/optim/quadratic-programming.html  Quadratic Programming and Cone Programming
+  https://www.mathworks.com/help/releases/R2026b/optim/least-squares.html  Least Squares
+  https://www.mathworks.com/help/releases/R2026b/optim/systems-of-nonlinear-equations.html  Systems of Nonlinear Equations
+  https://www.mathworks.com/help/releases/R2026b/optim/examining-and-improving-results.html  Optimization Results
+  https://www.mathworks.com/help/releases/R2026b/optim/release-notes.html  Release Notes
+documentation_live_index: true
+{"timestamp":"2026-11-17T23:01:55+08:00","matlab_version":"26.2.0.3386108 (R2026b)","execution_backend":"Existing MATLAB -batch; no MCP server installed","tests":[{"name":"optimization_problem_based","passed":true,"details":{"solution":[0,4],"objective":-8,"exitflag":1},"error_identifier":"","error_message":""},{"name":"symbolic_to_numeric","passed":true,"details":{"derivative":"3*x^2 + 2","numeric_value_at_2":14},"error_identifier":"","error_message":""},{"name":"documentation_local_catalog","passed":true,"details":{"matched_functions":61,"helper_path":"C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation\\scripts\\get_local_function_list.p"},"error_identifier":"","error_message":""},{"name":"documentation_live_index","passed":true,"details":{"base_url":"https://www.mathworks.com/help/releases/R2026b/optim/","link_count":10,"helper_path":"C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation\\scripts\\fetch_product_index.p"},"error_identifier":"","error_message":""}],"all_passed":true}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "seconds": 5.969246000000567,
+  "source_sha256": "bf784a720422f22733ffcb3778a51f0b1a335ac7cc4c7147c46045b426390c75",
+  "real_heats": [
+    "6B03205",
+    "6B03206",
+    "6C02057",
+    "6C02059"
+  ],
+  "outer_held": "6B03205",
+  "model_budget": {
+    "max_iter": 20,
+    "max_leaf_nodes": 3,
+    "min_samples_leaf": 20
+  },
+  "features_causal_prefix_max_error": 0,
+  "held_label_mutation_prediction_error": 0,
+  "source_fits": 18,
+  "Q1_single_spike_repaired": true,
+  "Q1_long5frame_blindness_reproduced": true,
+  "cap_retained": true,
+  "coherent_frame_retained": true,
+  "hidden_truth_mutation_error": 0,
+  "unsupported_rows_exact_pooled_fallback": true,
+  "oxygen_integral_consistent": true,
+  "structural_identity_error": 0.0
+}

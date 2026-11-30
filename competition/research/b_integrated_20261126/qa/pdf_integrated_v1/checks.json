@@ -1,0 +1,129 @@
+{
+  "status": "FAIL",
+  "pdf": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_solution_integrated_v1.pdf",
+  "pdf_sha256": "2f82c9cdc244f11d704427bd7483063d5beaab94dd7126afe52902501b3deed1",
+  "pages": 5,
+  "records": [
+    {
+      "page": 1,
+      "characters": 1802,
+      "images": 0,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "outside_text": [],
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v1\\page_01.png",
+      "preview_sha256": "37c494734cc65ad8a7463dd8c2c91b52ea19450e97c0ae613c6dd1dbd0eb4652"
+    },
+    {
+      "page": 2,
+      "characters": 2063,
+      "images": 0,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "outside_text": [],
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v1\\page_02.png",
+      "preview_sha256": "c79c335cf9d5a5622d172d771777a07d9c9024663dfbfb64ea129837635a5d73"
+    },
+    {
+      "page": 3,
+      "characters": 1922,
+      "images": 0,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "outside_text": [],
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v1\\page_03.png",
+      "preview_sha256": "1b0d73fa85727d768a27e85e4089efcbe64bd576cfd399af9559a7914e097223"
+    },
+    {
+      "page": 4,
+      "characters": 2073,
+      "images": 0,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "outside_text": [
+        {
+          "text": "competition/research/b_integrated_20261126/src/integrated_q3.py",
+          "bbox": [
+            248.70204162597656,
+            502.4747314453125,
+            609.52001953125,
+            513.3838500976562
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            609.52001953125,
+            502.4747314453125,
+            615.247314453125,
+            513.3838500976562
+          ]
+        },
+        {
+          "text": "full",
+          "bbox": [
+            615.247314453125,
+            502.4747314453125,
+            638.156494140625,
+            513.3838500976562
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            638.156494140625,
+            502.4747314453125,
+            643.8837890625,
+            513.3838500976562
+          ]
+        },
+        {
+          "text": "--output",
+          "bbox": [
+            643.8837890625,
+            502.4747314453125,
+            689.7021484375,
+            513.3838500976562
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            689.7021484375,
+            502.4747314453125,
+            695.429443359375,
+            513.3838500976562
+          ]
+        },
+        {
+          "text": "full_v1",
+          "bbox": [
+            695.429443359375,
+            502.4747314453125,
+            735.5205078125,
+            513.3838500976562
+          ]
+        }
+      ],
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v1\\page_04.png",
+      "preview_sha256": "9f856e7cee1454b55b15eda6761f4a536bcd77635fc06b04261cb2370ab50c83"
+    },
+    {
+      "page": 5,
+      "characters": 82,
+      "images": 0,
+      "width_pt": 595.280029296875,
+      "height_pt": 841.8900146484375,
+      "outside_text": [],
+      "preview": "competition\\research\\b_integrated_20261126\\qa\\pdf_integrated_v1\\page_05.png",
+      "preview_sha256": "4939343af73ddd0ddd2ccefb88bf550f654c27499938f6bd361ece96bc68f8bc"
+    }
+  ],
+  "issues": [
+    {
+      "page": 4,
+      "type": "text_outside_media_box"
+    }
+  ],
+  "visual_review": "Pending actual reading; geometry checks do not certify layout or scientific meaning"
+}

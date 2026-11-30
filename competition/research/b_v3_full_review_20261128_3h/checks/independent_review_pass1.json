@@ -1,0 +1,166 @@
+{
+  "status": "PASS_WITH_REQUIRED_REWORDING",
+  "reviewer": "independent v2_review agent",
+  "reviewed_on_local_date": "2026-11-28",
+  "scope": "Evidence quality control of the six requested candidate judgments. This is not a new full-paper review, model search, final-paper revision or declaration that the manuscript has no further improvements.",
+  "authoritative_paper": {
+    "directory": "competition/paper/full10_third_draft_20261128",
+    "docx_sha256": "bd016fd965b5562e1e8a77783e556e226089a1086ec0eb07ec93a641b38e0077",
+    "pdf_sha256": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+    "changed": false
+  },
+  "judgments": [
+    {
+      "id": "R01",
+      "decision": "RETAIN",
+      "severity": "MINOR",
+      "finding": "Section 2.2 defines H as forecast lead; Section 5.1 reuses H in N/(H n_h) for the number of source heats. Table 2 lists J_ij as repaired intensity and scalar J as a joint selection criterion. The indexed/scalar forms and explicit local H definition mitigate ambiguity, so this is notation housekeeping rather than a numerical defect.",
+      "recommendation": "Use the cardinality of the source-heat set for training weights, and remove or rename the otherwise unused scalar joint-criterion symbol. Do not claim that the implementation used forecast seconds as a heat count.",
+      "evidence": [
+        "PDF pages 5 and 19",
+        "Table 2",
+        "fusion_v2.py lines 72-80"
+      ]
+    },
+    {
+      "id": "R02",
+      "decision": "RETAIN_WITH_NARROWER_ARGUMENT",
+      "severity": "IMPROVEMENT",
+      "finding": "The original Q3 explicitly requests use of Q1/Q2 continuous-signal and delay results. Current Section 5.1 states why the deployed features are recomputed from raw prefixes; Sections 4.5 and 5.2 provide alignment and oxygen-progress context. The design bridge can be clearer, but this does not establish nonresponse, future leakage or a failed prediction model.",
+      "recommendation": "Explain the offline-to-online design connection: preserve coherent optical changes through causal features, use the available oxygen-progress index for historical matching, and distinguish receiver-readout estimation from furnace-source reconstruction. Physical-delay nonidentifiability limits interpretation. It does not by itself prove that zero-clock alignment or H=0 must be the best predictor; H=0 is a declared receiving-time task and lead comparisons have separate evidence.",
+      "withdraw": [
+        "Any classification as an unanswered Q3 solely because centered offline curves are not direct online inputs",
+        "Any assertion that unsuccessful physical-delay identification proves final-model H=0 optimality"
+      ],
+      "evidence": [
+        "Original problem text, page 4 Q3",
+        "PDF Sections 4.5, 5.1 and 5.2",
+        "q3_process_templates.py lines 14-20 and 81-87"
+      ]
+    },
+    {
+      "id": "R03",
+      "decision": "RETAIN_WITH_OPERATIONAL_SCOPE",
+      "severity": "MAJOR_REPRODUCTION_INSTRUCTIONS",
+      "finding": "Appendix B.1 says output routines require a new run identifier. The displayed fusion_v2.py entry point has no output/run argument or overwrite rejection: main fixes out=HERE/results and writes CSV, JSON and joblib files there. If that directory already exists, the entry does not protect its prior outputs. q1_boundary_resolution.py likewise writes fixed results and figure-input files. This confirms an execution-instruction/protection mismatch, not corruption of the currently frozen results.",
+      "recommendation": "Provide an explicit safe execution map and isolated run/output root for future revision, or state the manual isolation prerequisite accurately. Keep the frozen version unchanged. A guard somewhere in an imported helper is not evidence that these main entries are guarded.",
+      "severity_boundary": "Major for safe reproducibility and preservation of versioned artifacts; not critical numerical invalidity. Do not claim an overwrite actually occurred or mark every fixed-path writer defective without checking its intended entry path.",
+      "evidence": [
+        "PDF page 31 Appendix B.1",
+        "fusion_v2.py lines 186-214 and 229-234",
+        "q1_boundary_resolution.py lines 157-163, 212-218 and 222-252"
+      ]
+    },
+    {
+      "id": "R04",
+      "decision": "DOWNGRADE_TO_EXISTING_EVIDENCE_REPORTING_GAP",
+      "severity": "IMPROVEMENT",
+      "finding": "Table 6 lacks the as-used equal-heat oxygen tree, five-input tree and selected historical-reference branches. These component diagnostics already exist in the bound old run, so absence from the paper must not be described as absence of research. The current matched-process versus optical-fusion comparison remains a valid architecture-matched developmental comparison.",
+      "existing_full_H0_logged_CO2_CO_RMSE": {
+        "equal_heat_oxygen_tree": [
+          2.18227,
+          6.00911
+        ],
+        "equal_heat_five_input_tree": [
+          2.08054,
+          6.09513
+        ],
+        "selected_reference_as_used": [
+          2.17502,
+          5.99744
+        ],
+        "half_optical_mixture": [
+          2.00428,
+          5.77666
+        ],
+        "matched_process_mixture": [
+          2.19476,
+          6.05336
+        ]
+      },
+      "correspondence": "The cached time, raw oxygen, gas labels, five-input tree features, 20 s brightness and running-peak drop match current fusion_v2.prepare exactly on all 13,589 rows. Static inspection confirms the same HGB configuration, equal-heat weights, grouped reference option selection and fixed half mixture at complete H=0 support. The old run source/log/cache hashes and successful exit are bound by its manifest.",
+      "recommendation": "A compact as-used component/equal-heat baseline table can reuse the old logged evidence with clear provenance. Log precision is five decimals, and saved branch-level frame predictions were not established here. Do not fabricate paired intervals, per-heat component outcomes or 30 s volume errors from rounded macro logs. The old D5/D20 columns are increment errors, not 30 s integrated-volume RMSE. Five-input tree is oxygen plus brightness; the selected reference may choose process-only or optical weighting, so neither should be labeled spectrum-only.",
+      "withdraw": [
+        "A claim that no component/averaging diagnostic has ever been performed",
+        "A new independent-validation label for these reused-heat log values"
+      ]
+    },
+    {
+      "id": "R07",
+      "decision": "DOWNGRADE_AND_CORRECT_EXISTENCE_CLAIM",
+      "severity": "IMPROVEMENT",
+      "finding": "Current Figure 14 accurately labels different fixed companion controls. Separately, the bound q3_process_templates run already evaluates lightmix and oxymix structural counterparts at H=0,10,20,30,40,50,60 on 12,389 common receiver targets. Therefore it is incorrect to say no final-structure lead experiment has been run. The defensible gap is that this existing result is not presented in the current paper.",
+      "protocol_boundary": "For every lead, receiver targets begin at 60 s and features come from the corresponding earlier origin. Source trees, reference trajectories and selection are fitted for that lead on the cropped support. This is not the frozen all-frame H=0 bundle simply rolled forward. H=0/start=60 results cannot be directly compared with full-record H=0 results as if support were unchanged. The exploratory guard is a separate model and is not current final fusion.",
+      "adverse_result": "In the old common-target lead log, lightmix H=60 has CO RMSE 7.5746 versus oxymix 7.4701; any added summary must retain that reversal.",
+      "recommendation": "Reuse the existing bound lead results as developmental evidence with the actual protocol, or preserve them as a documented extension. Do not relabel the existing Figure 14 curve as these models, claim a unique physical delay, or call the old results a new untouched test.",
+      "evidence": [
+        "PDF page 23 Section 5.4 and Figure 14",
+        "q3_process_templates.py lines 14-20, 52-77 and 81-88",
+        "q3_process_templates.txt lines 37-59"
+      ]
+    },
+    {
+      "id": "R05",
+      "decision": "RETAIN_AS_NOW_AVAILABLE_SCORING_SENSITIVITY",
+      "severity": "IMPROVEMENT",
+      "finding": "The new CSVs only rescore frozen whole-heat-out predictions. They exclude target rows at or beyond 376.0 s in A5 and 717.5 s in A7, leaving 13,446 native frames. They can support an explicitly labeled scoring-only sensitivity table. Related tails_omitted diagnostics already existed in the old run; the new files add precise frozen-prediction and 30 s window metrics.",
+      "independent_check": {
+        "per_heat_model_gas_scope_groups": 80,
+        "maximum_metric_difference": 4.547473508864641e-13,
+        "macro_groups": 8,
+        "macro_maximum_difference": 2.842170943040401e-14,
+        "A5_omitted_rows": 23,
+        "A7_omitted_rows": 120,
+        "new_model_fits": 0
+      },
+      "recommendation": "Keep complete-support results primary and show identical model predictions under both scoring supports. State that training folds, fitted parameters and prediction values are unchanged. Integration and sliding windows use the shortened receiving-time prefix, and macro metrics still weight the ten heats equally. Convert volume-error fractions to percentages only when labeled accordingly.",
+      "withdraw": [
+        "Masked-training refit or fault-identification interpretation",
+        "A claim that lower masked RMSE proves an algorithmic improvement or confirms sensor failure",
+        "Independent-test or post-exclusion retraining labels"
+      ],
+      "evidence": [
+        "src/audit_sensitivity_and_sources.py scoring_only",
+        "checks/frozen_scoring_sensitivity_contract.json",
+        "checks/frozen_scoring_sensitivity_per_heat.csv",
+        "checks/frozen_scoring_sensitivity_macro.csv"
+      ]
+    }
+  ],
+  "other_boundaries": {
+    "R06": "Outside this six-item evidence QC. Any proposed literature addition still requires primary-source verification; no new literature or model search was performed here.",
+    "missing_expert_average_source_hypothesis": "Withdraw rather than list as a fault: refinement_fusion.py is declared and includes that computation, as confirmed by the completed source-closure checks. A static possible-import inventory is not a confirmed missing dependency.",
+    "numeric_audit": "The new numeric summary supports saved-score and reconstruction-integral consistency within its stated scope. It is not proof of physical validity, parameter identifiability, global optimality or an independent generalization test.",
+    "prior_W2": "Prior W2 accepted the scoped frozen manuscript; it did not certify that no substantive reporting improvements exist. This review does not revoke unchanged deterministic checks."
+  },
+  "authoritative_files_modified": false,
+  "issue_register_modified": false,
+  "new_model_fits": 0,
+  "created_utc": "2026-11-28T02:21:49.629917+00:00",
+  "additional_reference_recipe_check": {
+    "curves_checked": 20,
+    "global_zero_padded_old_grid_vs_source_local_current_grid": "same retained coordinates and values",
+    "maximum_absolute_difference": 0.0,
+    "model_fits": 0
+  },
+  "evidence_sha256": {
+    "competition/logs/repro/b_preparation_20261126/problem_B_text.txt": "fb91ca082578d25f3c5f540c1c3bca790984ad934ba8c80fe09cd1a1b33f2880",
+    "competition/research/b_paper_review_20261127/src/q3_process_templates.py": "e884e55820a7afabe700363cb1d48783b17c740f5c6d9c30be5ef8909c9c2352",
+    "competition/research/b_paper_review_20261127/runs/forecast_checks/q3_process_templates.txt": "7554f8ada728451d0b5766b2ddd0f683cab86e2240566f282f052cea34b63f9f",
+    "competition/research/b_paper_review_20261127/runs/forecast_checks/manifest.json": "5c76eb1838cd9d8077ccc4fd77977388a23f78c97ce50083a1050c6256d5de3c",
+    "competition/research/b_deep5h_20261126/results/feature_cache_9e4c9f16556d.npz": "a310c4559921de4e1c1f62f6f5b1bdea5dee28d82bd47a041cb00a6e54af8754",
+    "competition/paper/full10_second_draft_20261127/src/fusion_v2.py": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+    "competition/paper/full10_second_draft_20261127_q1_resolved/src/q1_boundary_resolution.py": "dd275056da12a21860d160e43e1e18f116dd0b052fd6e21592f7457affcf2ed3",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\independent_numeric_summary.json": "4ac52c6037cef9fa51cbfbda024465d089d01140fe61aed1310210c866e0a0fd",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\existing_component_horizon_study_binding.json": "9ab544912fe838bd398a73e1e0d0c987c04ab1223db5d285602c8f6b5632a550",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\frozen_scoring_sensitivity_contract.json": "9723d1111c33e2e64f4c6c32153be8e1ef5233a3aadb518d50e9dcc4d87f7882",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\frozen_scoring_sensitivity_per_heat.csv": "cbde24e8a00d9c470fe2b3a15ceffce17aacb8886848747f789806ef85aa6e07",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\frozen_scoring_sensitivity_macro.csv": "75ed23c6cae4d47dc1aa33b75a8ada716b7b0aa9e521016040969b5920110190"
+  },
+  "candidate_register_at_QC_close": {
+    "sha256": "3f8fbfdd6d84762e376b4ccfc480c9688a7b6b2f8ca8a1c8f4e01b3464c37a57",
+    "updated_utc": "2026-11-28T02:05:11.148837+00:00",
+    "reviewed_start_snapshot_updated_utc": "2026-11-28T02:05:11.148837+00:00",
+    "note": "The candidate register is owned by the main agent; this QA agent did not edit it."
+  }
+}

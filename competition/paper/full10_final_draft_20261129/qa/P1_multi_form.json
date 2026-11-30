@@ -1,0 +1,16 @@
+{
+  "gate": "P1",
+  "status": "PASS",
+  "reviewer": "independent revision_evidence_review agent",
+  "scope": "Two-figure same-page MATLAB Form insertion fix; full manuscript W2 pending",
+  "script_sha256": "a6d8d964368552091f1801621c98f289adb30aea24bc7c5e86a1c0007e96bfc2",
+  "pilot_receipt_sha256": "d77031340bb60155706624f4c7f8551165aae83104f31999e8da28c91b53e349",
+  "pilot_pdf_sha256": "b25160b0e640a2733f77ebdd357078fd45d1f1aadeacf314293d11679ae1be0d",
+  "evidence": [
+    "Both source streams and every font file exact after save",
+    "63native Word words and all floating coordinates exactly preserved",
+    "Page geometry/outline/links unchanged; proportional; visual no crop/overlap",
+    "Original multi-redaction failure independently reproduced in memory; cause and correction verified"
+  ],
+  "findings": []
+}

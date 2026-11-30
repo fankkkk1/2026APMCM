@@ -1,0 +1,843 @@
+{
+  "status": "PASS",
+  "docx_sha256": "31d930f79fd6a7cd6f29592e18405134e561a7f644c7d9670dcdc32f7118a79f",
+  "pdf_sha256": "b828f0af370364072132a24d335d89da0adfe410795c336b39b4888106f1deb0",
+  "before_pages": 286,
+  "after_pages": 175,
+  "pages_saved": 111,
+  "non_appendix_pages": 25,
+  "unique_full_listings": 73,
+  "printed_source_lines": 9213,
+  "all_original_paths_covered": 74,
+  "logical_source_lines": 9400,
+  "unchanged_source_aliases": [
+    {
+      "section": 63,
+      "source": "competition/paper/full10_fourth_draft_20261128/src/replay_leads_v4.py",
+      "canonical_section": 67,
+      "sha256": "66b48da600bf8561261e90cfbee20271da7f0a4be5394f316860b579700ba4f9",
+      "source_lines": 187
+    }
+  ],
+  "source_checks": [
+    {
+      "section": 1,
+      "path": "competition/paper/full10_first_draft_20261127/src/plot_paper_figures.m",
+      "lines": 205,
+      "full_text_section": 1,
+      "exact": true
+    },
+    {
+      "section": 2,
+      "path": "competition/src/b/full_data_update.py",
+      "lines": 67,
+      "full_text_section": 2,
+      "exact": true
+    },
+    {
+      "section": 3,
+      "path": "competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py",
+      "lines": 93,
+      "full_text_section": 3,
+      "exact": true
+    },
+    {
+      "section": 4,
+      "path": "competition/research/b_deep5h_20261126/src/clock_hgb.py",
+      "lines": 117,
+      "full_text_section": 4,
+      "exact": true
+    },
+    {
+      "section": 5,
+      "path": "competition/research/b_deep5h_20261126/src/common.py",
+      "lines": 194,
+      "full_text_section": 5,
+      "exact": true
+    },
+    {
+      "section": 6,
+      "path": "competition/research/b_deep5h_20261126/src/inherit_context.py",
+      "lines": 68,
+      "full_text_section": 6,
+      "exact": true
+    },
+    {
+      "section": 7,
+      "path": "competition/research/b_deep5h_20261126/src/plot_phase1.m",
+      "lines": 143,
+      "full_text_section": 7,
+      "exact": true
+    },
+    {
+      "section": 8,
+      "path": "competition/research/b_deep5h_20261126/src/plot_phase2.m",
+      "lines": 197,
+      "full_text_section": 8,
+      "exact": true
+    },
+    {
+      "section": 9,
+      "path": "competition/research/b_deep5h_20261126/src/prepare_phase1_figures.py",
+      "lines": 76,
+      "full_text_section": 9,
+      "exact": true
+    },
+    {
+      "section": 10,
+      "path": "competition/research/b_deep5h_20261126/src/prepare_phase2_figures.py",
+      "lines": 82,
+      "full_text_section": 10,
+      "exact": true
+    },
+    {
+      "section": 11,
+      "path": "competition/research/b_deep5h_20261126/src/q1_gain.py",
+      "lines": 158,
+      "full_text_section": 11,
+      "exact": true
+    },
+    {
+      "section": 12,
+      "path": "competition/research/b_deep5h_20261126/src/q1_lowrank.py",
+      "lines": 197,
+      "full_text_section": 12,
+      "exact": true
+    },
+    {
+      "section": 13,
+      "path": "competition/research/b_deep5h_20261126/src/q1_stress.py",
+      "lines": 175,
+      "full_text_section": 13,
+      "exact": true
+    },
+    {
+      "section": 14,
+      "path": "competition/research/b_deep5h_20261126/src/q2_curvature.py",
+      "lines": 155,
+      "full_text_section": 14,
+      "exact": true
+    },
+    {
+      "section": 15,
+      "path": "competition/research/b_deep5h_20261126/src/q2_diagnostics.py",
+      "lines": 147,
+      "full_text_section": 15,
+      "exact": true
+    },
+    {
+      "section": 16,
+      "path": "competition/research/b_deep5h_20261126/src/q3_ablation.py",
+      "lines": 108,
+      "full_text_section": 16,
+      "exact": true
+    },
+    {
+      "section": 17,
+      "path": "competition/research/b_deep5h_20261126/src/q3_nested.py",
+      "lines": 229,
+      "full_text_section": 17,
+      "exact": true
+    },
+    {
+      "section": 18,
+      "path": "competition/research/b_deep5h_20261126/src/q3_time_baseline.py",
+      "lines": 87,
+      "full_text_section": 18,
+      "exact": true
+    },
+    {
+      "section": 19,
+      "path": "competition/research/b_deep5h_20261126/src/summarize_second.py",
+      "lines": 173,
+      "full_text_section": 19,
+      "exact": true
+    },
+    {
+      "section": 20,
+      "path": "competition/research/b_integrated_20261126/src/common.py",
+      "lines": 23,
+      "full_text_section": 20,
+      "exact": true
+    },
+    {
+      "section": 21,
+      "path": "competition/research/b_integrated_20261126/src/integrated_q3.py",
+      "lines": 239,
+      "full_text_section": 21,
+      "exact": true
+    },
+    {
+      "section": 22,
+      "path": "competition/research/b_integrated_20261126/src/reproduce_integration.py",
+      "lines": 15,
+      "full_text_section": 22,
+      "exact": true
+    },
+    {
+      "section": 23,
+      "path": "competition/research/b_integrated_20261126/src/summarize_integration.py",
+      "lines": 84,
+      "full_text_section": 23,
+      "exact": true
+    },
+    {
+      "section": 24,
+      "path": "competition/src/b/audit_inputs.py",
+      "lines": 145,
+      "full_text_section": 24,
+      "exact": true
+    },
+    {
+      "section": 25,
+      "path": "competition/src/b/feasibility.py",
+      "lines": 421,
+      "full_text_section": 25,
+      "exact": true
+    },
+    {
+      "section": 26,
+      "path": "competition/src/b/full10/feasibility.py",
+      "lines": 421,
+      "full_text_section": 26,
+      "exact": true
+    },
+    {
+      "section": 27,
+      "path": "competition/src/b/full10/gas_quality.py",
+      "lines": 41,
+      "full_text_section": 27,
+      "exact": true
+    },
+    {
+      "section": 28,
+      "path": "competition/src/b/full10/oxygen_replay.py",
+      "lines": 33,
+      "full_text_section": 28,
+      "exact": true
+    },
+    {
+      "section": 29,
+      "path": "competition/src/b/full10/refinement_clock.py",
+      "lines": 97,
+      "full_text_section": 29,
+      "exact": true
+    },
+    {
+      "section": 30,
+      "path": "competition/src/b/full10/refinement_common.py",
+      "lines": 149,
+      "full_text_section": 30,
+      "exact": true
+    },
+    {
+      "section": 31,
+      "path": "competition/src/b/full10/refinement_counter.py",
+      "lines": 105,
+      "full_text_section": 31,
+      "exact": true
+    },
+    {
+      "section": 32,
+      "path": "competition/src/b/full10/refinement_dynamics.py",
+      "lines": 145,
+      "full_text_section": 32,
+      "exact": true
+    },
+    {
+      "section": 33,
+      "path": "competition/src/b/full10/refinement_featurebank.py",
+      "lines": 94,
+      "full_text_section": 33,
+      "exact": true
+    },
+    {
+      "section": 34,
+      "path": "competition/src/b/full10/refinement_fusion.py",
+      "lines": 89,
+      "full_text_section": 34,
+      "exact": true
+    },
+    {
+      "section": 35,
+      "path": "competition/src/b/full10/refinement_gas.py",
+      "lines": 117,
+      "full_text_section": 35,
+      "exact": true
+    },
+    {
+      "section": 36,
+      "path": "competition/src/b/full10/refinement_prediction.py",
+      "lines": 191,
+      "full_text_section": 36,
+      "exact": true
+    },
+    {
+      "section": 37,
+      "path": "competition/src/b/full10/refinement_saturation_budget.py",
+      "lines": 78,
+      "full_text_section": 37,
+      "exact": true
+    },
+    {
+      "section": 38,
+      "path": "competition/src/b/full10/refinement_spectra.py",
+      "lines": 183,
+      "full_text_section": 38,
+      "exact": true
+    },
+    {
+      "section": 39,
+      "path": "competition/src/b/full10/transport_clock_study.py",
+      "lines": 220,
+      "full_text_section": 39,
+      "exact": true
+    },
+    {
+      "section": 40,
+      "path": "competition/src/b/oxygen_smoothing_selection.py",
+      "lines": 73,
+      "full_text_section": 40,
+      "exact": true
+    },
+    {
+      "section": 41,
+      "path": "utils/apply_publication_style.m",
+      "lines": 69,
+      "full_text_section": 41,
+      "exact": true
+    },
+    {
+      "section": 42,
+      "path": "utils/audit_publication_figure.m",
+      "lines": 97,
+      "full_text_section": 42,
+      "exact": true
+    },
+    {
+      "section": 43,
+      "path": "utils/export_publication_figure.m",
+      "lines": 45,
+      "full_text_section": 43,
+      "exact": true
+    },
+    {
+      "section": 44,
+      "path": "requirements-modeling.in",
+      "lines": 103,
+      "full_text_section": 44,
+      "exact": true
+    },
+    {
+      "section": 45,
+      "path": "requirements-modeling.lock.txt",
+      "lines": 258,
+      "full_text_section": 45,
+      "exact": true
+    },
+    {
+      "section": 46,
+      "path": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "lines": 62,
+      "full_text_section": 46,
+      "exact": true
+    },
+    {
+      "section": 47,
+      "path": "competition/logs/repro/b_full10_20261126/prototype_config.json",
+      "lines": 91,
+      "full_text_section": 47,
+      "exact": true
+    },
+    {
+      "section": 48,
+      "path": "competition/logs/repro/b_preparation_20261126/prototype_config.json",
+      "lines": 90,
+      "full_text_section": 48,
+      "exact": true
+    },
+    {
+      "section": 49,
+      "path": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "lines": 239,
+      "full_text_section": 49,
+      "exact": true
+    },
+    {
+      "section": 50,
+      "path": "competition/paper/full10_second_draft_20261127/src/prepare_revision.py",
+      "lines": 65,
+      "full_text_section": 50,
+      "exact": true
+    },
+    {
+      "section": 51,
+      "path": "competition/paper/full10_second_draft_20261127/src/plot_revision.m",
+      "lines": 110,
+      "full_text_section": 51,
+      "exact": true
+    },
+    {
+      "section": 52,
+      "path": "competition/research/b_deep5h_20261126/src/run_clock_remaining.py",
+      "lines": 163,
+      "full_text_section": 52,
+      "exact": true
+    },
+    {
+      "section": 53,
+      "path": "competition/research/b_paper_review_20261127/src/q1_matched_bands.py",
+      "lines": 51,
+      "full_text_section": 53,
+      "exact": true
+    },
+    {
+      "section": 54,
+      "path": "competition/research/b_paper_review_20261127/src/q1_boundary_injections.py",
+      "lines": 70,
+      "full_text_section": 54,
+      "exact": true
+    },
+    {
+      "section": 55,
+      "path": "competition/research/b_paper_review_20261127/src/q1_natural_repairs.py",
+      "lines": 39,
+      "full_text_section": 55,
+      "exact": true
+    },
+    {
+      "section": 56,
+      "path": "competition/research/b_paper_review_20261127/src/q2_thresholds.py",
+      "lines": 59,
+      "full_text_section": 56,
+      "exact": true
+    },
+    {
+      "section": 57,
+      "path": "competition/research/b_paper_review_20261127/src/q2_joint_changes.py",
+      "lines": 49,
+      "full_text_section": 57,
+      "exact": true
+    },
+    {
+      "section": 58,
+      "path": "competition/research/b_paper_review_20261127/src/q2_joint_change_scan.py",
+      "lines": 32,
+      "full_text_section": 58,
+      "exact": true
+    },
+    {
+      "section": 59,
+      "path": "competition/paper/full10_second_draft_20261127_q1_resolved/src/q1_boundary_resolution.py",
+      "lines": 257,
+      "full_text_section": 59,
+      "exact": true
+    },
+    {
+      "section": 60,
+      "path": "competition/paper/full10_second_draft_20261127_q1_resolved/src/plot_q1_closed.m",
+      "lines": 97,
+      "full_text_section": 60,
+      "exact": true
+    },
+    {
+      "section": 61,
+      "path": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+      "lines": 157,
+      "full_text_section": 61,
+      "exact": true
+    },
+    {
+      "section": 62,
+      "path": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+      "lines": 320,
+      "full_text_section": 62,
+      "exact": true
+    },
+    {
+      "section": 63,
+      "path": "competition/paper/full10_fourth_draft_20261128/src/replay_leads_v4.py",
+      "lines": 187,
+      "full_text_section": 67,
+      "exact": true
+    },
+    {
+      "section": 64,
+      "path": "competition/paper/full10_fourth_draft_20261128/src/prepare_diagnostics_v4.py",
+      "lines": 95,
+      "full_text_section": 64,
+      "exact": true
+    },
+    {
+      "section": 65,
+      "path": "competition/paper/full10_fourth_draft_20261128/src/plot_horizons_v4.m",
+      "lines": 55,
+      "full_text_section": 65,
+      "exact": true
+    },
+    {
+      "section": 66,
+      "path": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "lines": 223,
+      "full_text_section": 66,
+      "exact": true
+    },
+    {
+      "section": 67,
+      "path": "competition/paper/full10_final_draft_20261129/src/replay_leads_v4.py",
+      "lines": 187,
+      "full_text_section": 67,
+      "exact": true
+    },
+    {
+      "section": 68,
+      "path": "competition/paper/full10_final_draft_20261129/src/audit_reconstruction_final.py",
+      "lines": 114,
+      "full_text_section": 68,
+      "exact": true
+    },
+    {
+      "section": 69,
+      "path": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "lines": 79,
+      "full_text_section": 69,
+      "exact": true
+    },
+    {
+      "section": 70,
+      "path": "competition/paper/full10_final_draft_20261129/src/replay_validation_final.py",
+      "lines": 42,
+      "full_text_section": 70,
+      "exact": true
+    },
+    {
+      "section": 71,
+      "path": "competition/paper/full10_final_draft_20261129/src/audit_raw_workbooks_final.py",
+      "lines": 74,
+      "full_text_section": 71,
+      "exact": true
+    },
+    {
+      "section": 72,
+      "path": "competition/paper/full10_final_draft_20261129/src/verify_final_replays.py",
+      "lines": 69,
+      "full_text_section": 72,
+      "exact": true
+    },
+    {
+      "section": 73,
+      "path": "competition/paper/full10_final_draft_20261129/src/refine_raw_legend_final.m",
+      "lines": 73,
+      "full_text_section": 73,
+      "exact": true
+    },
+    {
+      "section": 74,
+      "path": "competition/paper/full10_final_draft_20261129/src/refine_oof_spacing_final.m",
+      "lines": 45,
+      "full_text_section": 74,
+      "exact": true
+    }
+  ],
+  "actual_pdf_full_source_checks": [
+    {
+      "section": 1,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 2,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 3,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 4,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 5,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 6,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 7,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 8,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 9,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 10,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 11,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 12,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 13,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 14,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 15,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 16,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 17,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 18,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 19,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 20,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 21,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 22,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 23,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 24,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 25,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 26,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 27,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 28,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 29,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 30,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 31,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 32,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 33,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 34,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 35,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 36,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 37,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 38,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 39,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 40,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 41,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 42,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 43,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 44,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 45,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 46,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 47,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 48,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 49,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 50,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 51,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 52,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 53,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 54,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 55,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 56,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 57,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 58,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 59,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 60,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 61,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 62,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 64,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 65,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 66,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 67,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 68,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 69,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 70,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 71,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 72,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 73,
+      "pdf_full_source_verified": true
+    },
+    {
+      "section": 74,
+      "pdf_full_source_verified": true
+    }
+  ],
+  "all_pre_source_prose_and_table_text_exact": true,
+  "mathematical_objects_preserved": 48,
+  "figure_media_bytes_preserved": 22,
+  "source_font_pt": 8,
+  "source_line_spacing_pt": 9.6,
+  "code_section_side_margins_cm": 2,
+  "comments_blank_lines_indentation_preserved_in_docx": true
+}

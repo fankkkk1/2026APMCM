@@ -1,0 +1,41 @@
+{
+  "original": "competition\\src\\b\\full10\\render_report.py",
+  "original_sha256": "979b3915894eabecee201e16d79a7d2eb54b2ada63390d383b55a418a17a8d8b",
+  "driver": "competition\\research\\b_deep5h_20261126\\logs\\render_driver_final_notes_v2.py",
+  "driver_sha256": "5cf2536d458bc5a9c72dab9206adfb6b33285f10c6707424e0491f8db409ea33",
+  "replacements": [
+    {
+      "old": "from refinement_common import ROOT,LOG,save,digest",
+      "new": "from common import ROOT as PARENT_ROOT,STAGE,save,digest\nROOT=STAGE\nLOG=STAGE/'logs'",
+      "count": 1
+    },
+    {
+      "old": "PANDOC=ROOT/",
+      "new": "PANDOC=PARENT_ROOT/",
+      "count": 1
+    },
+    {
+      "old": "OUT=ROOT/'competition/results/b_full10_20261126'",
+      "new": "OUT=STAGE/'results/reports'",
+      "count": 1
+    },
+    {
+      "old": "[('题目分析报告.md','B_full10_detailed_solution'),('术语表格.md','B_full10_notation')]",
+      "new": "[('论文修订建议_中英对照.md', 'B_manuscript_revision_notes')]",
+      "count": 1
+    },
+    {
+      "old": "if name=='题目分析报告.md':",
+      "new": "if True:",
+      "count": 1
+    },
+    {
+      "old": "'fontsize=10pt'",
+      "new": "'fontsize=11pt'",
+      "count": 1
+    }
+  ],
+  "returncode": 0,
+  "stdout": "[\n  {\n    \"source\": \"论文修订建议_中英对照.md\",\n    \"source_sha256\": \"c33053b710c9f3fb5d4a82789f0c5a55746052165a5ad3d2b02afdb54671c0ca\",\n    \"derived\": \"logs/B_manuscript_revision_notes_final_notes_v2.md\",\n    \"derived_sha256\": \"c33053b710c9f3fb5d4a82789f0c5a55746052165a5ad3d2b02afdb54671c0ca\",\n    \"returncode\": 0,\n    \"stderr\": \"\",\n    \"figures\": 0,\n    \"short_tables\": 0,\n    \"output\": \"results/reports/B_manuscript_revision_notes_final_notes_v2.pdf\",\n    \"output_sha256\": \"e45f1c888c9149bc46af05837478a3d3e9ef4eee4cff0f34e1dacb01dc3651ad\",\n    \"pages\": 3\n  }\n]\n",
+  "stderr": ""
+}

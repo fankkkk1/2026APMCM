@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "seconds": 0.09345910000411095,
+  "inputs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\injection_v1\\case_metrics.csv",
+      "sha256": "7f409644ff3c748a617d7a73db4c03bbc1408e5db9c488e8590760585bb99cfb"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\spectral_blocks_v1\\block_metrics.csv",
+      "sha256": "56c263055ec40c634de2db0dac3a5e192ab861b4f9e5d8e2fbf34a034256dec6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\oxygen_sensitivity_v1\\sensitivity_metrics.csv",
+      "sha256": "0448946ad723beebacd05b0bc972b722c8e73bb65c68b7d0b5f7ec4ed75013c8"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\prediction_curves_all10_primary.csv",
+      "sha256": "647e1008e1942ff7a0bd863625cd7887b5a19db834ef6441a95858bc710c414e"
+    }
+  ],
+  "source_sha256": "463686d551e3be9a0f1bfd29c488b9c33ba9eafbe706034addf85253e6aabd83",
+  "macro_unit": "equal-heat means; within-heat windows first averaged",
+  "limitations": "Reference-injection metrics are not real-noise truth; tail SSE is descriptive and is not grounds for deleting targets"
+}

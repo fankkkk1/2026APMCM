@@ -1,0 +1,33 @@
+{
+  "verification_date": "2026-11-23",
+  "status": "PASS",
+  "checks": {
+    "before_snapshots_valid": true,
+    "existing_agents_policy_prefix_preserved": true,
+    "existing_agents_bullets_preserved": true,
+    "writing_sections_1_to_5_preserved": true,
+    "existing_figure_requirements_preserved": true,
+    "existing_readme_preserved": true,
+    "writing_section_8_present": true,
+    "existing_submission_boundaries_preserved": true,
+    "eight_main_sources_pinned": true,
+    "all_source_snapshots_match_manifest": true,
+    "local_document_links_valid": true
+  },
+  "main_repositories_reviewed": 8,
+  "source_files_hash_checked": 21,
+  "writing_checklist_items": 14,
+  "local_links_checked": 8,
+  "changed_existing_files": [
+    "AGENTS.md",
+    "competition/写作规定.md",
+    "README.md"
+  ],
+  "reference_snapshots_only": true,
+  "upstream_scripts_run": false,
+  "software_or_skills_installed": false,
+  "limits": [
+    "Checks apply to project documents and source snapshots, not to any contest manuscript, research result or AI detection outcome.",
+    "A root license for justairr was not found at the two paths tried; no conclusion about other paths."
+  ]
+}

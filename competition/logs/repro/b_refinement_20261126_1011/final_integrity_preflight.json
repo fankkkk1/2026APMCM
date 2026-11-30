@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "Frozen input/payload/dependency integrity, no model refits",
+  "npz_inputs_checked": 10,
+  "report_payloads_checked": 26,
+  "external_attachment_checked": true,
+  "dependencies": [
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/prototype_config.json",
+      "sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/oxygen_smoothing_cv_v1/selected_oxygen_signals.csv",
+      "sha256": "64fdb1c65cb9f19ee48352674603b0c1faea1bbc3c77ff9ccfed62bf9e9bb8fb"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/oxygen_smoothing_cv_v1/selected_parameters.json",
+      "sha256": "5eff0ee131b02e44168088712d62cd772807e01e2452fd786a30956f454f8004"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/oxygen_smoothing_cv_v1/design.json",
+      "sha256": "924ecfb3f24caa66faeeac2872b3be369dc8232bae7e9bea83654f60becffa48"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/oxygen_smoothing_cv_v1/run.json",
+      "sha256": "f320d750aab5582cc903287759ceae42cc603975998f33c7f6fa95e3315aef2e"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/data_audit.json",
+      "sha256": "be7a20749c787834686bf6da6108368e4f99349bb887378e95bd0e7a198caf64"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/data_contract.json",
+      "sha256": "aa1b3ba8894f4f25fb3ac33c331018029f6383edef09b9b7afcbe47627b8967a"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/reading_notes.md",
+      "sha256": "617914b693bdc0689a852990a42a7fb6cc044e1c330045ee0902ae2f9efb2fba"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/sources/manifest.json",
+      "sha256": "acb49827722df73e4db37bf45e69ed799b89a7ae70e818516cb0ac669df86c56"
+    },
+    {
+      "path": "setup_validation/environment_paths.json",
+      "sha256": "a85fe6671682ba8d4179d3eb2e00ff005b2fc8bbf93c0f9844471e6bc290d3cf"
+    },
+    {
+      "path": "requirements-modeling.in",
+      "sha256": "1a4fabeceb846535cc8ae89ee6c47f1c9b435563ad346a98beda783abbf820b7"
+    },
+    {
+      "path": "requirements-modeling.lock.txt",
+      "sha256": "8327d6da22cefafcad58dfbf05fbdfdf59c459eda0ef1d08a1054c365ad5737a"
+    },
+    {
+      "path": "utils/apply_publication_style.m",
+      "sha256": "0b829c059c69fdb6e7548bd056e35a6621c0602722e8fffb65f3c0f3b9fcdd51"
+    },
+    {
+      "path": "utils/export_publication_figure.m",
+      "sha256": "533f84a70ce6ef8a8e78ab813f5801dd4d4918421841582054801c9fd601b9b3"
+    },
+    {
+      "path": "utils/audit_publication_figure.m",
+      "sha256": "c3363a6cab172ee8a764b3f2c7d765ad9ec1e3d8afcd3e3c7de42e4ba17a503b"
+    },
+    {
+      "path": "competition/src/b/oxygen_smoothing_selection.py",
+      "sha256": "f62c4fbc44091221d03da10d673b492e5d12824fad4ec5c33c603ee0bbea31bb"
+    }
+  ]
+}

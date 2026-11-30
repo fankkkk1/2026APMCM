@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "warnings": [],
+  "seconds": 819.2611932,
+  "code_sha256": "54444579b6e0bd29b9b70395e37af97509f117a43f7f409eaba55a4923d007b0",
+  "HGB": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261126
+  },
+  "scope": "Fixed developmental comparison; round budgets are explicit, not identical compute"
+}

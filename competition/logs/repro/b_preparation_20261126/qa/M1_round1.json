@@ -1,0 +1,30 @@
+{
+  "gate": "M1",
+  "round": 1,
+  "reviewer": "independent b_m1_review subagent",
+  "status": "FAIL",
+  "input_hashes": {
+    "题目分析报告.md": "4c8ffd402f68fd7a779997f00a6f257b4f1f9cb9eeaa6df0c3f3641a4707942c",
+    "术语表格.md": "e8e08d20260a91f59bb4af96f8cec07708ee6b7cd160777799486bbf7512b4b7"
+  },
+  "P0": [],
+  "P1": [
+    "Q2 lacked explicit outputs for four relationships between cumulative oxygen and gas flow / accumulated gas volume",
+    "Local lag profile required reproducible definition, overlap support, excitation rule, two-gas handling and weighted nonnegative parameter fit"
+  ],
+  "P2": [
+    "Fix common nonnegative prediction mapping",
+    "Do not mix different forecast horizons across folds",
+    "Provide implementation configuration before solving"
+  ],
+  "independent_checks": [
+    "Original PDF and 10 raw/derived hashes verified",
+    "13,589 total rows, 12,110 labeled rows verified",
+    "Actual wavelength grids and user-confirmed blind heat semantics verified",
+    "Rendered notation visually checked"
+  ],
+  "scope_excluded": [
+    "No P1/P2 prediction run",
+    "No claimed forecast accuracy"
+  ]
+}

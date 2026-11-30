@@ -1,0 +1,29 @@
+module_imports: PASS
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+optimization_solvers: PASS
+C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\pymcdm\validators.py:526: UserWarning: Alternatives with indices [2] are dominant. Consider removing them, as such alternatives can cause numerical errors in some methods.
+  warn(f'Alternatives with indices {dominant_alts} are dominant. Consider removing them, '
+C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\pymcdm\validators.py:531: UserWarning: Alternatives with indices [0] are dominated. Consider removing them, as such alternatives can cause numerical errors in some methods.
+  warn(f'Alternatives with indices {dominated_alts} are dominated. Consider removing them, '
+sensitivity_and_decisions: PASS
+statistics_and_boosting: PASS
+tables_and_scientific_files: PASS
+geographic_files: PASS
+pytorch_cpu: PASS
+chinese_ocr: PASS
+plotly_static_export: PASS
+graphviz: PASS
+document_pipeline: PASS
+C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+executed_notebook: PASS
+developer_tools: PASS
+version_lock: PASS
+{
+  "status": "PASS",
+  "checks": 14,
+  "failed": [],
+  "report": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\environment_check.json"
+}

@@ -1,0 +1,138 @@
+{
+  "not_competition_evidence": true,
+  "construction": "exact rational synthetic examples",
+  "status": "PASS",
+  "executed_at_utc": "2026-11-23T12:32:21.712477+00:00",
+  "script_sha256": "204aec042f262f6e9487fa407a2a5b806eeab96b82ac4afa03b51363d6d7c93c",
+  "source_sha256": {
+    "D01.pdf": "9d9342f8bb5e69b14b3de257b5f813a5686ce6037c68a2a9723be0b3a0f34166",
+    "D03.html": "f99ac076c47fecdb32f0660aee783db7fcb24fa0f5f25dea5ba1203a89436d51",
+    "D05.html": "3e8be370285a571e8331ea7e3f2e91cbc019a83ec9976c997c658f0fa62f157e",
+    "D06.pdf": "3787172ff2065c0ca3d233b4aa31b503dff7c327745bd079e0a0d9c17ff4f4ab"
+  },
+  "checks": {
+    "correlated_scores": {
+      "construction": "shared random effect; illustrative, not an exact generic CV covariance model",
+      "k": 5,
+      "tau_squared": {
+        "exact": "4",
+        "float": 4.0
+      },
+      "sigma_squared": {
+        "exact": "1",
+        "float": 1.0
+      },
+      "variance_of_mean": {
+        "exact": "21/5",
+        "float": 4.2
+      },
+      "expected_sample_variance_divided_by_k": {
+        "exact": "1/5",
+        "float": 0.2
+      },
+      "variance_ratio": {
+        "exact": "21",
+        "float": 21.0
+      }
+    },
+    "bounded_big_m": {
+      "box_maximum_lhs": {
+        "exact": "5",
+        "float": 5.0
+      },
+      "minimum_valid_m_for_box": {
+        "exact": "4",
+        "float": 4.0
+      },
+      "invalid_m": 3,
+      "loose_m": {
+        "exact": "1000000",
+        "float": 1000000.0
+      },
+      "relaxed_z_upper_at_x_4_1_with_loose_m": {
+        "exact": "249999/250000",
+        "float": 0.999996
+      },
+      "relaxed_z_upper_at_same_point_with_m_4": 0,
+      "limit": "Bound is for this box and implication only; additional constraints may tighten it."
+    },
+    "nonanticipativity_and_information_value": {
+      "shared_first_stage_x": {
+        "exact": "3",
+        "float": 3.0
+      },
+      "stochastic_program_cost_sp": {
+        "exact": "3",
+        "float": 3.0
+      },
+      "perfect_information_cost_ews": {
+        "exact": "2",
+        "float": 2.0
+      },
+      "mean_scenario_x": {
+        "exact": "2",
+        "float": 2.0
+      },
+      "mean_scenario_policy_evaluated_under_uncertainty_eev": {
+        "exact": "4",
+        "float": 4.0
+      },
+      "evpi_for_cost_minimization_sp_minus_ews": {
+        "exact": "1",
+        "float": 1.0
+      },
+      "vss_eev_minus_sp": {
+        "exact": "1",
+        "float": 1.0
+      },
+      "limit": "Scenario probabilities and cost are constructed; perfect-information choice is an oracle bound."
+    },
+    "discrete_cvar": {
+      "alpha": {
+        "exact": "3/4",
+        "float": 0.75
+      },
+      "losses": [
+        {
+          "exact": "0",
+          "float": 0.0
+        },
+        {
+          "exact": "10",
+          "float": 10.0
+        }
+      ],
+      "probabilities": [
+        {
+          "exact": "4/5",
+          "float": 0.8
+        },
+        {
+          "exact": "1/5",
+          "float": 0.2
+        }
+      ],
+      "var": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "cvar_minimization_formula": {
+        "exact": "8",
+        "float": 8.0
+      },
+      "cvar_independent_tail_mass_arithmetic": {
+        "exact": "8",
+        "float": 8.0
+      },
+      "conditional_mean_loss_ge_var": {
+        "exact": "2",
+        "float": 2.0
+      },
+      "conditional_mean_loss_gt_var": {
+        "exact": "10",
+        "float": 10.0
+      },
+      "limit": "Atoms at the quantile matter; this does not prescribe a risk preference or confidence level."
+    }
+  }
+}

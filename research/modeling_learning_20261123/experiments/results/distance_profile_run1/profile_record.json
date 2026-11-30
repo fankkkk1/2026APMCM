@@ -1,0 +1,20 @@
+{
+  "not_competition_evidence": true,
+  "operation": "nearest synthetic centroid under squared Euclidean distance",
+  "shape": {
+    "points": [
+      20000,
+      12
+    ],
+    "centroids": [
+      30,
+      12
+    ]
+  },
+  "units": "dimensionless synthetic coordinates",
+  "seed": 20261123,
+  "numpy_version": "2.5.5",
+  "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+  "source_sha256": "2436cf8202e5157f9f0f84fcd9feeb533e0c8cb22b00b85f0d8fec5dd4964928",
+  "profile_purpose": "find hot functions; profile duration is not a Python-vs-native benchmark"
+}

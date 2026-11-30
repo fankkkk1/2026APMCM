@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "heats": 10,
+  "threshold_m3_s": 1,
+  "independent_raw_threshold_detection": true,
+  "means": {
+    "C0_m3": 1.562,
+    "C_onset_m3": 116.92999999999999,
+    "onset_progress_m3": 115.36800000000001
+  },
+  "inputs": [
+    {
+      "heat": "6B03205",
+      "attachment": 1,
+      "path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "heat": "6B03206",
+      "attachment": 2,
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "heat": "6B03270",
+      "attachment": 3,
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "heat": "6B03271",
+      "attachment": 4,
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "heat": "6C02057",
+      "attachment": 5,
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "heat": "6C02058",
+      "attachment": 6,
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "heat": "6C02059",
+      "attachment": 7,
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "heat": "6C02060",
+      "attachment": 8,
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "heat": "6C02107",
+      "attachment": 9,
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "heat": "6C02108",
+      "attachment": 10,
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    }
+  ],
+  "event_reference": {
+    "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\replayed_onset_events.csv",
+    "sha256": "983d1e172ef3381c63dc90c796db2359803e52f6f2559f417ba2e3583e950e9f"
+  },
+  "scope": "Raw counter at event versus increment from per-heat initial counter; no new model fit"
+}

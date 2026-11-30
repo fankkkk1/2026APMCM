@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "mode": "minimal",
+  "source_sha256": "8001f1a63270de68fc88e546fa013d046180e7c521958e3d5103306eb825afdf",
+  "seconds": 3.986322700002347,
+  "scalar_fits": 48,
+  "config": {
+    "max_iter": 20,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261126
+  },
+  "input_names": [
+    "oxygen",
+    "elapsed_time",
+    "oxygen_elapsed_time"
+  ],
+  "independent_heat_count": 4,
+  "limits": "Developmental fixed predictive comparison; no causal effect, final-test status or input winner inferred."
+}

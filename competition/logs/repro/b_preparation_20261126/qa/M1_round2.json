@@ -1,0 +1,21 @@
+{
+  "gate": "M1",
+  "round": 2,
+  "reviewer": "independent b_m1_review subagent",
+  "status": "PASS",
+  "report_sha256": "6f1c1c3fbb3eacc928a5a5538b5775ff013a4e5737b9e2089e715ace2d99951a",
+  "notation_sha256": "e8e08d20260a91f59bb4af96f8cec07708ee6b7cd160777799486bbf7512b4b7",
+  "P0": [],
+  "P1": [],
+  "scope": "method contracts, problem coverage, evidence and notation; permission for bounded minimal prototype only",
+  "not_verified": [
+    "prediction accuracy",
+    "physical delay relationship",
+    "P1/P2 formal execution",
+    "final paper"
+  ],
+  "P2": [
+    "Freeze actual implementation configuration before running",
+    "60 recorded samples span 29.5 s; use 60 differences/61 samples for actual 30 s span"
+  ]
+}

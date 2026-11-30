@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "heat": "6B03205",
+      "spacing_s": 5.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 1.738302904335
+    },
+    {
+      "heat": "6B03206",
+      "spacing_s": 5.0,
+      "penalty": 0.001,
+      "cumulative_fit_rmse_m3": 1.90899154133163
+    },
+    {
+      "heat": "6B03270",
+      "spacing_s": 10.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 2.1518066362667843
+    },
+    {
+      "heat": "6B03271",
+      "spacing_s": 20.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 2.56912784199284
+    },
+    {
+      "heat": "6C02057",
+      "spacing_s": 5.0,
+      "penalty": 0.001,
+      "cumulative_fit_rmse_m3": 4.379451088277101
+    },
+    {
+      "heat": "6C02058",
+      "spacing_s": 10.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 2.535217471901287
+    },
+    {
+      "heat": "6C02059",
+      "spacing_s": 5.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 1.9242437426853387
+    },
+    {
+      "heat": "6C02060",
+      "spacing_s": 5.0,
+      "penalty": 0.001,
+      "cumulative_fit_rmse_m3": 1.8587829915358929
+    },
+    {
+      "heat": "6C02107",
+      "spacing_s": 5.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 1.8180972524251853
+    },
+    {
+      "heat": "6C02108",
+      "spacing_s": 5.0,
+      "penalty": 0.1,
+      "cumulative_fit_rmse_m3": 1.825624822559481
+    }
+  ],
+  "source_sha256": "5eff0ee131b02e44168088712d62cd772807e01e2452fd786a30956f454f8004",
+  "selected_settings_source": "competition\\logs\\repro\\b_preparation_20261126\\oxygen_smoothing_cv_v1\\selected_parameters.json"
+}

@@ -1,0 +1,13 @@
+{错误使用 export_publication_figure (第 25 行)
+出版设计预检未通过：第 1 个坐标轴的标题、标签或刻度可能超出画布
+
+出错 plot_phase2>finish (第 190 行)
+stem=fullfile(dst,id);out=export_publication_figure(f,stem,300,true,true);
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 plot_phase2>overall_flow (第 168 行)
+finish(f,dst,'flow_overall_model',130);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 plot_phase2 (第 8 行)
+if mode=="flow",overall_flow(dst,c);return;end
+                ^^^^^^^^^^^^^^^^^^^
+} 

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_final_incremental_integration_P2",
+  "gate": "P2",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-27T01:51:06.885952+00:00",
+  "scope": "Current-data integrated technical solution and boundednewQ3experiment: verifiedmodelselection/results/finalinference, completeChineseexplanationv3PDF, usageinstructions, runtime/reproductioncomposition and43-itemfrozenauthordelivery. Q1/Q2areinheritedwiththeirexistinglimits. Thisisnotanewfullpaperornewfigure-productionassignment.",
+  "prerequisites": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\M1.json",
+      "sha256": "6e53606e6125428413014d1b4de520353c433f15cc29736f1cc162bef1ab3a6b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\P1.json",
+      "sha256": "bec7553be234f5858c68b629485dec17d8252d88321b7bb0f5d6c7116feedc5b"
+    }
+  ],
+  "result_component": {
+    "path": "competition\\research\\b_integrated_20261126\\qa\\P2_result.json",
+    "sha256": "a549111256c13fae6a3875862600448e950700f2285f037dff974bfca89d88a2"
+  },
+  "final_delivery_checks": {
+    "path": "competition\\research\\b_integrated_20261126\\qa\\p2_final_v1\\checks.json",
+    "sha256": "df1c65a7e8bd17911bd6411525ed38ae02656878f827156a6e87168e4aefae69"
+  },
+  "independent_scripts": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\check_P2_results.py",
+      "sha256": "593302e32ad50d9a5665b2f103fd7d77c7caa9a36f5154534b585538dc33aadc"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\check_P2_final_delivery.py",
+      "sha256": "3249b0dba1e5c1cbb7d2aaf00fef944ad27461509e6b0358f6f87a96b2ff88fb"
+    }
+  ],
+  "integration_freeze": {
+    "path": "competition\\research\\b_integrated_20261126\\integration_manifest.json",
+    "sha256": "6df39f3624ef5e8cb7ea169cb21397d74e9d99eea975594bab5dba176b5df7bf",
+    "frozen_author_files_verified": 43
+  },
+  "inherited_authorities": [
+    {
+      "path": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+      "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee",
+      "artifacts_verified": 462
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\research_manifest.json",
+      "sha256": "6c4ee77f24b06db4e4cb5ac1a356721fa2854d6c8f2a3eee632d72e0f8f1277b",
+      "artifacts_verified": 2365
+    }
+  ],
+  "accepted_final_outputs": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\题目分析报告.md",
+      "sha256": "9241042dc3fc5196641043835b07d33d4f6a0c8390e709417b5acc54ff46d530"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\术语表格.md",
+      "sha256": "a67a80c08d361a92126dece67ecbb5c111d4147bc577974471e1d24e1850415e"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\模型与结果使用说明.md",
+      "sha256": "6dfa9c479b9487b4a9d3d80823e48d12a748e09883bf45248f1ed763a98c985f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_solution_integrated_v3.pdf",
+      "sha256": "de1eefb09001e3d4acd8e748ed9a3b4588a1cbaab7021070f823d655d69f4354"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_notation_notation_contract_v2.pdf",
+      "sha256": "b77593dcd24456e24b40054772ea5e513b605a484cf4f743b42f01998976f2ea"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\new_heat_models.joblib",
+      "sha256": "6212c553f0dd0c816e2e65c17a1e75ec8b9da63d757f2d94974d1307a79a41b6"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_metrics.csv",
+      "sha256": "4d78f9e1d40875c3ad247e24003a3e4cb161533a3fca8f25ec21bd3161071597"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\复现清单.json",
+      "sha256": "852635699b503133e0dc38292eeaf4a27fb4c23a13a117a53373a97baa264d79"
+    }
+  ],
+  "source_snapshots": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\summarize_integration.py",
+      "sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\reproduce_integration.py",
+      "sha256": "d4202083df3cc84ffc0fb5649c92b8b9acbc989451043900f0f3f846388af8bf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3"
+    }
+  ],
+  "inherited_source_snapshots": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\feasibility.py",
+      "sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047"
+    }
+  ],
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "unresolved_issues": [],
+  "actual_review": {
+    "independent_successful_full_core_CLI": true,
+    "independent_full_budget_single_gas_fits": 336,
+    "prediction_rows_compared": 259780,
+    "prediction_max_difference": 0.0,
+    "per_heat_metric_rows": 400,
+    "macro_metric_rows": 60,
+    "old_anchor_predictions": 81534,
+    "old_anchor_max_difference": 0.0,
+    "independent_summary_csv_tables": 8,
+    "actual_final_PDF_pages_viewed": 4,
+    "actual_notation_PDF_pages_viewed": 1,
+    "report_tables": 5,
+    "numeric_report_tables": 4,
+    "raw_input_hashes_checked": 10,
+    "runtime_dependency_versions_checked": 6,
+    "four_key_API_heats": 10,
+    "API_prefix_lengths": [
+      1,
+      21,
+      101
+    ],
+    "API_max_difference": 0.0,
+    "old_listed_artifacts_rehashed_at_final_signoff": 2827,
+    "new_frozen_author_files_rehashed": 43
+  },
+  "M1_final_contract_revalidation": {
+    "status": "PASS",
+    "accepted_contract_archive": {
+      "path": "competition\\research\\b_integrated_20261126\\logs\\model_contract_accepted_v7.md",
+      "sha256": "51175f58e328dab84f6968872a20c89ab2f6f2aecfda9628972746e9de14683f"
+    },
+    "final_explanation": {
+      "path": "competition\\research\\b_integrated_20261126\\题目分析报告.md",
+      "sha256": "9241042dc3fc5196641043835b07d33d4f6a0c8390e709417b5acc54ff46d530"
+    },
+    "conclusion": "Sameacceptedphysical/statisticaldefinitions,5/6inputorder,fixedHGBbudget,equalrowtraining/equalheatevaluation,clippedjointJ,source-onlydomainsandfinalall-tenCV.Refinedbrightnessformulaisequivalenttoactualsource.Verifiedresultsandexplicitinherited-outputboundarieswereadded;nonewmodelrulewasintroduced."
+  },
+  "verified_recommendation": {
+    "final_input": "C_brightness5",
+    "gas_order": [
+      "CO2",
+      "CO"
+    ],
+    "feature_order": [
+      "C/1000",
+      "brightness_EMA4",
+      "brightness_EMA20",
+      "brightness_EMA60",
+      "brightness_EMA20_minus_running_max"
+    ],
+    "all_ten_CV_J5": 0.9458035907073281,
+    "all_ten_CV_J6": 0.9828572788679544,
+    "outer_input_counts": {
+      "C_brightness5": 3,
+      "fusion_brightness6": 7
+    },
+    "interpretation": "Final5inputcomesfromall-teninternalCV,notouterwinnercounts.Fixed5candidateerrorsandthe5/6selectionstrategyerrorsareseparatelyreported;theall-datafititselfhasnonewtestscore."
+  },
+  "reproduction_boundary": {
+    "independent_full_core_actual": "full_qc_v1exit0",
+    "independent_summary_evidence": "Alleightsummarytablesindependentlyrebuiltandcompared",
+    "public_wrapper": "StaticallyreviewedcorrectROOT,newnameguardsandsequentialsamecore+summarysubcommands",
+    "author_wrapper_actual_output": "Savedfulland8summaryCSVsexactlyequalvalidatedresults;authorreportedactualexit0",
+    "repeated_full_refit_avoided": "Parentrequestedcompositioncheckafteractualindependentfullreplay,so no thirdsuccessfulidenticalfulltrainingrun isclaimed",
+    "actual_existing_name_probe": {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\reproduce_integration.py",
+        "--name",
+        "full_v1"
+      ],
+      "exit_code": 1,
+      "safely_rejected": true
+    }
+  },
+  "confirmed_interpretation": [
+    "Thecurrent-datarecommendationisconditionalonthedeclaredcandidate/input/budget/losses,notaglobaloptimumornewuntouchedtest.",
+    "SelectorCO2macroimprovementandCOdegradation,bothgasvolumechanges,unfavorableheatsandadversedomaintransferarereturnedwiththeiractualsupports.",
+    "The0smodeliscurrentanalyzerreadoutsoftsensing,notautomaticallyfutureforecastingortruefurnacestateestimation;gaslabelsarenotrequiredbythe4-arraypredict_heatAPI.",
+    "Rawcountermean116.930,incrementmean115.368andfittedk_on110.869m3remainexplicitlydistinct.Theonsettableandclockalignmentareseparateapparentscales,notpuretransportcalibration.",
+    "Q1M3repairdataandcomparisonsareinherited;oldT9ten3DplotsarenotrenamedasM3redraws.ThetechnicalreportcorrectlystateswhatmustberenderedlaterifthenewQ1definitionisusedinaformalpaper.",
+    "All15deep-researchMATLABfiguresretainonlytheirfrozenacceptancescopes.Noscientificfigurewasnewlydrawnorembeddedbythisintegration;onlyPDFpagepreviewswerecreatedforQA.",
+    "The43frozenauthordeliveryfilesandbotholderauthoritiesremainunchanged.FinalQAisappendedoutsideauthorfreezeanddoesnotrewriteauthorfiles."
+  ],
+  "rework": {
+    "required": false,
+    "remaining": []
+  },
+  "scope_exclusions": [
+    "FutureformalEnglishpaperwriting/typesetting,submissionsignatures/disclosures/uploadarenotthisrequestandarenotacceptedbythisP2.",
+    "NewM3ten-heat3Dexports,newindustrialtruthornewexternal/deploymentvalidationwerenotperformedorclaimed.",
+    "Asrequestedaftertheactualindependentfullreplay,thepublicwrapperwascheckedbycomposition/staticinspectionandmatchedauthoroutputs,ratherthanclaimingathirdsuccessfulidenticaltrainingrun."
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "query": "Greedy function approximation gradient boosting machine Friedman",
+  "cross_validated": [
+    {
+      "title": "Greedy function approximation: A gradient boosting machine.",
+      "authors": [
+        "Jerome H. Friedman"
+      ],
+      "year": 2001,
+      "citations": 39973,
+      "doi": "10.1214/aos/1013203451",
+      "abstract": "Function estimation/approximation is viewed from the perspective of numerical optimization in function space, rather than parameter space. A connection is made between stagewise additive expansions and steepest-descent minimization. A general gradient descent “boosting” paradigm is developed for additive expansions based on any fitting criterion.Specific algorithms are presented for least-squares, least absolute deviation, and Huber-M loss functions for regression, and multiclass logistic likelihood for classification. Special enhancements are derived for the particular case where the individual additive components are regression trees, and tools for interpreting such “TreeBoost” models are presented. Gradient boosting of regression trees produces competitive, highly robust, interpretable procedures for both regression and classification, especially appropriate for mining less than clean data. Connections between this approach and the boosting methods of Freund and Shapire and Friedman, Hastie and Tibshirani are discussed.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "The Annals of Statistics",
+      "volume": "29",
+      "issue": "5",
+      "pages": "1189-1232",
+      "url": "https://doi.org/10.1214/aos/1013203451"
+    },
+    {
+      "title": "Randomized Gradient Boosting Machine",
+      "authors": [
+        "Haihao Lu",
+        "Rahul Mazumder"
+      ],
+      "year": 2020,
+      "citations": 68,
+      "doi": "10.1137/18m1223277",
+      "abstract": "The Gradient Boosting Machine (GBM) introduced by Friedman [J. H. Friedman, Ann. Statist., 29 (2001), pp. 1189--1232] is a powerful supervised learning algorithm that is very widely used in practice---it routinely features as a leading algorithm in machine learning competitions such as Kaggle and the KDDCup. In spite of the usefulness of GBM in practice, our current theoretical understanding of this method is rather limited. In this work, we propose the Randomized Gradient Boosting Machine (RGBM), which leads to substantial computational gains compared to GBM by using a randomization scheme to reduce search in the space of weak learners. We derive novel computational guarantees for RGBM. We also provide a principled guideline towards better step-size selection in RGBM that does not require a line search. Our proposed framework is inspired by a special variant of coordinate descent that combines the benefits of randomized coordinate descent and greedy coordinate descent, and may be of independent interest as an optimization algorithm. As a special case, our results for RGBM lead to superior computational guarantees for GBM. Our computational guarantees depend upon a curious geometric quantity that we call the Minimal Cosine Angle, which relates to the density of weak learners in the prediction space. On a series of numerical experiments on real datasets, we demonstrate the effectiveness of RGBM over GBM in terms of obtaining a model with good training and/or testing data fidelity with a fraction of the computational cost.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "SIAM Journal on Optimization",
+      "volume": "30",
+      "issue": "4",
+      "pages": "2780-2808",
+      "url": "https://doi.org/10.1137/18m1223277"
+    },
+    {
+      "title": "Gradient Boosting Machine: A Survey",
+      "authors": [
+        "Zhiyuan He",
+        "Danchen Lin",
+        "Lau, Thomas",
+        "Mike Wu"
+      ],
+      "year": 2019,
+      "citations": 108,
+      "doi": "10.48550/arxiv.1908.06951",
+      "abstract": "In this survey, we discuss several different types of gradient boosting algorithms and illustrate their mathematical frameworks in detail: 1. introduction of gradient boosting leads to 2. objective function optimization, 3. loss function estimations, and 4. model constructions. 5. application of boosting in ranking.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "arXiv",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "http://arxiv.org/abs/1908.06951"
+    },
+    {
+      "title": "Soft Gradient Boosting Machine",
+      "authors": [
+        "Ji Feng",
+        "Yi-Xuan Xu",
+        "Yuan Ying Jiang",
+        "Zhi‐Hua Zhou"
+      ],
+      "year": 2020,
+      "citations": 25,
+      "doi": "10.48550/arxiv.2006.04059",
+      "abstract": "Gradient Boosting Machine has proven to be one successful function approximator and has been widely used in a variety of areas. However, since the training procedure of each base learner has to take the sequential order, it is infeasible to parallelize the training process among base learners for speed-up. In addition, under online or incremental learning settings, GBMs achieved sub-optimal performance due to the fact that the previously trained base learners can not adapt with the environment once trained. In this work, we propose the soft Gradient Boosting Machine (sGBM) by wiring multiple differentiable base learners together, by injecting both local and global objectives inspired from gradient boosting, all base learners can then be jointly optimized with linear speed-up. When using differentiable soft decision trees as base learner, such device can be regarded as an alternative version of the (hard) gradient boosting decision trees with extra benefits. Experimental results showed that, sGBM enjoys much higher time efficiency with better accuracy, given the same base learner in both on-line and off-line settings.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "arXiv",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "http://arxiv.org/abs/2006.04059"
+    },
+    {
+      "title": "Historical Gradient Boosting Machine",
+      "authors": [
+        "Zeyu Feng",
+        "Chang Xu",
+        "Dacheng Tao"
+      ],
+      "year": 2018,
+      "citations": 13,
+      "doi": "10.29007/2sdc",
+      "abstract": "We introduce the Historical Gradient Boosting Machine with the objective of improving the convergence speed of gradient boosting. Our approach is analyzed from the perspective of numerical optimization in function space and considers gradients in previous steps, which have rarely been appreciated by traditional methods. To better exploit the guiding effect of historical gradient information, we incorporate both the accumulated previous gradients and the current gradient into the computation of descent direction in the function space. By fitting to the descent direction given by our algorithm, the weak learner could enjoy the advantages of historical gradients that mitigate the greediness of the steepest descent direction. Experimental results show that our approach improves the convergence speed of gradient boosting without significant decrease in accuracy.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "EPiC series in computing",
+      "volume": "55",
+      "issue": null,
+      "pages": "68-54",
+      "url": "https://doi.org/10.29007/2sdc"
+    },
+    {
+      "title": "Gradient boosting machine for modeling the energy consumption of commercial buildings",
+      "authors": [
+        "Samir Touzani",
+        "Jessica Granderson",
+        "Samuel Fernandes"
+      ],
+      "year": 2017,
+      "citations": 580,
+      "doi": "10.1016/j.enbuild.2017.11.039",
+      "abstract": null,
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "Energy and Buildings",
+      "volume": "158",
+      "issue": null,
+      "pages": "1533-1543",
+      "url": "https://doi.org/10.1016/j.enbuild.2017.11.039"
+    },
+    {
+      "title": "Interpretable machine learning with an ensemble of gradient boosting machines",
+      "authors": [
+        "Andrei V. Konstantinov",
+        "Lev Vladimirovich Utkin"
+      ],
+      "year": 2021,
+      "citations": 342,
+      "doi": "10.1016/j.knosys.2021.106993",
+      "abstract": null,
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "Knowledge-Based Systems",
+      "volume": "222",
+      "issue": null,
+      "pages": "106993-106993",
+      "url": "https://doi.org/10.1016/j.knosys.2021.106993"
+    },
+    {
+      "title": "Gradient boosting machines, a tutorial",
+      "authors": [
+        "Alexey Natekin",
+        "Alois Knoll"
+      ],
+      "year": 2013,
+      "citations": 4819,
+      "doi": "10.3389/fnbot.2013.00021",
+      "abstract": "Gradient boosting machines are a family of powerful machine-learning techniques that have shown considerable success in a wide range of practical applications. They are highly customizable to the particular needs of the application, like being learned with respect to different loss functions. This article gives a tutorial introduction into the methodology of gradient boosting methods with a strong focus on machine learning aspects of modeling. A theoretical information is complemented with descriptive examples and illustrations which cover all the stages of the gradient boosting model design. Considerations on handling the model complexity are discussed. Three practical examples of gradient boosting applications are presented and comprehensively analyzed.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "Frontiers in Neurorobotics",
+      "volume": "7",
+      "issue": null,
+      "pages": "21-21",
+      "url": "https://doi.org/10.3389/fnbot.2013.00021"
+    }
+  ],
+  "openalex_only": [],
+  "anysearch_only": [],
+  "stats": {
+    "openalex_total": 16,
+    "anysearch_total": 10,
+    "cross_validated": 10,
+    "openalex_unique": 6,
+    "anysearch_unique": 0,
+    "filtered_irrelevant": 0,
+    "collapsed_duplicates": 0
+  }
+}

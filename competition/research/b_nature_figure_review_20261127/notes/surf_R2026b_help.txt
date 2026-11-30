@@ -1,0 +1,52 @@
+ surf - 曲面图
+
+    语法
+      surf(X,Y,Z)
+      surf(X,Y,Z,C)
+
+      surf(Z)
+      surf(Z,C)
+
+      surf(ax,___)
+      surf(___,Name,Value)
+      s = surf(___)
+
+    输入参数
+      X - x 坐标
+        矩阵 | 向量
+      Y - y 坐标
+        矩阵 | 向量
+      Z - z 坐标
+        矩阵
+      C - 颜色数组
+        矩阵 | RGB 三元组的 m×n×3 数组
+      ax - 绘图所用的坐标区
+        Axes 对象 | PolarAxes 对象
+
+    名称-值参数
+      EdgeColor - 边缘线条颜色
+        "none" | "flat" | "interp" | RGB 三元组 | 十六进制颜色代码 | "r" | "g" |
+        "b" | ...
+      LineStyle - 线型
+        "-" (默认值) | "--" | ":" | "-." | "none"
+      FaceColor - 面颜色
+        'flat' (默认值) | 'interp' | 'none' | 'texturemap' | RGB 三元组 |
+        十六进制颜色代码 | 'r' | 'g' | 'b' | ...
+      FaceAlpha - 面透明度
+        1 (默认值) | 范围 [0,1] 中的标量 | 'flat' | 'interp' | 'texturemap'
+      FaceLighting - 光源对象对面的影响
+        'flat' | 'gouraud' | 'none'
+
+    示例
+      openExample('graphics/CreateSurfacePlotsExample')
+      openExample('graphics/SpecifyColorsForSurfacePlotExample')
+      openExample('graphics/SurfacePlotWithTrueColorsExample')
+      openExample('graphics/ModifySurfacePlotAppearanceExample')
+
+    另请参阅 colormap, pcolor, meshgrid, imagesc, shading, view, mesh,
+      Surface 属性
+
+    已在 R2006a 之前的 MATLAB 中引入
+    surf 的文档
+       doc surf
+

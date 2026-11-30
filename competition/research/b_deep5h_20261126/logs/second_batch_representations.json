@@ -1,0 +1,42 @@
+[
+  {
+    "label": "representation_v1",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_representation.py",
+      "evaluate",
+      "--output",
+      "representation_v1"
+    ],
+    "started_utc": "2026-11-26T11:25:23.124137+00:00",
+    "finished_utc": "2026-11-26T11:42:32.813660+00:00",
+    "returncode": 0,
+    "seconds": 1029.6899361000033,
+    "source_sha256": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc",
+    "log_path": "competition\\research\\b_deep5h_20261126\\logs\\representation_v1.log",
+    "log_sha256": "10b7bea9283f250b6c37127c4d70844d9a2d74cb9dc09fb7e4d46319c9049c7b"
+  },
+  {
+    "label": "wavelength_jitter_v1",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\src\\q3_representation.py",
+      "jitter",
+      "--output",
+      "wavelength_jitter_v1"
+    ],
+    "started_utc": "2026-11-26T11:42:32.849917+00:00",
+    "finished_utc": "2026-11-26T11:43:14.734523+00:00",
+    "returncode": 0,
+    "seconds": 41.88498519999848,
+    "source_sha256": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc",
+    "log_path": "competition\\research\\b_deep5h_20261126\\logs\\wavelength_jitter_v1.log",
+    "log_sha256": "2c7c6d8e1b59c6a44f45a7a0da7636cb90ba4abc8b71c8a77e95c688fcb8da6f"
+  }
+]

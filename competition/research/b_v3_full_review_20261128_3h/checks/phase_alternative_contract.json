@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_FROZEN_OUTPUT_DIAGNOSTIC",
+  "predictive_models_refitted": 0,
+  "thresholds_m3": [
+    500,
+    1500,
+    2500
+  ],
+  "tail_cutoffs_s": {
+    "6C02057": 376.0,
+    "6C02059": 717.5
+  },
+  "actual_interpretation": "The process-stage pattern is localized on the same repeatedly used heats, and tail exclusion changes scoring only. It can guide a later source-only nested phase/gating study. It cannot justify choosing a phase cutoff/weight from the held-heat errors, diagnose a cap/tail cause, or establish future-heat endpoint accuracy."
+}

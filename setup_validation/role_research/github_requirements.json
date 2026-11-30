@@ -1,0 +1,1248 @@
+{
+  "checked_at": "2026-11-17T19:41:58.531025+08:00",
+  "method": "GitHub repository search, official repository metadata and README/pyproject snapshots; no installation or source execution",
+  "version_policy": "Installed release metadata and runtime tests decide compatibility. Development-branch requirements do not justify upgrading the verified environment.",
+  "searches": [
+    {
+      "query": "mathematical modeling python",
+      "status": "VERIFIED",
+      "total_count": 1361,
+      "items": [
+        {
+          "repository": "Lanrzip/Mathematical-Modeling",
+          "url": "https://github.com/Lanrzip/Mathematical-Modeling",
+          "description": "数学建模常见模型及Python实现"
+        },
+        {
+          "repository": "RabbitWhite1/Mathematical-Modeling-In-Python",
+          "url": "https://github.com/RabbitWhite1/Mathematical-Modeling-In-Python",
+          "description": "用Python实现了《数学建模算法与应用》第二版中的部分示例代码. (原书中使用的是Matlab)"
+        },
+        {
+          "repository": "ShituoMa/mathematical_modeling_python",
+          "url": "https://github.com/ShituoMa/mathematical_modeling_python",
+          "description": "数学建模导论：基于Python语言"
+        },
+        {
+          "repository": "chenjian120918/-Using-Python-for-mathematical-modeling",
+          "url": "https://github.com/chenjian120918/-Using-Python-for-mathematical-modeling",
+          "description": "利用python进行数学建模"
+        },
+        {
+          "repository": "kimsooyoung/robotics_python",
+          "url": "https://github.com/kimsooyoung/robotics_python",
+          "description": "Robotics Mathematical modeling and theory with Python (learning through extensive numerical simulations and animations.)"
+        }
+      ]
+    },
+    {
+      "query": "convex optimization in:name,description language:Python",
+      "status": "VERIFIED",
+      "total_count": 779,
+      "items": [
+        {
+          "repository": "cvxpy/cvxpylayers",
+          "url": "https://github.com/cvxpy/cvxpylayers",
+          "description": "Differentiable convex optimization layers"
+        },
+        {
+          "repository": "kjunelee/MetaOptNet",
+          "url": "https://github.com/kjunelee/MetaOptNet",
+          "description": "Meta-Learning with Differentiable Convex Optimization (CVPR 2019 Oral)"
+        },
+        {
+          "repository": "angeris/cfmm-routing-code",
+          "url": "https://github.com/angeris/cfmm-routing-code",
+          "description": "Convex optimization for fun and profit."
+        },
+        {
+          "repository": "RobotLocomotion/gcs-science-robotics",
+          "url": "https://github.com/RobotLocomotion/gcs-science-robotics",
+          "description": "Motion Planning around Obstacles with Convex Optimization by Marcucci et al, 2023"
+        },
+        {
+          "repository": "epfl-lts2/pyunlocbox",
+          "url": "https://github.com/epfl-lts2/pyunlocbox",
+          "description": "A Python convex optimization package using proximal splitting methods"
+        }
+      ]
+    },
+    {
+      "query": "docx pandoc in:readme language:Python",
+      "status": "VERIFIED",
+      "total_count": 6117,
+      "items": [
+        {
+          "repository": "RICHQAQ/PasteMD",
+          "url": "https://github.com/RICHQAQ/PasteMD",
+          "description": "一键将 Markdown 和网页 AI 对话（ChatGPT/DeepSeek等）完美粘贴到 Word、WPS 和 Excel 的效率工具 | One-click paste Markdown and AI responses (ChatGPT/DeepSeek) into Word, WPS, and Excel perfectly."
+        },
+        {
+          "repository": "JessicaTegner/pypandoc",
+          "url": "https://github.com/JessicaTegner/pypandoc",
+          "description": "Thin wrapper for \"pandoc\" (MIT)"
+        },
+        {
+          "repository": "vivekVells/mcp-pandoc",
+          "url": "https://github.com/vivekVells/mcp-pandoc",
+          "description": "MCP server for document format conversion using pandoc."
+        },
+        {
+          "repository": "saketkc/fos-proposals",
+          "url": "https://github.com/saketkc/fos-proposals",
+          "description": ":gift_heart: :penguin: Archive of GSoC proposals"
+        },
+        {
+          "repository": "harveyai/harvey-labs",
+          "url": "https://github.com/harveyai/harvey-labs",
+          "description": "A benchmark built to evaluate and improve agent capabilities for supporting legal work."
+        }
+      ]
+    },
+    {
+      "query": "mathematical modeling user:MathWorks-Teaching-Resources",
+      "status": "VERIFIED",
+      "total_count": 0,
+      "items": []
+    }
+  ],
+  "projects": [
+    {
+      "purpose": "模型与符号",
+      "package": "numpy",
+      "repository": "numpy/numpy",
+      "url": "https://github.com/numpy/numpy",
+      "installed_version": "2.5.5",
+      "installed_requires_python": ">=3.12",
+      "installed_requirements": [],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "numpy/numpy",
+      "description": "The fundamental package for scientific computing with Python.",
+      "upstream_development_requires_python": ">=3.12",
+      "upstream_development_dependencies": [],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/numpy/numpy/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\numpy__numpy\\pyproject.toml",
+          "sha256": "c8e4ab58089f86a317186b732c7779fded439cbb091401c8090d1a39ddcb91df"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/numpy/numpy/main/README.md",
+          "file": "setup_validation\\role_research\\numpy__numpy\\README.md",
+          "sha256": "b2aef38c7633af8cc43be494004da614e719cb20041beecaaa44566fe663a6ec"
+        }
+      ]
+    },
+    {
+      "purpose": "模型与数值",
+      "package": "scipy",
+      "repository": "scipy/scipy",
+      "url": "https://github.com/scipy/scipy",
+      "installed_version": "1.18.1",
+      "installed_requires_python": ">=3.12",
+      "installed_requirements": [
+        "numpy<2.8,>=2.0.0",
+        "pytest>=8.0.0; extra == \"test\"",
+        "pytest-cov; extra == \"test\"",
+        "pytest-timeout; extra == \"test\"",
+        "pytest-xdist; extra == \"test\"",
+        "asv; extra == \"test\"",
+        "mpmath; extra == \"test\"",
+        "gmpy2; extra == \"test\"",
+        "threadpoolctl; extra == \"test\"",
+        "scikit-umfpack; extra == \"test\"",
+        "pooch; extra == \"test\"",
+        "hypothesis>=6.30; extra == \"test\"",
+        "array-api-strict>=2.3.1; extra == \"test\"",
+        "Cython; extra == \"test\"",
+        "meson; extra == \"test\"",
+        "ninja; sys_platform != \"emscripten\" and extra == \"test\"",
+        "scipy-doctest>=2.0.0; extra == \"test\"",
+        "sphinx<8.2.0,>=5.0.0; extra == \"doc\"",
+        "intersphinx_registry; extra == \"doc\"",
+        "pydata-sphinx-theme>=0.15.2; extra == \"doc\"",
+        "sphinx-copybutton; extra == \"doc\"",
+        "sphinx-design>=0.4.0; extra == \"doc\"",
+        "matplotlib>=3.5; extra == \"doc\"",
+        "numpydoc; extra == \"doc\"",
+        "jupytext; extra == \"doc\"",
+        "myst-nb>=1.2.0; extra == \"doc\"",
+        "pooch; extra == \"doc\"",
+        "jupyterlite-sphinx>=0.19.1; extra == \"doc\"",
+        "jupyterlite-pyodide-kernel; extra == \"doc\"",
+        "linkify-it-py; extra == \"doc\"",
+        "tabulate; extra == \"doc\"",
+        "click<8.3.0; extra == \"dev\"",
+        "spin; extra == \"dev\"",
+        "mypy==1.19.1; extra == \"dev\"",
+        "pyrefly==0.63.0; extra == \"dev\"",
+        "typing_extensions; extra == \"dev\"",
+        "types-psutil; extra == \"dev\"",
+        "pycodestyle; extra == \"dev\"",
+        "ruff>=0.12.0; extra == \"dev\"",
+        "cython-lint>=0.12.2; extra == \"dev\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "scipy/scipy",
+      "description": "SciPy library main repository",
+      "upstream_development_requires_python": ">=3.12",
+      "upstream_development_dependencies": [
+        "numpy>=2.0.0"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/scipy/scipy/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\scipy__scipy\\pyproject.toml",
+          "sha256": "0448e5b7b552d9115661d95d3784ea683340db3cfa995f28a900a6431a2c7529"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/scipy/scipy/main/README.rst",
+          "file": "setup_validation\\role_research\\scipy__scipy\\README.rst",
+          "sha256": "6a4d55e53007e0d509dc30f5a8d460c280f0f5bcf2567c910948e7eb23047b10"
+        }
+      ]
+    },
+    {
+      "purpose": "模型与符号",
+      "package": "sympy",
+      "repository": "sympy/sympy",
+      "url": "https://github.com/sympy/sympy",
+      "installed_version": "1.14.0",
+      "installed_requires_python": ">=3.9",
+      "installed_requirements": [
+        "mpmath<1.4,>=1.1.0",
+        "pytest>=7.1.0; extra == \"dev\"",
+        "hypothesis>=6.70.0; extra == \"dev\""
+      ],
+      "default_branch": "master",
+      "archived": false,
+      "canonical_repository": "sympy/sympy",
+      "description": "A computer algebra system written in pure Python",
+      "upstream_development_requires_python": ">=3.10",
+      "upstream_development_dependencies": [
+        "mpmath>=1.1.0,<1.5"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/sympy/sympy/master/pyproject.toml",
+          "file": "setup_validation\\role_research\\sympy__sympy\\pyproject.toml",
+          "sha256": "07216e3aa021eaff9d9843169032839248e0771ce5930c7813231826fc45334e"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sympy/sympy/master/README.md",
+          "file": "setup_validation\\role_research\\sympy__sympy\\README.md",
+          "sha256": "980bb845c11976aec6602dc58c3fc5e3d1c8909c5b1da8cc7575e666a6ec2772"
+        }
+      ]
+    },
+    {
+      "purpose": "数据处理",
+      "package": "pandas",
+      "repository": "pandas-dev/pandas",
+      "url": "https://github.com/pandas-dev/pandas",
+      "installed_version": "2.3.3",
+      "installed_requires_python": ">=3.9",
+      "installed_requirements": [
+        "numpy>=1.22.4; python_version < \"3.11\"",
+        "numpy>=1.23.2; python_version == \"3.11\"",
+        "numpy>=1.26.0; python_version >= \"3.12\"",
+        "python-dateutil>=2.8.2",
+        "pytz>=2020.1",
+        "tzdata>=2022.7",
+        "hypothesis>=6.46.1; extra == \"test\"",
+        "pytest>=7.3.2; extra == \"test\"",
+        "pytest-xdist>=2.2.0; extra == \"test\"",
+        "pyarrow>=10.0.1; extra == \"pyarrow\"",
+        "bottleneck>=1.3.6; extra == \"performance\"",
+        "numba>=0.56.4; extra == \"performance\"",
+        "numexpr>=2.8.4; extra == \"performance\"",
+        "scipy>=1.10.0; extra == \"computation\"",
+        "xarray>=2022.12.0; extra == \"computation\"",
+        "fsspec>=2022.11.0; extra == \"fss\"",
+        "s3fs>=2022.11.0; extra == \"aws\"",
+        "gcsfs>=2022.11.0; extra == \"gcp\"",
+        "pandas-gbq>=0.19.0; extra == \"gcp\"",
+        "odfpy>=1.4.1; extra == \"excel\"",
+        "openpyxl>=3.1.0; extra == \"excel\"",
+        "python-calamine>=0.1.7; extra == \"excel\"",
+        "pyxlsb>=1.0.10; extra == \"excel\"",
+        "xlrd>=2.0.1; extra == \"excel\"",
+        "xlsxwriter>=3.0.5; extra == \"excel\"",
+        "pyarrow>=10.0.1; extra == \"parquet\"",
+        "pyarrow>=10.0.1; extra == \"feather\"",
+        "tables>=3.8.0; extra == \"hdf5\"",
+        "pyreadstat>=1.2.0; extra == \"spss\"",
+        "SQLAlchemy>=2.0.0; extra == \"postgresql\"",
+        "psycopg2>=2.9.6; extra == \"postgresql\"",
+        "adbc-driver-postgresql>=0.8.0; extra == \"postgresql\"",
+        "SQLAlchemy>=2.0.0; extra == \"mysql\"",
+        "pymysql>=1.0.2; extra == \"mysql\"",
+        "SQLAlchemy>=2.0.0; extra == \"sql-other\"",
+        "adbc-driver-postgresql>=0.8.0; extra == \"sql-other\"",
+        "adbc-driver-sqlite>=0.8.0; extra == \"sql-other\"",
+        "beautifulsoup4>=4.11.2; extra == \"html\"",
+        "html5lib>=1.1; extra == \"html\"",
+        "lxml>=4.9.2; extra == \"html\"",
+        "lxml>=4.9.2; extra == \"xml\"",
+        "matplotlib>=3.6.3; extra == \"plot\"",
+        "jinja2>=3.1.2; extra == \"output-formatting\"",
+        "tabulate>=0.9.0; extra == \"output-formatting\"",
+        "PyQt5>=5.15.9; extra == \"clipboard\"",
+        "qtpy>=2.3.0; extra == \"clipboard\"",
+        "zstandard>=0.19.0; extra == \"compression\"",
+        "dataframe-api-compat>=0.1.7; extra == \"consortium-standard\"",
+        "adbc-driver-postgresql>=0.8.0; extra == \"all\"",
+        "adbc-driver-sqlite>=0.8.0; extra == \"all\"",
+        "beautifulsoup4>=4.11.2; extra == \"all\"",
+        "bottleneck>=1.3.6; extra == \"all\"",
+        "dataframe-api-compat>=0.1.7; extra == \"all\"",
+        "fastparquet>=2022.12.0; extra == \"all\"",
+        "fsspec>=2022.11.0; extra == \"all\"",
+        "gcsfs>=2022.11.0; extra == \"all\"",
+        "html5lib>=1.1; extra == \"all\"",
+        "hypothesis>=6.46.1; extra == \"all\"",
+        "jinja2>=3.1.2; extra == \"all\"",
+        "lxml>=4.9.2; extra == \"all\"",
+        "matplotlib>=3.6.3; extra == \"all\"",
+        "numba>=0.56.4; extra == \"all\"",
+        "numexpr>=2.8.4; extra == \"all\"",
+        "odfpy>=1.4.1; extra == \"all\"",
+        "openpyxl>=3.1.0; extra == \"all\"",
+        "pandas-gbq>=0.19.0; extra == \"all\"",
+        "psycopg2>=2.9.6; extra == \"all\"",
+        "pyarrow>=10.0.1; extra == \"all\"",
+        "pymysql>=1.0.2; extra == \"all\"",
+        "PyQt5>=5.15.9; extra == \"all\"",
+        "pyreadstat>=1.2.0; extra == \"all\"",
+        "pytest>=7.3.2; extra == \"all\"",
+        "pytest-xdist>=2.2.0; extra == \"all\"",
+        "python-calamine>=0.1.7; extra == \"all\"",
+        "pyxlsb>=1.0.10; extra == \"all\"",
+        "qtpy>=2.3.0; extra == \"all\"",
+        "scipy>=1.10.0; extra == \"all\"",
+        "s3fs>=2022.11.0; extra == \"all\"",
+        "SQLAlchemy>=2.0.0; extra == \"all\"",
+        "tables>=3.8.0; extra == \"all\"",
+        "tabulate>=0.9.0; extra == \"all\"",
+        "xarray>=2022.12.0; extra == \"all\"",
+        "xlrd>=2.0.1; extra == \"all\"",
+        "xlsxwriter>=3.0.5; extra == \"all\"",
+        "zstandard>=0.19.0; extra == \"all\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "pandas-dev/pandas",
+      "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+      "upstream_development_requires_python": ">=3.11",
+      "upstream_development_dependencies": [
+        "numpy>=2.0.2; python_version < '3.14'",
+        "numpy>=2.3.3; python_version >= '3.14'",
+        "python-dateutil>=2.9.0",
+        "tzdata; sys_platform == 'win32'",
+        "tzdata; sys_platform == 'emscripten'"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/pandas-dev/pandas/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\pandas-dev__pandas\\pyproject.toml",
+          "sha256": "99d523a3ab5fbb23257e713d0f92aaae4997a1e787650e7978c8107b149b0d78"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pandas-dev/pandas/main/README.md",
+          "file": "setup_validation\\role_research\\pandas-dev__pandas\\README.md",
+          "sha256": "87bb217c0f52b7fb982ff01671d16a354f304c363183a8d0d874885f56ed5738"
+        }
+      ]
+    },
+    {
+      "purpose": "图论模型",
+      "package": "networkx",
+      "repository": "networkx/networkx",
+      "url": "https://github.com/networkx/networkx",
+      "installed_version": "3.7",
+      "installed_requires_python": "!=3.14.1,>=3.12",
+      "installed_requirements": [
+        "asv>=0.6.5; extra == \"benchmarking\"",
+        "py-rattler<0.22,>=0.21; extra == \"benchmarking\"",
+        "virtualenv; extra == \"benchmarking\"",
+        "numpy>=2.2; extra == \"default\"",
+        "scipy>=1.15; extra == \"default\"",
+        "matplotlib>=3.10; extra == \"default\"",
+        "pandas>=2.3; extra == \"default\"",
+        "pre-commit>=4.1; extra == \"developer\"",
+        "mypy>=1.15; extra == \"developer\"",
+        "sphinx>=8.0; extra == \"doc\"",
+        "pydata-sphinx-theme>=0.16; extra == \"doc\"",
+        "sphinx-gallery>=0.18; extra == \"doc\"",
+        "numpydoc>=1.8.0; extra == \"doc\"",
+        "pillow>=10; extra == \"doc\"",
+        "texext>=0.6.7; extra == \"doc\"",
+        "myst-nb>=1.1; extra == \"doc\"",
+        "intersphinx-registry; extra == \"doc\"",
+        "osmnx>=2.0.0; extra == \"example\"",
+        "momepy>=0.7.2; extra == \"example\"",
+        "contextily>=1.6; extra == \"example\"",
+        "seaborn>=0.13; extra == \"example\"",
+        "cairocffi>=1.7; extra == \"example\"",
+        "igraph>=0.11; extra == \"example\"",
+        "scikit-learn>=1.6; extra == \"example\"",
+        "iplotx>=0.9.0; extra == \"example\"",
+        "hiveplotlib>=0.28; extra == \"example\"",
+        "lxml>=4.6; extra == \"extra\"",
+        "pygraphviz>=2.0; extra == \"extra\"",
+        "pydot>=3.0.1; extra == \"extra\"",
+        "sympy>=1.10; extra == \"extra\"",
+        "build>=0.10; extra == \"release\"",
+        "twine>=4.0; extra == \"release\"",
+        "wheel>=0.40; extra == \"release\"",
+        "changelist==0.5; extra == \"release\"",
+        "pytest>=7.2; extra == \"test\"",
+        "pytest-cov>=4.0; extra == \"test\"",
+        "pytest-xdist>=3.0; extra == \"test\"",
+        "pytest-mpl; extra == \"test-extras\"",
+        "pytest-randomly; extra == \"test-extras\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "networkx/networkx",
+      "description": "Network Analysis in Python",
+      "upstream_development_requires_python": ">=3.12,!=3.14.1",
+      "upstream_development_dependencies": [],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/networkx/networkx/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\networkx__networkx\\pyproject.toml",
+          "sha256": "a30b95ae6622543cf289cc6cc2d199b8cffaa7cde9e3e5d89329a2e1403b09d3"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/networkx/networkx/main/README.rst",
+          "file": "setup_validation\\role_research\\networkx__networkx\\README.rst",
+          "sha256": "f437309d99f5d72a71ff69b844561ac70bb68c68eb296ff4ec0063e9d53b6c4f"
+        }
+      ]
+    },
+    {
+      "purpose": "统计预测",
+      "package": "statsmodels",
+      "repository": "statsmodels/statsmodels",
+      "url": "https://github.com/statsmodels/statsmodels",
+      "installed_version": "0.15.0",
+      "installed_requires_python": ">=3.10",
+      "installed_requirements": [
+        "numpy<3,>=1.23.5",
+        "scipy!=1.9.2,>=1.8",
+        "pandas!=2.1.0,>=1.4",
+        "patsy>=0.5.6",
+        "packaging>=21.3",
+        "formulaic>=1.1.0",
+        "pytest<10,>=8.4.1; extra == \"test\"",
+        "pytest-randomly; extra == \"test\"",
+        "pytest-run-parallel; extra == \"test\"",
+        "pytest-xdist; extra == \"test\"",
+        "pytest-cov; extra == \"test\"",
+        "coverage[toml]; extra == \"test\"",
+        "meson; extra == \"test\"",
+        "ninja; sys_platform != \"emscripten\" and extra == \"test\"",
+        "sphinx; extra == \"doc\"",
+        "pandas!=2.1.0,>=2.2.2; extra == \"doc\"",
+        "pydata-sphinx-theme; extra == \"doc\"",
+        "jupyter; extra == \"doc\"",
+        "notebook; extra == \"doc\"",
+        "nbsphinx; extra == \"doc\"",
+        "nbconvert; extra == \"doc\"",
+        "pyyaml; extra == \"doc\"",
+        "pandas-datareader; extra == \"doc\"",
+        "simplegeneric; extra == \"doc\"",
+        "seaborn; extra == \"doc\"",
+        "numpydoc; extra == \"doc\"",
+        "pymc; os_name != \"nt\" and extra == \"doc\"",
+        "arviz; os_name != \"nt\" and extra == \"doc\"",
+        "jinja2; extra == \"doc\"",
+        "pickleshare; extra == \"doc\"",
+        "pytest<10,>=8.4.1; extra == \"doc\"",
+        "cython<4,>=3.0.10; extra == \"dev\"",
+        "setuptools_scm~=9.0; extra == \"dev\"",
+        "meson-python>=0.18.0; extra == \"dev\"",
+        "meson; extra == \"dev\"",
+        "ninja; extra == \"dev\"",
+        "matplotlib>=3; extra == \"dev\"",
+        "colorama; extra == \"dev\"",
+        "joblib; extra == \"dev\"",
+        "pywinpty; os_name == \"nt\" and extra == \"dev\"",
+        "ruff; extra == \"dev\"",
+        "polars>=1.0.0; extra == \"polars\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "statsmodels/statsmodels",
+      "description": "Statsmodels: statistical modeling and econometrics in Python",
+      "upstream_development_requires_python": ">=3.10",
+      "upstream_development_dependencies": [
+        "numpy>=1.23.5,<3",
+        "scipy>=1.8,!=1.9.2",
+        "pandas>=1.4,!=2.1.0",
+        "patsy>=0.5.6",
+        "packaging>=21.3",
+        "formulaic>=1.1.0"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/statsmodels/statsmodels/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\statsmodels__statsmodels\\pyproject.toml",
+          "sha256": "dde66d013ff6177997a31ddcd9124796cf6a67768ad245f1ba45e8d6d066a2d8"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/statsmodels/statsmodels/main/README.md",
+          "file": "setup_validation\\role_research\\statsmodels__statsmodels\\README.md",
+          "sha256": "d430fa04083d240c9f0e75aa90bc73c13cb1a874f4c7b4ce29bddbb6366c4a42"
+        }
+      ]
+    },
+    {
+      "purpose": "机器学习",
+      "package": "scikit-learn",
+      "repository": "scikit-learn/scikit-learn",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "installed_version": "1.9.1",
+      "installed_requires_python": ">=3.11",
+      "installed_requirements": [
+        "numpy>=1.24.1",
+        "scipy>=1.10.0",
+        "joblib>=1.4.0",
+        "narwhals>=2.0.1",
+        "threadpoolctl>=3.5.0"
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "scikit-learn/scikit-learn",
+      "description": "scikit-learn: machine learning in Python",
+      "upstream_development_requires_python": ">=3.12",
+      "upstream_development_dependencies": [
+        "numpy>=1.26.0",
+        "scipy>=1.11.4",
+        "joblib>=1.4.0",
+        "narwhals>=2.0.1",
+        "threadpoolctl>=3.5.0"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\scikit-learn__scikit-learn\\pyproject.toml",
+          "sha256": "60076dfc0b7bef4471363947873317e288767cd1271b0eba81eccb5ac6e897f2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/README.rst",
+          "file": "setup_validation\\role_research\\scikit-learn__scikit-learn\\README.rst",
+          "sha256": "3e0c151adde02aa2501477a7c2a17a87888abe58178c09a2a8eff794bbee3221"
+        }
+      ]
+    },
+    {
+      "purpose": "凸优化",
+      "package": "cvxpy",
+      "repository": "cvxpy/cvxpy",
+      "url": "https://github.com/cvxpy/cvxpy",
+      "installed_version": "1.9.3",
+      "installed_requires_python": ">=3.11",
+      "installed_requirements": [
+        "osqp>=1.0.0",
+        "clarabel>=0.5.0",
+        "scs>=3.2.4.post1",
+        "numpy>=2.0.0",
+        "scipy>=1.13.0",
+        "highspy>=1.14.0",
+        "qdldl>=0.1.7.post0",
+        "sparsediffpy<0.7.0,>=0.6.0",
+        "cylp>=0.91.5; extra == \"cbc\"",
+        "coptpy>=8.0.3; extra == \"copt\"",
+        "cvxopt; extra == \"cvxopt\"",
+        "diffcp; extra == \"diffcp\"",
+        "ecos; extra == \"ecos\"",
+        "ecos; extra == \"ecos-bb\"",
+        "ortools<9.15,>=9.7; extra == \"glop\"",
+        "cvxopt; extra == \"glpk\"",
+        "cvxopt; extra == \"glpk-mi\"",
+        "gurobipy; extra == \"gurobi\"",
+        "highspy; extra == \"highs\"",
+        "moreau>=0.4.1; extra == \"moreau\"",
+        "Mosek; extra == \"mosek\"",
+        "ortools<9.15,>=9.7; extra == \"pdlp\"",
+        "piqp; extra == \"piqp\"",
+        "proxsuite; extra == \"proxqp\"",
+        "qoco; extra == \"qoco\"",
+        "qpalm~=1.2.5; extra == \"qpalm\"",
+        "PySCIPOpt; extra == \"scip\"",
+        "scipy; extra == \"scipy\"",
+        "xpress>=9.5; extra == \"xpress\"",
+        "daqp; extra == \"daqp\"",
+        "knitro; extra == \"knitro\"",
+        "unopy; extra == \"uno\"",
+        "pytest; extra == \"testing\"",
+        "hypothesis; extra == \"testing\"",
+        "sphinx; extra == \"doc\"",
+        "sphinxcontrib.jquery; extra == \"doc\"",
+        "sphinx-inline-tabs; extra == \"doc\"",
+        "sphinx-design; extra == \"doc\"",
+        "sphinx-immaterial>=0.11.7; extra == \"doc\""
+      ],
+      "default_branch": "master",
+      "archived": false,
+      "canonical_repository": "cvxpy/cvxpy",
+      "description": "A Python-embedded modeling language for convex optimization problems.",
+      "upstream_development_requires_python": ">=3.11",
+      "upstream_development_dependencies": [
+        "osqp >= 1.0.0",
+        "clarabel >= 0.5.0",
+        "scs >= 3.2.4.post1",
+        "numpy >= 2.0.0",
+        "scipy >= 1.13.0",
+        "highspy >= 1.14.0",
+        "qdldl >= 0.1.7.post0",
+        "sparsediffpy >= 0.7.0, < 0.8.0"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/cvxpy/cvxpy/master/pyproject.toml",
+          "file": "setup_validation\\role_research\\cvxpy__cvxpy\\pyproject.toml",
+          "sha256": "50ff3c8873c720c23cdd0a37461d2fe08eae1c123ad9fa3c730aa5e526974454"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cvxpy/cvxpy/master/README.md",
+          "file": "setup_validation\\role_research\\cvxpy__cvxpy\\README.md",
+          "sha256": "581d70ec7272afc58f0b2fd4e3e9f266b7eb12494e4d5a7b01db9455aaab56de"
+        }
+      ]
+    },
+    {
+      "purpose": "线性整数规划",
+      "package": "pulp",
+      "repository": "coin-or/pulp",
+      "url": "https://github.com/coin-or/pulp",
+      "installed_version": "4.2.0",
+      "installed_requires_python": ">=3.12",
+      "installed_requirements": [
+        "orloge>=1.0.0",
+        "cbcbox<2.931 ; extra == 'cbc'",
+        "coptpy ; python_full_version < '3.14' and extra == 'copt'",
+        "cplex ; (sys_platform != 'darwin' and extra == 'cplex') or (platform_machine == 'arm64' and extra == 'cplex')",
+        "cylp ; sys_platform != 'win32' and extra == 'cylp'",
+        "swiglpk ; extra == 'glpk'",
+        "gurobipy ; extra == 'gurobi'",
+        "highspy ; extra == 'highs'",
+        "highsbox ; extra == 'highs-cmd'",
+        "mosek ; extra == 'mosek'",
+        "highspy ; extra == 'open-py'",
+        "pyscipopt ; extra == 'open-py'",
+        "cbcbox<2.931 ; extra == 'open-py'",
+        "swiglpk ; extra == 'open-py'",
+        "ortools ; extra == 'ortools'",
+        "gurobipy ; extra == 'public-py'",
+        "coptpy ; python_full_version < '3.14' and extra == 'public-py'",
+        "xpress ; extra == 'public-py'",
+        "cplex ; (sys_platform != 'darwin' and extra == 'public-py') or (platform_machine == 'arm64' and extra == 'public-py')",
+        "pyscipopt ; extra == 'scip'",
+        "xpress ; extra == 'xpress'"
+      ],
+      "default_branch": "master",
+      "archived": false,
+      "canonical_repository": "coin-or/pulp",
+      "description": "A python Linear Programming API",
+      "upstream_development_requires_python": ">=3.12",
+      "upstream_development_dependencies": [
+        "orloge>=1.0.0"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/coin-or/pulp/master/pyproject.toml",
+          "file": "setup_validation\\role_research\\coin-or__pulp\\pyproject.toml",
+          "sha256": "5df2fda1469438d7ad4de731b53ee1a8e33227e3122fade94518e1b1b5e65e81"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/coin-or/pulp/master/README.rst",
+          "file": "setup_validation\\role_research\\coin-or__pulp\\README.rst",
+          "sha256": "6afefd9137f82a775d924e5726c9559712f6a5600b0aac73ece0bd29f19060a7"
+        }
+      ]
+    },
+    {
+      "purpose": "组合优化",
+      "package": "ortools",
+      "repository": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "installed_version": "9.15.6755",
+      "installed_requires_python": ">= 3.9",
+      "installed_requirements": [
+        "absl-py >=2.0.0",
+        "numpy >=2.0.2",
+        "pandas >=2.0.0",
+        "protobuf <6.34,>=6.33.1",
+        "typing-extensions >=4.12",
+        "immutabledict >=3.0.0"
+      ],
+      "default_branch": "stable",
+      "archived": false,
+      "canonical_repository": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/google/or-tools/stable/README.md",
+          "file": "setup_validation\\role_research\\google__or-tools\\README.md",
+          "sha256": "d4bcafffc5c1e42789bcf07143240de0bcf8e13ea08fa5f220f7a967d608af8c"
+        }
+      ]
+    },
+    {
+      "purpose": "开源求解器",
+      "package": "highspy",
+      "repository": "ERGO-Code/HiGHS",
+      "url": "https://github.com/ERGO-Code/HiGHS",
+      "installed_version": "1.16.0",
+      "installed_requires_python": ">=3.9",
+      "installed_requirements": [
+        "numpy",
+        "typing_extensions; python_version < \"3.10\"",
+        "pytest; extra == \"test\"",
+        "numpy; extra == \"test\"",
+        "highspy-extras==1.16.0; extra == \"extras\""
+      ],
+      "default_branch": "master",
+      "archived": false,
+      "canonical_repository": "ERGO-Code/HiGHS",
+      "description": "Linear optimization software",
+      "upstream_development_requires_python": ">=3.9",
+      "upstream_development_dependencies": [
+        "numpy",
+        "typing_extensions; python_version < '3.10'"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/master/pyproject.toml",
+          "file": "setup_validation\\role_research\\ERGO-Code__HiGHS\\pyproject.toml",
+          "sha256": "924ad177361a26c4449d228bb1b1fdd3ea0fdba58c789ebff8022cce71f12192"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/master/README.md",
+          "file": "setup_validation\\role_research\\ERGO-Code__HiGHS\\README.md",
+          "sha256": "bb4f877394b597002e0fbdf377199971884b9ddcf19e4cb6adeaa400c7e0cc8a"
+        }
+      ]
+    },
+    {
+      "purpose": "多目标优化",
+      "package": "pymoo",
+      "repository": "anyoptimization/pymoo",
+      "url": "https://github.com/anyoptimization/pymoo",
+      "installed_version": "0.6.2",
+      "installed_requires_python": ">=3.10",
+      "installed_requirements": [
+        "numpy>=1.19.3",
+        "scipy>=1.1",
+        "moocore>=0.1.7",
+        "autograd>=1.4",
+        "cma>=3.4.0",
+        "matplotlib>=3",
+        "alive_progress",
+        "Deprecated",
+        "numba; extra == \"dev\"",
+        "pytest; extra == \"dev\"",
+        "pytest-xdist; extra == \"dev\"",
+        "pyclawd; extra == \"dev\"",
+        "pytest-xvfb; extra == \"dev\"",
+        "nbformat; extra == \"dev\"",
+        "jupyter; extra == \"dev\"",
+        "pyrecorder; extra == \"dev\"",
+        "optproblems; extra == \"dev\"",
+        "pandas; extra == \"dev\"",
+        "ipython; extra == \"dev\"",
+        "ipykernel; extra == \"dev\"",
+        "joblib; extra == \"parallelization\"",
+        "dask[distributed]; extra == \"parallelization\"",
+        "ray[default]; extra == \"parallelization\"",
+        "optuna; extra == \"others\"",
+        "numba; extra == \"full\"",
+        "scikit-learn; extra == \"full\"",
+        "pandas; extra == \"full\"",
+        "pymoo[parallelization]; extra == \"full\"",
+        "pymoo[others]; extra == \"full\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "the-dual-space/pymoo",
+      "description": "NSGA2, NSGA3, R-NSGA3, MOEAD, Genetic Algorithms (GA), Differential Evolution (DE), CMAES, PSO",
+      "upstream_development_requires_python": ">= 3.10",
+      "upstream_development_dependencies": [
+        "numpy>=1.19.3",
+        "scipy>=1.1",
+        "moocore>=0.3.1",
+        "autograd>=1.4",
+        "cma>=3.4.0",
+        "matplotlib>=3",
+        "alive_progress>=3.0",
+        "Deprecated>=1.2"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/anyoptimization/pymoo/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\anyoptimization__pymoo\\pyproject.toml",
+          "sha256": "fc384d6895d6f665d0db06abab7e79113b31a925d00bb1993fc2e9b5cf9af94a"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anyoptimization/pymoo/main/README.rst",
+          "file": "setup_validation\\role_research\\anyoptimization__pymoo\\README.rst",
+          "sha256": "c5c5af3a41797a0079be6779a257b8db68c03eb1c341f41dbf760fcf1c460143"
+        }
+      ]
+    },
+    {
+      "purpose": "灵敏度分析",
+      "package": "SALib",
+      "repository": "SALib/SALib",
+      "url": "https://github.com/SALib/SALib",
+      "installed_version": "1.6.0",
+      "installed_requires_python": ">=3.10",
+      "installed_requirements": [
+        "matplotlib>=3.5",
+        "multiprocess",
+        "numpy>=2.0",
+        "pandas>=2.0",
+        "scipy>=1.9.3",
+        "hatch; extra == 'dev'",
+        "ipython; extra == 'dev'",
+        "myst-parser; extra == 'dev'",
+        "numpydoc; extra == 'dev'",
+        "pathos>=0.3.2; extra == 'dev'",
+        "pre-commit>=4.3.0; extra == 'dev'",
+        "pydata-sphinx-theme>=0.15.2; extra == 'dev'",
+        "pytest; extra == 'dev'",
+        "pytest-cov; extra == 'dev'",
+        "sphinx; extra == 'dev'",
+        "pathos>=0.3.2; extra == 'distributed'",
+        "myst-parser; extra == 'doc'",
+        "numpydoc; extra == 'doc'",
+        "pydata-sphinx-theme>=0.15.2; extra == 'doc'",
+        "sphinx; extra == 'doc'",
+        "pathos>=0.3.2; extra == 'test'",
+        "pytest; extra == 'test'",
+        "pytest-cov; extra == 'test'"
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "SALib/SALib",
+      "description": "Sensitivity Analysis Library in Python. Contains Sobol, Morris, FAST, and other methods.",
+      "upstream_development_requires_python": ">=3.10",
+      "upstream_development_dependencies": [
+        "numpy>=2.0",
+        "scipy>=1.9.3",
+        "matplotlib>=3.5",
+        "pandas>=2.0",
+        "multiprocess"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/SALib/SALib/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\SALib__SALib\\pyproject.toml",
+          "sha256": "4cfe3c13ced88555229bc1001ceb09ab1e789ad0025d3eba0ffcc9405c5dcf7c"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SALib/SALib/main/README.rst",
+          "file": "setup_validation\\role_research\\SALib__SALib\\README.rst",
+          "sha256": "cccf147e49049de025703105c528ffd1d13864f87e722dec0eacafbefbbd4f9e"
+        }
+      ]
+    },
+    {
+      "purpose": "深度学习（可选）",
+      "package": "torch",
+      "repository": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "installed_version": "2.15.0+cpu",
+      "installed_requires_python": ">=3.11",
+      "installed_requirements": [
+        "filelock",
+        "typing-extensions>=4.13.0",
+        "setuptools>=77.0.3",
+        "sympy>=1.13.3",
+        "networkx>=2.5.1",
+        "jinja2",
+        "fsspec>=0.8.5",
+        "cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == \"Linux\"",
+        "cuda-bindings<14,>=13.0.3; platform_system == \"Linux\" and python_version < \"3.15\"",
+        "nvidia-cudnn-cu13==9.26.0.51; platform_system == \"Linux\"",
+        "nvidia-cusparselt-cu13==0.8.1; platform_system == \"Linux\"",
+        "nvidia-nccl-cu13==2.30.7; platform_system == \"Linux\"",
+        "nvidia-nvshmem-cu13==3.7.2; platform_system == \"Linux\"",
+        "triton~=3.9.0; platform_system == \"Linux\" and python_version < \"3.16\"",
+        "optree>=0.13.0; extra == \"optree\"",
+        "opt-einsum>=3.3; extra == \"opt-einsum\"",
+        "pyyaml; extra == \"pyyaml\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "upstream_development_requires_python": ">=3.11",
+      "upstream_development_dependencies": [],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/pytorch/pytorch/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\pytorch__pytorch\\pyproject.toml",
+          "sha256": "b54fea91a610424436213a62efa668da57027117b9451be304fd0b5ee36f18b2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pytorch/pytorch/main/README.md",
+          "file": "setup_validation\\role_research\\pytorch__pytorch\\README.md",
+          "sha256": "3ad49faff26017c7f237596385e355b4aa1c3e3b23c4c2ebad01f92def1f35b1"
+        }
+      ]
+    },
+    {
+      "purpose": "交互实验",
+      "package": "jupyterlab",
+      "repository": "jupyterlab/jupyterlab",
+      "url": "https://github.com/jupyterlab/jupyterlab",
+      "installed_version": "4.6.6",
+      "installed_requires_python": ">=3.10",
+      "installed_requirements": [
+        "async-lru>=1.0.0",
+        "httpx<1,>=0.25.0",
+        "ipykernel!=6.30.0,>=6.5.0",
+        "jinja2>=3.0.3",
+        "jupyter-builder>=1.0.2",
+        "jupyter-core",
+        "jupyter-lsp>=2.0.0",
+        "jupyter-server<3,>=2.19.0",
+        "jupyterlab-server<3,>=2.28.0",
+        "notebook-shim>=0.2",
+        "packaging>=23.2",
+        "tomli>=1.2.2; python_version < '3.11'",
+        "tornado>=6.2.0",
+        "traitlets",
+        "typing-extensions>=4.4.0; python_version < '3.12'",
+        "build; extra == 'dev'",
+        "bump2version; extra == 'dev'",
+        "coverage; extra == 'dev'",
+        "hatch; extra == 'dev'",
+        "pre-commit; extra == 'dev'",
+        "pytest-cov; extra == 'dev'",
+        "ruff==0.15.15; extra == 'dev'",
+        "shellcheck-py; extra == 'dev'",
+        "altair==6.0.0; extra == 'docs-screenshots'",
+        "ipykernel<7.0; extra == 'docs-screenshots'",
+        "ipython==8.16.1; extra == 'docs-screenshots'",
+        "ipywidgets==8.1.5; extra == 'docs-screenshots'",
+        "jupyterlab-geojson==3.4.0; extra == 'docs-screenshots'",
+        "jupyterlab-language-pack-zh-cn==4.3.post1; extra == 'docs-screenshots'",
+        "matplotlib==3.10.0; extra == 'docs-screenshots'",
+        "nbconvert>=7.0.0; extra == 'docs-screenshots'",
+        "pandas==2.2.3; extra == 'docs-screenshots'",
+        "scipy==1.15.1; extra == 'docs-screenshots'",
+        "coverage; extra == 'test'",
+        "pytest-check-links>=0.7; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-jupyter>=0.5.3; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest-tornasync; extra == 'test'",
+        "pytest-xdist; extra == 'test'",
+        "pytest>=7.0; extra == 'test'",
+        "requests; extra == 'test'",
+        "requests-cache; extra == 'test'",
+        "virtualenv; extra == 'test'",
+        "copier<10,>=9; extra == 'upgrade-extension'",
+        "jinja2-time<0.3; extra == 'upgrade-extension'",
+        "pydantic<3.0; extra == 'upgrade-extension'",
+        "pyyaml-include<3.0; extra == 'upgrade-extension'",
+        "tomli-w<2.0; extra == 'upgrade-extension'"
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "jupyterlab/jupyterlab",
+      "description": "JupyterLab computational environment.",
+      "upstream_development_requires_python": ">=3.11",
+      "upstream_development_dependencies": [
+        "jupyter-builder>=1.1.1",
+        "async_lru>=2.0.0",
+        "httpx2>=2,<3",
+        "ipykernel>=6.5.0,!=6.30.0",
+        "jinja2>=3.0.3",
+        "jupyter_core",
+        "jupyter_server>=2.19.0,<3",
+        "jupyter-lsp>=2.0.0",
+        "jupyterlab_server>=2.28.0,<3",
+        "notebook_shim>=0.2",
+        "packaging>=23.2",
+        "tornado>=6.2.0",
+        "traitlets",
+        "typing-extensions>=4.6.1;python_version<\"3.12\""
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\jupyterlab__jupyterlab\\pyproject.toml",
+          "sha256": "1e6562bde6d895d0f405a480c70c848397fb9933c12b3635bd847f10f0ec2881"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/main/README.md",
+          "file": "setup_validation\\role_research\\jupyterlab__jupyterlab\\README.md",
+          "sha256": "f2a9d4e09ca81a79ffe7f21ca31cbb51d8e04cf0a801d638ae3f32c3317b67d3"
+        }
+      ]
+    },
+    {
+      "purpose": "Word处理",
+      "package": "python-docx",
+      "repository": "python-openxml/python-docx",
+      "url": "https://github.com/python-openxml/python-docx",
+      "installed_version": "1.2.0",
+      "installed_requires_python": ">=3.9",
+      "installed_requirements": [
+        "lxml>=3.1.0",
+        "typing_extensions>=4.9.0"
+      ],
+      "default_branch": "master",
+      "archived": false,
+      "canonical_repository": "python-openxml/python-docx",
+      "description": "Create and modify Word documents with Python",
+      "upstream_development_requires_python": ">=3.9",
+      "upstream_development_dependencies": [
+        "lxml>=3.1.0",
+        "typing_extensions>=4.9.0"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/python-openxml/python-docx/master/pyproject.toml",
+          "file": "setup_validation\\role_research\\python-openxml__python-docx\\pyproject.toml",
+          "sha256": "e112290ddc85add6834c9cc5299c86e837b7b2e2e8b69e49784b4bfe6ea33625"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/python-openxml/python-docx/master/README.md",
+          "file": "setup_validation\\role_research\\python-openxml__python-docx\\README.md",
+          "sha256": "10447f1839657020110fca80c630041cae09f1e9db9755cb25059846d39e2ef1"
+        }
+      ]
+    },
+    {
+      "purpose": "Excel处理",
+      "package": "XlsxWriter",
+      "repository": "jmcnamara/XlsxWriter",
+      "url": "https://github.com/jmcnamara/XlsxWriter",
+      "installed_version": "3.3.1",
+      "installed_requires_python": ">=3.8",
+      "installed_requirements": [],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "jmcnamara/XlsxWriter",
+      "description": "A Python module for creating Excel XLSX files.",
+      "upstream_development_requires_python": ">=3.8",
+      "upstream_development_dependencies": [],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/jmcnamara/XlsxWriter/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\jmcnamara__XlsxWriter\\pyproject.toml",
+          "sha256": "a9478a16570459c7695378bf6da1657c1e070fdf3f7e5c82dfba8975362fecac"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jmcnamara/XlsxWriter/main/README.rst",
+          "file": "setup_validation\\role_research\\jmcnamara__XlsxWriter\\README.rst",
+          "sha256": "ca7c74b18a80d6362d55369e196b7e45c6bb6d23fa33e69641dcfc87e17c91b9"
+        }
+      ]
+    },
+    {
+      "purpose": "PDF处理",
+      "package": "pypdf",
+      "repository": "py-pdf/pypdf",
+      "url": "https://github.com/py-pdf/pypdf",
+      "installed_version": "7.1.0",
+      "installed_requires_python": ">=3.10",
+      "installed_requirements": [
+        "typing_extensions >= 4.0; python_version < '3.11'",
+        "brotli>=1.2.0 ; extra == \"brotli\"",
+        "cryptography>=43 ; extra == \"crypto\"",
+        "pycryptodome ; extra == \"cryptodome\"",
+        "flit ; extra == \"dev\"",
+        "pip-tools ; extra == \"dev\"",
+        "pre-commit ; extra == \"dev\"",
+        "pytest-cov ; extra == \"dev\"",
+        "pytest-socket ; extra == \"dev\"",
+        "pytest-timeout ; extra == \"dev\"",
+        "pytest-xdist ; extra == \"dev\"",
+        "wheel ; extra == \"dev\"",
+        "myst-parser ; extra == \"docs\"",
+        "sphinx ; extra == \"docs\"",
+        "sphinx-rtd-theme ; extra == \"docs\"",
+        "fonttools ; extra == \"fonts\"",
+        "arabic-reshaper ; extra == \"full\"",
+        "brotli>=1.2.0 ; extra == \"full\"",
+        "cryptography>=43 ; extra == \"full\"",
+        "fonttools ; extra == \"full\"",
+        "pillow>=8.0.0 ; extra == \"full\"",
+        "python-bidi ; extra == \"full\"",
+        "pillow>=8.0.0 ; extra == \"image\"",
+        "arabic-reshaper ; extra == \"rtl-text\"",
+        "python-bidi ; extra == \"rtl-text\""
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "py-pdf/pypdf",
+      "description": "A pure-python PDF library capable of splitting, merging, cropping, and transforming the pages of PDF files",
+      "upstream_development_requires_python": ">=3.10",
+      "upstream_development_dependencies": [
+        "typing_extensions >= 4.0; python_version < '3.11'"
+      ],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/py-pdf/pypdf/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\py-pdf__pypdf\\pyproject.toml",
+          "sha256": "13a5dc6de3a13389adef4244d8106645351bbf94a01986ee8ccfa2125bdee188"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/py-pdf/pypdf/main/README.md",
+          "file": "setup_validation\\role_research\\py-pdf__pypdf\\README.md",
+          "sha256": "1a75f21eb5375d5581401b81feafc33c97a8a0a4bb723402609c24a6f06e5a0a"
+        }
+      ]
+    },
+    {
+      "purpose": "PDF渲染",
+      "package": "PyMuPDF",
+      "repository": "pymupdf/PyMuPDF",
+      "url": "https://github.com/pymupdf/PyMuPDF",
+      "installed_version": "2.1",
+      "installed_requires_python": ">=3.11",
+      "installed_requirements": [
+        "networkx",
+        "numpy",
+        "onnxruntime",
+        "pyyaml",
+        "pymupdf-layout==2.1",
+        "pymupdf_layout==2.1",
+        "psutil",
+        "tabulate",
+        "pymupdf4llm==2.1"
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "pymupdf/PyMuPDF",
+      "description": "PyMuPDF is a high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents.",
+      "upstream_development_requires_python": null,
+      "upstream_development_dependencies": [],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/pymupdf/PyMuPDF/main/pyproject.toml",
+          "file": "setup_validation\\role_research\\pymupdf__PyMuPDF\\pyproject.toml",
+          "sha256": "d1051651dc236a0ed7cdc92c64391fd30a90157267ebdb6787e389dfd52863ed"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pymupdf/PyMuPDF/main/README.md",
+          "file": "setup_validation\\role_research\\pymupdf__PyMuPDF\\README.md",
+          "sha256": "6783a04cef063eb3856e3ee2ca312daa6d91a48c20c7e996ef5f69f01378deb9"
+        }
+      ]
+    },
+    {
+      "purpose": "论文转换",
+      "package": "pypandoc_binary",
+      "repository": "jgm/pandoc",
+      "url": "https://github.com/jgm/pandoc",
+      "installed_version": "1.17",
+      "installed_requires_python": ">=3.7",
+      "installed_requirements": [],
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "jgm/pandoc",
+      "description": "Universal markup converter",
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/jgm/pandoc/main/README.md",
+          "file": "setup_validation\\role_research\\jgm__pandoc\\README.md",
+          "sha256": "62c323aa56d0c3ff499a8cb573d5f2d36500e9e55b840aa7b30c135120414226"
+        }
+      ]
+    },
+    {
+      "purpose": "学术数据源",
+      "package": null,
+      "repository": "ourresearch/openalex-docs",
+      "url": "https://github.com/ourresearch/openalex-docs",
+      "default_branch": "main",
+      "archived": true,
+      "canonical_repository": "ourresearch/openalex-docs",
+      "description": "DEAD (GitBook-era, retired). Live docs: github.com/ourresearch/docs -> developers.openalex.org",
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/ourresearch/openalex-docs/main/README.md",
+          "file": "setup_validation\\role_research\\ourresearch__openalex-docs\\README.md",
+          "sha256": "fa22f2a779d5d64496d6da91b153aa5c9c9316d32a011a12d83590a13e89298b"
+        }
+      ]
+    },
+    {
+      "purpose": "角色工作流",
+      "package": null,
+      "repository": "XiaoMaColtAI/math-modeling-skill",
+      "url": "https://github.com/XiaoMaColtAI/math-modeling-skill",
+      "default_branch": "main",
+      "archived": false,
+      "canonical_repository": "XiaoMaColtAI/math-modeling-skill",
+      "description": "数学建模技能 - 面向 CUMCM、MCM/ICM 等数学建模竞赛的三阶段工作流：建模分析、Python/MATLAB 编程与 DOCX 论文生成。包含丰富的算法资源库(优化/预测/评价/图论/机器学习等)、角色指导文档、论文模板和实用工具脚本",
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/XiaoMaColtAI/math-modeling-skill/main/README.md",
+          "file": "setup_validation\\role_research\\XiaoMaColtAI__math-modeling-skill\\README.md",
+          "sha256": "373015cf34ffe858810bd2df1e679e565d0aa74f11e2d113811f5ef01239c824"
+        }
+      ]
+    },
+    {
+      "purpose": "MATLAB-Python 接口（可选）",
+      "package": "matlabengine",
+      "repository": "mathworks/matlab-engine-for-python",
+      "url": "https://github.com/mathworks/matlab-engine-for-python",
+      "installed_version": null,
+      "default_branch": "R2026a",
+      "archived": false,
+      "canonical_repository": "mathworks/matlab-engine-for-python",
+      "description": null,
+      "upstream_development_requires_python": null,
+      "upstream_development_dependencies": [],
+      "status": "VERIFIED",
+      "snapshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mathworks/matlab-engine-for-python/R2026a/pyproject.toml",
+          "file": "setup_validation\\role_research\\mathworks__matlab-engine-for-python\\pyproject.toml",
+          "sha256": "5c28ea3f17c6cca74e4d8042b960f754a08d749c54658db8ebff3cd571bca749"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mathworks/matlab-engine-for-python/R2026a/README.md",
+          "file": "setup_validation\\role_research\\mathworks__matlab-engine-for-python\\README.md",
+          "sha256": "7189bec80e5f597ac3bfb967101ba5f2d5cf892c44b72ba8510b331c48ae4129"
+        }
+      ]
+    }
+  ]
+}

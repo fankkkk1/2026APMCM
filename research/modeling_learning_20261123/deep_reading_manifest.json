@@ -1,0 +1,35 @@
+{
+  "note": "Supplementary full-PDF retrievals of two existing abstract sources; not two independent new studies",
+  "sources": [
+    {
+      "id": "D01",
+      "deepens_previous_id": "M31",
+      "title": "No Unbiased Estimator of the Variance of K-Fold Cross-Validation",
+      "requested_url": "https://www.jmlr.org/papers/volume5/grandvalet04a/grandvalet04a.pdf",
+      "final_url": "https://www.jmlr.org/papers/volume5/grandvalet04a/grandvalet04a.pdf",
+      "local_path": "sources/D01.pdf",
+      "extracted_path": "extracted/D01.pages.json",
+      "sha256": "9d9342f8bb5e69b14b3de257b5f813a5686ce6037c68a2a9723be0b3a0f34166",
+      "bytes": 129905,
+      "pdf_pages": 17,
+      "status": "fetched",
+      "retrieved_at_utc": "2026-11-23T12:23:44.453488+00:00",
+      "reading_scope_record": "深读与迁移练习.md; selected pages only, not full-paper certification"
+    },
+    {
+      "id": "D02",
+      "deepens_previous_id": "M30",
+      "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+      "requested_url": "https://www.jmlr.org/papers/volume11/cawley10a/cawley10a.pdf",
+      "final_url": "https://www.jmlr.org/papers/volume11/cawley10a/cawley10a.pdf",
+      "local_path": "sources/D02.pdf",
+      "extracted_path": "extracted/D02.pages.json",
+      "sha256": "db01ac8fabef3064a0297bfcf64fb9791bf35c4d03be7a51f5862260adfca206",
+      "bytes": 759286,
+      "pdf_pages": 29,
+      "status": "fetched",
+      "retrieved_at_utc": "2026-11-23T12:23:49.607237+00:00",
+      "reading_scope_record": "深读与迁移练习.md; selected pages only, not full-paper certification"
+    }
+  ]
+}

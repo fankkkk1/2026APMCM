@@ -1,0 +1,48 @@
+source sets 7 25 elapsed 92
+source sets 7 50 elapsed 162
+source sets 7 75 elapsed 224
+source sets 7 100 elapsed 291
+completed source size 7 elapsed 339
+source sets 6 25 elapsed 406
+source sets 6 50 elapsed 461
+source sets 6 75 elapsed 515
+source sets 6 100 elapsed 549
+source sets 6 125 elapsed 581
+source sets 6 150 elapsed 629
+source sets 6 175 elapsed 662
+source sets 6 200 elapsed 698
+completed source size 6 elapsed 710
+source sets 5 25 elapsed 745
+source sets 5 50 elapsed 783
+source sets 5 75 elapsed 811
+source sets 5 100 elapsed 828
+source sets 5 125 elapsed 849
+source sets 5 150 elapsed 895
+source sets 5 175 elapsed 912
+source sets 5 200 elapsed 924
+source sets 5 225 elapsed 943
+source sets 5 250 elapsed 952
+completed source size 5 elapsed 955
+first average over source compositions within heat, then over ten heats; full support                         CO2       CO     vol2     vol1
+n family method                                       
+5 C      half       2.30781  6.38588  0.08018  0.09419
+         reference  2.32674  6.44301  0.08029  0.09706
+         tree       2.33001  6.41690  0.08012  0.09140
+  CL     half       2.17393  6.13817  0.07075  0.09121
+         reference  2.27336  6.29936  0.07911  0.09118
+         tree       2.32581  6.52805  0.07103  0.09341
+6 C      half       2.27276  6.27735  0.07967  0.09277
+         reference  2.30016  6.34402  0.07998  0.09572
+         tree       2.28475  6.29617  0.07935  0.08991
+  CL     half       2.10920  6.00707  0.06756  0.09023
+         reference  2.23765  6.18542  0.07834  0.08924
+         tree       2.22812  6.37422  0.06523  0.09320
+7 C      half       2.23108  6.16217  0.07910  0.09107
+         reference  2.28156  6.27704  0.07988  0.09488
+         tree       2.22941  6.14401  0.07832  0.08731
+  CL     half       2.06272  5.88483  0.06529  0.08932
+         reference  2.21315  6.11375  0.07800  0.08825
+         tree       2.16497  6.21250  0.06138  0.09224
+by heat RMSE improvement counts over matched process model 7 {('CL', 'CO2'): 9, ('CL', 'CO'): 8}
+by heat RMSE improvement counts over matched process model 6 {('CL', 'CO2'): 9, ('CL', 'CO'): 7}
+by heat RMSE improvement counts over matched process model 5 {('CL', 'CO2'): 7, ('CL', 'CO'): 7}

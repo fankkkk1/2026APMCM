@@ -1,0 +1,967 @@
+PDF PAGE 1
+                                                                        www.nature.com/scientificreports
+
+
+
+    OPEN Research on prediction model
+          of converter temperature
+        and carbon content based
+        on spectral feature extraction
+
+                    Bo Zhao 1, Jinxuan Zhao 1, Wei Wu 1*, Fei Zhang 1,2 & Tonglu Yao 1
+
+                       The flame of converter mouth can well reflect the change of temperature and composition of molten
+                              steel in the furnace. The flame characteristics of converter mouth collected by device can well predict
+                          the smelting process of converter. Based on the flame spectrum data set of converter mouth, this
+                          paper uses the BEADS algorithm and rough set attribute reduction algorithm optimized by genetic
+                           algorithm to extract the features of 2048-dimensional wavelength data. Through the model, eight
+                           indexes that contribute greatly to temperature and carbon content are selected, which are f-507, f-
+                           520, f-839, f-1073, f-1371, f-1528, f-1727 and f-1826. The MIC coefficients of the eight indicators with
+                          temperature and carbon content are calculated, and the MIC coefficients of the variables is small, and
+                          the selected indicators are representative. There was a significant correlation between temperature
+                       and C content. In BP neural network of temperature prediction model, it is found that the prediction
+                           accuracy of the training set is 0.99, the prediction accuracy of the test set is 0.99, the prediction
+                           accuracy of the verification set is 0.99, and the prediction accuracy of the whole set is 0.99. Through
+                                 statistics, it is found that the hit rate of the temperature model in the range of ± 5 K is 88.7%, and
+                          the hit rate in the range of ± 10 K is 98.4%. and the RMSE parameter analysis shows that the average
+                             prediction error is 3.85 K. In BP neural network of carbon content prediction model, it is found that
+                          the prediction accuracy of the training set is 0.99, the prediction accuracy of the test set is 0.99, the
+                             prediction accuracy of the verification set is 0.98, and the prediction accuracy of the whole set is 0.99.
+                        Through statistics, it is found that the hit rate of the carbon contents model in the range of ± 0.05%
+                                      is 94.0%, and the hit rate in the range of ± 0.10% is 98.3%, and the RMSE parameter analysis shows
+                            that the average prediction error is 0.021%. Finally, the universality of the model is verified by MIV
+                            algorithm.
+
+
+                           At present, the converter steelmaking process is the main means to obtain steel. The more uniform and stable
+                              the converter composition and temperature of the steel, the lower the requirements for subsequent treatment,
+                         and the smelting cost will be reduced accordingly. Meanwhile, the appropriate tapping steel with high carbon
+                            guidance for the realization of the steel industry ’ carbon neutral ’ is very ­meaningful1–5. This requires accurate
+                         model for the prediction of converter end point. Generally, carbon content and temperature are thought as the
+                                   criteria for judging whether the end point of smelting is reached. There are mainly static models and dynamic
+                          models for the prediction of the carbon content and temperature. The static model is to calculate the weight of
+                           molten iron, the number of auxiliary materials, the amount of oxygen blowing and other ­indicators6–8. Through
+                              the calculation of material balance and heat balance, the theoretical C content and temperature of molten steel are
+                                 calculated. The dynamic model is to use the information of the sub-gun sampling intermittently at the moment
+                       when the converter smelting is close to the end point and correct the oxygen supply and cooling dose of the
+                           molten pool calculated by the static model to determine whether the end point is ­reached7,9. Because there are
+                       many kinds of steel that can be smelted by converter, the process control is not the same.
+                                 Scholars have made a lot of achievements in the research of converter static model and dynamic model.
+                                 ­Martin10 studied the application accuracy of the static model. The model was more accurate in predicting the
+                             equilibrium P content, but the accuracy was not enough in predicting the C content and temperature. The
+
+
+                                 1Metallurgical Technology  Institute, Central  Iron and Steel Research  Institute Co.  Ltd.,  Beijing 100081,
+                                People’s Republic of China. 2HBIS Group Co. Ltd., Shijiazhuang 050023, People’s Republic of China. *email:
+                        wuweineu@163.com
+
+
+Scientific Reports |    (2023) 13:14409                               | https://doi.org/10.1038/s41598-023-41751-9                                          1
+
+                                                                                                                                             Vol.:(0123456789)
+
+PDF PAGE 2
+        www.nature.com/scientificreports/
+
+
+                                       average error of temperature prediction was 19.5 °C, and the average error of C content prediction was 0.0128%.
+                                        ­Wang11 used the static input model combined with the hybrid model of ANN algorithm to predict the end point
+                                       temperature, carbon, and phosphorus by taking the chemical composition of molten iron, process parameters
+                                 and auxiliary material addition as input. By collecting the data of 28,000 furnaces of Tata Company in India for
+                                            training, the fluctuation range of temperature prediction accuracy is about 53 °C, and the fluctuation range of C
+                                        prediction accuracy is about 0.013%. ­Shi12 compared the furnace gas analysis control method with the manual
+                                       experience steelmaking control, it is found that the endpoint carbon temperature hit rate is 94.27% and 90.26%
+                                             respectively, and the double hit rate is 86.54%. The static model only considers the thermodynamic aspect, and
+                                         often ignores the situation that the kinetic conditions cause insufficient reaction, and the predicted value is often
+                                         quite different from the actual.
+                                      At the smelting site, experienced operators rely on the colour of the furnace mouth flame to determine the
+                                      temperature and carbon content, which provides a new idea for converter endpoint prediction. The colour of the
+                                      flame can present the intersection temperature, and the flame colour is related to the CO content, which makes
+                                        the end point prediction become an image recognition problem. The shot was used to view the flame colour, and
+                                       the optical information emitted from the flame is projected onto the photoelectric detector by pinhole imaging
+                                           theory, and the light intensity data of the flame are intermittently recorded by the photoelectric detector according
+                                         to the discrete frequency. ­Shao13 used SVC and SVR algorithms to establish a model of spectral characteristics
+                                 and end-point C content for the spectral data collected by the furnace flame, and the model accuracy was high.
+                                By extracting the spectral characteristics of the furnace flame, ­Zhou14 selected the more representative spectrum
+                                           for analysis and used it as the input of the support vector machine. Combined with the decarburization theory
+                                  and the measured carbon value, the reconstructed decarburization function curve was fitted as the output of the
+                                      support vector machine. The detection accuracy of the end-point carbon content was 90.2%. The existing research
+                                           of scholars can fully explain the practicability of spectral prediction of converter temperature and carbon content,
+                                      but the accuracy of current spectral research is still not very ­high15–19. The significance of the prediction model
+                                                     is to improve the accuracy, and the accuracy of about 90% is not much reference compared to the operator, so it
+                                                     is necessary to improve the prediction accuracy.
+                                    Aiming at the problem of inaccurate prediction of converter temperature and carbon content and the applica-
+                                         tion of big data technology in metallurgical industry, based on the spectral big data dataset, this paper uses the
+                                            attribute reduction algorithm optimized by genetic algorithm to extract the spectral dimension features, selects
+                                        the wavelengths that have a greater impact on temperature and carbon content, and then uses the 3σ principle to
+                                         eliminate the abnormal values of the spectrum to ensure the accuracy of the data. Finally, the BP neural network
+                                      algorithm is used to establish a dynamic prediction model for temperature and carbon content, which provides
+                                      a new idea for converter end point control.
+
+                           Mathematical model
+                                   Collection of spectral data.   The spectral data used in this paper are from the steel plant. Due to the
+                                            safety of operation and the limitation of experimental cost, the flame data of one furnace is collected. To make
+                                        the carbon content data changes more widely distributed, the selected steel grade is high carbon steel (82B). In
+                                        the actual spectral data acquisition process, select the USB4000 spectrometer to collect the spectral informa-
+                                         tion of furnace flame. The data content is the reflectivity under the uniform distribution of the corresponding
+                                     wavelength of 340.54 ~ 923.68 nm (the spectrometer can collect > 700 nm near-infrared wavelengths that are not
+                                              visible to the human eye, allowing flame characteristics to be retained to a greater extent), and the step size of
+                                     wavelength segmentation is 0.285 nm, so the dimension of one-time acquisition data is 2048. The data are col-
+                                           lected every 0.5 s. In the early stage, 201.5 s data was taken, 143.5 s data was taken in the middle stage, and 142.5 s
+                                       data was taken in the later stage. Optical information data generation process at a certain time as shown as Fig. 1.
+                          A total of 403 sets of data in the early stage, 287 sets of data in the middle stage and 285 sets of data in the
+                                               later stage were collected by the device, Normalize the light intensity, and convert the wavelength reflectance to
+                          RGB tristimulus colour by algorithm, the data collected is shown in Fig. 2.
+
+
+
+                                                             Raster   Imaging          Imaging hole
+
+
+
+
+
+                                                                                Disposal system                   System of converters
+
+                                     Figure 1.   Optical data generation process at a certain time.
+
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          2
+
+Vol:.(1234567890)
+
+PDF PAGE 3
+www.nature.com/scientificreports/
+
+
+                           (a)                     1mm  10mm   1cm   1m   10m 100m 0.1km 10km  100km
+
+
+
+
+                              ř
+
+
+
+
+
+                                                               Ţ     Ţ     Ţ
+
+
+
+
+                           (b)                               (c)                             (d)
+
+
+
+
+
+                                                       1.0                                             RGB               (e)            1.0       RGB                 (f)             1.0        RGB               (g)
+                                                  Red㸸213
+                                                                                                               0.8                                                       0.8      Green㸸150                                                                                                    Green㸸142                                                                                                                                         ytivitc          Blue㸸44                                                                                                          ytivitc         Red㸸202Blue㸸93                                                                                                               ytivitc 0.8       Green㸸164Blue㸸108Red㸸220
+                                                                                                  elfer 0.6                                                                                                         elfer 0.6                                                                                                                   elfer 0.6
+                                                           htgn                                                       0.4                                                                                                               0.4                                                                                                                                                                                             0.4                                                                                                                                                                                                                   htgn                                                                                                                           htgn
+                                                           eleva                                                                                                                                                                                                                   eleva                                                       0.2                                                                                                                           eleva                                                                                                               0.2                                                                                                                                                                                             0.2                    W
+                                                                      W                                         W
+
+                                                       0.0                                                          0.0                                                                0.0
+
+                                                  300   400   500   600   700   800   900  1000          300  400  500  600  700  800  900  1000           300   400   500   600   700   800   900  1000
+                                                            Wavelength/nm                                     Wavelength/nm                                      Wavelength/nm
+
+                            Figure 2.   Spectral light intensity statistics of converter in different smelting periods. (a) Electromagnetic
+                           spectrum diagram (b) Spectral light intensity at early stage of converter smelting; (c) Spectral light intensity
+                                   at middle stage of converter smelting; (d) Spectral light intensity at late stage of converter smelting; (e) Initial
+                                 spectral typical color (RGB); (f) Medium spectral typical color (RGB); (g) Late spectral typical color (RGB).
+
+
+                            The data of flame spectrum acquisition in the early and middle stages are shown in Fig. 2b–d. To describe
+                        more specifically, a set of typical spectra from the songs of the middle and late periods are explained, as shown in
+                                  Fig. 2e–g. After the spectrometer converts the flame color into a spectrum, two sets of data are formed. One is the
+                                 spectral wavelength, that is, the abscissa of the graph, the unit is nm, and the other is the wavelength reflectance,
+                                that is, the ordinate of the graph. Through comparison, it is found that the spectral light intensity of the three
+                             periods is very different and specific. The background color of Fig. 2e–g is flame color, which is represented by
+                    RGB values. The early flame color is orange, the flame is brighter; the color of the middle flame is orange, and
+                              the flame is dark; the later flame color is whiter than before, and the flame restores its bright color. Through the
+                               color intuitive performance of the flame changes in each period.
+
+                     Removal of spectral curve baseline.    It can be seen from Fig. 2 that the reflectance of different wave-
+                               lengths of the spectrum is very different, which makes the change range of each wavelength not easy to detect.
+                               Therefore, the baseline of the spectrum needs to be removed to provide the possibility for the feature extraction
+                                of the wavelength. The algorithm is implemented by MATLAB third-party toolbox (BEADS, Baseline estima-
+                               tion and sparse noise reduction)20. The main functions of the algorithm are baseline correction, noise reduction
+                         and instrument zero drift correction. There is a limitation that the signal to be processed must be a sparse signal
+                               in which most of the peaks are positive. The BEADS algorithm transforms the spectral baseline fitting problem
+                                into a convex optimization problem, and uses an asymmetric penalty function and a robust, computationally
+                                    efficient iterative algorithm to ensure convergence to a unique optimal solution. The solution function is shown
+                               in Eqs. (1)–(3).
+                                                                                                   [ˆx, ˆf , COST] = beads(y, d, fc, r,  0,  1,  2)                                 (1)
+
+
+
+Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          3
+
+                                                                                                                                               Vol.:(0123456789)
+
+PDF PAGE 4
+        www.nature.com/scientificreports/
+
+
+
+                                                                             N−1        M    Ni−1
+                                                                  1
+                                                                                              ˆx = arg min                                                                                                      2 +  0     θε(xn; r) +           i     φ([Dix]n)             (2)                                                                         x                                                             F(x) = 2||H(y −x)||2
+                                                                                        n=0             i=1   n=0
+
+                                                                                                                                                                                       ˆf = L(y −ˆx)                                               (3)
+                                      where, y is the observed value, x is the peak value of the spectral absorptivity, fc is the cutoff frequency, r is the
+                                   asymmetric parameter, λi is the regularization parameter, F is the cost function, H is the high-pass filter, θ is the
+                                   asymmetric penalty function, φ is the symmetric penalty function, Di is the i-order difference operator, L is the
+                                      low-pass filter, ˆx is the spectral absorptivity value for removing the baseline,  ˆf is the baseline.
+                                    The parameter settings of the BEADS model are shown in Table 1.
+
+                                  Spectral feature screening.    If considering 2048 light intensity data generated at a time as the input and
+                                        the flame temperature and the C element content as the output, constructing a mathematical model is bound to
+                                    be complex, so that it can not achieve the forecast results. In order to reduce the number of input data, try to find
+                                  one or more characteristic values of light intensity data, which will be used as input to reduce the complexity of
+                                        the model calculation, and enhance the applicability of the model.
+                                       Index dimension reduction methods commonly used will be mainly factor analysis, principal component
+                                             analysis, etc., but these methods belong to the mapping dimension reduction, that is, to create new indicators
+                                         to cover the original indicators, but these indicators do not exist obvious physical meaning, that is, there is no
+                                     obvious effect on the optimization. The dimensionality reduction of spectral data in this paper refers to the
+                                          selection of indicators with large changes and strong correlation with predictive variables, and these indicators
+                                    have obvious physical significance. Therefore, the rough set attribute reduction is a very suitable choice. Rough
+                                             set theory can remove redundant information in data under the premise of maintaining the original classifica-
+                                         tion ability. In the same time, Genetic algorithm can be used to adaptive global optimization which simulates
+                                       the genetic and evolutionary process of organisms in the natural environment. Using the attribute reduction
+                                method combining rough set theory and genetic algorithm to remove redundant rules in the decision table can
+                                              effectively reduce the index dimension and obtain accurate feature representation.
+                                    The dependence of decision attribute A on condition attribute V is shown in Eq. (4), and the optimization
+                                       function is shown in Eq. (5). The specific steps of GA optimized rough set algorithm are shown in Fig. 3.
+
+                                                                                |POSV(A)|
+                                                                    γV(A) =                                                       (4)                                                                                        |U|
+
+                                                                                   n −lr
+                                                                F(r) = @TargetOptFun U, A, V, f =    + γs(d)                          (5)
+                                                                                                                                                                                    l
+                                   where U is the domain of discourse, A is the conditional attribute, V is the decision attribute, f is the fitness func-
+                                             tion, γs is the attribute dependence, and C is the conditional attribute after y reduction. The parameter settings
+                                          of the GA optimized rough set model are shown in Table 2.
+
+                         BP neural network algorithm basis.   Through the iterative process of the algorithm, the error signal
+                                    meets the engineering setting threshold requirements. The specific network structure is shown in Fig. 4. Where
+                               n represents the number of neurons in the input layer, p and q represent the number of neurons in the hidden
+                                                layer, m represents the number of neurons in the output layer. xi denotes the input of the i-th neuron in the input
+                                                layer, the output of the j-th neuron in the hidden layer, and the output of the k-th neuron in the output layer. wij
+                                  and wjk represent the weights of the i-th neuron in the input layer to the j-th neuron in the hidden layer, and the
+                                       weights of the j th neuron in the hidden layer to the k-th neuron in the output layer, respectively. θj and θk repre-
+                                         sent the threshold of the hidden layer neuron and the output layer neuron respectively. Represents the activation
+                                       function of the hidden layer and represents the activation function of the output layer.
+                                    The establishment process of BP neural network model is mainly divided into the following steps.
+
+                                         Step 1: forward propagation process of signal.   The output of the j-th neuron in the hidden layer is:
+
+                                                                                         n
+                                                                                                    yj = f       wijxi + θj = f (netj)                                    (6)
+                                                                                          i=1
+
+
+
+
+                                              Parameters    Values   Parameters   Values
+                                                                                      fc              0.08      λ0             0.1
+                                           d             1         λ1           1
+                                                            r             6         λ2             0.8
+
+                                            Table 1.   Parameter settings of the BEADS model.
+
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          4
+
+Vol:.(1234567890)
+
+PDF PAGE 5
+www.nature.com/scientificreports/
+
+
+
+
+                                            Input:S=(U,A,V,f)           Output:C_reduct
+
+
+                                                                   No
+                                           Calculate the support
+                                                ɣc(d) of condition               Increase of
+                                                      attribute c                    fitness value      Yes
+
+                             No
+
+                                                     Ɣc-|ci|(d)=ɣc(d)              Genetic next
+                                         Łi>size(U)                 generation
+
+                                                    Yes
+                                            reduct(C)=             Calculate individual
+                                      reduct(C)ł {ci}                   fitness
+
+
+                                                             Based on crossover
+                                      Determine the initial
+                                                                             probability and
+                                               population
+                                                                   mutation probability
+
+                            Figure 3.   Steps of rough set algorithm for genetic algorithm optimization.
+
+
+                             where, netj denotes the input of the jth neuron in the hidden layer.
+                            The output function of the k-th neuron in the output layer is:
+
+                                                                               n
+                                                                        zk = g      wjkyj + θk = f (netk)                                   (7)
+                                                                                i=1
+                             where, netk denotes the input of the kth neuron in the hidden layer.
+                                              If ok is used to represent the expected error of the k-th neuron in the output layer, the error between the actual
+                             output and the expected output of the k-th neuron is:
+                                                                                     ek = ok −zk                                               (8)
+                            The total error of network output is:
+
+                                                                                       q                    q
+                                                               1                1
+                                                  E =        ok −zk =       e2k                                    (9)                                                               2                2
+                                                                           I=1              k=1
+                                             If the total error E satisfies the termination condition of the network, the training is completed; otherwise,
+                              the weights and thresholds of the network are adjusted repeatedly using the back propagation of the error signal
+                                 until E satisfies the termination training objective.
+
+                               Step 2: the back propagation process of error signal.   In the back propagation process of the error signal, the
+                               gradient descent method is used to adjust the weights and thresholds of each layer of neurons, so that the output
+                               error of the adjusted neural network is closer to the expected error. If dj is the output error of the j-th neuron in
+                              the hidden layer, the expression is:
+
+                                                                                   q              n
+                                                                              dj =     ek · θk · f       wijyi + θj                                  (10)
+                                                                    k=1            i=1
+                            The threshold of the output layer is adjusted to:
+                                                                     θk(k + 1) = θk(k) + η · ek                                     (11)
+                            The threshold adjustment of the hidden layer is:
+                                                                             θj(k + 1) = θj(k) + η · dj                                     (12)
+                            The connection weights between the output layer and the hidden layer are adjusted to:
+                                                                  wjk(k + 1) = wjk(k) + η · ek · yi                                  (13)
+                            The connection weights between the input layer and the hidden layer are adjusted to:
+                                                                        wij(k + 1) = wij(k) + η · dj · xi                                  (14)
+
+
+Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          5
+
+                                                                                                                                               Vol.:(0123456789)
+
+PDF PAGE 6
+        www.nature.com/scientificreports/
+
+
+
+                                              Parameters    Values
+                                                            pc               0.7
+                                         Pm             0.01
+                                       Max_Gen     150
+
+                                            Table 2.   Parameter settings of the GA optimized rough set model.
+
+
+                                      where, η is the learning rate of the neural network. According to the above analysis, the specific process of BP
+                                       neural network learning algorithm can be represented by Fig. 5.
+                                                 Finally, the results of the neural network show the following nonlinear regression equation. The meaning of
+                                        the parameters has been explained above:
+                                                     simy =w2311 × tan sig(w1211 × x1 + w1221 × x2 + . . . + w12m1 × xm + b(2)1  )
+                                   + w2321 × tan sig(w1212 × x1 + w1222 × x2 + . . . + w12m2 × xm + b(2)2  )
+                                                                                                                                                (15)
+                                   + w2331 × tan sig(w1213 × x1 + w1223 × x2 + . . . + w12m3 × xm + b(2)3  )
+                                   + b(3)1
+
+                                         Step 3: models checkout.   The test method used in this paper is to compare the predicted value with the actual
+                                           value, which involves an important parameter is RMSE. RMSE is defined as the mathematical expectation of
+                                        the square of the difference between the estimated value and the true value of the parameter, which is used to
+                                   measure the deviation of the data. The specific calculation method is as follows:
+
+                                                                        N              1/2
+                                                                             1
+                                                   RMSE =           (yi − ⌢yi)2                                      (16)                                                  N
+                                                                                                 i=1
+                                       For the eliminated data, eight independent variables obtained by the above rough set theory are used as input
+                                           variables of BP neural network. The input nodes of the neural network are set to m, and the output nodes are set
+                                         to n (Temperature/Carbon Contents). The empirical formula for calculating the number of hidden layer nodes
+                                         in the network is: j = (m + n)0.5 + α (m is the number of neurons in the input layer, n is the number of neurons in
+                                       the output layer), so after calculation, the hidden layer nodes are set to 17.
+                                       For the setting of the learning rate and the number of hidden layers of BP neural network, this paper selects
+                                       the grid search method to optimize, and uses the enumeration method to optimize the iterative process. The
+                                        learning rate is set to 0.01,0.1,1 and 10, and the number of hidden layers is 1, 2, 3, 4 and 5 respectively. Through
+                                            cyclic traversal, the parameters of each group are calculated, and the best performance parameter is the final
+                                               result. In this paper, RMSE is used as the optimization index, and the calculation results are shown in Table 3.
+                                    Through the enumeration results, it can be found that when the learning rate is set to 1 and the number of
+                                   hidden layer nodes is set to 5, the RMSE of the model is lower. Therefore, this paper establishes the model with
+                                             this parameter setting.
+
+                               Results and discussion
+                                 Baseline removal results.   One set of spectral data was processed, and the processing effect is shown in
+                                             Fig. 6. It can be seen that the BEADS algorithm fits the spectral baseline very well and preserves the broad-
+                                   spectrum characteristic peaks completely. At the same time, the data of the middle and late stages are analyzed,
+                                  and the analysis effect is the same as the data of the initial stage of smelting. Therefore, it is considered that the
+                                           spectral information is well preserved.
+
+                               Index attribute reduction results.   Through attribute reduction of 978 sets of data, converges at the 50th
+                                              iteration, and the iterative process is shown in Fig. 7.
+                                                            It can be seen from the iterative results that the fitness function converges after the 7-th iteration, and there is
+                                no obvious change after that, so the algorithm results are considered to be more reliable. After attribute reduction,
+                                       the spectral wavelength with strong importance can be obtained. The results are shown in Table 4.
+                                   To avoid the low accuracy of the model caused by the fluctuation of single variable data, the average value of
+                                       the upper and lower 10 variables are used as the index data. The spectral acquisition data of one smelting cycle
+                                          are collected, and the variation range and statistical histogram of each variable are shown in Fig. 8. It can be seen
+                                  from the analysis that the distribution width and breadth of each index are not the same, indicating the specific-
+                                                 ity of each index. When conducting machine learning training, it is often hoped that the closer the data is to the
+                                  normal distribution, the better, so that the training effect will be significantly improved. Therefore, this paper
+                                       uses the Jarque–Bera method to test the normal distribution of the data. The test results are shown in Table 5.
+                                    Through the normal distribution test, it was found that the index skewness of spectral data screening was 0,
+                                 and the kurtosis < 0.05, so it was considered to be normal distribution. The skewness of the temperature data is
+                                            0.3557 < 1, and the kurtosis is 0, which is considered to be approximately normal distribution. The skewness of
+                                        the carbon content data is 0.0558, and the kurtosis is 0, so the data is considered to obey the normal distribution.
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          6
+
+Vol:.(1234567890)
+
+PDF PAGE 7
+www.nature.com/scientificreports/
+
+
+
+                                     Input layer       Hide layer        Output layer
+                                                     S D
+                                                               1P           Σ
+                                        1x                                                                 1y
+                                                         2P                1S
+                                     2x                                                           2y
+                                          M                     3P            S 2                       M
+                            xm                                             ym                                                                    M                    M
+                                 Pm           S m
+
+                            Figure 4.   Neural network structure.
+
+
+
+
+
+                                                                                                 Start
+
+
+                                                                       Determine the network
+                                                                                 topology
+
+
+                                                                                             Initialize weights and
+                                                                                      thresholds
+
+
+                                                                       Output of hidden layer
+                                         Update weights and              and output layer
+                                                    thresholds
+
+                                                                               Total Error of Network
+                                                Calculating error                    Output
+                                                     gradient
+
+
+                                                                       No         Total Error of
+                                                Error of neurons
+                                                                     Network Output
+
+
+                                                                                                                Yes
+
+                                                                          Output Optimized
+                                                                     Weights and Thresholds
+
+
+                                                                    End
+
+
+                            Figure 5.   BP neural network algorithm flow chart.
+
+
+
+
+
+                                Model                 Learning rate   5       7       9       11      13
+                                    Temperature model                       3.5075   3.8322   3.1748   3.9582   3.2699
+                                                                  0.01
+                                 Carbon content model                    2.6372   2.5884   2.9432   2.9965   3.3001
+                                    Temperature model                       3.3523   3.4694   3.9672   3.3906   4.6371
+                                                                      0.1
+                                 Carbon content model                    2.6651   2.6335   2.6816   2.9362   2.7101
+                                    Temperature model                       3.1125   3.4981   3.5089   3.7421   4.3108
+                                                                      0.5
+                                 Carbon content model                    2.7069   2.7209   2.6790   3.1528   3.0684
+                                    Temperature model                       3.4271   3.5591   3.6988   4.2017   3.4565
+                                                                  0.75
+                                 Carbon content model                    2.8686   2.4163   2.4612   2.8385   2.9074
+                                    Temperature model                       3.3052   3.0597   3.2753   3.6633   4.4145
+                                                                0.875
+                                 Carbon content model                    2.6664   2.7993   2.6601   2.6182   2.9970
+                                    Temperature model                       3.1154   3.3338   3.0376   3.8678   3.5045
+                                                          1
+                                 Carbon content model                    2.1175   2.6101   2.4359   2.6747   2.7283
+                                    Temperature model                       3.1842   3.6801   3.8684   3.4829   4.1153
+                                                          10
+                                 Carbon content model                    2.7873   2.7208   2.7496   2.4447   2.6626
+
+                                 Table 3.   The accuracy of the model with different learning rates and the number of hidden layer nodes.
+
+
+
+Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          7
+
+                                                                                                                                               Vol.:(0123456789)
+
+PDF PAGE 8
+        www.nature.com/scientificreports/
+
+
+
+
+
+                                     Figure 6.   BEADS algorithm removes spectral baseline effect map (the first group datas).
+
+
+
+
+
+                                     Figure 7.   Iterative process of genetic algorithm.
+
+
+                                                   Variable                        X1     X2     X3     X4      X5      X6      X7      X8
+                                               Wavelength dimension              f-507   f-520   f-839   f-1073   f-1371   f-1528   f-1727   f-1826
+                                               Corresponding wavelength (nm)    485     488.7   579.6   646.3    731.3    776      832.7    861
+                                                 Relevance grade              − 6.978
+
+                                            Table 4.   Variables after attribute reduction.
+
+
+
+                                    The correlation analysis of the selected indicators shows that the relationship between spectral wavelength
+                                 and temperature and carbon content is nonlinear, so the conventional Pearson coefficient is not suitable. In this
+                                         paper, the MIC model is selected to calculate the correlation between the indicators, and the calculation formula
+                                                     is shown in Eq. (17).
+
+                                                                                                              I(x, y)
+                                                              MIC(x, y) = max                                                  (17)
+                                                                                                              |x||y|<B log2(min(|x|, |y|))
+                                      where, MIC is the MIC value between the indicators, x and y are two random variables of correlation analysis,
+                                 and I is the mutual information between the variables. The calculation formula is shown in Eq. (18).
+
+                                                                                                           p(x, y)
+                                                                                    I(x, y) =     p(x, y) log2                                                                                                  p(x)p(y)                                 (18)                                                                                                                         x,y
+                                    The calculation results are shown in Fig. 9. It can be seen from Fig. 9 that the correlation between some
+                                          indicators is very strong. Combined with Fig. 7, this part of the indicators show a unified upward trend, which
+
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          8
+
+Vol:.(1234567890)
+
+PDF PAGE 9
+www.nature.com/scientificreports/
+
+
+
+
+
+                            Figure 8.   Data range and statistical histogram of independent variables and dependent variables.
+
+
+
+                                       Variables    Skewness   Kurtosis   Variables     Skewness   Kurtosis
+                                         f-507       0          0          f-1528        0           0.0036
+                                         f-520       0          0          f-1727        0           0.0132
+                                         f-839       0          0          f-1826        0          0
+                                        f-1073      0          0         Temperature   0.3557     0
+                                        f-1371      0          0       C Contents    0.0558     0
+
+                                 Table 5.   Normal distribution test results.
+
+
+
+                                        is the main reason for the high degree of collinearity. It can be seen from the MIC coefficients of the index after
+                                 attribute reduction and temperature and C content that there is a certain correlation between them, indicating
+                                that it is feasible to predict the end point temperature and C content of the converter by spectrum.
+
+                      Data filtering and elimination.    First, the data cleaning process, eliminate data outliers and acquisition
+                               error value. When the model is established, the data satisfying the normal distribution is more likely to reflect
+                              the characteristics and improve the fitting accuracy of the model. According to the requirement of normal dis-
+                                 tribution, the value of y is almost all concentrated in the (μ − 3σ, μ + 3σ) interval, that is, the 3σ criterion should
+                           be satisfied. Any error exceeding this interval is not a random error but a gross error, and the data containing
+                              the error should be eliminated. According to the Bessel formula, the σ and μ of the normal distribution are
+                                 calculated.
+
+                                                                  n      1/2         n          n      2                 1/2
+                                                   1
+                                       σ =            v2i   =        x2i −        xi   /n    −1)                     (12)                                             n −1                          
+                                                                   i=1               i=1         i=1                                                                                                                       /(n                            The restrictive variables of each variable are calculated       by Matlab, and the results are shown in Table 6:
+
+
+
+
+Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                          9
+
+                                                                                                                                               Vol.:(0123456789)
+
+PDF PAGE 10
+        www.nature.com/scientificreports/
+
+
+                                        MIC between variables
+                                                                                                                             1.000
+                                        C  0.1716 0.2568 0.1923 0.2225 0.2810 0.1531 0.3036 0.3395 0.6352 1.0000
+
+                                                T  0.3256 0.3446 0.2523 0.2689 0.2860 0.2249 0.3109 0.3864 1.0000 0.6352
+                                                                                                                          0.8304
+                                                        f-1826  0.4851 0.6869 0.3877 0.4305 0.3971 0.3347 0.7107 1.0000 0.3864 0.3395
+
+                                                        f-1727  0.4691 0.6700 0.4244 0.4447 0.3391 0.2886 1.0000 0.7107 0.3109 0.3036
+                                                                                                                          0.6608
+                                                        f-1528  0.2419 0.2857 0.1696 0.1830 0.3400 1.0000 0.2886 0.3347 0.2249 0.1531
+
+                                                        f-1371  0.3713 0.3880 0.2261 0.2378 1.0000 0.3400 0.3391 0.3971 0.2860 0.2810
+                                                                                                                          0.4912
+                                                        f-1073  0.4605 0.5171 0.3823 1.0000 0.2378 0.1830 0.4447 0.4305 0.2689 0.2225
+
+                                                           f-839  0.4758 0.4588 1.0000 0.3823 0.2261 0.1696 0.4244 0.3877 0.2523 0.1923
+                                                                                                                          0.3216
+                                                           f-520  0.6827 1.0000 0.4588 0.5171 0.3880 0.2857 0.6700 0.6869 0.3446 0.2568
+
+                                                           f-507  1.0000 0.6827 0.4758 0.4605 0.3713 0.2419 0.4691 0.4851 0.3256 0.1716
+                                                                                                                          0.1520
+                                                        f-507 f-520 f-839f-1073f-1371f-1528f-1727f-1826 T C
+
+                                     Figure 9.   MIC coefficient between indicators.
+
+
+
+                                                   Variables   Sigma value   Variables     Sigma value
+                                                     f-507         187.89        f-1528         117.15
+                                                     f-520         306.93        f-1727         237.06
+                                                     f-839         115.81        f-1826         336.92
+                                                    f-1073        136.33       Temperature    57.97
+                                                    f-1371       1094.4      C contents      39.20
+
+                                            Table 6.   Values of σ calculated.
+
+
+
+                                    Through the (μ − 3σ, μ + 3σ) interval, the abnormal value data is eliminated. As shown in Fig. 10. It can be
+                                   found that the record of independent variables exists outliers, need to eliminate outliers; as the dependent vari-
+                                             ables, temperature and carbon content tend to be more normal distribution, no obvious outliers.
+
+                            Model solution and verification.   According to the training principle of BP neural network, 2/3 data is
+                                          selected for training and 1/3 data is selected as the test set, at the same time, the BP neural network algorithm
+                                 model will independently select a part of the data in the training set as the verification set to verify the generali-
+                                         zation ability of the model. To avoid overfitting caused by data order, the original 978 sets of data are disrupted,
+                                   600 sets of data are selected as the training set, and 378 sets of data are selected as the test set. The number of
+                                             iterations of the neural network is set to 1000, the convergence error is set to ­10–12, and the learning rate is set to
+                                               1. The results shown in Fig. 11 are obtained by calculation.
+                                    The BP neural network of temperature prediction model converges after 4 iterations, and the model con-
+                                        verges at a convergence error of 0.0218. After 6 error verifications, it is found that the convergence error remains
+                                  unchanged or even increases. Through the calculation of ­R2, it is found that the prediction accuracy of the train-
+                                       ing set is 0.99, the prediction accuracy of the test set is 0.99, the prediction accuracy of the verification set is
+                                            0.99, and the prediction accuracy of the whole set is 0.99. The model prediction accuracy is high, indicating that
+                                        the application of BP model can well express the prediction relationship between each variable and temperature
+                                           value, and can achieve the purpose of intelligent prediction. Through statistics, it is found that the hit rate of the
+                                     temperature model in the range of ± 5 K is 88.7%, and the hit rate in the range of ± 10 K is 98.4%, and the RMSE
+                                     parameter analysis shows that the average prediction error is 3.85 K which can fully meet the requirements of
+                                                field prediction. The BP neural network of carbon content prediction model converges after 2 iterations, and the
+                                 model converges at a convergence error of 0.0052. After 6 error verifications, it is found that the convergence
+                                          error remains unchanged or even has an increasing trend. Therefore, it stops at 10 iterations and converges faster;
+                                    through the calculation of ­R2, it is found that the prediction accuracy of the training set is 0.99, the prediction
+                                      accuracy of the test set is 0.99, the prediction accuracy of the verification set is 0.98, and the prediction accuracy
+                                          of the whole set is 0.99. The model prediction accuracy is high, indicating that the application of BP net model
+                                    can well express the prediction relationship between each variable and carbon contents value, and can achieve
+                                        the purpose of intelligent prediction. Through statistics, it is found that the hit rate of the carbon contents model
+                                         in the range of ± 0.05% is 94%, and the hit rate in the range of ± 0.10% is 98.3%, and the RMSE parameter analy-
+                                                  sis shows that the average prediction error is 0.02% which can fully meet the requirements of field prediction.
+
+                            Model universality and accuracy analysis.   In order to explain the impact of indicators more intuitively
+                                  and verify the universality of the model, MIV analysis is used to quantify the impact of indicators. The specific
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                         10
+
+Vol:.(1234567890)
+
+PDF PAGE 11
+www.nature.com/scientificreports/
+
+
+
+
+
+                                                                                120         2σ2σ       σ       μ       σ       2σ              120            σ         μ         σ         2σ
+
+                                                                                100                                                         100
+
+                                                                                 80                                                          80
+
+                           tnuo 60                   tnuo 60
+                           C                    C
+
+                                                                                 40                                                          40
+
+                                                                                 20                                                          20
+
+                                                                                  0                                                           0
+                                                                                  1650   1700   1750   1800   1850   1900   1950   2000              0           50          100          150
+                                                                                                Temperature Range                                 C Content Range
+
+                            Figure 10.   Elimination of data intervals for each indicator.
+
+
+                        method is as follows: for the trained neural network, the independent variables of the training data are increased
+                           by 10% or decreased by 10%, and two new training data are obtained. The data are used to predict the results of
+                              the two groups. Assuming B1 and B2, the difference between B1 and B2 is obtained, which is called IV. Then,
+                               take the average, which is the mean—IV, the MIV value. The variable range is expanded by 10% and reduced by
+                      10% respectively, and the prediction results shown in Table 7 are obtained.
+                                              It can be seen from the results that the variable range increases by 10% and decreases by 10% have a slight
+                                    effect on the accuracy of the model, but the overall prediction accuracy of the model is higher, indicating that the
+                      BP neural network model will not be affected with the change of sample number and parameter range, that is, the
+                                universality of the model is higher. Increasing the range of 10% variables, the ­R2 of the temperature prediction
+                         model and the carbon content prediction model have no changes and the prediction error of RMSE becomes
+                                    larger, indicating that the larger range of parameters brings challenges to the prediction accuracy, which is also
+                              the direction that needs to be extended in the future work. Reducing the range of 10%, the prediction accuracy of
+                              the model increases, the ­R2 value have no changes, and the prediction error of RMSE becomes smaller, indicating
+
+
+
+Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                         11
+
+                                                                                                                                               Vol.:(0123456789)
+
+PDF PAGE 12
+        www.nature.com/scientificreports/
+
+
+
+                                          (a-1)    1950                                             30   (a-2)
+                                                                                                          Error range:-5~5℃ Hit ratio=88.7%
+                                                                                                          Error range:-10~10℃ Hit ratio=98.4%                20
+                                                                   1900
+
+                                                                                                                    10
+                                                         /Kd 1850
+                                                                                                                                                                          etciderp                                                  0    Error/K
+                             T 1800
+                                                                                                                                   -10
+
+                                                                   1750
+                                                                                                                              Predicted point       Prediction error    -20
+                                                                                                                                                                Tactual=Tpredicted                   (a-4)
+                                                                   1700                                                   -30
+                                                                      1700     1750     1800     1850     1900     1950
+                                                                                                                   Tactual/K
+                                          (a-3)
+
+
+
+
+
+                                             (b-1)                                                     (b-2)
+                                                                               1.60                                                      0.3
+                                                                                                           Error range:-0.05~0.05% Hit ratio=94.0%
+                                                                                                           Error range:-0.10~0.10% Hit ratio=98.3%
+                                                                                                                                              0.2
+                                                                               1.28
+
+                                                                                                                                              0.1
+                                                            /%d 0.96
+                                                                                                                                                                                  etcid                                                           0.0                                                                                         erp                                                                                                                                                                                     Error/%
+                              C 0.64
+                                                                                                                                                     -0.1
+
+                                                                               0.32
+                                                                                                                                 Predicted                                                                                                                                             point       Prediction error    -0.2      (b-4)                                                                                                                                                                 Cactual=Cpredicted
+
+                                                                               0.00                                                         -0.3
+                                                                                       0.0    0.2    0.4    0.6    0.8    1.0    1.2    1.4    1.6
+                                                                                                                Cactual/%
+                                             (b-3)
+
+
+
+
+
+                                     Figure 11.   BP neural network model predicts temperature and carbon content results. (a-1) Temperature test
+                                              set prediction results; (a-2) Neural network temperature prediction model accuracy evolution; (a-3) Neural
+                                    network temperature prediction model iteration process; (a-4) Training set, test set, validation set, full set
+                                         prediction accuracy; (b-1) Carbon content test set prediction results; (b-2) Neural network carbon content
+                                         prediction model accuracy evolution; (b-3) Neural network carbon content prediction model iteration process;
+                                         (b-4) Training set, test set, validation set, full set prediction accuracy.
+
+
+
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                         12
+
+Vol:.(1234567890)
+
+PDF PAGE 13
+www.nature.com/scientificreports/
+
+
+
+                                                                         Increase the range                10% reduction in
+                                                                            of 10% variables    Source data set      variable range
+                                Model                         R2     RMSE   R2     RMSE   R2     RMSE
+                                    Temperature prediction model       0.99      3.87      0.99      3.85      0.99      3.81
+                                 Carbon content prediction model    0.99      0.022     0.99      0.021     0.99      0.020
+
+                                 Table 7.   Model prediction results.
+
+
+
+
+                                Carbon content hit rate (%)             Temperature hit rate (%)              Double hit rate (%)
+                                                    Model in this                       Model in this                           This paper
+                                Model ­119   Model ­217   paper(± 0.1%)  Model ­119  Model ­217   paper(± 10 K)  Model ­113  Model ­218   (± 0.1% ∩  ± 10 K)
+                                        93.3        83           98.3             93.3       90           98.4           90         89           96.7
+
+                                 Table 8.   Comparison of model accuracy.
+
+
+
+                                that the internal convergence of the model is strong, and the recognition of the small range of parameters is
+                                strong. In general, the universality of the model is strong, the model is more practical.
+                            Through the statistics of the accuracy of the existing spectral data to predict the converter temperature and
+                           carbon content, the results shown in Table 8 are obtained.
+                           By comparing the previous research results, it is found that the model adopted in this paper has improved
+                              the prediction accuracy of real carbon content, temperature prediction accuracy and double hit rate compared
+                            with the previous research, which provides a new model and idea for the application of spectral technology in
+                              steelmaking.
+
+                      Conclusions
+                          Through the collection and processing of flame spectrum data in the process of converter smelting, the real-time
+                               prediction of converter smelting temperature and C content is carried out by rough set attribute reduction algo-
+                            rithm optimized by genetic algorithm and BP neural network algorithm. The following conclusions can be drawn.
+
+                                (1)  The spectral baseline is fitted and removed by using the BEADS algorithm, and then through the attribute
+                                   reduction algorithm to reduce the dimension of 2048-dimensional spectral data, eight indicators that have
+                                  a greater contribution to temperature and carbon content are selected, which are f-507, f-520, f-839, f-1073,
+                                     f-1371, f-1528, f-1727 and f-1826, respectively. The MIC coefficients of the eight indicators with tempera-
+                                     ture and carbon content are calculated, and the MIC coefficients of the variables is small, and the selected
+                                     indicators are representative. There was a significant correlation between temperature and C content. The
+                                  lower the C content, the higher the temperature.
+                                (2)  In BP neural network of temperature prediction model, it is found that the prediction accuracy of the train-
+                                   ing set is 0.99, the prediction accuracy of the test set is 0.99, the prediction accuracy of the verification set
+                                               is 0.99, and the prediction accuracy of the whole set is 0.99. Through statistics, it is found that the hit rate
+                                      of the temperature model in the range of ± 5 K is 88.7%, and the hit rate in the range of ± 10 K is 98.4%. and
+                                   the RMSE parameter analysis shows that the average prediction error is 3.85 K.
+                                (3)  In BP neural network of carbon content prediction model, it is found that the prediction accuracy of the
+                                      training set is 0.99, the prediction accuracy of the test set is 0.99, the prediction accuracy of the verification
+                                        set is 0.98, and the prediction accuracy of the whole set is 0.99. Through statistics, it is found that the hit
+                                       rate of the carbon contents model in the range of ± 0.05% is 94.0%, and the hit rate in the range of ± 0.10%
+                                               is 98.3%, and the RMSE parameter analysis shows that the average prediction error is 0.021%.
+                                (4)  The universality of the model is verified by MIV algorithm. Increasing the range of 10% variables, and the
+                                    prediction error of RMSE becomes larger, while reducing the range of 10%, the prediction accuracy of the
+                             model increases, and the prediction error of RMSE becomes smaller, so the universality of the model is
+                                      strong, the model is more practical.
+
+                    Data availability
+                      Due to the nature of this research, participants of this study did not agree for their data to be shared publicly, so
+                             supporting data is not available. If you need data, you can contact the first author.
+
+                              Received: 10 February 2023; Accepted: 31 August 2023
+
+
+                      References
+                                             1. Lv, C. H., Li, J., Yan, W. & Zhang, H. J. Optimization of endpoint control for low carbon and phosphorus steel produced by converter
+                                            single slag process. ISIJ Int. 62, 1845–1851 (2022).
+
+
+Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                         13
+
+                                                                                                                                               Vol.:(0123456789)
+
+PDF PAGE 14
+        www.nature.com/scientificreports/
+
+
+                                                          2. An, R., Yu, B., Li, R. & Wei, Y. M. Potential of energy savings and ­CO2 emission reduction in China’s iron and steel industry. Appl.
+                                                Energy 226, 862–880 (2018).
+                                                          3. Chiba, K. et al. On-line analysis of molten steel in converter. Anal. Sci. 7, 655–658 (1991).
+                                                          4. Shokyu, T., Fujii, Y., Yoshida, T. & Jono, Y. Total automatic control of bof on a modern control theory. IFAC Proc. 14, 2545–2550
+                                                      (1981).
+                                                          5. Nakatani, M. Recent advances in converter steel-making. Sumitomo Search 22, 12–30 (1979).
+                                                          6. Pahlevani, F., Kitamura, S. Y., Shibata, H. & Maruoka, N. Simulation of steel refining process in converter. Steel Res. Int. 81, 617–622
+                                                      (2010).
+                                                          7. Sarkar, R., Gupta, P., Basu, S. & Ballal, N. B. Dynamic modeling of LD converter steelmaking: Reaction modeling using Gibbs’ free
+                                                energy minimization. Metall. and Mater. Trans. B. 46, 961–976 (2015).
+                                                          8. Madhavan, N., Brooks, G. A., Rhamdhani, M. A., Rout, B. K. & Overbosch, A. General heat balance for oxygen steelmaking. J.
+                                                          Iron. Steel Res. Int. 28, 538–551 (2021).
+                                                          9. Laciak, M., Kačur, J., Terpák, J., Durdán, M. & Flegner, P. Comparison of different approaches to the creation of a mathematical
+                                           model of melt temperature in an LD converter. Processes 10, 1378 (2022).
+                                                   10. Wang, R. et al. Hybrid method for endpoint prediction in a basic oxygen furnace. Metals 12, 801 (2022).
+                                                   11. Madhavan, N., Brooks, G. A., Rhamdhani, M. A., Rout, B. K. & Overbosch, A. Hybrid method for endpoint prediction in a basic
+                                              oxygen furnace. Ironmak. Steelmak. 48, 995–1000 (2021).
+                                                   12. Shao, Y., Zhao, Q., Chen, Y., Zhang, Q. & Wang, K. Applying flame spectral analysis and multi-class classification algorithm on
+                                                    the BOS endpoint carbon content prediction. Optik 126, 4539–4543 (2015).
+                                                   13. Zhou, M., Zhao, Q. & Chen, Y. Endpoint prediction of BOF by flame spectrum and furnace mouth image based on fuzzy support
+                                                     vector machine. Optik 178, 575–581 (2019).
+                                                   14. Xu, L. F., Li, W. S., Xu, S. X., Li, J. & Wang, Y. Q. A new spectral analysis technique used in converter steelmaking BOF endpoint
+                                                        control. Adv. Mater. Res. 139, 689–692 (2010).
+                                                   15. Han, Y., Zhang, C. J., Wang, L. & Zhang, Y. C. Industrial IoT for intelligent steelmaking with converter mouth flame spectrum
+                                                 information processed by deep learning. IEEE Trans. Ind. Inf. 16, 2640–2650 (2019).
+                                                   16. Zhang, C. J., Zhang, Y. C. & Han, Y. Industrial cyber-physical system driven intelligent prediction model for converter end carbon
+                                                   content in steelmaking plants. J. Ind. Inf. Integr. 28, 100356 (2022).
+                                                   17. Liu, H., Wang, B. & Xiong, X. Basic oxygen furnace steelmaking end-point prediction based on computer vision and general
+                                                     regression neural network. Optik 125, 5241–5248 (2014).
+                                                   18. Zhang, Y., Zhang, C. J., Zeng, K., Zhu, L. & Han, Y. Research on terminal control model of intelligent mining of flame spectral
+                                                 information of converter mouth in late smelting stage. Ironmak. Steelmak. 48, 677–684 (2021).
+                                                   19. Han, M. & Liu, C. Endpoint prediction model for basic oxygen furnace steel-making based on membrane algorithm evolving
+                                               extreme learning machine. Appl. Soft Comput. 19, 430–437 (2014).
+                                                   20. Ning, X., Selesnick, I. W. & Duval, L. Chromatogram baseline estimation and denoising using sparsity (BEADS). Chem. Intell. Lab.
+                                                              Syst. 139, 156–167 (2014).
+
+                         Acknowledgements
+                                     There is no conflict of interest between authors. This research has been Supported by natural science foundation
+                                          of Hebei province (E2022318002).
+                           Author contributions
+                                         B.Z. is responsible for writing papers, J.Z. is responsible for data collection, W.W. is responsible for providing
+                                       research ideas, F.Z. is responsible for algorithm design, and T.Y. is responsible for code writing. All authors
+                                     reviewed the manuscript.
+
+                          Competing interests 
+                                  The authors declare no competing interests.
+                              Additional information
+                                  Correspondence and requests for materials should be addressed to W.W.
+                                     Reprints and permissions information is available at www.nature.com/reprints.
+                                        Publisher’s note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and
+                                             institutional affiliations.
+                                      Open Access  This article is licensed under a Creative Commons Attribution 4.0 International
+                                                      License, which permits use, sharing, adaptation, distribution and reproduction in any medium or
+                                        format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the
+                                        Creative Commons licence, and indicate if changes were made. The images or other third party material in this
+                                               article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the
+                                           material. If material is not included in the article’s Creative Commons licence and your intended use is not
+                                      permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from
+                                        the copyright holder. To view a copy of this licence, visit http://​creat​iveco​mmons.​org/​licen​ses/​by/4.​0/.
+
+                        © The Author(s) 2023
+
+
+
+
+
+           Scientific Reports |    (2023) 13:14409  |                https://doi.org/10.1038/s41598-023-41751-9                                         14
+
+Vol:.(1234567890)

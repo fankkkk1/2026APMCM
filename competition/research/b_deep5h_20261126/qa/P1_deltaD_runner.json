@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P1_clock_execution_wrapper_delta_receipt",
+  "gate": "P1_deltaD_runner",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T12:23:56.450665+00:00",
+  "scope": "New thin runner only: importing the completed actual timing-pilot first fold,remaining-fold orchestration,fixed zero-clock and C-only controls. Frozen ClockData selection remains covered by P1_deltaD. No actual remaining-nine-fold fit,full-D empirical outcome,figure/report or overallP2 acceptance is certified.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "execution_contract": {
+    "path": "competition/research/b_deep5h_20261126/时钟执行补充.md",
+    "sha256": "445924713dd5eddb1ef21af7a76ad0cedaabd1b2e5b9515e98dc9d3437ebd345"
+  },
+  "source_snapshot": {
+    "path": "competition/research/b_deep5h_20261126/src/run_clock_remaining.py",
+    "sha256": "198012fb8bd8609215f820bea3645619ae2e82913e7b639f3a0c428f1b1b47cb"
+  },
+  "inherited_P1": {
+    "path": "competition/research/b_deep5h_20261126/qa/P1_deltaD.json",
+    "sha256": "debe07aff17fc75b7d9c4997d39bc63025deee3b4cf0cb7233009e20e51c85e5"
+  },
+  "actual_execution": {
+    "command": ".venv\\Scripts\\python.exe -B -X utf8 competition/research/b_deep5h_20261126/qa/check_clock_runner_p1.py",
+    "exit_code": 0,
+    "seconds": 29.28902129999915,
+    "output": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1",
+    "author_minimal_CLI_independent_exit": 0
+  },
+  "confirmed": [
+    "The unchanged final-hash runner minimal CLI was independently executed underqa and exited0. Original clock_hgb.py/common.py source hashes match the prior accepted P1; review did not modify them.",
+    "On1338real receiver rows from four genuine600frameprefixes,zero-clock features equal native instantaneous optical_state at receiver time exactly. C-only and686-dimensional zero controls match independent direct sklearn fits within1e-12 using the same outer training groups and small20iterationbudget.",
+    "The actual completed clock_pilot_v1 source/run binding and executed clock/common snapshots pass the runner guard. Filtering to686plusoxygen leaves4672rows over1168receivingkeys and both gases,matching true heat/time/labels/originC/quality/projection fields. The688pilot rows do not enter the reused full-study input.",
+    "Eleven explicit corrupt field classes were rejected: NaN/Inf raw predictions,wrong clipping,quality,origin time,originC,horizon,truth,gas,model andstudy. Missing and duplicate receiving records were also rejected. Corrupt run-source and executed-source hashes were rejected on QA-only copies.",
+    "The full evaluate control flow was exercised with real10785receivingkeys and clearly labeled constant mock predictions;no scientific model fitting is claimed for that test. It invokes selected-clock fitting only for the remaining nine distinct heats,never the pilot first heat. Choices cover ten heats exactly once;three models by two gases produce64710unique prediction rows.688is excluded.",
+    "All ten mock control-ledger rows have the correct nine-heat complement,training/testrowcounts,fixedzero candidate,686zero features andoneoxygenfeature. The pilot oxygen refit agreement guard is exercised. The fixed zero control does not enter clock selection or change its candidate list.",
+    "The actual pilot first fold is counted as the first official fold,not an additional independent repeat. Pilot reuse is keyed by heat/time/model/gas and bound source content rather than a favorable outer score.",
+    "Final runner hash remained unchanged during this audit;all reviewer test artifacts,including unmistakably labeled MOCK_NOT_RESEARCH_DATA fixtures,are restricted toqa."
+  ],
+  "closed_rework": {
+    "issue": "Initial importer checked only keys/truth and could accept malformed prediction/origin/quality fields.",
+    "resolution": "Final hash198012fb adds schema/finite/H0/receiver originC/quality/clip checks,round-trip CSV float parsing,and run/executed-source bindings. All new guards were independently exercised."
+  },
+  "independent_checks": {
+    "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/independent_checks.json",
+    "sha256": "0f438892d375bd6ce02dc61eb5a4cd7768d2a7c2a2ac5a8ba5e652631fcb5edc"
+  },
+  "independent_script": {
+    "path": "competition/research/b_deep5h_20261126/qa/check_clock_runner_p1.py",
+    "sha256": "3f785bd130dcd008e566b1a536960c3931b1f752421a2c647e9ea50cdc8081ab"
+  },
+  "evidence_files": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/author_entry_replay.log",
+      "sha256": "db2d1d832855b22dd656516c87b03db481bb887e5181d70a98623288a3a3e5b4"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/author_entry_replay/checks.json",
+      "sha256": "64ab14315d84df56aaef336bcef6545f1e5cf1041dafab1beac4ae5b7b0bfd09"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/author_entry_replay/design.json",
+      "sha256": "991ea6051c96090a77486f4500af45f812e57f55a14ed8ecdfee8ee8e8601eb8"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/MOCK_FULL_EVALUATOR_NOT_RESEARCH_DATA/predictions.csv",
+      "sha256": "5640749834828b3c2a34d02a4ef13f7793c9e7a52a015fbb6ebdcdfe1c0000a0"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/MOCK_FULL_EVALUATOR_NOT_RESEARCH_DATA/choices.json",
+      "sha256": "932097b7449bb0fa84cf65d58e822dc6fd47b66a93c866b247cccc10186b3268"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/MOCK_FULL_EVALUATOR_NOT_RESEARCH_DATA/control_ledger.json",
+      "sha256": "81fcb37888ba34820d778e80a0ab5acdf71e24ebe98fe03245104fd7ea5ab7ad"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/independent_clock_runner_v1/MOCK_FULL_EVALUATOR_NOT_RESEARCH_DATA/run.json",
+      "sha256": "95c75cd321c057f44b189e840bd57fbd18a3dd376c9bc771214abeef76d51fec"
+    }
+  ],
+  "actual_pilot_bindings": [
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/run.json",
+      "sha256": "8f424c503a83e49fccb567468e124714becdb56fe7aed49c7b9b547ca11f92a6"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/design.json",
+      "sha256": "28fd206a28db5a4dceff33cb03a028da53f681b185b8d5861a66d52f4af0c863"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/support.json",
+      "sha256": "cda07ac8f73ed038cca42a62faa28d973c2740eeafec58687e3957244a709f32"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/predictions.csv",
+      "sha256": "a43ddb88d3fbaac5fdd4a0472fd8d97cf5fc0d61d09c90faf0e7d861dd15e66b"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/choices.json",
+      "sha256": "36dc1058345cf21f7a60a1e82626afbcad010af5c79ceea67a8462033bbcd4ed"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/timing.json",
+      "sha256": "a1d100045c29983e71e1bd86ac7b1030bb64f3c7e19f3833b7f11027040985ad"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/executed_sources/clock_hgb.py",
+      "sha256": "efe905dcfd35ec49d101e95f2091815d610ca3943e470df6c6b78d373f6a8b99"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/clock_pilot_v1/executed_sources/common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    }
+  ],
+  "time_and_interpretation_boundary": "Functional P1 passage permits the bound runner to reuse the completed686pilot first fold and compute the remaining nine686folds plus fixedcontrols only if the owner determines actual time remains consistent with the frozenDdeadline. This receipt is not a runtime/completion guarantee. The688pilot remains an incomplete timing sample and cannot be merged into a ten-heat score.",
+  "next_P2_checks": [
+    "Actual complete10heat coverage and first-fold-once provenance",
+    "Real selected/zero/Csame-support paired metrics and aggregate recalculation",
+    "Zero-clock gain claims only after actual controls complete",
+    "Pilot count/time-based budget choice and any incomplete/failed states retained",
+    "Final figures/report/overallP2 separately reviewed"
+  ]
+}

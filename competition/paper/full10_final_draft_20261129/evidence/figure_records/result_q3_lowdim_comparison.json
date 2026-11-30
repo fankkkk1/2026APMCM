@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_FINAL_20261129_result_q3_lowdim_comparison",
+  "question_ids": [
+    "q3"
+  ],
+  "figure_kind": "result",
+  "research_question": "Which held heats benefit on point RMSE and dependent 30 s volume RMSE?",
+  "supported_claim": "Heat-wise optical-fusion minus matched-process RMSE. (a,b) Pointwise; (c,d) 30 s volume. Negative values favor optical fusion. Open diamonds identify A5; black diamonds are equal-heat means. All ten held heats and identical target support are retained. These reused-heat comparisons are developmental. Whole-heat CO volume error remains 9.097% versus 9.060% for matched process.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "CO2 pointwise fusion-minus-process error",
+      "evidence_description": "CO2 pointwise fusion-minus-process error",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "CO pointwise fusion-minus-process error",
+      "evidence_description": "CO pointwise fusion-minus-process error",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "CO2 30-second volume fusion-minus-process error",
+      "evidence_description": "CO2 30-second volume fusion-minus-process error",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "CO 30-second volume fusion-minus-process error",
+      "evidence_description": "CO 30-second volume fusion-minus-process error",
+      "source_ids": [
+        "s1",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/full10_fourth_draft_20261128/figure_inputs/v3_metric_differences.csv",
+      "sha256": "74dfa275a833738eb50d6216ca5f48ae4338296683d2130afb02c9e086f51ace",
+      "source_reference": "Frozen V4 actual ten-heat evidence; numerical fit unchanged",
+      "variables_and_units": {
+        "time": "s",
+        "oxygen_counter": "m3",
+        "flow_RMSE": "m3/s",
+        "window_volume_RMSE": "m3",
+        "support": "explicit per panel"
+      }
+    },
+    {
+      "source_id": "final_native_fig",
+      "path": "competition/figures/full10_sixth_paper_20261128/result_q3_lowdim_comparison.fig",
+      "sha256": "4c1f06cb961db668328a8416c62e7108b941264da26463ef8c17c3180599a2c9",
+      "source_reference": "Accepted native MATLAB figure, numerical plotting arrays unchanged",
+      "variables_and_units": {}
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "final_matlab_label_export",
+      "inputs": [
+        "final_native_fig"
+      ],
+      "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+      "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+      "parameters": {
+        "numerical_refit": false,
+        "physical_width_cm": 14.6
+      },
+      "exclusions_and_counts": "No numerical observations or plotted arrays added/removed"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+    "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+    "inputs": [
+      {
+        "path": "competition/paper/full10_fourth_draft_20261128/figure_inputs/v3_metric_differences.csv",
+        "sha256": "74dfa275a833738eb50d6216ca5f48ae4338296683d2130afb02c9e086f51ace"
+      }
+    ],
+    "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+    "target_width_mm": 146,
+    "target_height_mm": 100.01270002540005,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.8,
+    "run_record_sha256": "1ed5939afbe82c0c9e0da0624e4b54a98b712cd9d275f76a54502fcc7d53f5c6",
+    "continuation_log": {
+      "path": "competition/paper/iterations_v5_v6_20261128/matlab_resume.log",
+      "sha256": "e0f293e74b8cc2eb1441108b3be47c4d05dbde88ba0ca6920c9b366d258bbbf6"
+    },
+    "actual_action": "Accepted MATLAB exports copied byte-for-byte"
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_final_paper_20261129/result_q3_lowdim_comparison.png",
+      "sha256": "9f500716d2cbf1b73b448ab2232643400b81b30ff0d5d6521efad27db34a3296",
+      "width_mm": 146.05029210058422,
+      "height_mm": 100.01270002540005,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_final_paper_20261129/result_q3_lowdim_comparison.svg",
+      "sha256": "66791e2bd6774919dadd899ab1da8d8fd078b6d1469d7ccb3f6ef8ad3fa20f55",
+      "width_mm": 146.05029210058422,
+      "height_mm": 100.01270002540005,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_final_paper_20261129/result_q3_lowdim_comparison.pdf",
+      "sha256": "66881ddcc0381aa9a89135065ba0f04ae1b4030e319aa1a89385208a766aa964",
+      "width_mm": 146.05029210058422,
+      "height_mm": 100.01270002540005,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_final_paper_20261129/result_q3_lowdim_comparison.fig",
+      "sha256": "4c1f06cb961db668328a8416c62e7108b941264da26463ef8c17c3180599a2c9",
+      "width_mm": 146.05029210058422,
+      "height_mm": 100.01270002540005,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Heat-wise optical-fusion minus matched-process RMSE. (a,b) Pointwise; (c,d) 30 s volume. Negative values favor optical fusion. Open diamonds identify A5; black diamonds are equal-heat means. All ten held heats and identical target support are retained. These reused-heat comparisons are developmental. Whole-heat CO volume error remains 9.097% versus 9.060% for matched process.",
+    "uncertainty_definition": "No confidence interval; near-optima are discrete objective diagnostics.",
+    "sample_size_and_replication_unit": "Ten heats; paired interventions/windows do not add independent heats.",
+    "statistical_method": "Frozen paired comparisons and native-coordinate visualization as stated in caption and MATLAB source."
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Developmental reuse of ten heats; no independent external test or invented confidence interval.",
+    "Recorded-domain spectra do not infer uncapped peak heights.",
+    "Clock and lead diagnostics retain their explicitly different companion-model identities."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_INDEPENDENT_P2",
+    "automated_precheck": "PENDING_FINAL_AUDIT",
+    "final_size_visual": "PENDING_ACTUAL_MANUSCRIPT",
+    "manuscript_embedding": "PENDING_FINAL_EXPORT",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final P2/W2 and actual manuscript embedding review pending.",
+    "Auxiliary SVG glyph outlines and source raster components require individual disposition; final PDF mix is reported separately."
+  ],
+  "upstream_preparation": {
+    "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_preparation.json",
+    "sha256": "81cf31bf3525e65aa20d7523e2a42189125dc56ec037f77bce270bdafeeec4dc",
+    "script": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+    "script_sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+    "upstream_saved_preparation": "competition/paper/full10_third_draft_20261128/figure_inputs/preparation.json",
+    "role": "Plot-ready arrays and their bound original/result sources. The drawing itself does not fit a model."
+  },
+  "manuscript_embedding": {
+    "status": "PENDING_FINAL_EXPORT"
+  },
+  "format_limitations": {
+    "raw_generic_audit": "competition/paper/full10_third_draft_20261128/qa/figure_audit.json",
+    "disposition": "competition/paper/full10_third_draft_20261128/qa/figure_audit_disposition.json",
+    "note": "Some auxiliary SVG labels are vector outlines, and some dense surfaces contain raster content; native editable FIG and all plotting inputs remain available. Individual figure PDFs are auxiliary; manuscript embeds verified MATLAB PNG pixels."
+  },
+  "reviewed_base_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/figure_records/result_q3_lowdim_comparison.json",
+    "sha256": "b9cef649a0b865ccf4df12949a6cbd85da81ddf5b9fe6ea2f738906ea16e7c9d"
+  },
+  "record_version": "delivery_review_metadata",
+  "inheritance_v4": {
+    "record": "competition/paper/full10_third_draft_20261128/evidence/final_figure_records/result_q3_lowdim_comparison.json",
+    "sha256": "a1812289664dfc663bfdccea8f6507ae26ea9a30e213207e68903a332f5772d1",
+    "image_unchanged": true,
+    "scientific_acceptance": "Inherited byte-identical MATLAB image; caption reviewed in current manuscript."
+  },
+  "auxiliary_format_limitations": {
+    "disposition": "qa/final_figure_format_disposition.json",
+    "note": "Verified MATLAB PNG pixels are embedded. Some SVG glyphs are outlines; auxiliary single-figure PDFs may have font warnings. Native FIG/source/input retained."
+  },
+  "parent_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/final_figure_records/result_q3_lowdim_comparison.json",
+    "sha256": "23a65af247f43548203bcfed53c68c04c45bf30fe26acf8a842fc1bb2a863d91"
+  },
+  "processing_note": "Fresh MATLAB drawing from frozen CSVs",
+  "inherited_transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_full/plot_figures_v3.m",
+      "script_sha256": "b8ba897efddb482d16abdf10236e5487af742285860bd518dca3435116921d1d",
+      "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_full.log",
+      "run_record_sha256": "c4a60112e8fa6b8eacb24c9dfaf55d8832b8fe79e16a3c3fd09a8e37d092aaf9",
+      "random_seed": null,
+      "parameters": {
+        "panels": [
+          "CO2 pointwise fusion-minus-process error",
+          "CO pointwise fusion-minus-process error",
+          "CO2 30-second volume fusion-minus-process error",
+          "CO 30-second volume fusion-minus-process error"
+        ],
+        "model_refit": false
+      },
+      "exclusions_and_counts": "All ten heats retained in primary comparisons; only the explicitly labeled A1/A5 example panels select two heats. No statistical interval added.",
+      "output_path": "competition/figures/full10_third_paper_20261128/result_q3_lowdim_comparison.png",
+      "output_sha256": "0665d12cd78a248af0b34c00d90219f47cb7c13cbed6c3333ddaa736cc3d7526"
+    }
+  ],
+  "accepted_pre_export_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/figure_records/result_q3_lowdim_comparison.json",
+    "sha256": "1a2a66bd2d577099b1c15cd9a2ca9ccafa6f0632e1eaa64e75daa7a932b3f5c5"
+  },
+  "inherited_accepted_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/final_figure_records/result_q3_lowdim_comparison.json",
+    "sha256": "25eb2c6a586322266063485c13836e582f6f26bca2c44a9f35a2bafdbf7f3bac"
+  },
+  "parent_transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1"
+      ],
+      "script": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "script_sha256": "5f7cd4ba5419ec12a6660318eefbc027a137b2867bc763b702bea121bd2ee093",
+      "run_record": "competition/paper/iterations_v5_v6_20261128/matlab_details.log",
+      "parameters": {
+        "generation": 6,
+        "width_cm": 14.6,
+        "refitting": false
+      },
+      "exclusions_and_counts": "No numerical observations excluded or added; original primary predictions are fixed.",
+      "output_path": "competition/figures/full10_sixth_paper_20261128/result_q3_lowdim_comparison.png",
+      "output_sha256": "9f500716d2cbf1b73b448ab2232643400b81b30ff0d5d6521efad27db34a3296"
+    }
+  ]
+}

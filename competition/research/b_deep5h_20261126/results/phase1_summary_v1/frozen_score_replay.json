@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "same fullH0, fixed features, same targets",
+  "scores": [
+    {
+      "model": "oxygen",
+      "gas": "CO2",
+      "actual": 2.2433917529899494,
+      "parent_rounded": 2.243392
+    },
+    {
+      "model": "oxygen",
+      "gas": "CO",
+      "actual": 6.151815755191665,
+      "parent_rounded": 6.151816
+    },
+    {
+      "model": "optical93",
+      "gas": "CO2",
+      "actual": 3.7615594597992192,
+      "parent_rounded": 3.761559
+    },
+    {
+      "model": "optical93",
+      "gas": "CO",
+      "actual": 11.265029680901272,
+      "parent_rounded": 11.26503
+    },
+    {
+      "model": "fusion95",
+      "gas": "CO2",
+      "actual": 2.4390572789328173,
+      "parent_rounded": 2.439057
+    },
+    {
+      "model": "fusion95",
+      "gas": "CO",
+      "actual": 6.886055290617705,
+      "parent_rounded": 6.886055
+    }
+  ]
+}

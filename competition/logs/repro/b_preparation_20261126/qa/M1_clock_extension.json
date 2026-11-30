@@ -1,0 +1,21 @@
+{
+  "gate": "M1 progress-clock extension",
+  "status": "PASS",
+  "reviewer": "independent b_m1_review subagent",
+  "report_sha256": "3582ddd2bc216bd21767a34a65b6d774f867acbd26c12c27ad6ee11f95a475b2",
+  "notation_sha256": "b5ffeffae29f7ebb70a7e3c4a584200a1bf26060345af2d2b53be151948c50b9",
+  "checks": [
+    "Units and constant-flow limit",
+    "Past-only raw counter inverse and optical sampling",
+    "Average-flow vs instantaneous-flow distinction",
+    "Receiver-scale source proxy vs conserved source flow/Jacobian",
+    "Common receipt support and training-only parameter selection",
+    "New math symbols rendered and viewed"
+  ],
+  "P0": [],
+  "P1": [],
+  "P2": [
+    "Update early report status wording before final delivery"
+  ],
+  "scope": "clock design only; no physical-delay validation"
+}

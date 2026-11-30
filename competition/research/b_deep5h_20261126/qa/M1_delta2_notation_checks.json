@@ -1,0 +1,9 @@
+{
+  "contract_sha256": "8d0f00f748f41285e72b5469fe4e31a8227ab84d54fff9b7393a4fdf0cc0914c",
+  "pdf_sha256": "8776862a8f58d1981aec7c046bf0444af7b4afd63e1335db23023f1843825a86",
+  "compile_exit_code": 0,
+  "warnings": [],
+  "pages": 1,
+  "visual_acceptance": "PASS: actual one-page rendered PNG opened and inspected; primes, integrals, subscripts, normalization, nonnegative constraint and support composition are readable with no observed clipping or overlap. Selected-equation audit, not a full report or figure.",
+  "qa_wrapper_note": "First QA TeX wrapper retained blank lines at the extracted display boundary and compilation stopped. Stripping only boundary whitespace corrected the QA wrapper; second compilation exited 0 with no listed warnings. No author contract change was needed for this wrapper error."
+}

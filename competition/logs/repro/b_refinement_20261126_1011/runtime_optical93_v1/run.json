@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "warnings": [],
+  "model": "Fixed optical93 full historical training",
+  "rows": 1479,
+  "training_rows": 12110,
+  "threads": 4,
+  "python": "3.12.16 (main, Nov 11 2026, 00:20:04) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "prefix_feature_max_error": 0.0,
+  "prediction_max_error": 7.105427357601002e-15,
+  "first_frame_seconds": 0.0026358999966760166,
+  "median_seconds": 0.018256399998790585,
+  "p95_seconds": 0.03345754999900236,
+  "maximum_seconds": 0.04473209999923711,
+  "frames_exceeding_05_seconds": 0,
+  "scope": "Conservative prefix recomputation plus inference only; excludes acquisition, I/O, training, scheduling and actuation; not a hard real-time guarantee",
+  "code_sha256": "9f8ad202512549a41c692bc657f62e0b524dec7ac6e4874e5555a15ac5c63653"
+}

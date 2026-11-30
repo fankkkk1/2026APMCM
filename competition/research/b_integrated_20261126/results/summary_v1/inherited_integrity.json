@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "manifest": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+      "manifest_sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee",
+      "files": 462,
+      "changed_or_missing": []
+    },
+    {
+      "manifest": "competition\\research\\b_deep5h_20261126\\research_manifest.json",
+      "manifest_sha256": "6c4ee77f24b06db4e4cb5ac1a356721fa2854d6c8f2a3eee632d72e0f8f1277b",
+      "files": 2365,
+      "changed_or_missing": []
+    }
+  ]
+}

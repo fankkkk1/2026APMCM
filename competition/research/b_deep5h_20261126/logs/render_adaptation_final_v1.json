@@ -1,0 +1,41 @@
+{
+  "original": "competition\\src\\b\\full10\\render_report.py",
+  "original_sha256": "979b3915894eabecee201e16d79a7d2eb54b2ada63390d383b55a418a17a8d8b",
+  "driver": "competition\\research\\b_deep5h_20261126\\logs\\render_driver_final_v1.py",
+  "driver_sha256": "45252e1e972dbfe93559a9bd940407ee2dcf66a16576a93fe3e8acc2530aae2c",
+  "replacements": [
+    {
+      "old": "from refinement_common import ROOT,LOG,save,digest",
+      "new": "from common import ROOT as PARENT_ROOT,STAGE,save,digest\nROOT=STAGE\nLOG=STAGE/'logs'",
+      "count": 1
+    },
+    {
+      "old": "PANDOC=ROOT/",
+      "new": "PANDOC=PARENT_ROOT/",
+      "count": 1
+    },
+    {
+      "old": "OUT=ROOT/'competition/results/b_full10_20261126'",
+      "new": "OUT=STAGE/'results/reports'",
+      "count": 1
+    },
+    {
+      "old": "[('题目分析报告.md','B_full10_detailed_solution'),('术语表格.md','B_full10_notation')]",
+      "new": "[('五小时深化研究报告.md', 'B_deep_research_report')]",
+      "count": 1
+    },
+    {
+      "old": "if name=='题目分析报告.md':",
+      "new": "if True:",
+      "count": 1
+    },
+    {
+      "old": "'fontsize=10pt'",
+      "new": "'fontsize=11pt'",
+      "count": 1
+    }
+  ],
+  "returncode": 0,
+  "stdout": "[\n  {\n    \"source\": \"五小时深化研究报告.md\",\n    \"source_sha256\": \"a342534f564bb0ebf4c9b98c527aa16262343dc88c1ed632e6610c58555f8a98\",\n    \"derived\": \"logs/B_deep_research_report_final_v1.md\",\n    \"derived_sha256\": \"9ca0c797f773b008e0756fba5ba21990fd80e7df8b7b47eb39297888d43bf171\",\n    \"returncode\": 0,\n    \"stderr\": \"\",\n    \"figures\": 13,\n    \"short_tables\": 22,\n    \"output\": \"results/reports/B_deep_research_report_final_v1.pdf\",\n    \"output_sha256\": \"fea2706636f8f92a887843b21ec476661c566a4f0be8708cf8d53fa5d53c1d18\",\n    \"pages\": 15\n  }\n]\n",
+  "stderr": ""
+}

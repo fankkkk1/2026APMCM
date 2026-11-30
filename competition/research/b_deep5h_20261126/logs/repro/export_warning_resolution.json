@@ -1,0 +1,305 @@
+{
+  "status": "PASS_EXPORT_CHECKS",
+  "seconds": 1.1681338000053074,
+  "source_sha256": "6e1736cd1b7254f117beb06c595a9f83554b975c5cd7d853c4ce0bcf8c801bc7",
+  "actual_commands": [
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\figure\\scripts\\check_figure.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\figures\\*.png",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\figures\\*.svg",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\figures\\*.pdf",
+        "--strict"
+      ],
+      "returncode": 0,
+      "log": "competition\\research\\b_deep5h_20261126\\logs\\figure_exact_command_0_final.log",
+      "log_sha256": "8fc692087a2dcd7da8983eb8e49904352b287e0eebed7fb03578bbd36d9ab825"
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\references\\roles\\编程手\\scripts\\figure_audit.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\figures",
+        "--questions",
+        "q1",
+        "q2",
+        "q3",
+        "--strict"
+      ],
+      "returncode": 0,
+      "log": "competition\\research\\b_deep5h_20261126\\logs\\figure_exact_command_1_final.log",
+      "log_sha256": "5f17a56a1c60e98fcfb44196429dd85eb41a8abe19597fc8d17c6d85d01a4aa1"
+    }
+  ],
+  "figure_count": 15,
+  "figures": [
+    {
+      "id": "flow_overall_model",
+      "pdf_sha256": "b1b2876c66204c66e4aed6211e35fa4fa172fcc8c56e52d2c8e694e99e3e7204",
+      "svg_sha256": "2aa59100287e2c1288cc7d2b7f32825c5bb603461d7a0b0a167e5ac2de12cf87",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16900
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 23,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "process_q1_gain_stress",
+      "pdf_sha256": "faebee97717cf0a5db5e37d337c5b68bfb0d1c1d94a6672a36872326f641287e",
+      "svg_sha256": "e60e60f46688dfbc5d227e7b9800eeb859b131fd47099da1f6c514bf9e4c10e1",
+      "fonts": [
+        {
+          "xref": 14,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16904
+        }
+      ],
+      "svg_embedded_image_count": 4,
+      "svg_text_nodes": 94,
+      "raster_explanation": "MATLAB imagesc heatmap cells; numeric labels/axes remain text"
+    },
+    {
+      "id": "process_q2_regularization",
+      "pdf_sha256": "26e71691e2d077aff7945179ac87502c2e8f947c1a701c23e5aac91149dd5c07",
+      "svg_sha256": "e6511acb356c6199432b76b356dd6a213f0f58fe5d93cb404180f2d6364985cd",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16228
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 30,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "process_q3_representation_controls",
+      "pdf_sha256": "a045f04fc63ca660250d6970b88d5efecaa99e5527aea3f2a8f768822f059128",
+      "svg_sha256": "ad40e5beb01bb2b8f9fad3ff18129a4fd9791295c5f9c50990451b2c388d53f7",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 17188
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 30,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "process_q3_residual_change",
+      "pdf_sha256": "d1c2be30959e2277c26dffff37730575a2ec4742621f7e3cbbe4209f9db9df71",
+      "svg_sha256": "307bc52fa38dbfff237e4c1aa9d599e710e92b82dd95b7ed0efb2a015bd5c1bd",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16332
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 40,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "raw_q1_coherent_change",
+      "pdf_sha256": "43e4da815756b7d04732fe7ba891255d5be6aae5f7479bd8533ca1ab970de542",
+      "svg_sha256": "cc8d36bcd77adbad93d0a28660add2d7efa59e4abf63b2593b839819020c6172",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16952
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 39,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "raw_q2_tail_events",
+      "pdf_sha256": "16456446d72e4b0664706c91a7899d15eaf17b5c2be5419fbfde55e8083a6ac7",
+      "svg_sha256": "f7152f3fd4cd954c87c1f7f31b9b5ff393d35de2a77684661a3a9d6e0f506d30",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16416
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 79,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "raw_q3_band_boundaries",
+      "pdf_sha256": "10e8dda08445dd9c79f074a7f9ab0649a6c47589f47d27390e5bca5ee386fbf0",
+      "svg_sha256": "7821c41b4daede931720ffbf7c9e081fd0908f019e381d280c49c7decec88551",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16312
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 37,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "result_q1_gap_scale",
+      "pdf_sha256": "3b49f0bd53cbe96d51f5bb56ab3743b1bfe2af57d6a9c1b6a90328100a37e4a4",
+      "svg_sha256": "56583416688c6a1db25278d5261395ca47cc4205b629e19f96191ba4c576ec3d",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16484
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 31,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "result_q1_lowrank_blocks",
+      "pdf_sha256": "6d4acd4160a4d8be5f0c818fbc6dd2ca1f3e4c293097e7ef51f50b3a8b02d38f",
+      "svg_sha256": "19f13e3c99e73e868a57ef3c23bc0f3a3bf1034f806dfea02b5ca076ad41fa58",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 17172
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 50,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "result_q2_clock_profiles",
+      "pdf_sha256": "7c95b549fc48debdd78526abd91ef3960282bf07c608b793cb765de054341339",
+      "svg_sha256": "d4c5dba91324b59f93b0e02ef9e5c2d5f52ddd82dd3b825db0701deb2d23b111",
+      "fonts": [
+        {
+          "xref": 14,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 17648
+        }
+      ],
+      "svg_embedded_image_count": 2,
+      "svg_text_nodes": 60,
+      "raster_explanation": "MATLAB imagesc heatmap cells; numeric labels/axes remain text"
+    },
+    {
+      "id": "result_q2_curvature_limits",
+      "pdf_sha256": "90cc4c9405e5ae5ce7e98ca5225d1fd30e4a6b61bc6a97b48ea48040353cb6e6",
+      "svg_sha256": "238c135a779f7a86ab82a24e3faeedd08f91e6066a709654e2ae48f5468f6491",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16084
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 34,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "result_q3_axis_jitter",
+      "pdf_sha256": "b57e040a4a2fe363484aa4358bb6dac3a93271b72f008424df8c62ba0d280d43",
+      "svg_sha256": "b1f22164c1543495894902d270a7516e06b19453555c64c857bdc4b52429a3b2",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16936
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 36,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "result_q3_cross_domain",
+      "pdf_sha256": "4d5f33d1f8f877b445e0fc2f39555929617092646adce20776e134418c0055ba",
+      "svg_sha256": "13e785a58573f783ab10fdf8beee321a3fad33dc7f1094d382fd8f2079285c77",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16484
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 26,
+      "raster_explanation": "No SVG raster image"
+    },
+    {
+      "id": "result_q3_information_blocks",
+      "pdf_sha256": "7de6a7957cef883af6e82ad1acdd83d4a22e929dd9dd62fb2c9a291a5dee3ecf",
+      "svg_sha256": "eee19cd93d44893ab22b6208603f3efaea76b64dc3f1e2972f51df173ddc1412",
+      "fonts": [
+        {
+          "xref": 11,
+          "name": "ArialMT",
+          "extension": "ttf",
+          "kind": "Type0",
+          "embedded_bytes": 16840
+        }
+      ],
+      "svg_embedded_image_count": 0,
+      "svg_text_nodes": 21,
+      "raster_explanation": "No SVG raster image"
+    }
+  ],
+  "warnings_closed": [
+    "The initial directory passed to a file-oriented checker was a call-scope error; corrected actual-file glob checks retained separately.",
+    "ArialMT is embedded in all fifteen native PDFs; extracted nonempty font streams establish this, despite the shallow-checker warning.",
+    "The two declared heatmaps intentionally embed color-cell rasters with editable text. No claim of universally all-vector containers is made."
+  ],
+  "limits": "Export/provenance checks only; independent data, color/grayscale, final-size and report-embedding review remain separate."
+}

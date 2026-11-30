@@ -1,0 +1,329 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_SVG_TEXT_OUTLINES",
+  "figures": [
+    {
+      "id": "flow_overall_model",
+      "record": "competition/logs/repro/B10_flow_overall_model.json",
+      "record_sha256": "0c36dcc586da139373b388ca762bbeb183e0776cae44da22bfc27ba4ee29a29e",
+      "embedded": true,
+      "svg_text_nodes": 22,
+      "svg_vector_geometry": 41,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "flow_q1_model",
+      "record": "competition/logs/repro/B10_flow_q1_model.json",
+      "record_sha256": "2c1ce1783f7c6ba32303c7774d11769ee4d14be9bbaeff55aa9f9eb5c3cd2a1c",
+      "embedded": false,
+      "svg_text_nodes": 10,
+      "svg_vector_geometry": 27,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "flow_q2_model",
+      "record": "competition/logs/repro/B10_flow_q2_model.json",
+      "record_sha256": "704991671e2d3eed269034c32263b3727b6e1032b75ba2eabcebef9cb3524ad1",
+      "embedded": false,
+      "svg_text_nodes": 10,
+      "svg_vector_geometry": 27,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "flow_q3_model",
+      "record": "competition/logs/repro/B10_flow_q3_model.json",
+      "record_sha256": "06abf4fc0a3f021685ffc789782831f9fc960d1afb41512125be4745ab6b33b5",
+      "embedded": false,
+      "svg_text_nodes": 10,
+      "svg_vector_geometry": 27,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "process_q1_repair",
+      "record": "competition/logs/repro/B10_process_q1_repair.json",
+      "record_sha256": "5e6d0e187a096c30d60330cf54b6330c7d86dd2b019305c56f749842911ece94",
+      "embedded": true,
+      "svg_text_nodes": 34,
+      "svg_vector_geometry": 77,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "process_q2_delay",
+      "record": "competition/logs/repro/B10_process_q2_delay.json",
+      "record_sha256": "990eec312a0caf45d435e6697dfefd3de8c03a2929be3bf01cfef2469db9a6c8",
+      "embedded": true,
+      "svg_text_nodes": 47,
+      "svg_vector_geometry": 85,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "process_q3_combinations",
+      "record": "competition/logs/repro/B10_process_q3_combinations.json",
+      "record_sha256": "2e684b5333c48f26955c1e6c483641d68ee073bbe02663aea2cbbbd06d531161",
+      "embedded": true,
+      "svg_text_nodes": 32,
+      "svg_vector_geometry": 63,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "raw_q1_native",
+      "record": "competition/logs/repro/B10_raw_q1_native.json",
+      "record_sha256": "c6d913db635f66e57ad1d44b4fb83424b5c2abcacc433cd63b38f43d91a2e201",
+      "embedded": true,
+      "svg_text_nodes": 33,
+      "svg_vector_geometry": 50,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "raw_q2_signals",
+      "record": "competition/logs/repro/B10_raw_q2_signals.json",
+      "record_sha256": "9e9093a6565007ac2cd0779ff84d1e6157b0bb46eb6bc318aaada6756910d743",
+      "embedded": true,
+      "svg_text_nodes": 42,
+      "svg_vector_geometry": 59,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "raw_q3_domains",
+      "record": "competition/logs/repro/B10_raw_q3_domains.json",
+      "record_sha256": "c39a094b6645a3441db7b4da4a7c41ac911c85fa08e925a01ace2ba643f8dc3f",
+      "embedded": true,
+      "svg_text_nodes": 46,
+      "svg_vector_geometry": 107,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q1_blocks",
+      "record": "competition/logs/repro/B10_result_q1_blocks.json",
+      "record_sha256": "a6d2033b3df731fa51458af9a291efee1d040ecb76a15da4b6095c8d53881300",
+      "embedded": true,
+      "svg_text_nodes": 46,
+      "svg_vector_geometry": 107,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q1_surfaces_1",
+      "record": "competition/logs/repro/B10_result_q1_surfaces_1.json",
+      "record_sha256": "27f6a974785dde2c09c04e8a026d2e020f8ec2e41dbdd55cbd2af19d95259478",
+      "embedded": true,
+      "svg_text_nodes": 80,
+      "svg_vector_geometry": 430206,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q1_surfaces_2",
+      "record": "competition/logs/repro/B10_result_q1_surfaces_2.json",
+      "record_sha256": "3b21e3122e38f896c80ed9c4ab6425f9b4e9a8d6accafbf4449f5129658fc37c",
+      "embedded": true,
+      "svg_text_nodes": 81,
+      "svg_vector_geometry": 469656,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q2_relations",
+      "record": "competition/logs/repro/B10_result_q2_relations.json",
+      "record_sha256": "38cad431f48ba722786bc647f09aa36453ea8f52edca1ebd116f771de231493b",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 192,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6B03205",
+      "record": "competition/logs/repro/B10_result_q2_six_6B03205.json",
+      "record_sha256": "913cf2148c9be28eade676e73f1b0f356b17207ab943830b48c7c82a30d55bf1",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 166,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6B03206",
+      "record": "competition/logs/repro/B10_result_q2_six_6B03206.json",
+      "record_sha256": "2e933748db88cb09bd7ae6190dcce0173d6b68788e7f8aeffce1940bfa5a7427",
+      "embedded": true,
+      "svg_text_nodes": 106,
+      "svg_vector_geometry": 91,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q2_six_6B03270",
+      "record": "competition/logs/repro/B10_result_q2_six_6B03270.json",
+      "record_sha256": "6321eee771c25a05dda2dbda8f99baeb5a923ef0e1047f2670fa5e224ef5b456",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 162,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6B03271",
+      "record": "competition/logs/repro/B10_result_q2_six_6B03271.json",
+      "record_sha256": "02945dd8683547184b84f55c4212694c85279104caab1b9c6f718a3d3b9717b0",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 164,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6C02057",
+      "record": "competition/logs/repro/B10_result_q2_six_6C02057.json",
+      "record_sha256": "4a5247d2fbea4bc45a8be9f653d16afc1333285252d11de66200947fa4e90372",
+      "embedded": true,
+      "svg_text_nodes": 91,
+      "svg_vector_geometry": 82,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q2_six_6C02058",
+      "record": "competition/logs/repro/B10_result_q2_six_6C02058.json",
+      "record_sha256": "40caee768a36e7413669298c68af27798dc34d7fb8fcc8a4b2cff6a251d9c89f",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 206,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6C02059",
+      "record": "competition/logs/repro/B10_result_q2_six_6C02059.json",
+      "record_sha256": "8bb98668315ca2bc5dd318f1703bd6c3ecaea6525f12911730a62fa00939374e",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 176,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6C02060",
+      "record": "competition/logs/repro/B10_result_q2_six_6C02060.json",
+      "record_sha256": "de63e302bffb71b727118ef57603bc6cc4c3dcb338c79aae3ac20bc787f01b7d",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 210,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6C02107",
+      "record": "competition/logs/repro/B10_result_q2_six_6C02107.json",
+      "record_sha256": "a963247f1458e512a55a72217285c2d6086e15e18e68116c77fb8886afe54e09",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 168,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q2_six_6C02108",
+      "record": "competition/logs/repro/B10_result_q2_six_6C02108.json",
+      "record_sha256": "6ddf2ceb70fd3d06093c6d2a0a13bcd24704da411ec6032153078176148d9acc",
+      "embedded": true,
+      "svg_text_nodes": 0,
+      "svg_vector_geometry": 170,
+      "svg_text_outlined": true
+    },
+    {
+      "id": "result_q3_horizons",
+      "record": "competition/logs/repro/B10_result_q3_horizons.json",
+      "record_sha256": "06a6aecb8df566d7ec7dd8ad737c05ad091a67f9155816a83fedf1ee3d5956ed",
+      "embedded": true,
+      "svg_text_nodes": 50,
+      "svg_vector_geometry": 120,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6B03205",
+      "record": "competition/logs/repro/B10_result_q3_oof_6B03205.json",
+      "record_sha256": "29909eb3e80becf1821d054f1acd109094a88fe79ade50dd06ae0309e4e52c17",
+      "embedded": true,
+      "svg_text_nodes": 36,
+      "svg_vector_geometry": 38,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6B03206",
+      "record": "competition/logs/repro/B10_result_q3_oof_6B03206.json",
+      "record_sha256": "1600ccc687f19db7b0a57efcaf6312c5ec6857f904c53eff3972e342bcc3fd98",
+      "embedded": true,
+      "svg_text_nodes": 43,
+      "svg_vector_geometry": 45,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6B03270",
+      "record": "competition/logs/repro/B10_result_q3_oof_6B03270.json",
+      "record_sha256": "e7ea15b7e1cc187aabba4c9531a9583e728e67b797ccafcb0e51c4bc58726d12",
+      "embedded": true,
+      "svg_text_nodes": 37,
+      "svg_vector_geometry": 39,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6B03271",
+      "record": "competition/logs/repro/B10_result_q3_oof_6B03271.json",
+      "record_sha256": "3225096dd5a41d9b864f37bc70fafa125d3b9fda957072df6501849e87bde48a",
+      "embedded": true,
+      "svg_text_nodes": 36,
+      "svg_vector_geometry": 38,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6C02057",
+      "record": "competition/logs/repro/B10_result_q3_oof_6C02057.json",
+      "record_sha256": "b198642849cc27699ce1d5ea4f81706451cd5818a90714f1ccbcf38aebf79c5d",
+      "embedded": true,
+      "svg_text_nodes": 46,
+      "svg_vector_geometry": 48,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6C02058",
+      "record": "competition/logs/repro/B10_result_q3_oof_6C02058.json",
+      "record_sha256": "be714accceb508bb0b428dd72b0f0d67c34dccf7c9202a4aff3568b698627bfa",
+      "embedded": true,
+      "svg_text_nodes": 42,
+      "svg_vector_geometry": 44,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6C02059",
+      "record": "competition/logs/repro/B10_result_q3_oof_6C02059.json",
+      "record_sha256": "a219080bd192120907aa2435e177bf844a5c3b26bab35a73a8690c8c439c999b",
+      "embedded": true,
+      "svg_text_nodes": 40,
+      "svg_vector_geometry": 42,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6C02060",
+      "record": "competition/logs/repro/B10_result_q3_oof_6C02060.json",
+      "record_sha256": "ded2e47e5f385ac21ddac6a884b65beb6f4a3cc224b6751c4a9efed67dc5e1c2",
+      "embedded": true,
+      "svg_text_nodes": 52,
+      "svg_vector_geometry": 54,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6C02107",
+      "record": "competition/logs/repro/B10_result_q3_oof_6C02107.json",
+      "record_sha256": "ef2e3e2f86ffee5341eb26565d04408b89701a9157f9ac261fe3cd0229bb25e5",
+      "embedded": true,
+      "svg_text_nodes": 47,
+      "svg_vector_geometry": 49,
+      "svg_text_outlined": false
+    },
+    {
+      "id": "result_q3_oof_6C02108",
+      "record": "competition/logs/repro/B10_result_q3_oof_6C02108.json",
+      "record_sha256": "6b57872e0f9a614756b22453f297dffa2fe6673beb042654cb525690f81b69dd",
+      "embedded": true,
+      "svg_text_nodes": 46,
+      "svg_vector_geometry": 48,
+      "svg_text_outlined": false
+    }
+  ],
+  "logical_figures": 35,
+  "embedded_figures": 32,
+  "raw_strict_status": "FAIL",
+  "raw_strict_record": "competition/logs/repro/b_full10_20261126/figure_audit_final_raw.json",
+  "svg_outline_count": 9,
+  "project_acceptance": "Independent applicability receipt accepts scientific/visual completeness under actual APMCM project rules; SVG text editability limitation remains documented.",
+  "rules": "competition/绘图规定.md",
+  "independent_svg_receipt_sha256": "03a17f401a046a165376ecd28cfc792919e691c0e6980bed3686176295309aa6",
+  "independent_pdf_visual_receipt_sha256": "181132e45acce3fff882a6bc8e0f0a9ae0e941aeac95e2b6c7a9c35a69d5a725"
+}

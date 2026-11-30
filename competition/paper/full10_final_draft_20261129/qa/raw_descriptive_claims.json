@@ -1,0 +1,181 @@
+{
+  "status": "PASS",
+  "heats": [
+    {
+      "heat": "6B03205",
+      "frames": 1479,
+      "channels": 2047,
+      "t_end": 739.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 340.535,
+      "wavelength_max": 1027.963,
+      "spacing_min": 0.2849999999998545,
+      "spacing_max": 0.37700000000000955,
+      "caps": 0,
+      "broad_cap_frames": 0,
+      "caps_in_broad_frames": 0,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6B03206",
+      "frames": 1311,
+      "channels": 2047,
+      "t_end": 655.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 340.535,
+      "wavelength_max": 1027.963,
+      "spacing_min": 0.2849999999998545,
+      "spacing_max": 0.37700000000000955,
+      "caps": 13,
+      "broad_cap_frames": 0,
+      "caps_in_broad_frames": 0,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6B03270",
+      "frames": 1413,
+      "channels": 2047,
+      "t_end": 706.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 340.535,
+      "wavelength_max": 1027.963,
+      "spacing_min": 0.2849999999998545,
+      "spacing_max": 0.37700000000000955,
+      "caps": 0,
+      "broad_cap_frames": 0,
+      "caps_in_broad_frames": 0,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6B03271",
+      "frames": 1420,
+      "channels": 2047,
+      "t_end": 709.5,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 340.535,
+      "wavelength_max": 1027.963,
+      "spacing_min": 0.2849999999998545,
+      "spacing_max": 0.37700000000000955,
+      "caps": 10,
+      "broad_cap_frames": 0,
+      "caps_in_broad_frames": 0,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6C02057",
+      "frames": 775,
+      "channels": 2047,
+      "t_end": 387.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 339.39,
+      "wavelength_max": 1023.303,
+      "spacing_min": 0.28499999999996817,
+      "spacing_max": 0.37400000000002365,
+      "caps": 4168,
+      "broad_cap_frames": 6,
+      "caps_in_broad_frames": 3769,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6C02058",
+      "frames": 1343,
+      "channels": 2047,
+      "t_end": 671.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 339.39,
+      "wavelength_max": 1023.303,
+      "spacing_min": 0.28499999999996817,
+      "spacing_max": 0.37400000000002365,
+      "caps": 5805,
+      "broad_cap_frames": 11,
+      "caps_in_broad_frames": 5126,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6C02059",
+      "frames": 1555,
+      "channels": 2047,
+      "t_end": 777.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 339.39,
+      "wavelength_max": 1023.303,
+      "spacing_min": 0.28499999999996817,
+      "spacing_max": 0.37400000000002365,
+      "caps": 100,
+      "broad_cap_frames": 0,
+      "caps_in_broad_frames": 0,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6C02060",
+      "frames": 1373,
+      "channels": 2047,
+      "t_end": 686.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 339.39,
+      "wavelength_max": 1023.303,
+      "spacing_min": 0.28499999999996817,
+      "spacing_max": 0.37400000000002365,
+      "caps": 326,
+      "broad_cap_frames": 0,
+      "caps_in_broad_frames": 0,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6C02107",
+      "frames": 1459,
+      "channels": 2047,
+      "t_end": 729.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 339.39,
+      "wavelength_max": 1023.303,
+      "spacing_min": 0.28499999999996817,
+      "spacing_max": 0.37400000000002365,
+      "caps": 2110,
+      "broad_cap_frames": 4,
+      "caps_in_broad_frames": 1781,
+      "boundary_frames": 30
+    },
+    {
+      "heat": "6C02108",
+      "frames": 1461,
+      "channels": 2047,
+      "t_end": 730.0,
+      "intervals_unique": [
+        0.5
+      ],
+      "wavelength_min": 339.39,
+      "wavelength_max": 1023.303,
+      "spacing_min": 0.28499999999996817,
+      "spacing_max": 0.37400000000002365,
+      "caps": 2273,
+      "broad_cap_frames": 4,
+      "caps_in_broad_frames": 2091,
+      "boundary_frames": 30
+    }
+  ],
+  "total_frames": 13589,
+  "caps": 14805,
+  "broad_frames": 25,
+  "caps_in_broad_frames": 12767,
+  "broad_cap_share_percent": 86.23438027693346,
+  "boundary_frame_percent": 2.2076679667378025
+}

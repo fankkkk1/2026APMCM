@@ -1,0 +1,61 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\begin{document}
+\begin{center}\textbf{M1 selected-notation QA}\end{center}
+\noindent Contract audit only. This page is not a competition figure or a research result.
+\smallskip
+\noindent Q2: exact display extracted from the current report.
+\[
+u(v)=C^{-1}\{C(v-\tau_0)-k\},\qquad
+g(v)=F\{C(u(v))\}=F\{C(v-\tau_0)-k\},
+\]
+\noindent Signed translation and the common-domain equality:
+\[
+k'=k+\delta,\quad F'(z)=F(z+\delta),\quad
+F'\{C(v-\tau_0)-k'\}=F\{C(v-\tau_0)-k\}.
+\]
+\noindent Q1: normalized notation for the explicitly defined injection and masks.
+\[
+I'=\operatorname{round}(mI),\quad 100\le I\le16000,
+\quad m\in\{0.25,0.5,1.5,2.5,4\},\quad I'\le64000.
+\]
+\[
+\operatorname{Rec}_{\mathrm{repair}}=\frac{|D'\cap A|}{|A|},\qquad
+\operatorname{Rec}_{\mathrm{incremental}}=
+\frac{|D'\cap(A\setminus D)|}{|A\setminus D|}.
+\]
+\[
+\operatorname{RMSE}_A=
+\sqrt{\frac{1}{|A|}\sum_{i\in A}(\widetilde I_i-I_i)^2},\qquad
+\operatorname{relative}L_2=
+\frac{\sqrt{\sum_{i\in A}(\widetilde I_i-I_i)^2}}
+{\sqrt{\sum_{i\in A}I_i^2}}.
+\]
+\noindent Q3: normalized notation for expert support and mixture.
+\[
+W_h(C)=\{i:|C_{hi}-C|\le100\},\quad |W_h|\ge10,\qquad
+s_j=\max\{\operatorname{IQR}_j(Z_{\mathrm{train}}),0.05\}.
+\]
+\[
+D_h^2=\frac14\sum_{j=1}^4
+\left[\frac{z_j-m_{hj}(C)}{s_j}\right]^2,\qquad
+K_h=\mathbf1_{\{|W_h|\ge10\}}\exp\left[-\frac{D_h^2}{2\ell^2}\right],
+\quad w_h=\frac{K_h}{\sum_r K_r}.
+\]
+\[
+p=\max\left\{0,(1-\beta)b+\beta\sum_h w_hp_h\right\}.
+\]
+\noindent All unsupported sources: use the same pooled prediction; infinite bandwidth:
+equal supported-source weights. All fits and summaries exclude the held heat.
+\smallskip
+
+\noindent Nested residual ledger, with outer training heats $S$, inner held heat $j$,
+and residual target heat $l$:
+\[
+A=S\setminus\{j\},\qquad
+b_l\text{ trained on }S\setminus\{j,l\},\qquad
+r_l=y_l-b_l(C_l),\qquad p=\max\{0,b+\alpha\widehat r\}.
+\]
+\end{document}

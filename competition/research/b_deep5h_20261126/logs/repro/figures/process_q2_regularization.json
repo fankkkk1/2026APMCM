@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "process_q2_regularization",
+  "question_ids": [
+    "q2"
+  ],
+  "figure_kind": "process",
+  "research_question": "How much can estimated flow change over the declared parameter grid?",
+  "supported_claim": "Parameter envelope is sensitivity, not a confidence interval or true flow range",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "high-flow heat",
+      "evidence_description": "high-flow heat",
+      "source_ids": [
+        "input_1",
+        "input_2"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "ordinary heat",
+      "evidence_description": "ordinary heat",
+      "source_ids": [
+        "input_1",
+        "input_2"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "input_1",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\oxygen_parameter_curves.csv",
+      "sha256": "2c720c2c343733d57701541afd9675cb84887a9d0429165868fa1d33e9b2f042",
+      "bytes": 8922352,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "heat",
+          "variant",
+          "spacing_factor",
+          "penalty_factor",
+          "time_s",
+          "C_raw",
+          "C_fit",
+          "q_fit"
+        ],
+        "units": {
+          "heat": "Categorical identifier; not a numerical covariate by itself",
+          "variant": "Categorical identifier; not a numerical covariate by itself",
+          "spacing_factor": "Dimensionless under the saved formula/scaling",
+          "penalty_factor": "Dimensionless under the saved formula/scaling",
+          "time_s": "s",
+          "C_raw": "m3",
+          "C_fit": "m3",
+          "q_fit": "m3/s"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    },
+    {
+      "source_id": "input_2",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\frozen_continuous_signals.csv",
+      "sha256": "8295938e3fa7d1af1deecff43afed3c8fee172974aa31d5c8355bb7424f90035",
+      "bytes": 1910175,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "heat",
+          "time_s",
+          "C_m3",
+          "q_m3_s",
+          "co2_raw",
+          "co_raw",
+          "co2_fit",
+          "co_fit",
+          "G_co2_m3",
+          "G_co_m3",
+          "quality_keep"
+        ],
+        "units": {
+          "heat": "Categorical identifier; not a numerical covariate by itself",
+          "time_s": "s",
+          "C_m3": "m3",
+          "q_m3_s": "m3/s",
+          "co2_raw": "m3/s",
+          "co_raw": "m3/s",
+          "co2_fit": "m3/s",
+          "co_fit": "m3/s",
+          "G_co2_m3": "m3",
+          "G_co_m3": "m3",
+          "quality_keep": "Boolean flag"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_data_preparation",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase1_figures.py",
+      "script_sha256": "f9bc5ce93dc09e6937f6d36cd95ded2a7b962a9e29b2bb464fb3c049ddebb13f",
+      "inputs": [
+        "oxygen_parameter_curves.csv",
+        "frozen_continuous_signals.csv"
+      ],
+      "parameters": {
+        "summary": "phase1_summary_v1"
+      },
+      "random_seed": 2026112617,
+      "run_record": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase1.json",
+      "exclusions_and_counts": "See source table, preparation contract and caption"
+    },
+    {
+      "step_id": "MATLAB_plot",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase1.m",
+      "script_sha256": "7e2a95ddc89152d19562b665714d4f025d16e71b81d696f7d3631decd948a051",
+      "inputs": [
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\oxygen_parameter_curves.csv",
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\frozen_continuous_signals.csv"
+      ],
+      "parameters": {
+        "width_mm": 160,
+        "height_mm": 90,
+        "dpi": 300
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No additional exclusion beyond the retained plotting code"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase1.m",
+    "script_sha256": "7e2a95ddc89152d19562b665714d4f025d16e71b81d696f7d3631decd948a051",
+    "inputs": [
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\oxygen_parameter_curves.csv",
+        "sha256": "2c720c2c343733d57701541afd9675cb84887a9d0429165868fa1d33e9b2f042",
+        "bytes": 8922352
+      },
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\frozen_continuous_signals.csv",
+        "sha256": "8295938e3fa7d1af1deecff43afed3c8fee172974aa31d5c8355bb7424f90035",
+        "bytes": 1910175
+      }
+    ],
+    "run_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_phase1_final_legendfix.log",
+      "sha256": "df853ef2d39c3a04664f5a7078a1e8761207c34eed2b4e43de61595811b2a890",
+      "bytes": 37
+    },
+    "target_width_mm": 160,
+    "target_height_mm": 90,
+    "font_names": [
+      "Arial"
+    ],
+    "planned_font_size_pt": 8,
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q2_regularization.svg",
+      "sha256": "e6511acb356c6199432b76b356dd6a213f0f58fe5d93cb404180f2d6364985cd",
+      "bytes": 154050
+    },
+    {
+      "format": "png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q2_regularization.png",
+      "sha256": "cf10d0ad1f6381db401c2c1e955ca507b60db9cd77817b97bd4c503bd7ee3f54",
+      "bytes": 225885,
+      "pixels": [
+        1890,
+        1063
+      ],
+      "actual_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "target_width_mm": 160,
+      "target_height_mm": 90
+    },
+    {
+      "format": "pdf",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q2_regularization.pdf",
+      "sha256": "26e71691e2d077aff7945179ac87502c2e8f947c1a701c23e5aac91149dd5c07",
+      "bytes": 65779,
+      "width_mm": 160.1611111111111,
+      "height_mm": 90.3111111111111,
+      "actual_font_sizes_pt": [
+        7.5
+      ]
+    },
+    {
+      "format": "fig",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q2_regularization.fig",
+      "sha256": "a082e2167c7e3d8a7ab48f4bd848f1e0d20d5d0d9cc91b5db7a739f924b8c99a",
+      "bytes": 84958
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\_qa\\process_q2_regularization_grayscale.png",
+      "sha256": "843f93210d2a26890cb3cc8f322f39452d241333f2822a7f34ae31e14ff8a883",
+      "bytes": 100783
+    }
+  ],
+  "caption": {
+    "text": "Parameter envelope is sensitivity, not a confidence interval or true flow range",
+    "uncertainty_definition": "No inferential interval claimed; sensitivity/points retain their descriptive definitions",
+    "sample_size_and_replication_unit": "Two displayed heats, nine fixed regularization configurations per heat; deterministic envelope",
+    "statistical_method": "Defined by saved inputs and MATLAB source; no significance annotation"
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Parameter envelope is sensitivity, not a confidence interval or true flow range",
+    "Research addendum only; a later competition manuscript must recheck its own embedding and captions."
+  ],
+  "reviews": {
+    "data_consistency": "PASS_COMPONENT",
+    "automated_precheck": "PASS_EXPORT_CHECKS; separate from scientific/visual acceptance",
+    "automated_precheck_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\export_warning_resolution.json",
+      "sha256": "44d7b760db8d53293b64557d9dc0a609ef53e014c9cc0fea1987a6e5289ee2bf",
+      "bytes": 10705
+    },
+    "final_size_visual": "PASS_COMPONENT",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "NOT_EMBEDDED_BY_DESIGN",
+    "caption_claim_alignment": "candidate_contract_only",
+    "records": [
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_figures_standalone.json",
+          "sha256": "748e2e46f4d22816d34f87762e2fef7055ee524875a44a6dd554be96ed3d480d",
+          "bytes": 14791
+        },
+        "review": {
+          "figure_id": "process_q2_regularization",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 90.3111111111111,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Nine-setting min/max envelope is deterministic parameter sensitivity; frozen reference is a model curve, not measured flow or confidence interval.",
+          "manuscript_embedding": "NOT_REVIEWED",
+          "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+        }
+      },
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+          "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2",
+          "bytes": 19200
+        },
+        "review": {
+          "figure_id": "process_q2_regularization",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 90.3111111111111,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Nine-setting min/max envelope is deterministic parameter sensitivity; frozen reference is a model curve, not measured flow or confidence interval.",
+          "manuscript_embedding": "NOT_EMBEDDED_BY_DESIGN",
+          "final_caption_claim_alignment": "NOT_APPLICABLE_CANDIDATE_CONTRACT_ONLY",
+          "embedding_review": "Retained candidate figure; no manuscript embedding claimed. Standalone scientific contract remains applicable."
+        }
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation_contract": {
+    "path": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase1.json",
+    "sha256": "00a1688ede6f31f7d76d8a45f50af98d2e64e170239f4912daa305159a06e22e",
+    "bytes": 6437
+  },
+  "upstream_original_sources": [
+    {
+      "path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase1_summary_v1\\block_by_heat.csv",
+      "sha256": "6f655bf198654f216cae8efec1c42a588c6d196aaf309020ac391be5357d98a9"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\events_v1\\tail_windows.csv",
+      "sha256": "ee3061719654adeaf33e0a9362027decaa8739820866280d0ec80dffcfd4ccfc"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\oxygen_sensitivity_v1\\sensitivity_curves.csv",
+      "sha256": "2c720c2c343733d57701541afd9675cb84887a9d0429165868fa1d33e9b2f042"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\domains_v1\\macro_metrics.csv",
+      "sha256": "b2428eba251d0879c9f942fc84c4b2e6b29fa9ad41bcb2787fd419b2a6128265"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\continuous_signals_10heats.csv",
+      "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\residual_v1\\per_heat_metrics.csv",
+      "sha256": "11aca185e3152e55fd42faa83d9f79c5c3caaa35b4b10388b8fe66f5e817eb47"
+    }
+  ],
+  "scope_exclusions": [
+    "Future submission-manuscript embedding is outside the research addendum acceptance"
+  ]
+}

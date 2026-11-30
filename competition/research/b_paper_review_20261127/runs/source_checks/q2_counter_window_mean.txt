@@ -1,0 +1,43 @@
+averaged flow done 6B03205 elapsed 27
+averaged flow done 6B03206 elapsed 63
+averaged flow done 6B03270 elapsed 99
+averaged flow done 6B03271 elapsed 129
+averaged flow done 6C02057 elapsed 176
+averaged flow done 6C02058 elapsed 244
+averaged flow done 6C02059 elapsed 344
+averaged flow done 6C02060 elapsed 379
+averaged flow done 6C02107 elapsed 409
+averaged flow done 6C02108 elapsed 440
+RMSE native finite increment over window W in m3/s; gaps k frames, heat-equal model                D2  curvature   linear
+context  k  W                              
+jump     21 1   11.3608    11.3696  11.9422
+            5    3.5181     3.5659   4.4261
+            10   0.4992     0.6920   0.3059
+         41 1    8.6514     8.7098   8.7558
+            5    3.6766     3.7923   3.8884
+            10   2.0326     2.2154   2.3049
+            20   0.1883     0.2000   0.1707
+         81 1    6.9560     6.7259   6.6370
+            5    3.5700     3.1382   2.9009
+            10   2.8800     2.3415   1.9243
+            20   1.8413     1.3532   1.0849
+ordinary 21 1    2.6144     2.6271   2.5688
+            5    0.9044     0.9148   0.8541
+            10   0.2784     0.2690   0.2947
+         41 1    2.5134     2.5014   2.4931
+            5    0.9242     0.8958   0.8989
+            10   0.4933     0.4514   0.4716
+            20   0.1836     0.1553   0.1599
+         81 1    2.5947     2.5640   2.5653
+            5    1.0527     0.9860   0.9876
+            10   0.6655     0.5782   0.5679
+            20   0.4338     0.3559   0.3449
+Cumulative m3 RMSE model             D2  curvature   linear
+context  k                              
+jump     21  10.6220    10.8502  12.2283
+         41  11.7009    12.1486  12.7520
+         81  26.6054    18.8689  14.4127
+ordinary 21   3.4708     3.5458   3.3400
+         41   4.5088     4.0588   4.0408
+         81   7.5899     6.4365   6.0681
+counts {'D2': 1012, 'curvature': 1012, 'linear': 1012} failed parameter fits 0 first five []

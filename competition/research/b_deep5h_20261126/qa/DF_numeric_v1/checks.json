@@ -1,0 +1,73 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewed_at_utc": "2026-11-26T13:39:17.027907+00:00",
+  "seconds": 33.18387599999551,
+  "D": {
+    "prediction_rows": 64710,
+    "per_heat_rows": 120,
+    "macro_rows": 12,
+    "receiver_rows": 10785,
+    "masked_receiver_rows": 10642,
+    "candidate_trials": 240,
+    "choices": 10,
+    "selected_clock": [
+      20,
+      250
+    ],
+    "near_count_min": 6,
+    "near_count_max": 11,
+    "same_PLS_candidate_count": 0,
+    "pilot_curve_rows_reused_once": 2336,
+    "source_times_checked": 258840,
+    "interpretation": "Stable interior predictive clock under the fixed HGB response map. Broad near-optimal sets and response-map dependence limit pure physical delay interpretation without denying within-map stability."
+  },
+  "F": {
+    "prediction_rows": 155868,
+    "per_heat_rows": 240,
+    "macro_rows": 24,
+    "ledger_rows": 60,
+    "gas_estimators": 120,
+    "C_only_replay_rows": 51956,
+    "C_only_replay_max_difference": 0.0
+  },
+  "direct_full_budget_probes": [
+    {
+      "study": "F",
+      "protocol": "full_H0",
+      "model": "elapsed_time",
+      "held": "6B03271",
+      "gas": "CO2",
+      "rows": 1420,
+      "max_error": 0.0
+    },
+    {
+      "study": "F",
+      "protocol": "common_H0",
+      "model": "oxygen_elapsed_time",
+      "held": "6C02058",
+      "gas": "CO",
+      "rows": 1223,
+      "max_error": 0.0
+    },
+    {
+      "study": "D",
+      "model": "state686",
+      "held": "6B03206",
+      "gas": "CO2",
+      "rows": 1002,
+      "max_error": 0.0
+    },
+    {
+      "study": "D",
+      "model": "zero_state686",
+      "held": "6B03206",
+      "gas": "CO",
+      "rows": 1002,
+      "max_error": 0.0
+    }
+  ],
+  "unchanged_ABC_E_summary_tables": 19,
+  "new_clock_summary_tables": 7,
+  "scope": "Completed D/F numeric, support, saved selection and pure summary component. No full D inner fit grid independently refitted, no new blind set or physical calibration, and no final report/figure/overall P2 accepted."
+}

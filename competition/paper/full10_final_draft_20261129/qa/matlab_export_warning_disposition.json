@@ -1,0 +1,10 @@
+{
+  "status": "REVIEWED",
+  "log": "competition\\paper\\full10_final_draft_20261129\\logs\\matlab_final_labels_frozen.log",
+  "log_sha256": "1ed5939afbe82c0c9e0da0624e4b54a98b712cd9d275f76a54502fcc7d53f5c6",
+  "warning_ids": [
+    "MATLAB:print:ContentTypeImageSuggested"
+  ],
+  "disposition": "MATLAB:print:ContentTypeImageSuggested concerns large vector content and possible rendering differences. Dense/bitmap-component figures use original MATLAB 400DPI PNG; eligible 2D figures retain source PDF Forms. Actual exported arrays, source content streams, embedded fonts, and final-size images are independently checked. Warnings retained, never suppressed.",
+  "actual_rendering_acceptance": "PENDING_FINAL_PDF_REVIEW"
+}

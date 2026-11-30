@@ -1,0 +1,29 @@
+[
+  {
+    "budget": "oxygen",
+    "feature_dimension": 1,
+    "path": "competition/results/b_full10_20261126/models/oxygen_H0.joblib",
+    "sha256": "a5d745c663bbee38cf3d599e5a401645cef28f9f3860c0ef2b2d312068a220ba",
+    "serialization_prediction_max_difference": 0.0,
+    "training_rows": 13589,
+    "training_heats": 10
+  },
+  {
+    "budget": "optical93",
+    "feature_dimension": 93,
+    "path": "competition/results/b_full10_20261126/models/optical93_H0.joblib",
+    "sha256": "583b98c1736dfa00b4c68f9bab1a288d1e937457f2e6c8cc189d07fc5642e435",
+    "serialization_prediction_max_difference": 0.0,
+    "training_rows": 13589,
+    "training_heats": 10
+  },
+  {
+    "budget": "fusion93_process2",
+    "feature_dimension": 95,
+    "path": "competition/results/b_full10_20261126/models/fusion93_process2_H0.joblib",
+    "sha256": "56dc0e804e4271f8eb2f35a93d1b9b5021006837d81aa029db8bda3e7fde8dd3",
+    "serialization_prediction_max_difference": 0.0,
+    "training_rows": 13589,
+    "training_heats": 10
+  }
+]

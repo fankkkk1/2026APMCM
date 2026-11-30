@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "relevant_function_AST_equal": [
+    "generalized_inverse",
+    "source_time",
+    "optical_state",
+    "sample_available_state",
+    "assemble"
+  ],
+  "execution_snapshot_sha256": "cf656f260f230ce96f1d4406b1aa70bb7efb641b9ae0c16c8f19b260c4591109",
+  "current_frozen_helper_sha256": "30b4a42052a515d5cf5bee499b66e5f3b7395004177efc1bb9e7e1beed4397d5",
+  "observed_text_difference": "Only evaluate() design-description says nine versus ten outer held-out heats; none of the five helper definitions differ.",
+  "base_spectral_features_AST_equal_to_execution_snapshot": true,
+  "prototype_config_sha256": "7df63b332e62604dd64c97383b9b41b156accd8c7a368989cd918c5baaebeeff"
+}

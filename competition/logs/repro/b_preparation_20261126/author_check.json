@@ -1,0 +1,66 @@
+{
+  "input_files": 10,
+  "input_hashes_match": true,
+  "observations": 13589,
+  "labeled_observations": 12110,
+  "blind_heat": "6B03205",
+  "blind_source": "user confirmation",
+  "all_pages_of_problem_read": 4,
+  "notation_pdf_pages": 3,
+  "notation_export_exit_code": 0,
+  "model_families": {
+    "q1": [
+      "piecewise linear",
+      "PCHIP"
+    ],
+    "q2": [
+      "shape-constrained flow reconstruction",
+      "flow-conditioned effective delay"
+    ],
+    "q3": [
+      "linear latent-variable regression",
+      "tree boosting regression"
+    ]
+  },
+  "status": "author_check_complete_final_M1_PASS",
+  "limitations": [
+    "Nine labeled heats reused in development; no untouched final-test claim",
+    "No independent source-gas truth or unique physical transport delay established",
+    "Full Q1/Q2 figures, final blind prediction, P2 and paper gates not completed"
+  ],
+  "notation_visual": "Viewed rendered pages 1 and 2: subscripts, tau, lambda, bold vector symbols and units readable; internal audit PDF, not final manuscript",
+  "checked_at": "2026-11-26T09:45:20.622919+08:00",
+  "report_sha256": "c798f92c7bab1d4966962d5b377f5f881796ad3a2b6e2894f5b785ec061671d7",
+  "notation_sha256": "6c0f2d354c276010598642ee3a4be74b18d389b2a7e87047bad37532be86c5bd",
+  "raw_XLSB_hashes_rechecked": 10,
+  "raw_XLSB_hashes_match": true,
+  "output_audit": "output_audit.json",
+  "recomputed_per_heat_gas_metrics": 288,
+  "nested_filter_selections_checked": 18,
+  "analysis_pdf_pages": 8,
+  "final_qa_render_exit_codes": [
+    0,
+    0
+  ],
+  "final_qa_font_warnings": [],
+  "final_qa_visual_pages": {
+    "analysis": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "notation": [
+      2
+    ]
+  },
+  "final_qa_visual_findings": "Equations, subscripts, Tf/Iref, result tables and volume-error paragraph legible; nonempty text bbox check found no right-edge overflow",
+  "convergence_warning_resolution": "representation_convergence_recheck_v1/result.json; max_iter2000; no warnings; same24 components; outer change7.105e-15",
+  "M1_final_receipt": "qa/M1_final.json",
+  "initial_mathml_counts": {
+    "analysis": 25,
+    "notation": 27
+  },
+  "initial_notation_export_warning": "9pt ignored by base article class; internal QA only, not manuscript layout",
+  "final_qa_note": "Initial render warning was superseded by final10pt QA renders; no final compiler warnings. Initial MathML counts are historical, not counts of final formulas."
+}

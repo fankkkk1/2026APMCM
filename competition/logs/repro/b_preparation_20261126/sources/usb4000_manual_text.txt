@@ -1,0 +1,1395 @@
+PAGE 1
+ 
+ 
+ 
+ 
+ 
+ 
+USB4000 Fiber Optic Spectrometer 
+ 
+Installation and Operation Manual 
+Document Number 211-00000-000-02-201604 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+For Products: USB4000 
+Document: 211-00000-000-02-201604 
+ 
+ 
+ 
+
+PAGE 2
+ 
+ 
+ 
+                                                 
+AMERICAS & WORLD HEADQUARTERS 
+ 
+Phone: +1 727-733-2447 
+Fax:   +1 727-733-3962 
+ 
+Sales:       
+info@oceanoptics.com 
+   
+Orders:        orders@oceanoptics.com  
+Support:        techsupport@oceanoptics.com  
+ 
+ 
+EUROPE, MIDDLE EAST & AFRICA 
+ 
+Phone: +31 26-319-0500 
+Fax:      +31 26-319-0505 
+Email:   info@oceanoptics.eu 
+ 
+Germany : +49 711-341696-0 
+UK :        +44 1865-811118 
+France :    +33 442-386-588 
+ 
+ASIA 
+ 
+Phone: +86 21-6295-6600 
+Fax:      +86 21-6295-6708 
+Email:  asiasales@oceanoptics.com 
+ 
+Japan & Korea: +82 10-8514-3797 
+ 
+ 
+www.oceanoptics.com 
+Copyright © 2008 Ocean Optics, Inc. 
+All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted, by any means, 
+electronic, mechanical, photocopying, recording, or otherwise, without written permission from Ocean Optics, Inc. 
+Trademarks 
+All products and services herein are the trademarks, service marks, registered trademarks or registered service marks of their 
+respective owners. 
+Limit of Liability 
+Every effort has been made to make this manual as complete and as accurate as possible, but no warranty or fitness is implied. The 
+information provided is on an “as is” basis. Ocean Optics, Inc. shall have neither liability nor responsibility to any person or entity 
+with respect to any loss or damages arising from the information contained in this manual. 
+ 
+ 
+.
+Ocean Optics, Inc. 
+830 Douglas Ave. 
+Dunedin, FL 34698 
+USA 
+ 
+Manufacturing & Logistics 
+4301 Metric Dr. 
+Winter Park, FL 32792 
+USA 
+Ocean Optics Asia 
+666 Gubei Road 
+Kirin Tower Suite 601B  
+Changning District 
+Shanghai 
+PRC, 200336 
+Sales & Support 
+Geograaf 24  
+6921 EW Duiven 
+The Netherlands 
+ 
+Manufacturing & Logistics 
+Maybachstrasse 11 
+73760 Ostfildern 
+Germany  
+
+PAGE 3
+ 
+211-00000-000-02-201604 
+i 
+Table of Contents 
+ 
+About This Manual ......................................................................................................... iii 
+Document Purpose and Intended Audience .............................................................................. iii 
+What’s New in This Document .................................................................................................. iii 
+Document Summary .................................................................................................................. iii 
+Product-Related Documentation ............................................................................................... iii 
+Upgrades ....................................................................................................................... iv 
+Warranty ........................................................................................................................ iv 
+ 
+Chapter 1: Introduction ..................................................................... 1 
+Product Overview .......................................................................................................... 1 
+Features ........................................................................................................................ 2 
+System Requirements ................................................................................................... 2 
+EEPROM Utilization .................................................................................................................. 3 
+About OceanView Software....................................................................................................... 3 
+Sampling System Overview....................................................................................................... 3 
+How Sampling Works ............................................................................................................ 3 
+Modular Light Sources and Sampling Accessories .............................................................. 3 
+Interface Options ........................................................................................................... 4 
+Breakout Box ............................................................................................................................. 4 
+Shipment Components .................................................................................................. 4 
+Other Accessories Available .......................................................................................... 5 
+ 
+Chapter 2: Installing the USB4000 .................................................... 7 
+Overview ....................................................................................................................... 7 
+USB4000 Installation ..................................................................................................... 7 
+USB Mode ................................................................................................................................. 7 
+Serial Port Mode ........................................................................................................................ 8 
+Connect Spectroscopic Accessories .............................................................................. 8 
+External Triggering Options ........................................................................................... 8 
+ 
+Chapter 3: Troubleshooting .............................................................. 9 
+Overview ....................................................................................................................... 9 
+USB4000 Connected to Computer Prior to Software Installation ................................... 9 
+
+PAGE 4
+Table of Contents 
+ 
+ii 
+211-00000-000-02-201604 
+ 
+Windows Operating Systems .................................................................................................... 9 
+Remove the Unknown Device from Windows Device Manager ........................................... 9 
+Remove Improperly Installed Files ........................................................................................ 10 
+Mac Operating Systems ............................................................................................................ 10 
+Linux Operating Systems .......................................................................................................... 11 
+ 
+Appendix A: Calibrating the Wavelength of the USB4000 .............. 13 
+Overview ....................................................................................................................... 13 
+About Wavelength Calibration ....................................................................................... 13 
+Calibrating the Spectrometer ......................................................................................... 14 
+Preparing for Calibration ............................................................................................................ 14 
+Calibrating the Wavelength of the Spectrometer ...................................................................... 14 
+Saving the New Calibration Coefficients: USB Mode ..................................................... Error! 
+Bookmark not defined. 
+ 
+Appendix B: Specifications ............................................................... 17 
+Overview ....................................................................................................................... 17 
+How the USB4000 Works .............................................................................................. 17 
+USB4000 Components Table .................................................................................................... 18 
+USB4000 Specifications ................................................................................................ 19 
+CCD Detector Specifications ..................................................................................................... 19 
+USB4000 Spectrometer ............................................................................................................. 19 
+22-Pin Accessory Connector Pinout .............................................................................. 21 
+22-Pin Accessory Connector Pinout Diagram ........................................................................... 21 
+22-Pin Accessory Connector – Pin Definitions and Descriptions .............................................. 22 
+22-Pin Accessory Connector - Part Numbers ........................................................................... 23 
+ 
+Index ................................................................................................... 25 
+
+PAGE 5
+ 
+211-00000-000-02-201604 
+iii 
+About This Manual 
+ 
+Document Purpose and Intended Audience 
+This document provides the users of USB4000 Spectrometers with instructions for setting up, calibrating 
+and performing experiments with their spectrometer.  
+What’s New in This Document 
+This version of the USB4000 Fiber Optic Spectrometer Installation and Operation Manual updates the 
+specifications. 
+Document Summary 
+Chapter 
+Description 
+Chapter 1: Introduction 
+Contains descriptive information about the USB4000 
+Spectrometer and how sampling works. It also provides a list 
+of system requirements, interface options, and shipment 
+components. 
+Chapter 2: Installing the USB4000 
+Provides installation instructions. 
+Chapter 3: Troubleshooting 
+Contains recommended steps to isolate and correct common 
+problems. 
+Appendix A: Calibrating the 
+Wavelength of the USB4000 
+Provides instructions for calibrating the USB4000 
+Spectrometer. 
+Appendix B: Specifications 
+Contains technical specifications and connector pinouts for the 
+USB4000 Spectrometer. 
+Product-Related Documentation 
+You can access documentation for Ocean Optics products by visiting our website at 
+http://www.oceanoptics.com. Select Suport → Technical Documents, then choose the appropriate 
+document from the available drop-down lists. 
+ 
+ 
+Detailed instructions for OceanView Software is located at: http://oceanoptics.com///wp-
+content/uploads/OceanViewIO.pdf. 
+ 
+Detailed instructions for the Breakout Box are located at: http://oceanoptics.com///wp-
+content/uploads/HR-4-Breakout-Box.pdf. 
+ 
+Detailed instructions for External Triggering for firmware versions below 3.0 are located at: 
+http://oceanoptics.com///wp-content/uploads/External-Triggering-Options.pdf 
+
+PAGE 6
+About This Manual 
+ 
+iv 
+211-00000-000-02-201604 
+ 
+ 
+Detailed instructions for External Triggering for firmware versions 3.0 and above are located at: 
+http://oceanoptics.com///wp-content/uploads/External-Triggering-
+Options_Firmware3.0andAbove.pdf 
+Upgrades  
+Occasionally, you may find that you need Ocean Optics to make a change or an upgrade to your system. 
+To facilitate these changes, you must first contact Customer Support and obtain a Return Merchandise 
+Authorization (RMA) number. Please contact Ocean Optics for specific instructions when returning a 
+product. 
+Warranty  
+Our 3-Year Warranty covers Ocean Optics miniature fiber optic spectrometers, light sources and 
+sampling accessories – regardless of the application – from manufacturing defects. It also covers fibers 
+and probes for a full 12 months: http://www.oceanoptics.com/warranty.asp 
+This comprehensive warranty ensures you of the highest level of craftsmanship and reliability for years to 
+come. No other manufacturer offers such a solid guarantee of quality and reliability. 
+ 
+The Ocean Optics 3-Year Warranty applies to Ocean Optics equipment (excluding OEM configurations) 
+purchased on or after July 1, 2010. The warranty covers parts and labor needed to repair manufacturing 
+defects that occur during the warranty period. We also will cover the costs of shipping warranty-related 
+repairs from our customers to Ocean Optics and from us to our customers. 
+ISO Certification 
+Ocean Optics, the industry leader in miniature photonics, has been certified for ISO 9001:2008 
+certification applicable to the design and manufacture of electro-optical equipment since 2009. 
+Compliance 
+ WARNING 
+This is a Class A product. In a domestic environment this product may cause radio 
+interference in which case the user may be required to take adequate measures. 
+ 
+ 
+
+PAGE 7
+ 
+About This Manual 
+211-00000-000-02-201604 
+v 
+FCC COMPLIANCE 
+This equipment has been tested and found to comply with the limits for a Class A 
+digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to 
+provide reasonable protection against harmful interference when the equipment is 
+operated in a commercial environment. This equipment generates, uses and can 
+radiate radio frequency energy and, if not installed and used in accordance with the 
+instruction manual, may cause harmful interference to radio communications. 
+Operation of this equipment in a residential area is likely to cause harmful 
+interference in which the user will be required to correct the interference at his on 
+expense. 
+ WARNING: The authority to operate this equipment is conditioned by the 
+requirement that no modifications will be made to the equipment unless the changes 
+or modifications are expressly approved by the manufacturer. 
+ 
+ 
+ 
+ 
+
+PAGE 8
+About This Manual 
+ 
+vi 
+211-00000-000-02-201604 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+PAGE 9
+ 
+211-00000-000-02-201604 
+1 
+Chapter 1  
+Introduction 
+Product Overview 
+The Ocean Optics USB4000 Spectrometer is our next generation, high-performance, miniature fiber-optic 
+spectrometer designed from our popular USB2000 model to include an advanced detector and powerful 
+high-speed electronics. New features consist of the 3648-element detector with shutter, high-speed 
+electronics, and interface capabilities to Linux, Macintosh and Windows operating systems. The 
+USB4000 is responsive from 200-1100 nm, but the specific range and resolution depends on your grating 
+and entrance slit selections. 
+The USB4000 is perfect for applications where enhanced electronics, high resolution and fast integration 
+times are required.  
+Data programmed into a memory chip on each USB4000 includes wavelength calibration coefficients, 
+linearity coefficients, and the serial number unique to each spectrometer. Our spectrometer operating 
+software simply reads these values from the spectrometer — a feature that enables hot swapping of 
+spectrometers among computers. 
+The USB4000 Spectrometer connects to a computer via the USB port or serial port. When connected 
+through a USB 2.0 or 1.1, the spectrometer draws power from the host computer, eliminating the need for 
+an external power supply. The USB4000, like all our USB devices, can be controlled by our OceanView 
+software, a Java-based spectroscopy software platform that operates on Windows, Macintosh and Linux 
+operating systems. 
+ 
+ 
+Ocean Optics USB4000 Fiber Optic Spectrometer 
+
+PAGE 10
+1: Introduction 
+ 
+2 
+211-00000-000-02-201604 
+ 
+Features 
+ TCD1304AP Detector 
+ Responsive from 200 to 1100 nm, specific range and resolution depends on your grating and 
+entrance slit choices 
+ An optical resolution of 0.1 to 10 nm (FWHM) 
+ A wide variety of optics available 
+ 
+14 gratings 
+ 
+6 slit widths 
+ 
+3 detector coatings 
+ 
+6 optical filters 
+ Integration times from 3.8 ms to 10 seconds 
+ Embedded microcontroller allows programmatic control of all operating parameters and 
+standalone operation 
+ 
+USB 2.0 480Mbps (high speed) and 12Mbps (full speed) 
+ 
+RS232 115K baud 
+ 
+Multiple communication standards for digital accessories (SPI, I2C) 
+ EEPROM storage for 
+ 
+Wavelength Calibration Coefficients 
+ 
+Linearity Correction Coefficients 
+ 
+Absolute Irradiance Calibration (optional) 
+ Low power consumption of only 250 mA @ 5 VDC 
+ 16 bit, 3MHz A/D Converter 
+ 5 triggering modes 
+ 2 programmable strobe signals for triggering other devices 
+ 22-pin connector for interfacing to external products 
+ Programmable for Standalone Operation 
+ CE Certification 
+System Requirements 
+You can use the USB4000’s USB connectivity with any computer that meets the following requirements: 
+ Microsoft Windows – Windows 2000/XP/7; 32-bit and 64-bit and Windows Vista (32-bit only) 
+ Apple Macintosh – OS X version 10.0 or later 
+ Linux – Any version released for an x86 or amd64 platform since 2010 
+
+PAGE 11
+ 
+1: Introduction 
+211-00000-000-02-201604 
+3 
+EEPROM Utilization 
+An EEPROM memory chip in each USB4000 contains wavelength calibration coefficients, linearity 
+coefficients, and a serial number unique to each individual spectrometer. The spectrometer operating 
+software application reads these values directly from the spectrometer, enabling the ability to “hot-swap” 
+spectrometers between computers without entering the spectrometer coefficients manually on each 
+computer. 
+About OceanView Software 
+OceanView is the latest generation of operating software for all Ocean Optics spectrometers. It is a 
+completely modular, Java-based spectroscopy software platform that operates on Windows, Macintosh 
+and Linux operating systems. The software can control any Ocean Optics USB spectrometer and device.  
+OceanView is a user-customizable, advanced acquisition and display program that provides a real-time 
+interface to a variety of signal-processing functions. With OceanView, you have the ability to perform 
+spectroscopic measurements (such as absorbance, reflectance, and emission), control all system 
+parameters, collect and display data in real time, and perform reference monitoring and time acquisition 
+experiments. Consult the OceanView manual for hardware requirements when using OceanView (see 
+Product-Related Documentation). 
+Sampling System Overview 
+How Sampling Works 
+Ocean Optics components function in a sampling system as follows: 
+1. The user stores reference and dark measurements to correct for instrument response variables. 
+2. The light from the light source transmits through an optical fiber to the sample. 
+3. The light interacts with the sample. 
+4. Another optical fiber collects and transmits the result of the interaction to the spectrometer. 
+5. The spectrometer measures the amount of light and transforms the data collected by the 
+spectrometer into digital information.  
+6. The spectrometer passes the sample information to spectrometer operating software. 
+7. The software compares the sample to the reference measurement and displays processed spectral 
+information. 
+Modular Light Sources and Sampling Accessories 
+Ocean Optics offers a complete line of spectroscopic accessories for use with the USB4000. Most of our 
+spectroscopic accessories have SMA connectors for application flexibility. Accordingly, changing the 
+sampling system components is as easy as unscrewing a connector and replacing an accessory. Available 
+accessories include the following: 
+ 
+USB-ISS-UV-VIS Integrated Sampling System for Cuvettes (200–1100 nm) 
+
+PAGE 12
+1: Introduction 
+ 
+4 
+211-00000-000-02-201604 
+ 
+ 
+USB-ISS-VIS Integrated Sampling System for Cuvettes (390–900 nm) 
+ 
+USB-LS-450 Pulsed Blue LED Module 
+ 
+USB-DT Deuterium Tungsten Light Source (200–2000 nm) 
+ 
+HR4-BREAKOUT Breakout Box for controlling devices (see Breakout Box) plus USB-ADP-BB 
+adapter 
+Interface Options 
+The USB4000 has both USB and serial port connectors (with the use of an adapter), enabling you to 
+connect the spectrometer to a computer via a USB or serial port. However, you must create custom 
+software if using the serial port. OceanView software is available if you are connecting via the USB port. 
+Breakout Box 
+Ocean Optics also offers the Breakout Box (HR4-BREAKOUT), a passive module that separates the 
+signals from their 22-pin port to an array of standard connectors and headers, enabling easy access to a 
+variety of features found in Ocean Optics’ USB4000 Spectrometer. In addition to the accessory 
+connector, the breakout box features a circuit board based on a neutral breadboard pattern that allows 
+custom circuitry to be prototyped on the board itself. An adapter (USB-ADP-BB) is required to connect 
+the 22-pin USB port connector on the USB4000 to the 30-pin connector on the Breakout Box. 
+Shipment Components 
+The following information and documentation ships with the USB4000 Spectrometer:  
+ Packing List 
+The packing list is inside a plastic bag attached to the outside of the shipment box (the invoice 
+arrives separately). It lists all items in the order, including customized components in the 
+spectrometer (such as the grating, detector collection lens, and slit). The packing list also includes 
+the shipping and billing addresses, as well as any items on back order. 
+ USB Cable (USB-CBL-1) 
+Use this cable to connect your spectrometer to a computer running on a Windows, Mac or Linux 
+operating system. 
+ Wavelength Calibration Data Sheet 
+Each spectrometer is shipped with a Wavelength Calibration Data Sheet that contains information 
+unique to your spectrometer. OceanView reads this calibration data from your spectrometer when 
+it interfaces to a computer via the USB port.  
+Note 
+Please save the Wavelength Calibration Data Sheet for future reference. 
+
+PAGE 13
+ 
+1: Introduction 
+211-00000-000-02-201604 
+5 
+Other Accessories Available 
+Visit us at www.OceanOptics.com for a complete list of products available for all of your spectroscopy 
+needs. 
+ Fibers 
+ Light Sources 
+ Integrated Sampling Systems 
+ Cuvettes 
+ Filter Holders 
+ Lithium Ion Battery Pack 
+ HR4-BREAKOUT Breakout Box 
+See Breakout Box for more information. 
+ 
+
+PAGE 14
+1: Introduction 
+ 
+6 
+211-00000-000-02-201604 
+ 
+ 
+
+PAGE 15
+ 
+211-00000-000-02-201604 
+7 
+Chapter 2  
+Installing the USB4000 
+Overview 
+You must install the operating software application prior to connecting the USB4000 Spectrometer to the 
+computer. The Ocean Optics spectrometer operating software installs the drivers required for USB4000 
+installation. If you do not install software first, the system will not properly recognize the USB4000. 
+If you have already connected the USB4000 to a computer running on a Windows platform prior to 
+installing the operating software, consult Chapter 3: Troubleshooting for information on correcting a 
+corrupt USB4000 installation. 
+USB4000 Installation 
+This section contains instructions for connecting the USB4000 via both USB and serial modes.  
+USB Mode 
+Note 
+The USB port on a computer can power up to five USB4000 spectrometer channels. 
+Systems with more than five channels require a powered USB hub. 
+► Procedure 
+Follow the steps below to connect the USB4000 to a computer via the USB port: 
+1. Install the spectrometer operating software on the destination computer. 
+2. Locate the USB cable (USB-CBL-1) provided with the USB4000. 
+3. Insert the square end of the cable into the side of the USB4000. 
+4. Insert the rectangular end of the cable into the USB port of the computer. 
+If you installed the spectrometer operating software prior to connecting the USB4000, the software 
+installs the USB4000 drivers. If the drivers do not successfully install (or if you connected the USB4000 
+to the computer before installing the software), consult Chapter 3: Troubleshooting. 
+If you have followed the previous steps and started the software, the spectrometer is already acquiring 
+data.  
+
+PAGE 16
+2: Installing the USB4000 
+ 
+8 
+211-00000-000-02-201604 
+ 
+Once you install the software and hardware, and establish your sampling system, you are ready to take 
+measurements. 
+Serial Port Mode 
+To use the serial port capacity of the USB4000 Spectrometer, the computer must be running a 32-bit 
+version of the Windows operating system. 
+► Procedure 
+Follow the steps below to connect the USB4000 to the computer via serial port: 
+1. Connect the serial cable adapter block to the appropriate pins of the USB4000’s 22-Pin Accessory 
+Connector.  
+2. Connect one end of the 9-pin serial cable to the adapter block on the USB4000, and then connect 
+the other end to a serial port on the computer. 
+3. Note the number of the serial port (COM Port) to which you connected the USB4000 (some 
+computers may not have numbered ports; handheld computers typically have only one serial 
+port). 
+4. Plug the 5 VDC external power supply into an outlet and connect it to the USB4000. 
+Connect Spectroscopic Accessories 
+To find operating instructions for USB4000-compatible products (such as light sources, sampling 
+chambers, and probes), consult the Ocean Optics website at http://oceanoptics.com/support/technical-
+documents/. 
+External Triggering Options 
+You can trigger the USB4000 using a variety of External Triggering options through the 22-pin 
+Accessory Connector on the spectrometer. For USB000 firmware versions below 3.0, see the External 
+Triggering Options document located at http://oceanoptics.com///wp-content/uploads/External-
+Triggering-Options.pdf. For USB4000 firmware version 3.0 and above, see the External Triggering 
+Options document located at http://oceanoptics.com///wp-content/uploads/External-Triggering-
+Options_Firmware3.0andAbove.pdf. The triggering document contains instructions for configuring 
+External Triggering options for the USB4000. 
+ 
+ 
+
+PAGE 17
+ 
+211-00000-000-02-201604 
+9 
+ 
+Chapter 3 
+Troubleshooting 
+Overview 
+The following sections contain information on troubleshooting issues you may encounter when using the 
+USB4000 Spectrometer. 
+USB4000 Connected to Computer Prior to 
+Software Installation 
+Windows Operating Systems 
+If you connected your Ocean Optics USB4000 device to the computer prior to installing your Ocean 
+Optics software application on a Windows platform, you may encounter installation issues that you must 
+correct before your Ocean Optics device will operate properly. 
+Follow the applicable steps below to remove the incorrectly installed device, device driver, and 
+installation files. 
+Note 
+If these procedures do not correct your device driver problem, you must obtain the 
+Correcting Device Driver Issues document from the Ocean Optics website: 
+http://www.oceanoptics.com/technical/engineering/correctingdevicedriverissues.pdf. 
+Remove the Unknown Device from Windows Device Manager 
+► Procedure 
+1. Open Windows Device Manager. Consult the Windows operating instructions for your computer 
+for directions, if needed.  
+2. Locate the Other Devices option and expand the Other Devices selection by clicking on the "+" 
+sign to the immediate left. 
+ 
+
+PAGE 18
+3: Troubleshooting 
+ 
+10 
+211-00000-000-02-201604 
+ 
+Note 
+Improperly installed USB devices can also appear under the Universal Serial Bus 
+Controller option. Be sure to check this location if you cannot locate the unknown device. 
+3. Locate the unknown device (marked with a large question mark). Right-click on the Unknown 
+Device listing and select the Uninstall or Remove option.  
+4. Click the OK button to continue. A warning box appears confirming the removal of the Unknown 
+Device. Click the OK button to confirm the device removal. 
+5. Disconnect the USB4000 from your computer.  
+6. Locate the section in this chapter that is appropriate to your operating system and perform the 
+steps in the following Remove Improperly Installed Files section. 
+Remove Improperly Installed Files 
+► Procedure 
+1. Open Windows Explorer. 
+2. Navigate to the Windows | INF directory. 
+Note 
+If the INF directory is not visible, you must disable the Hide System Files and Folders 
+and Hide File Extensions for Known File Types options in Windows Folder Options. 
+Access Windows Folder Options from Windows Explorer, under the Tools | Folder 
+Options menu selection. 
+3. Delete the OOI_USB.INF in the INF directory. If your computer is running either the Windows 
+2000 or XP operating system, you must also delete the OOI_USB.PNF file in the INF directory. 
+4. Navigate to the Windows | System32 | Drivers directory. 
+5. Delete the EZUSB.SYS file. 
+6. Reinstall your Ocean Optics application and reboot the system when prompted. 
+7. Plug in the USB device. 
+The system is now able to locate and install the correct drivers for the USB device. 
+Mac Operating Systems 
+Since there are no device files for the USB4000 Spectrometer in a Mac operating system, you should not 
+encounter any problems if you installed the spectrometer before the spectrometer operating software. 
+
+PAGE 19
+ 
+3: Troubleshooting 
+211-00000-000-02-201604 
+11 
+Linux Operating Systems 
+For Linux operating systems, all you need to do is install the spectrometer operating software, then 
+unplug and replug in the spectrometer. Technically, the driver files for Linux simply give nonprivileged 
+users permission to use newly connected hardware. There isn’t any long-term harm to plugging in the 
+device before installing the software. 
+ 
+
+PAGE 20
+3: Troubleshooting 
+ 
+12 
+211-00000-000-02-201604 
+ 
+ 
+
+PAGE 21
+ 
+211-00000-000-02-201604 
+13 
+Appendix A 
+ 
+Calibrating the Wavelength of 
+the USB4000 
+Overview 
+This appendix describes how to calibrate the wavelength of your spectrometer. Though each spectrometer 
+is calibrated before it leaves Ocean Optics, the wavelength for all spectrometers will drift slightly as a 
+function of time and environmental conditions. Ocean Optics recommends periodically recalibrating the 
+USB4000. 
+About Wavelength Calibration 
+You are going to be solving the following equation, which shows that the relationship between pixel 
+number and wavelength is a third-order polynomial: 
+p = I + C1 p + C2 p2 + C3 p3 
+ 
+Where: 
+ = the wavelength of pixel p 
+I = the wavelength of pixel 0
+C1 = the first coefficient (nm/pixel) 
+C2 = the second coefficient (nm/pixel2) 
+C3 = the third coefficient (nm/pixel3) 
+R = the reference intensity at wavelength  
+ 
+You will be calculating the value for I and the three Cs. 
+
+PAGE 22
+A: Calibrating the Wavelength of the USB4000 
+ 
+14 
+211-00000-000-02-201604 
+ 
+Calibrating the Spectrometer 
+Preparing for Calibration  
+To recalibrate the wavelength of your spectrometer, you need the following components: 
+ 
+A light source capable of producing spectral lines  
+Note 
+Ocean Optics’ HG-1 Mercury-Argon lamp is ideal for recalibration. If you do not have an 
+HG-1, you need a light source that produces several (at least 4-6) spectral lines in the 
+wavelength region of your spectrometer. 
+ 
+An USB4000 spectrometer 
+ 
+An optical fiber (for spectrometers without a built-in slit, a 50-m fiber works best)  
+ 
+A spreadsheet program (Excel or Quattro Pro, for example) or a calculator that performs third-
+order linear regressions 
+Note 
+If you are using Microsoft Excel, choose Tools | Add-Ins and check AnalysisToolPak 
+and AnalysisTookPak-VBA. 
+Calibrating the Wavelength of the Spectrometer 
+► Procedure 
+Perform the steps below to calibrate the wavelength of the spectrometer: 
+1. Place the spectrometer operating software into Quick View (Scope) mode and take a spectrum of 
+your light source. Adjust the integration time (or the A/D conversion frequency) until there are 
+several peaks on the screen that are not off-scale. 
+2. Move the cursor to one of the peaks and position the cursor so that it is at the point of maximum 
+intensity.  
+3. Record the pixel number that is displayed in the status bar or legend (located beneath the graph). 
+Repeat this step for all of the peaks in your spectrum. 
+4. Use the spreadsheet program or calculator to create a table like the one shown in the following 
+figure. In the first column, place the exact or true wavelength of the spectral lines that you used.  
+In the second column of this worksheet, place the observed pixel number. In the third column, 
+calculate the pixel number squared, and in the fourth column, calculate the pixel number cubed. 
+ 
+ 
+
+PAGE 23
+ 
+A: Calibrating the Wavelength of the USB4000 
+211-00000-000-02-201604 
+15 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+True Wavelength (nm) 
+Pixel # 
+Pixel # 2 
+Pixel # 3 
+Predicted 
+Wavelength 
+Difference 
+253.65 
+296.73 
+302.15 
+313.16 
+334.15 
+365.02 
+404.66 
+407.78 
+435.84 
+546.07 
+576.96 
+579.07 
+696.54 
+706.72 
+727.29 
+738.40 
+751.47 
+175 
+296 
+312 
+342 
+402 
+490 
+604 
+613 
+694 
+1022 
+1116 
+1122 
+1491 
+1523 
+1590 
+1627 
+1669 
+30625 
+87616 
+97344 
+116964 
+161604 
+240100 
+364816 
+375769 
+481636 
+1044484 
+1245456 
+1258884 
+2223081 
+2319529 
+2528100 
+2647129 
+2785561 
+5359375 
+25934336 
+30371328 
+40001688 
+64964808 
+117649000 
+220348864 
+230346397 
+334255384 
+1067462648 
+1389928896 
+1412467848 
+3314613771 
+3532642667 
+4019679000 
+4306878883 
+4649101309 
+253.56 
+296.72 
+302.40 
+313.02 
+334.19 
+365.05 
+404.67 
+407.78 
+435.65 
+546.13 
+577.05 
+579.01 
+696.70 
+706.62 
+727.24 
+738.53 
+751.27 
+0.09 
+0.01 
+-0.25 
+0.13 
+-0.05 
+-0.04 
+-0.01 
+0.00 
+0.19 
+-0.06 
+-0.09 
+0.06 
+-0.15 
+0.10 
+0.06 
+-0.13 
+0.19 
+5. Use the spreadsheet or calculator to calculate the wavelength calibration coefficients. In the 
+spreadsheet program, find the functions to perform linear regressions. 
+ If using Quattro Pro, look under Tools | Advanced Math 
+ If using Excel, look under Analysis ToolPak 
+6. Select the true wavelength as the dependent variable (Y). Select the pixel number, pixel number 
+squared, and the pixel number cubed as the independent variables (X). After executing the 
+regression, you will obtain an output similar to the one shown below. Numbers of importance are 
+noted. 
+Regression Statistics 
+Multiple R 
+0.999999831  
+R Square 
+0.999999663 
+ 
+ 
+R Squared 
+Adjusted R Square 0.999999607 
+Standard Error 0.125540214 
+Observations 
+22 
+ 
+ 
+Intercept 
+ 
+ 
+Coefficients 
+Standard Error 
+Intercept 
+190.473993 
+0.369047536 
+First coefficient 
+X Variable 1 0.36263983 
+0.001684745 
+X Variable 2-1.174416E-05 
+8.35279E-07 
+X Variable 3-2.523787E-09 
+2.656608E-10 
+Second coefficient 
+ 
+ 
+Third coefficient 
+Independent 
+Variable 
+Dependent 
+Variables 
+Values Computed 
+from the Regression 
+Output 
+
+PAGE 24
+A: Calibrating the Wavelength of the USB4000 
+ 
+16 
+211-00000-000-02-201604 
+ 
+7. Record the Intercept, as well as the First, Second, and Third Coefficients. Additionally, look at 
+the value for R squared. It should be very close to 1. If not, you have most likely assigned one of 
+your wavelengths incorrectly.  
+Keep these values at hand. 
+Saving the New Calibration Coefficients: USB 
+Mode 
+Ocean Optics programs wavelength calibration coefficients unique to each USB4000 onto an EEPROM 
+memory chip in the USB4000.  
+You can overwrite old calibration coefficients on the EEPROM if you are using the USB4000 via the 
+USB port.  
+► Procedure 
+To save wavelength calibration coefficients using the USB mode, perform the following steps: 
+1. Ensure that the USB4000 is connected to the computer and that you have closed all other 
+applications. 
+2. Point your browser to http://www.oceanoptics.com/technical/softwaredownloads.asp and 
+scroll down to Microcode. Select USB EEPROM Programmer. 
+3. Save the setup file to your computer.  
+4. Run the Setup.exe file to install the software. The Welcome screen appears. 
+5. Click the Next button. The Destination Location screen appears. 
+6. Accept the default installation location, or click the Browse button to specify a directory. Then, 
+click the Next button. The Program Manager Group screen appears. 
+7. Click the Next button. The Start Installation screen appears.  
+8. Click the Next button to begin the installation. Once the installation finishes, the Installation 
+Complete screen appears. 
+9. Click the Finish button and reboot the computer when prompted. 
+10. Navigate to the USB EEPROM Programmer from the Start menu and run the software. 
+11. Click on the desired USB4000 device displayed in the left pane of the USB Programmer screen. 
+12. Double-click on each of the calibration coefficients displayed in the right pane of the USB 
+Programmer screen and enter the new values acquired in Steps 5 and 6 of the Calibrating the 
+Wavelength of the Spectrometer section in this appendix. 
+13. Repeat Step 12 for all of the new values. 
+14. Click on the Save All Values button to save the information, and then Exit the USB Programmer 
+software. 
+The new wavelength calibration coefficients are now loaded onto the EEPROM memory chip on the 
+USB4000.
+
+PAGE 25
+ 
+211-00000-000-02-201604 
+17 
+Appendix B 
+Specifications 
+Overview 
+This appendix contains information on spectrometer operation, specifications, and system compatibility. 
+It also includes accessory connector pinout diagrams and pin-specific information. 
+How the USB4000 Works 
+Below is a diagram of how light moves through the optical bench of an USB4000 Spectrometer. The 
+optical bench has no moving parts that can wear or break; all the components are fixed in place at the time 
+of manufacture. Items with an asterisk (*) are user-specified. 
+ 
+USB4000 Spectrometer with Components 
+See USB4000 Components Table on the following page for an explanation of the function of each 
+numbered component in the USB4000 Spectrometer in this diagram. 
+
+PAGE 26
+B: Specifications 
+ 
+18 
+211-00000-000-02-201604 
+ 
+USB4000 Components Table 
+Ocean Optics permanently secures all components in the USB4000 at the time of manufacture. Only 
+Ocean Optics technicians can replace interchangeable components, where noted. 
+Item 
+Name 
+Description 
+1 
+SMA 905 
+Connector 
+Secures the input fiber to the spectrometer. Light from the input fiber enters the 
+optical bench through this connector. 
+2 
+Slit 
+A dark piece of material containing a rectangular aperture, which is mounted directly 
+behind the SMA Connector. The size of the aperture (from 5 µm to 200 µm) 
+regulates the amount of light that enters the optical bench and controls spectral 
+resolution. 
+You can also use the USB4000 without a Slit. In this configuration, the diameter of 
+the fiber connected to the USB4000 determines the size of the entrance aperture. 
+Only Ocean Optics technicians can change the Slit. 
+3 
+Filter 
+Restricts optical radiation to pre-determined wavelength regions. Light passes 
+through the Filter before entering the optical bench. Both bandpass and longpass 
+filters are available to restrict radiation to certain wavelength regions.  
+Only Ocean Optics technicians can change the Filter. 
+4 
+Collimating 
+Mirror 
+Focuses light entering the optical bench towards the Grating of the spectrometer. 
+Specify standard or SAG+. 
+Light enters the spectrometer, passes through the SMA Connector, Slit, and Filter, 
+and then reflects off the Collimating Mirror onto the Grating.  
+5 
+Grating 
+Diffracts light from the Collimating Mirror and directs the diffracted light onto the 
+Focusing Mirror. Gratings are available in different groove densities, allowing you to 
+specify wavelength coverage and resolution in the spectrometer.  
+Only Ocean Optics technicians can change the Grating. 
+6 
+Focusing 
+Mirror 
+Receives light reflected from the Grating and focuses first-order spectra onto the 
+detector plane. 
+7 
+L4 Detector 
+Collection 
+Lens 
+An optional component that attaches to the Detector to increase light-collection 
+efficiency. It focuses light from a tall slit onto the shorter Detector elements. 
+The L4 Detector Collection Lens should be used with large diameter slits or in 
+applications with low light levels. It also improves efficiency by reducing the effects 
+of stray light. 
+Only Ocean Optics technicians can add or remove the L4 Detection Collection Lens. 
+8 
+Detector  
+(UV or VIS) 
+Collects the light received from the Focusing Mirror or L4 Detector Collection Lens 
+and converts the optical signal to a digital signal.  Each pixel on the Detector 
+responds to the wavelength of light that strikes it, creating a digital response. The 
+spectrometer then transmits the digital signal to the software application. 
+
+PAGE 27
+ 
+B: Specifications 
+211-00000-000-02-201604 
+19 
+Item 
+Name 
+Description 
+9 
+OFLV 
+Filters 
+OFLV Variable Longpass Order-sorting Filters block second- and third-order light. 
+These filters are optional. 
+10 
+UV4 
+Detector 
+Upgrade 
+The detector’s standard window is replaced with a quartz window to enhance 
+spectrometer performance (<340 nm). This upgrade is optional. 
+USB4000 Specifications 
+The following sections provide specification information for the CCD detector in the USB4000, as well 
+as the USB4000 Spectrometer itself.  
+CCD Detector Specifications 
+Specification 
+Value 
+Detector 
+Toshiba TCD1304AP linear CCD array 
+No. of elements 
+3648 pixels 
+Pixel size 
+8 µm x 200 µm 
+Pixel well depth 
+~100,000 electrons 
+Signal-to-noise ratio 
+300:1 (at full signal) 
+A/D resolution 
+16 bit 
+Dark noise 
+50 RMS counts 
+Corrected linearity 
+>99.8% 
+USB4000 Spectrometer 
+Specification 
+Value 
+Dimensions 
+89.1 mm x 63.3 mm x 34.4 mm 
+Weight 
+190 g 
+Power consumption 
+250 mA @ 5 VDC 
+Detector 
+3648-element linear silicon CCD array 
+
+PAGE 28
+B: Specifications 
+ 
+20 
+211-00000-000-02-201604 
+ 
+Specification 
+Value 
+Detector range 
+200-1100 nm 
+Gratings 
+14 gratings available 
+Entrance aperture 
+5, 10, 25, 50, 100 or 200 µm wide slits 
+Order-sorting filters 
+Installed longpass and bandpass filters 
+Focal length 
+42 mm input; 68 mm output 
+Optical resolution 
+Depends on grating and size of entrance aperture 
+Dynamic range 
+3.4 x 106 (system); 1300:1 for a single acquisition 
+Fiber optic connector 
+SMA 905 to single-strand optical fiber (0.22 NA) 
+Data transfer rate 
+Full scans into memory every 4 milliseconds with USB 2.0 port 
+Integration time 
+3.8 ms to 10 seconds (detector’s limit is ~15 sec) 
+Interfaces 
+USB 2.0, 480 Mbps (USB 1.1 compatible); RS-232 (2-wire) @ 
+115.2 K baud 
+Operating systems 
+Windows 98/Me/2000/XP, Mac OS X, and Linux when using the 
+USB port. Any 32-bit Windows operating system when using the 
+serial port. 
+Onboard GPIO 
+8 user-programmable digital I/Os 
+Analog channels 
+No 
+ 
+
+PAGE 29
+ 
+B: Specifications 
+211-00000-000-02-201604 
+21 
+22-Pin Accessory Connector Pinout 
+The USB4000 features a 22-pin Accessory Connector, located on the front of the unit as shown: 
+ 
+Location of USB4000 22-Pin Accessory Connector 
+22-Pin Accessory Connector Pinout Diagram 
+When facing the 22-pin Accessory Connector on the front of the vertical wall of the USB4000, pin 
+numbering is as follows: 
+ 
+22-Pin Accessory Connector Pinout Diagram 
+22-Pin Connector 
+
+PAGE 30
+B: Specifications 
+ 
+22 
+211-00000-000-02-201604 
+ 
+22-Pin Accessory Connector – Pin Definitions and 
+Descriptions 
+The following table contains information regarding the function of each pin in the USB4000’s 22-Pin 
+Accessory Connector: 
+Pin 
+# 
+Function 
+Input/Output 
+Description 
+1 
+VCC, VUSB, 
+or 5VIN 
+Input or 
+Output 
+Input power pin for USB4000 – When operating via USB, this pin 
+can power other peripherals – Ensure that peripherals comply with 
+USB specifications 
+2 
+RS232 Tx 
+Output 
+RS232 transmit signal – Communicates with a computer over DB9 
+Pin 2 
+3 
+RS232 Rx 
+Input 
+RS232 receive signal – Communicates with a computer over DB9 
+Pin 3 
+4 
+Lamp 
+Enable 
+Output 
+TTL signal driven Active HIGH when the Lamp Enable command 
+is sent to the spectrometer 
+5 
+Continuous 
+Strobe 
+Output 
+TTL output signal used to pulse a strobe – Divided down from the 
+master clock signal 
+6 
+Ground 
+Input/Output 
+Ground 
+7 
+External 
+Trigger In 
+Input 
+TTL input trigger signal – See External Triggering Options 
+document for info 
+8 
+Single 
+Strobe 
+Output 
+TTL output pulse used as a strobe signal – Has a programmable 
+delay relative to the beginning of the spectrometer integration 
+period 
+9 
+I2C SCL 
+Input/Output 
+The I2C clock signal for communications to other I2C peripherals. 
+10 
+I2C SDA 
+Input/Output 
+The I2C Data signal for communications to other I2C peripherals. 
+11 
+MOSI 
+Output 
+SPI Master Out Slave In (MOSI) signal for communication to other 
+SPI peripherals 
+12 
+MISO 
+Input 
+SPI Master In Slave Out (MISO) signal for communication to other 
+SPI peripherals 
+13 
+GPIO-
+1(1P)* 
+Input/Output 
+General purpose software-programmable, digital input/output 
+(channel number) 
+14 
+GPIO-
+0(2P)* 
+Input/Output  
+General purpose software-programmable, digital input/output 
+(channel number) 
+
+PAGE 31
+ 
+B: Specifications 
+211-00000-000-02-201604 
+23 
+Pin 
+# 
+Function 
+Input/Output 
+Description 
+15 
+GPIO-
+3(1N)* 
+Input/Output 
+General purpose software-programmable, digital input/output 
+(channel number) 
+16 
+GPIO-
+2(2N)* 
+Input/Output 
+General purpose software-programmable, digital input/output 
+(channel number) 
+17 
+GPIO-
+5(3P)* 
+Input/Output 
+General purpose software-programmable, digital input/output 
+(channel number) 
+18 
+GPIO-
+4(4P)* 
+Input/Output  
+General purpose software-programmable, digital input/output 
+(channel number) 
+19 
+GPIO-
+7(3N)* 
+Input/Output 
+General purpose software-programmable, digital input/output 
+(channel number) 
+20 
+GPIO-
+6(4N)* 
+Input/Output 
+General purpose software-programmable, digital input/output 
+(channel number) 
+A1 
+SPI_CLK 
+Output 
+SPI clock signal for communication to other SPI peripherals 
+A2 
+SPICS OUT 
+Output  
+The SPI Chip/Device Select signal for communications to other 
+SPI peripherals 
+* NOTE: GPIO nP and nN are for future LVDS capability 
+22-Pin Accessory Connector - Part Numbers 
+The part numbers for the 22-pin accessory connector on the USB4000 Spectrometer are as follows: 
+ 
+The connector is a Samtec Part Number IPT1-111-01-S-D-RA. 
+ 
+The vertical mating connector is Part Number IPS1-111-01-S-D-VS. 
+ 
+The right-angle PCB mount is Part Number IPS1-111-01-S-D-RA. 
+If you are customizing your USB4000 Spectrometer system or configuring External Triggering, you may 
+need these part numbers to complete your setup. 
+ 
+ 
+
+PAGE 32
+B: Specifications 
+ 
+24 
+211-00000-000-02-201604 
+ 
+ 
+  
+
+PAGE 33
+ 
+211-00000-000-02-201604 
+25 
+Index 
+3 
+30-pin accessory connector 
+part numbers, 23 
+pin definitions, 22 
+A 
+accessories, 5, 8 
+Accessories, 3 
+accessory connector 
+diagram, 21 
+pinout, 21 
+B 
+breakout box, 4 
+C 
+Calibrating, iii, 13 
+calibration, 13 
+preparing for, 14 
+procedure, 14 
+calibration coefficients 
+saving in USB mode, 16 
+CCD, 19 
+CCD Detector, 18 
+collimating mirror, 18 
+Components Table, 18 
+D 
+detector, 19 
+Detector Collection Lens, 18 
+document 
+audience, iii 
+purpose, iii 
+summary, iii 
+E 
+EEPROM, 3 
+external triggering, 8 
+F 
+filter, 18 
+focusing mirror, 18 
+G 
+grating, 18 
+I 
+Installation, 7 
+Serial Port mode, 8 
+USB mode, 7 
+installed filter, 18 
+Interface, 4 
+L 
+L2 Detector Collection Lens, 18 
+Lens, 18 
+light sources, 3 
+M 
+memory chip, 3 
+mirror, 18 
+O 
+OceanView, 3 
+Options 
+Interface, 4 
+
+PAGE 34
+Index 
+ 
+26 
+211-00000-000-02-201604 
+ 
+P 
+packing list, 4 
+product-related documentation, iii 
+S 
+Sampling 
+Accessories, 3 
+System, 3 
+Serial Port mode, 8 
+setup, 7 
+shipment components, 4 
+slit, 18 
+SMA Connector, 18 
+specifications, 17 
+detector, 19 
+USB4000, 19 
+spectroscopic accessories, 8 
+System Requirements, 2 
+T 
+triggering, 8 
+troubleshooting 
+Linux systems, 11 
+Mac systems, 10 
+Windows systems, 9 
+Troubleshooting, 9 
+U 
+upgrades, iv 
+USB mode, 7 
+USB4000 
+specifications, 19 
+W 
+warranty, iv 
+Wavelength Calibration 
+about, 13 
+Wavelength Calibration Data File, 4 
+Wavelength Calibration Data Sheet, 4 
+ 

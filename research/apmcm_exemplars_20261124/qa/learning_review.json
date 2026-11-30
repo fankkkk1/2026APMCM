@@ -1,0 +1,113 @@
+{
+  "review_type": "independent_midstage_learning_checks",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-11-24T12:21:22.519007+00:00",
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "run": {
+    "command": ".venv/Scripts/python.exe -X utf8 research/apmcm_exemplars_20261124/learning_checks.py --output-dir research/apmcm_exemplars_20261124/qa/learning_run1",
+    "exit_code": 0,
+    "check_groups": 8,
+    "same_as_main_except_execution_time": true
+  },
+  "independent_basis": {
+    "uint8": "Exact modular arithmetic1 versus65025; cast before operations.",
+    "pandas": "Label-key dictionaries reproduce missing/zero/missing; exact growth10%/10%.",
+    "startup": "Four Boolean transitions; status difference=startup-shutdown, shutdown transition gives-1.",
+    "squared_hinge": "Quadratic coefficients from first7 points predict3 at111; actual4, cubic coefficient1.",
+    "spatial_range": "Same range with swapped values gives pointwiseRMSE1; range overlap alone insufficient.",
+    "Eq6": "Original rendered endpoints confirmed; exact16/15=106.666...%, unequal89.84%.",
+    "algorithm_interval": "Half-widths594.316/594.324 versus listedSD594.32; uncertainty target not justified merely by10 optimizer runs.",
+    "time_energy": {
+      "exact_integral_of_signed_inertial_work": 0,
+      "duration_results": [
+        {
+          "T_s": "2",
+          "energy_J": "2",
+          "safe_total_power_lower_bound_W": "151/160"
+        },
+        {
+          "T_s": "3",
+          "energy_J": "3",
+          "safe_total_power_lower_bound_W": "59/60"
+        }
+      ]
+    }
+  },
+  "source_scopes": {
+    "2024_A": [
+      29,
+      30
+    ],
+    "2024_C": [
+      34
+    ],
+    "2025_D": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "2023_B": [
+      7,
+      9
+    ],
+    "2024_D": [
+      27,
+      30
+    ],
+    "2025_A": [
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "source_raster_observations": [
+    {
+      "path": "previews/2023_B_p009.png",
+      "sha256": "67ce50c9467f1c6b9f3e62eeaef4e4bff378ece361282fc9e018744e0df5071e",
+      "observed": "Source raster read by independent QA; no new drawing."
+    },
+    {
+      "path": "previews/2025_D_p017.png",
+      "sha256": "83c76f7dc0d2163ff68071c5957e7cfb9ba9c9f5ef26b35d17ba5f92bff6b263",
+      "observed": "Source raster read by independent QA; no new drawing."
+    },
+    {
+      "path": "previews/2024_A_p029.png",
+      "sha256": "ea6d8af9197f49df963907629b6d28a4e1d45947bb57b4d05c1354563940813a",
+      "observed": "Source raster read by independent QA; no new drawing."
+    },
+    {
+      "path": "previews/2024_C_p034.png",
+      "sha256": "a224034eb97a863b8f0aa22b63ab549d07a775332a1fd417bad56ac794dfa2ae",
+      "observed": "Source raster read by independent QA; no new drawing."
+    }
+  ],
+  "interpretation_constraints": [
+    "2025_D physical18 acknowledges approximation or auxiliary variables. Credit this statement; the counterexample does not show that all possible reformulations fail.",
+    "An exact auxiliary-variable QUBO must specify attainable slack/encoding and verify equivalence over the relevant binary domain; the same-bit counterexample does not preclude it.",
+    "2024_D table actually labels95% Confidence Interval. Preserve this label when quoting; do not conflate optimizer dispersion, a mean CI and a future-observation PI or invent a replacement interval.",
+    "2025_A energy calculation is a separate explicit rest-to-rest signed-inertial-plus-idle model; no paper trajectory, clipping convention, original data or implementation was reproduced.",
+    "Paper fragment risks and displayed arithmetic inconsistency do not invalidate all other claims, establish award status, or prove actual computations used the displayed code unchanged."
+  ],
+  "limits": [
+    "Only self-authored checks executed. No paper appendix code, datasets, simulator or quantum service executed.",
+    "No new plots or installations. Not formal competition model validation or full-paper scientific review."
+  ],
+  "sha256": {
+    "main_script": "14f4ec8dc3fd1d9450dd8e4dfb8dd1d5868e06e5050464c94c5cc4d724ce732f",
+    "main_result": "5220b80fe413ae6eb2d9f8b28ffe404cbe0c7a4c07c6efe3b82258a2488728d2",
+    "QA_result": "75bc920e8351931531767030e0bd82d8a1d8a6761006455fbbf5ef3d78d5f27f",
+    "QA_script": "a5a34dfbfebe9276f32cff064fb86c4e70c344b2385c5ed86458051826bd37fe",
+    "2024_A_pages": "abe91b533ff782362314e76ad0813d965251cb3617e0f4f0e7f98c417db2f72a",
+    "2024_C_pages": "9457830e3706e52b296c5de41f1dffb0594b6be4716122b2c1a46dcf9af20230",
+    "2025_D_pages": "3b174188ea72fa93e10e7e9a85a1b1bbe8074f6e9a14cf8bd6160211f39dfc58",
+    "2023_B_pages": "0d318f0dd6d0c6b5ebc6e2d2000cb51f6d1bb35e5624d5d9ae6d4ee366e114ae",
+    "2024_D_pages": "61be7f09cc0cd354320430429243180700f087eafa17b93a598a0be3a81f1185",
+    "2025_A_pages": "cf8691b2b664803ce671ed4bed2868b9d278e35b9a2e0ca52cb03a94db498a98"
+  }
+}

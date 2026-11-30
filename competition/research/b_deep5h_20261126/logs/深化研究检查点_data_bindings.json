@@ -1,0 +1,235 @@
+{
+  "created_utc": "2026-11-26T13:02:03.360547+00:00",
+  "source_sha256": "dea1f60a7809042275ecbea083296f57b7a71c51fae93a8fcea954e03d141866",
+  "report_sha256": "6670bf8ecb3ecf9b32fe4d228bc3c3a85cc33797f8486d3c977050a85b8252d8",
+  "summary": "phase2_summary_v2",
+  "inputs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\measurement_domain_v1\\wavelength_and_cap_audit.csv",
+      "sha256": "657d3779313b8e6408b65abaf76adfce8409532c869fba78111a032f4f9d09e4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\gain_macro.csv",
+      "sha256": "a029351ac9fda72bb945f69c9291efcb6d5feb1b6f39be2f0a33491743b6cfb4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\natural_gain_totals.csv",
+      "sha256": "f1f918e4427661dc5eef1abc1e1c7a5e73ecbc29efe180bbe57a9c58f4a368e6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\lowrank_macro_metrics.csv",
+      "sha256": "d465c503e362051ca075dbad4a44023b02aac92cfe610caccf22c687ac596712"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\physical_curvature_heat_envelope.csv",
+      "sha256": "32ef0421af8d2185c56022577105842fe8e7746dad461133053b4a4045627834"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\physical_gaps_macro.csv",
+      "sha256": "e5b436b883f869d73da958d1f280765a955484689714dd061eb9f595d1384ee4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\residual_v1\\macro_metrics.csv",
+      "sha256": "eb606f55934d1e928dd40f9fb874a47b980643981edf8997f1b46eb2247a3add"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\domains_v1\\macro_metrics.csv",
+      "sha256": "b2428eba251d0879c9f942fc84c4b2e6b29fa9ad41bcb2787fd419b2a6128265"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\flow_overall_model.png",
+      "sha256": "7538776eb330e89b7d6de682cfa2546b1aae611e3ba67397999fa45eae05ba40"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\sample_clock_v1\\recorded_change_audit.csv",
+      "sha256": "9b093175a05f9260fa64c77138c6d9efed2367690743be1440736dda66efaff3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\raw_q1_coherent_change.png",
+      "sha256": "2257d06eeb24b282547085270644c0aba6c51c2bb729f1464df8446f8da679bf"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q1_gain_stress.png",
+      "sha256": "92f6eb25ee077df562e92c2c7cd28c02f03cbc9b9238a0798a7a81f84a330de7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q1_lowrank_blocks.png",
+      "sha256": "107862485a1c3e0d08c1304442e738ee3d56dd4dd0605b8fde31352180ca3ac6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\saturation_iteration_budget_inherited.csv",
+      "sha256": "f8eb584613974cc2b84ea844ea1adf21266de569a387940f702091ff29818050"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_curvature_limits.png",
+      "sha256": "d11317f7b979bd9137a03f3f73b1713420d97dd50d436917db883b07a2949a94"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\events_v1\\tail_events.csv",
+      "sha256": "ae229c1d7c1791b05098bbb8e40a2fbc21647c0b96be2bcbac754872dfbbdf96"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\raw_q2_tail_events.png",
+      "sha256": "d292d3cc95510abd0afbc699ca619b3e3394e9aa3a3753a38be82b0ac9e4ae21"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\early_flow_origin_sensitivity.csv",
+      "sha256": "b394c429597b1c6d7b21160bad1c28a776335e655fec5af453e6b634ec2ed603"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\onset_descriptive_progress_scale.csv",
+      "sha256": "b06e4b87fa664985f9df38f7213edca906d4f18136d5b9effbab25fd72d1fbc2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\inherited_local_trend_choice_changes.csv",
+      "sha256": "637b61e658c987debcc35a7a9140e0e156c91c65c637403339f18b4da845759d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_information_blocks.png",
+      "sha256": "eccaa917be77be4b33b74d599c658e64493f1744aaa08f79b641f2e2f1c86f81"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q3_residual_change.png",
+      "sha256": "d315940ab41d6999646e26ccd847bedc62dabc52721801ca98851c74178738cb"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q3_representation_controls.png",
+      "sha256": "a77f6754fb90fadf076802a537492328bb55f0bbfb9788ebb5e25a2e4756a5fd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\raw_q3_band_boundaries.png",
+      "sha256": "a0c274ba46569646f9218c34a1b7601ec9c700293bd4f6b62ae0d4dda7bab2e4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_axis_jitter.png",
+      "sha256": "86d8743ba0df5b6f5f7231f4710abba9bed07d69f7e5b3fe0d3c1e274d112490"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_cross_domain.png",
+      "sha256": "d277e0d4a793080c21c4f095984057581176a9bf019e65c7a8c5d58e66be663d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\prelabel_all_scores_inherited.csv",
+      "sha256": "2eafdd73ca6eb592e32b14ac8512b509ced2a8187c8ed858d28150d4f45d4a2a"
+    }
+  ],
+  "figures": [
+    {
+      "id": "flow_overall_model",
+      "number": 1,
+      "caption": "图1：三问的研究证据路径。Q1为离线诊断与重构；Q3直接使用原始因果前缀，中心窗口修补不进入在线特征。气体观测作为历史训练标签及留出评分目标。",
+      "output_sha256": "7538776eb330e89b7d6de682cfa2546b1aae611e3ba67397999fa45eae05ba40"
+    },
+    {
+      "id": "raw_q1_coherent_change",
+      "number": 2,
+      "caption": "图2：一个相干观测及其短波/近红外背景。该图说明单凭幅度或相干不能判定真实火焰与仪器来源，也不能简单假设所有波长只受同一倍率影响。",
+      "output_sha256": "2257d06eeb24b282547085270644c0aba6c51c2bb729f1464df8446f8da679bf"
+    },
+    {
+      "id": "process_q1_gain_stress",
+      "number": 3,
+      "caption": "图3：共同注入节点上的十炉等权平均。左为最终修补召回，右为每窗口恢复RMSE除以未处理RMSE后再按炉汇总；格内显示两位小数。相干案例单独核对，不把其刻意保留造成的参考差异当作修补失败。",
+      "output_sha256": "92f6eb25ee077df562e92c2c7cd28c02f03cbc9b9238a0798a7a81f84a330de7"
+    },
+    {
+      "id": "result_q1_lowrank_blocks",
+      "number": 4,
+      "caption": "图4：相同外缺口的两种误差口径。空心点为逐炉窗口/位置平均，实心点为十炉等权均值；不表示置信区间。比较的是被隐藏的原始记录，不是未知潜在干净谱。",
+      "output_sha256": "107862485a1c3e0d08c1304442e738ee3d56dd4dd0605b8fde31352180ca3ac6"
+    },
+    {
+      "id": "result_q2_curvature_limits",
+      "number": 5,
+      "caption": "图5：固定物理曲率定义下的参数敏感性。线为不同结点间距，横轴为η；显示高流量炉及一个常规炉的0.5 s网格峰值。这些是模型敏感性，不是流量真值区间或置信带。",
+      "output_sha256": "d11317f7b979bd9137a03f3f73b1713420d97dd50d436917db883b07a2949a94"
+    },
+    {
+      "id": "raw_q2_tail_events",
+      "number": 6,
+      "caption": "图6：两个转折附近的原始烟气、累计氧增量及亮度。附件5文件在转折后约11 s结束；不补造后续。两炉亮度变化方向不同，不能据此统称同一种熄火。",
+      "output_sha256": "d292d3cc95510abd0afbc699ca619b3e3394e9aa3a3753a38be82b0ac9e4ae21"
+    },
+    {
+      "id": "result_q3_information_blocks",
+      "number": 7,
+      "caption": "图7：完整H=0的固定输入块对比。每种气体以自己的同协议累计氧RMSE作分母；低于1才较好。输入维数增加不自动带来跨炉可用信息。",
+      "output_sha256": "eccaa917be77be4b33b74d599c658e64493f1744aaa08f79b641f2e2f1c86f81"
+    },
+    {
+      "id": "process_q3_residual_change",
+      "number": 8,
+      "caption": "图8：光谱残差收缩相对同一累计氧基线的逐炉RMSE变化，负值较好。全部十炉保留，未以删除不利炉次制造增量。",
+      "output_sha256": "d315940ab41d6999646e26ccd847bedc62dabc52721801ca98851c74178738cb"
+    },
+    {
+      "id": "process_q3_representation_controls",
+      "number": 9,
+      "caption": "图9：共同H=0上的受控表示比较。左以原93维光谱误差为分母，右以累计氧误差为分母；分母不同已在图内注明。固定探索候选的局部较好成绩不能替代内层选择器的外层成绩。",
+      "output_sha256": "a77f6754fb90fadf076802a537492328bb55f0bbfb9788ebb5e25a2e4756a5fd"
+    },
+    {
+      "id": "raw_q3_band_boundaries",
+      "number": 10,
+      "caption": "图10：候选Na/K谱窗相对原/移动分箱边界的位置。每炉先排除该窗封顶帧后取中位谱并归一化，再按网格/前缀组取中位。该全炉描述不进入在线特征，也不证明真实标定误差。",
+      "output_sha256": "a0c274ba46569646f9218c34a1b7601ec9c700293bd4f6b62ae0d4dda7bab2e4"
+    },
+    {
+      "id": "result_q3_axis_jitter",
+      "number": 11,
+      "caption": "图11：训练波长保持δ=0，外层目标炉的整套波长轴在特征构造前加−1/−0.5/0/0.5/1 nm；不按测试误差挑校正量。纵轴放大为相对各自名义模型的RMSE比，变化不是绝对误差或置信范围。",
+      "output_sha256": "86d8743ba0df5b6f5f7231f4710abba9bed07d69f7e5b3fe0d3c1e274d112490"
+    },
+    {
+      "id": "result_q3_cross_domain",
+      "number": 12,
+      "caption": "图12：4个6B炉训练、6个6C炉测试及反向6→4的域迁移。每个方向的误差比以相同方向累计氧基线作分母；两方向源/目标数量与工况都不同，不将其视为平衡独立重复。",
+      "output_sha256": "d277e0d4a793080c21c4f095984057581176a9bf019e65c7a8c5d58e66be663d"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "第一问获得了更有针对性的异常处理候选：分离帧增益并使用31帧时间/7点波长双方向规则，可以改善部分连续窄通道扰动的修补，同时大幅减少自然数据改动。但中等幅度扰动仍可能漏检，自然标记没有干净真值。低秩投影没有在同一块遮盖、全部指标上统一优于插值，超量程峰高仍不宜作为定量答案。",
+      "evidence": [
+        "gain_macro.csv",
+        "natural_gain_totals.csv",
+        "lowrank_macro_metrics.csv"
+      ],
+      "verification": "Computed/local agent review; accountable-human verification not recorded"
+    },
+    {
+      "id": "C02",
+      "text": "第二问应保留非负流率与累计量的积分一致性，并把流率敏感性、原始尾段和表观时钟分别报告。累计量贴合、起始事件可预测和响应模型存在较优移位，分别对应不同层次的证据，不能合并成已经识别纯烟道输运时间。",
+      "evidence": [
+        "physical_curvature_heat_envelope.csv",
+        "physical_gaps_macro.csv",
+        "机理与评价口径澄清.md"
+      ],
+      "verification": "Computed/local agent review; accountable-human verification not recorded"
+    },
+    {
+      "id": "C03",
+      "text": "第三问中，累计氧仍是强对照；光谱增量取决于气体、炉次、输入表示与汇总指标。残差修正给CO₂带来小幅平均改善，却未同步改善CO；分箱边界、积分定义和UV扣除未提供稳定提升，整域迁移也未显示可靠的纯光谱泛化。",
+      "evidence": [
+        "results/residual_v1/macro_metrics.csv",
+        "representation_macro.csv",
+        "results/domains_v1/macro_metrics.csv"
+      ],
+      "verification": "Computed/local agent review; accountable-human verification not recorded"
+    }
+  ],
+  "human_verification": "Not recorded; research draft,not submission approval"
+}

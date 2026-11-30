@@ -1,0 +1,100 @@
+--- sixth/paper_content.py
++++ final/paper_content.py
+@@ -1,4 +1,4 @@
+-"""Build the sixth English draft from inherited and replayed ten-heat evidence."""
++"""Build the final English draft from inherited and replayed ten-heat evidence."""
+ import argparse
+ import importlib.metadata
+ import json
+@@ -7,9 +7,9 @@
+ from pathlib import Path
+ from document_builder import Paper,HERE,ROOT,TEAM
+ 
+-FIG=ROOT/'competition/figures/full10_sixth_paper_20261128'
++FIG=ROOT/'competition/figures/full10_final_paper_20261129'
+ DIAG=HERE/'results/diagnostics_v4'
+-REPLAY=ROOT/'competition/paper/full10_fourth_draft_20261128/runs/full_01'
++REPLAY=HERE/'runs/full_replay_final'
+ N=json.loads((HERE/'evidence/paper_numbers.json').read_text(encoding='utf8'))
+ 
+ def figure(p,name,caption):p.fig(FIG/(name+'.png'),caption)
+@@ -35,13 +35,13 @@
+     Flame-spectrum features have been used to predict converter temperature and carbon [2], while a physics-aware framework addresses cumulative decarburization [3]. Their different targets do not supply comparable gas-flow benchmarks. Here, one data path constructs offline continuous signals; the other extracts raw-history features and withholds complete heats for prediction evaluation. Figure 1 links both paths to the three questions. Cumulative oxygen is an explicit auxiliary input; a spectrum-only control quantifies performance without it.
+ 
+     We therefore preserve coherent optical transients, couple oxygen flow to its integral, and evaluate predictions with complete heats withheld.''')
+-    figure(p,'flow_overall_model','Measurement and information paths. (a) Schematic device positions follow the problem [1]; mouth spectra and downstream gas observe different stages of the response. (b) Q1/Q2 use full records retrospectively. Q3 uses current and past target spectra and oxygen with source-fitted tree/reference predictors. Target gas enters scoring only; offline repairs and derivatives are not online inputs.')
++    figure(p,'flow_overall_model','Measurement and information paths. (a) Schematic device positions follow the problem [1]; mouth spectra and downstream gas observe different stages of the response. (b) Q1/Q2 use full records retrospectively. Q3 uses current and past target spectra and oxygen with source-fitted tree/reference predictors. Target gas enters scoring only; centered offline repairs and spline derivatives are excluded from online inputs.')
+ 
+     p.h('2 Data, Assumptions and Notation')
+     p.h('2.1 Observation windows and measurement conventions',2)
+     p.p('''Every heat has 2,047 spectral channels and a 0.5 s sampling interval. Intensity retains the problem-stated W/cm² unit; logarithms act on its supplied numerical values, without independent radiometric calibration. We set the first recorded frame to time zero. The supplied revision of Attachment 1 includes gas labels, so all ten heats enter evaluation. Table 1 lists observation windows, repairs and capped nodes. The native wavelength axes are nonuniform: the 6B group spans 340.535–1027.963 nm, while 6C spans 339.390–1023.303 nm. Channel spacings range from 0.285 to 0.377 nm and 0.285 to 0.374 nm, respectively. Calculations use supplied coordinates rather than a single average spacing.
+ 
+-    The gas records retain the problem's stated volumetric-flow unit, m3/s; oxygen volume is in m3. Their absolute scale has not been reconciled by an independent carbon–oxygen balance. Consequently, reported gas totals are receiving-window integrals under the stated unit convention. They are not presented as a verified mass balance or silently reinterpreted as concentrations.''')
++    Although the source labels call the gas variables concentrations, the problem explicitly defines them as instantaneous volume flows in m3/s; oxygen volume is in m3. We follow that definition. Reported gas totals are integrals over the receiving window, and their absolute scale has not been independently reconciled by a carbon–oxygen balance.''')
+     p.table('Ten-heat input coverage and Q1 interventions. A1–A10 denote attachment order; all windows start at 0 s.',
+         ['ID / heat','Frames','End (s)','Repaired nodes','Capped nodes'],
+         [[f"A{r['attachment']} / {r['heat']}",r['rows'],f"{r['end_s']:.1f}",r['repaired'],r['capped']] for r in N['data']],
+@@ -66,7 +66,7 @@
+         (r'C^a,q^a','Available monotone counter and its derivative','m3; m3/s; separate from offline fit'),
+         (r'v,u(v),\tau_0,k','Receiver time, aligned time and clock parameters','s; s; s; m3'),
+         (r'x_b,x_5,x_6','Brightness history and fusion inputs','Four, five and six ordered inputs'),
+-        (r'H,R_g','Forecast lead and heat-macro RMSE','s; m3/s')]
++        (r'H,\Delta t,R_g','Forecast lead, sample interval and heat-macro RMSE','s; s (0.5); m3/s')]
+     p.table('Principal notation and units.', ['Symbol','Meaning','Unit or condition'],symbols,[2.5,6.1,6.0],math_columns=[0])
+ 
+     p.h('3 Question 1: Conservative Spectral Reconstruction')
+@@ -89,7 +89,7 @@
+     p.eq(r'S=(1-a)(1-b)J_{ij}+a(1-b)J_{i+1,j}+(1-a)bJ_{i,j+1}+abJ_{i+1,j+1}.')
+     p.p('''In Equations (3) and (4), the four weights are nonnegative and sum to one inside a cell. Therefore S matches every repaired node and remains within the four-corner value range. Adjacent cells agree along their shared edges, so the surface is continuous. Its first derivatives need not be continuous. It is not extrapolated outside the observed rectangle.
+ 
+-    Figures 4 and 5 display all ten surfaces on their own wavelength grids. Intensity is shown as log10(I+1) to expose the time evolution across its large dynamic range. The surface labels use log10(1+J/I*) with the same I*=1 convention as Equation (1). The full repaired matrices define the model. Surface display sampling keeps every fifth frame and eighth channel, together with endpoints, all capped frames, repair rows and columns, and the complete Na/K feature windows. Magenta markers identify capped observations. Their plotted level is a marker convention, not an inferred peak height.''')
++    Figures 4 and 5 show all ten native-grid surfaces as $\log_{10}(1+J/I_*)$, using the same intensity reference as Equation (1). The full repaired matrices define the model. Display sampling keeps every fifth frame and eighth channel, all endpoints and capped frames, repaired rows and columns, and complete Na/K windows. Magenta markers locate capped records at a fixed display level; their latent peak heights remain unknown.''')
+     figure(p,'result_q1_surfaces_1','Continuous recorded-domain spectra for A1–A5. Each panel uses its native time/wavelength coordinates and a shared log10(1+J/I*) scale. Magenta flags capped records at a display-marker level, without inferring uncapped peak heights. The full model retains every native node; display sampling preserves cap frames, repaired positions and Na/K windows.')
+     figure(p,'result_q1_surfaces_2','Continuous recorded-domain spectra for A6–A10, with the same coordinates, shared scale and cap convention as Figure 4. Broad capped frames remain visible. The surfaces represent the repaired records within their observed domains and do not establish sub-sampling flame dynamics.')
+ 
+@@ -171,16 +171,16 @@
+ 
+     p.h('5 Question 3: Causal Gas Soft Sensing and Heat Fusion')
+     p.h('5.1 Raw-prefix optical features and input choices',2)
+-    p.p('''Q1's broadband coherence motivates brightness histories, while Q2 motivates oxygen progress and cautions against treating an apparent lag as calibrated transport. Neither establishes an optimal prediction lead. Online features are recomputed from raw prefixes without centered Q1 repair or offline Q2 derivatives. Within 350–1006 nm, 41 adjacent 16 nm bins collect native-channel mean intensities. Each uses a trailing five-frame median, padding initially with the first known frame. The mean bin intensity is divided by I*, floored at one and logged to form dimensionless brightness ℓ, an empirical feature rather than an absolute temperature.
+-
+-    Brightness histories use exponential moving averages with time constants 4, 20 and 60 s and a fall relative to the previously attained running peak:''')
+-    p.eq(r'z_{T,i}=(1-\alpha_T)z_{T,i-1}+\alpha_T\ell_i,\qquad \alpha_T=1-e^{-0.5/T}.')
++    p.p('''Q1's continuous reconstruction preserves broadband coherent changes and motivates brightness histories; Q2 supplies oxygen progress and tests predictive time alignment. The alignment comparison in Section 4.5 is retained even though oxygen alone performs better on that support. Online features are computed from raw prefixes, because centered Q1 repair and Q2 spline derivatives require future observations. Within 350–1006 nm, each of 41 adjacent 16 nm bins first averages its native-channel intensities. A trailing five-frame median is applied separately to each bin, initially padding with the first known frame. The 41 filtered bin values are then averaged equally. Dividing this arithmetic mean by $I_*$, flooring it at one and taking its natural logarithm gives dimensionless brightness $\ell$; it is an empirical feature rather than an absolute temperature.
++
++    At sampling interval $\Delta t=0.5\,\mathrm{s}$, brightness histories use exponential moving averages with time constants $T$ of 4, 20 and 60 s, and a fall from the running peak:''')
++    p.eq(r'z_{T,i}=(1-\alpha_T)z_{T,i-1}+\alpha_T\ell_i,\qquad \alpha_T=1-e^{-\Delta t/T}.')
+     p.eq(r'x_{b,i}=[z_{4,i},z_{20,i},z_{60,i},z_{20,i}-\max_{r\leq i}z_{20,r}].')
+     p.p('''Equations (11) and (12) define the causal brightness state. The EMA starts at the first known brightness. These operations preserve the causal prefix: changing future frames cannot change earlier features. The optional oxygen slope q10 uses counter endpoints from the latest 10 s; before 10 s it uses the available interval from zero, and at zero it is defined as zero. The ordered candidate inputs are''')
+-    p.eq(r'x_5=[C/1000,x_b],\qquad x_6=[x_b,C/1000,q_{10}/10].')
+-    p.p(r'''Equation (13) fixes the input ordering. The six-input spectrum-only control uses 4 s and 20 s EMAs of three log contrasts, comparing 763–772 with 780–800 nm, 586–592 with 600–620 nm, and 900–1000 with 450–550 nm. A 95-input control additionally includes binned spectral shapes and process variables. Both controls use the same causal median. The oxygen-only control uses C/1000.
+-
+-    Each gas is fitted separately with histogram gradient-boosted trees (HGB) [9], using 150 iterations, learning rate 0.05, at most seven leaves, at least 50 samples per leaf and L2 regularization one. Early stopping is disabled and random_state is 20261126. Inputs are float32 and outputs are clipped at zero. Equal-heat trees weight each row by $N/(|\mathcal S|n_h)$, where $\mathcal S$ is the source-heat set, $n_h$ counts that heat's training rows under the current support, and N counts all training rows. Equal-row controls retain unit weights.''')
++    p.eq(r'x_5=[C/(1000\,\mathrm{m}^3),x_b],\qquad x_6=[x_b,C/(1000\,\mathrm{m}^3),q_{10}/(10\,\mathrm{m}^3/\mathrm{s})].')
++    p.p(r'''Equation (13) fixes the input ordering. The six-input spectrum-only control uses 4 s and 20 s EMAs of three log contrasts, comparing 763–772 with 780–800 nm, 586–592 with 600–620 nm, and 900–1000 with 450–550 nm. A 95-input control additionally includes binned spectral shapes and process variables. Both controls use the same causal median. The oxygen-only control uses the same dimensionless counter scaling.
++
++    Each gas is fitted separately with histogram gradient-boosted trees (HGB) [9], using 150 iterations, learning rate 0.05, at most seven leaves, at least 50 samples per leaf and L2 regularization one. Early stopping is disabled and random_state is 20261126. Inputs are float32 and outputs are clipped at zero. Equal-heat trees weight each row by $N/(|\mathcal S|n_h^{\mathrm{train}})$, where $\mathcal S$ is the source-heat set, $n_h^{\mathrm{train}}$ counts that heat's training rows under the current support, and N counts all training rows. Equal-row controls retain unit weights.''')
+ 
+     p.h('5.2 Progress-matched reference and whole-heat validation',2)
+     p.p('''Historical source-heat gas curves supply a second predictor. For each source, bin its nondecreasing oxygen counter to the nearest 5 m3 and smooth sums and counts with a Gaussian kernel of bandwidth 40 or 120 m3, truncated at five standard deviations. Their ratio gives gas, 20 s brightness and running-peak-drop reference curves. Retain grid points within 5 m3 of the source range and with denominator above 10⁻¹⁰. Linear interpolation reads the target's current progress; outside a source range its endpoint is used. The oxygen-range penalty increases with excursion; total optical mismatch and normalized weight need not be monotone.
+@@ -195,9 +195,9 @@
+     p.h('5.3 Complete-support errors and short-window volumes',2)
+     p.p('''RMSE and R2 are computed within each test heat and averaged equally across ten heats. Whole-window volume error compares trapezoidal integrals of predictions and raw receiver observations on the native time grid. Both unexplained tails remain in primary training and scoring.''')
+     p.eq(r'E_{V,hg}=\frac{|\int\hat g_{hg}(t)dt-\int g_{hg}(t)dt|}{\int g_{hg}(t)dt}.')
+-    p.eq(r'R_g=\frac{1}{K}\sum_{h=1}^{K}\sqrt{\frac{1}{n_h}\sum_{i=1}^{n_h}(\hat g_{hgi}-g_{hgi})^2}.')
++    p.eq(r'R_g=\frac{1}{K}\sum_{h=1}^{K}\sqrt{\frac{1}{n_h^{\mathrm{test}}}\sum_{i=1}^{n_h^{\mathrm{test}}}(\hat g_{hgi}-g_{hgi})^2}.')
+     p.eq(r'e_{hg,w}(v)=\int_{v-w}^{v}[\hat g_{hg}(r)-g_{hg}(r)]\,dr,\quad R_{g,w}=\frac{1}{K}\sum_{h=1}^{K}\sqrt{\frac{1}{m_h}\sum_{v\in V_{h,w}}e_{hg,w}(v)^2}.')
+-    p.p('In Equations (17) and (18), $K=10$, $n_h$ is the scored frame count and $V_{h,w}$ contains native window endpoints with a complete preceding $w$ seconds; $m_h$ counts those endpoints. Integrals use the native-grid trapezoidal rule. $R_g$ has units m3/s and $R_{g,w}$ has units m3. The complete-support counts differ from the cropped forecast experiment. Overlapping windows are not independent replicates.')
++    p.p('In Equations (17) and (18), $K=10$, $n_h^{\mathrm{test}}$ is the scored frame count and $V_{h,w}$ contains native window endpoints with a complete preceding $w$ seconds; $m_h$ counts those endpoints. Integrals use the native-grid trapezoidal rule. $R_g$ has units m3/s and $R_{g,w}$ has units m3. The complete-support counts differ from the cropped forecast experiment. Overlapping windows are not independent replicates.')
+     V=pd.read_csv(HERE/'results/macro_metrics.csv')
+     P=pd.read_csv(HERE/'results/per_heat_metrics.csv')
+     W=pd.read_csv(HERE/'results/window_macro.csv')
+@@ -348,7 +348,7 @@
+ 
+     Entry safety differs across programs. fusion_v2.py writes fixed files in its own results directory; q1_boundary_resolution.py writes fixed repaired MAT/results files. Default prepare_paper_data.py and prepare_figures_v3.py rewrite fixed figure inputs; prepare_figures_v3.py --check is read-only. audit_inputs.py reads workbooks without editing them but rewrites derived NPZ/index files. These fixed writers require an isolated project copy preserving their project-relative data, selected-parameter files, local helpers and result dependencies; changing the shell working directory alone does not relocate paths based on __file__. reproduce_integration.py accepts a new --name for its guarded integration entries. No universal --output option is implied.
+ 
+-    For the lead/component study, run .venv/Scripts/python.exe -B -u competition/paper/full10_fourth_draft_20261128/src/replay_leads_v4.py --mode full --output competition/paper/full10_fourth_draft_20261128/runs/NEW_RUN from the project root. The named output directory must not exist. This entry imports numerical functions without calling the inherited fixed writer and requires the recorded feature cache, updated input index and frozen reference implementation. It saves precise frame predictions, source choices and scores. prepare_diagnostics_v4.py --replay PATH --output NEW_DIRECTORY computes scoring-only tail/stratum and event tables, refusing an existing output directory. plot_horizons_v4.m consumes its horizon_metrics.csv in MATLAB. Other figure inputs/layouts follow prepare_figures_v3.py and plot_figures_v3.m with their original dependencies.
++    For the lead/component study, run .venv/Scripts/python.exe -B -u competition/paper/full10_final_draft_20261129/src/replay_leads_v4.py --mode full --output competition/paper/full10_final_draft_20261129/runs/NEW_RUN from the project root. The named output directory must not exist. This entry imports numerical functions without calling the inherited fixed writer and requires the recorded feature cache, updated input index and frozen reference implementation. It saves precise frame predictions, source choices and scores. prepare_diagnostics_v4.py --replay PATH --output NEW_DIRECTORY computes scoring-only tail/stratum and event tables, refusing an existing output directory. plot_horizons_v4.m consumes its horizon_metrics.csv in MATLAB. plot_final_figures.m re-exports saved MATLAB figures with the final unit labels and layout while preserving plotted numerical arrays. Other figure inputs/layouts follow prepare_figures_v3.py and plot_figures_v3.m with their original dependencies.
+ 
+     The input-update listing uses project-relative captured-workbook/output bindings; its numerical parsing matches all seven current Attachment-1 arrays. Workbooks are not repeated as source code. Authentic executable paths/comments, complete local helpers and configurations are preserved. Q1 applies q1_boundary_resolution.py after screening. The code listings specify the actual computation; no routine requires editing original workbooks.''')
+     p.h('B.2 Complete source listings',2)

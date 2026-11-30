@@ -1,0 +1,43 @@
+{
+  "status": "PASS_FIXED_OUTPUT_RECOVERY",
+  "created_utc": "2026-11-28T02:28:49.947178+00:00",
+  "module": "competition\\paper\\full10_second_draft_20261127\\src\\fusion_v2.py",
+  "module_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+  "cache_sha256": "a310c4559921de4e1c1f62f6f5b1bdea5dee28d82bd47a041cb00a6e54af8754",
+  "frozen_predictions_sha256": "24c0a185faf145cbcdae788e60c6925dfafaaa2a4bb972548c2f8bed4a2d2377",
+  "frozen_choices_sha256": "ccb10c8029ec707271a74ee50f50a07c2670b8d6e841b6b285fdae24b926339c",
+  "new_model_fits": 0,
+  "recovered_branch_metric_groups": 120,
+  "maximum_half_mixture_identity_error": 3.552713678800501e-15,
+  "outputs": [
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_predictions.csv",
+      "sha256": "fccf99326be03283359bad9f32941817693e96ce78be26a1b33dc8e151ef3051"
+    },
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_per_heat.csv",
+      "sha256": "821fa0e933aad27a7c125ab108109f628f7719b4e5d5334dafc5c79306c73523"
+    },
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_macro.csv",
+      "sha256": "b60bb896c38c3c6215c57e6720684bfcc9d5c0051792178567636cf9e0ddd790"
+    },
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_error_algebra.csv",
+      "sha256": "a24e814ba67f90b87e96d991e18c4136ebe1738a2f20e37cf93ce232ad742f64"
+    },
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\reference_source_weight_summary.csv",
+      "sha256": "f2b5d12bd8b8d951d4a96a1f7d52763b0ff3349c4b73ffc97ef6cd3c94d81aca"
+    },
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\fixed_prediction_weight_grid_per_heat.csv",
+      "sha256": "cd44176208b25f5efeecdf306db40fa6ba6a3d9259054abaa0a8524574846535"
+    },
+    {
+      "path": "competition\\research\\b_v3_full_review_20261128_3h\\checks\\fixed_prediction_weight_grid_macro.csv",
+      "sha256": "2e7e56cfc52f4bf72cfd70d5c5379670cc84b0e1f1021b9370fe273c77e4aa4f"
+    }
+  ],
+  "interpretation": "Algebraic recovery from frozen whole-heat-out outputs and deterministic source-only reference. The five-point weight grid is descriptive sensitivity of fixed predictions, not nested weight selection, a new independent test, or authorization to change the fixed half mixture."
+}

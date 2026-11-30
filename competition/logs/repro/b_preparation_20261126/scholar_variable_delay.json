@@ -1,0 +1,189 @@
+{
+  "query": "time delay estimation variable delay industrial soft sensor",
+  "cross_validated": [],
+  "openalex_only": [
+    {
+      "title": "Variable time delay estimation in continuous industrial processes",
+      "authors": [
+        "Marco Cattaldo",
+        "Alberto Ferrer",
+        "Ingrid Måge"
+      ],
+      "year": 2024,
+      "citations": 25,
+      "doi": "10.1016/j.chemolab.2024.105082",
+      "abstract": "Digital sensors and machine learning enable efficiency improvements in production processes, through process monitoring, anomaly detection, soft sensing, and process control. However, the development of such solutions requires several data preprocessing steps. In continuous processes, a crucial part of the data preparation is adjusting for time delays between different sensors. This is necessary to ensure that each sensor measurement relate to the same volume of materials going through various processing steps. This study provides an overview of data-driven methods for estimating time lags between sensors in continuous processes. The methods are assessed in a large simulation study, on data sets with different sample sizes, model complexities and autocorrelation functions. Our results shows that most methods work well if the relationships are close to linear, but more flexible metrics like distance correlation and maximum information coefficient are needed in more complex systems. Finally, we present a real industrial example to illustrate some real-world aspects of the variable time delay estimation process.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Chemometrics and Intelligent Laboratory Systems",
+      "volume": "246",
+      "issue": null,
+      "pages": "105082-105082",
+      "url": "https://doi.org/10.1016/j.chemolab.2024.105082"
+    },
+    {
+      "title": "Data-Driven Soft Sensor Modelling with Time Delay Estimation through Bayesian Optimization",
+      "authors": [
+        "Jun Yang",
+        "Bo Wang",
+        "Yangyang Liang",
+        "Weiyong Zhang",
+        "Peng Ding",
+        "Chao Shang"
+      ],
+      "year": 2024,
+      "citations": 2,
+      "doi": "10.1109/ddcls61622.2024.10606685",
+      "abstract": "The soft sensor technology is an effective solution to online estimation of primary variable that is difficult to measure via hardware sensors in industrial processes. By selecting several easy-to-measure auxiliary variables that are closely related to the primary variable, a mathematical model can be established to predict the primary variable online. However, there is typically a time-delayed correlation between auxiliary variables and primary variable, which is usually neglected in state-of-the-art soft sensing approaches. In this study, we propose a new data-driven soft sensing approach by considering time-delayed inputs in Support Vector Machine (i.e. TD-SVM). Both discrete-valued time delays and hyperparameters of SVM are jointly optimized by using Bayesian Optimization (BO) algorithm based on Gaussian process. We carry out case studies on process data from a real-world methanol plant in China, which demonstrate the usefulness of the proposed soft sensor model and parameter optimization strategy. It is shown that the BO can effectively optimize the estimation of time delays and hyperparameters of SVM jointly, thereby helping to improve the model accuracy.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "IEEE Data Driven Control and Learning Systems Conference (DDCLS)",
+      "volume": null,
+      "issue": null,
+      "pages": "517-522",
+      "url": "http://dx.doi.org/10.1109/ddcls61622.2024.10606685"
+    },
+    {
+      "title": "Variable Time Delay Estimation for Industrial Processes: Robustness to Noise",
+      "authors": [
+        "Salvatore Graziani",
+        "Luca Patané",
+        "Maria Gabriella Xibilia"
+      ],
+      "year": 2024,
+      "citations": 0,
+      "doi": "10.1109/metroxraine62247.2024.10795961",
+      "abstract": "Estimating finite-time delays, whether stemming from mass transport phenomena or data acquisition, is essential for soft sensor design. Previously, the authors introduced a method named time variant multiple correlation delay estimation (TV-MCDE), designed to estimate time variant delays in dynamic processes. To validate the applicability of TV-MCDE in real-world industrial settings, robustness against additive noise is assessed in this paper on a real-world case-study. Data from a debutanizer distillation column are considered, and the method's robustness was evaluated by intentionally corrupting input variables with additive noise of various distributions and intensities. The results provide insight into the method's resilience to additive noise under Gaussian or uniform distributions.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE)",
+      "volume": null,
+      "issue": null,
+      "pages": "606-611",
+      "url": "https://doi.org/10.1109/metroxraine62247.2024.10795961"
+    },
+    {
+      "title": "A soft sensor modeling method with dynamic time-delay estimation and its application in wastewater treatment plant",
+      "authors": [
+        "Wei Wang",
+        "Chunhua Yang",
+        "Jie Han",
+        "Wenting Li",
+        "Yonggang Li"
+      ],
+      "year": 2021,
+      "citations": 49,
+      "doi": "10.1016/j.bej.2021.108048",
+      "abstract": null,
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Biochemical Engineering Journal",
+      "volume": "172",
+      "issue": null,
+      "pages": "108048-108048",
+      "url": "https://doi.org/10.1016/j.bej.2021.108048"
+    },
+    {
+      "title": "Multiple correlation analysis for finite-time delay estimation in Soft Sensors design",
+      "authors": [
+        "Salvatore Graziani",
+        "Maria Gabriella Xibilia"
+      ],
+      "year": 2022,
+      "citations": 15,
+      "doi": "10.1109/i2mtc48687.2022.9806576",
+      "abstract": "Measurement finite-time delay is a relevant problem in the process industry. A procedure for its estimation in the case of real industrial data is proposed and verified by using a set of synthetic dynamic case studies. Results referring to an industrial case study are also reported. The procedure faces the effects of input mutual correlation by using the squared multiple correlation index. Reported results show the suitability of the proposed procedure in solving the investigated class of problems. This allows the design of data-driven Soft Sensor for the real-time estimation of product quality variables in industrial applications.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "IEEE International Instrumentation and Measurement Technology Conference",
+      "volume": null,
+      "issue": null,
+      "pages": "1-6",
+      "url": "https://doi.org/10.1109/i2mtc48687.2022.9806576"
+    },
+    {
+      "title": "A KPI-Based Soft Sensor Development Approach Incorporating Infrequent, Variable Time Delayed Measurements",
+      "authors": [
+        "Xu Yang",
+        "Yue Zhang",
+        "Yuri A.W. Shardt",
+        "Xiaoli Li",
+        "Jiarui Cui",
+        "Chaonan Tong"
+      ],
+      "year": 2019,
+      "citations": 48,
+      "doi": "10.1109/tcst.2019.2929478",
+      "abstract": "The overall performance of complex industrial systems using control and optimization strategies is often hampered by the lack of available measurements of key quality variables. The development of a soft sensor is a solution that allows for the necessary process information to be made available. Due to the nonlinear characteristics of industrial processes, a new soft sensor development approach that incorporates infrequent, variable time delayed measurements is proposed. Based on the fast-sampled measurement and the nonlinear, first principles model, the frequent and delay-free key performance indicator (KPI) estimation is realized using the square-root unscented Kalman filter (SR-UKF). Then, a modified Kalman Filter (MKF) algorithm is proposed to deal with those infrequent, but accurate measurements, whose values are variably delayed in time. These two types of estimates are fused and optimized to give an optimal, reliable KPI estimate based on the distributed state fusion UKF filter algorithm. The performance and effectiveness of the proposed approach are demonstrated by an experimental application for alumina concentration monitoring in the aluminum electrolysis industry.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "IEEE Transactions on Control Systems Technology",
+      "volume": "28",
+      "issue": "6",
+      "pages": "2523-2531",
+      "url": "https://doi.org/10.1109/tcst.2019.2929478"
+    },
+    {
+      "title": "On the use of correlation analysis in the estimation of finite-time delay in Soft Sensors design",
+      "authors": [
+        "Salvatore Graziani",
+        "Maria Gabriella Xibilia"
+      ],
+      "year": 2021,
+      "citations": 18,
+      "doi": "10.1109/i2mtc50364.2021.9459807",
+      "abstract": "Finite-time delay characterizes many processes, including industrial ones. Soft Sensors can take into account the delay and give real-time estimations of process variables. The estimation of the delay is relevant in Soft Sensors design. In the paper, the estimation of the time delay by using input-output correlation and a suitable norm is investigated. The role of different correlation indexes is analysed by using two classes of cases study. These include various nonlinearities and process data taken from different sources. Results show the suitability of the proposed norm to detect the finite delay when used with the suitable correlation index.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "IEEE International Instrumentation and Measurement Technology Conference",
+      "volume": null,
+      "issue": null,
+      "pages": "1-6",
+      "url": "https://doi.org/10.1109/i2mtc50364.2021.9459807"
+    },
+    {
+      "title": "Multivariate Time Delay Estimation Based on Dynamic Characteristic Analytics",
+      "authors": [
+        "Xu Chen",
+        "Chunhui Zhao"
+      ],
+      "year": 2020,
+      "citations": 11,
+      "doi": "10.23919/ccc50068.2020.9189628",
+      "abstract": "Time delay widely exists among industrial process variables, which may lead to invalid description of systems and reduce the model accuracy for soft sensor, process monitoring etc. Therefore, it is crucial to estimate time delay for improving model accuracy. In traditional research, time delay estimation (TDE) algorithm for two variables is fully investigated, but little research pays attention to multivariate. The method of pairwise comparison may not only cause high calculation complexity but also cut off the correlation between multivariate. In this work, a new TDE algorithm is proposed to estimate time delay between multivariate, which extracts dynamic latent variable to represent the process using improved dynamic inner PCA algorithm (DiPCA). Dynamic latent variable extracts the autocorrelation and cross-correlation between process variables. Take it as a standard and analyze the time delay, so that the influence of multivariate variables could be comprehensively considered. Since there may be non-linear variables, the significant factor (SF) is used for variable selection, and the multivariate variables are divided into multiple linear subgroups, which makes the analysis result more reasonable. The effectiveness is illustrated with two numerical examples and the Tennessee Eastman process.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Chinese Control Conference (CCC)",
+      "volume": null,
+      "issue": null,
+      "pages": "2306-2311",
+      "url": "https://doi.org/10.23919/ccc50068.2020.9189628"
+    }
+  ],
+  "anysearch_only": [],
+  "stats": {
+    "openalex_total": 16,
+    "anysearch_total": 0,
+    "cross_validated": 0,
+    "openalex_unique": 16,
+    "anysearch_unique": 0,
+    "filtered_irrelevant": 0,
+    "collapsed_duplicates": 0
+  }
+}

@@ -1,0 +1,22 @@
+module_imports: PASS
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+optimization_solvers: PASS
+sensitivity_and_decisions: PASS
+statistics_and_boosting: PASS
+tables_and_scientific_files: PASS
+geographic_files: PASS
+pytorch_cpu: PASS
+chinese_ocr: PASS
+plotly_static_export: PASS
+graphviz: PASS
+document_pipeline: PASS
+executed_notebook: PASS
+developer_tools: PASS
+version_lock: PASS
+{
+  "status": "PASS",
+  "checks": 14,
+  "failed": [],
+  "report": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\environment_check.json"
+}

@@ -1,0 +1,422 @@
+{
+  "accessed": "2026-11-27",
+  "queries": [
+    {
+      "query": "flame spectrum converter steelmaking flue gas prediction",
+      "output": "sources/hybrid_1.json"
+    },
+    {
+      "query": "Robust estimation location parameter Huber",
+      "output": "sources/hybrid_2.json"
+    },
+    {
+      "query": "Greedy function approximation gradient boosting machine Friedman",
+      "output": "sources/hybrid_3.json"
+    },
+    {
+      "query": "Bias error estimation cross validation model selection Varma Simon",
+      "output": "sources/hybrid_4.json"
+    },
+    {
+      "query": "Monotone piecewise cubic interpolation Fritsch Carlson",
+      "output": "sources/hybrid_5.json"
+    }
+  ],
+  "deprecated_route": "academic.search returned Invalid tag; no search result accepted from that attempt",
+  "current_route": "academic.paper from saved get_sub_domains schema; installed engine/parser reused",
+  "references": [
+    {
+      "doi": "10.1214/aoms/1177703732",
+      "title": [
+        "Robust Estimation of a Location Parameter"
+      ],
+      "authors": [
+        {
+          "given": "Peter J.",
+          "family": "Huber",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1964,
+            3
+          ]
+        ]
+      },
+      "journal": [
+        "The Annals of Mathematical Statistics"
+      ],
+      "volume": "35",
+      "issue": "1",
+      "pages": "73-101",
+      "publisher_url": "https://projecteuclid.org/euclid.aoms/1177703732",
+      "http_status": 200,
+      "title_on_page": false
+    },
+    {
+      "doi": "10.1137/0717021",
+      "title": [
+        "Monotone Piecewise Cubic Interpolation"
+      ],
+      "authors": [
+        {
+          "given": "F. N.",
+          "family": "Fritsch",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R. E.",
+          "family": "Carlson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1980,
+            4
+          ]
+        ]
+      },
+      "journal": [
+        "SIAM Journal on Numerical Analysis"
+      ],
+      "volume": "17",
+      "issue": "2",
+      "pages": "238-246",
+      "publisher_url": "https://epubs.siam.org/doi/10.1137/0717021",
+      "http_status": 403,
+      "title_on_page": false
+    },
+    {
+      "doi": "10.1214/aos/1013203451",
+      "title": [
+        "Greedy function approximation: A gradient boosting machine."
+      ],
+      "authors": [
+        {
+          "given": "Jerome H.",
+          "family": "Friedman",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2001,
+            10,
+            1
+          ]
+        ]
+      },
+      "journal": [
+        "The Annals of Statistics"
+      ],
+      "volume": "29",
+      "issue": "5",
+      "pages": "1189-1232",
+      "publisher_url": "https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-5/Greedy-function-approximation-A-gradient-boosting-machine/10.1214/aos/1013203451.full",
+      "http_status": 200,
+      "title_on_page": false
+    },
+    {
+      "doi": "10.1186/1471-2105-7-91",
+      "title": [
+        "Bias in error estimation when using cross-validation for model selection"
+      ],
+      "authors": [
+        {
+          "given": "Sudhir",
+          "family": "Varma",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Richard",
+          "family": "Simon",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2006,
+            2,
+            23
+          ]
+        ]
+      },
+      "journal": [
+        "BMC Bioinformatics"
+      ],
+      "volume": "7",
+      "issue": "1",
+      "pages": null,
+      "publisher_url": "https://link.springer.com/article/10.1186/1471-2105-7-91",
+      "http_status": 200,
+      "title_on_page": true
+    },
+    {
+      "doi": "10.1016/S0169-7439(01)00155-1",
+      "title": [
+        "PLS-regression: a basic tool of chemometrics"
+      ],
+      "authors": [
+        {
+          "given": "Svante",
+          "family": "Wold",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Michael",
+          "family": "Sjöström",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lennart",
+          "family": "Eriksson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2001,
+            10
+          ]
+        ]
+      },
+      "journal": [
+        "Chemometrics and Intelligent Laboratory Systems"
+      ],
+      "volume": "58",
+      "issue": "2",
+      "pages": "109-130",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0169743901001551",
+      "http_status": 200,
+      "title_on_page": false
+    },
+    {
+      "doi": "10.1177/03019233251382772",
+      "title": [
+        "An improved flue gas analysis model based on the correction of the converter mouth flame spectrum"
+      ],
+      "authors": [
+        {
+          "given": "Xuezhi",
+          "family": "Wu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Hebei Engineering Research Center for Iron Ore Optimization and Pre-lron Process Intelligence"
+            },
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Huimin",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yao",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiahao",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kenan",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3501-1610",
+          "authenticated-orcid": false,
+          "given": "Yang",
+          "family": "Han",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hebei Engineering Research Center for Iron Ore Optimization and Pre-lron Process Intelligence"
+            },
+            {
+              "name": "North China University of Science and Technology"
+            },
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aimin",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hebei Engineering Research Center for Iron Ore Optimization and Pre-lron Process Intelligence"
+            },
+            {
+              "name": "North China University of Science and Technology"
+            },
+            {
+              "name": "North China University of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            6
+          ]
+        ]
+      },
+      "journal": [
+        "Ironmaking &amp; Steelmaking: Processes, Products and Applications"
+      ],
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher_url": "https://journals.sagepub.com/doi/10.1177/03019233251382772",
+      "http_status": 403,
+      "title_on_page": false
+    }
+  ],
+  "rules_url": "https://www.apmcm.org/uploads/files/20261020/1792484391858628.pdf",
+  "rules_sha256": "f50d011b6aa99c6ecff3877973fc1f67e95ceb87ff86c1e9db5eb589cf318fa8",
+  "rules_matches_project": true
+}

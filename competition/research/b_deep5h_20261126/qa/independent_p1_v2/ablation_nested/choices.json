@@ -1,0 +1,926 @@
+[
+  {
+    "horizon_s": 0,
+    "held": "6B03205",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "budget": "process",
+    "selected_CO2_CO": [
+      "oxygen",
+      "process2"
+    ],
+    "trials": [
+      {
+        "bank": "oxygen",
+        "dimension": 1,
+        "loss": [
+          3.1415021519755784,
+          10.09573492116195
+        ]
+      },
+      {
+        "bank": "process2",
+        "dimension": 2,
+        "loss": [
+          3.1446271974151103,
+          10.068367475269394
+        ]
+      },
+      {
+        "bank": "process16",
+        "dimension": 16,
+        "loss": [
+          3.2639001284894875,
+          10.347555762577107
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6B03205",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "budget": "optical",
+    "selected_CO2_CO": [
+      "brightness4",
+      "brightness4"
+    ],
+    "trials": [
+      {
+        "bank": "optical93",
+        "dimension": 93,
+        "loss": [
+          5.866923929375009,
+          12.686689673676272
+        ]
+      },
+      {
+        "bank": "shape82",
+        "dimension": 82,
+        "loss": [
+          5.702672772503758,
+          13.063333899182503
+        ]
+      },
+      {
+        "bank": "brightness4",
+        "dimension": 4,
+        "loss": [
+          4.781096266933948,
+          11.307269868775313
+        ]
+      },
+      {
+        "bank": "contrasts6",
+        "dimension": 6,
+        "loss": [
+          6.032183511265245,
+          12.449000430355843
+        ]
+      },
+      {
+        "bank": "shape_brightness86",
+        "dimension": 86,
+        "loss": [
+          5.700176687315543,
+          13.063333899182503
+        ]
+      },
+      {
+        "bank": "optical_no_caps92",
+        "dimension": 92,
+        "loss": [
+          5.866923929375009,
+          12.686689673676272
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6B03205",
+    "sources": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "budget": "fusion",
+    "selected_CO2_CO": [
+      "fusion_shape84",
+      "fusion_brightness6"
+    ],
+    "trials": [
+      {
+        "bank": "fusion95",
+        "dimension": 95,
+        "loss": [
+          4.171328438160182,
+          12.54411733942112
+        ]
+      },
+      {
+        "bank": "fusion_shape84",
+        "dimension": 84,
+        "loss": [
+          3.894262219288612,
+          11.999910330240793
+        ]
+      },
+      {
+        "bank": "fusion_brightness6",
+        "dimension": 6,
+        "loss": [
+          4.071193989791934,
+          11.164707025907633
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6B03206",
+    "sources": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "budget": "process",
+    "selected_CO2_CO": [
+      "oxygen",
+      "oxygen"
+    ],
+    "trials": [
+      {
+        "bank": "oxygen",
+        "dimension": 1,
+        "loss": [
+          3.3168772737252077,
+          10.03730285436154
+        ]
+      },
+      {
+        "bank": "process2",
+        "dimension": 2,
+        "loss": [
+          3.3179614497900123,
+          10.22145498189237
+        ]
+      },
+      {
+        "bank": "process16",
+        "dimension": 16,
+        "loss": [
+          4.150529764788314,
+          10.426738306339708
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6B03206",
+    "sources": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "budget": "optical",
+    "selected_CO2_CO": [
+      "brightness4",
+      "brightness4"
+    ],
+    "trials": [
+      {
+        "bank": "optical93",
+        "dimension": 93,
+        "loss": [
+          7.767309590747939,
+          14.345575364325109
+        ]
+      },
+      {
+        "bank": "shape82",
+        "dimension": 82,
+        "loss": [
+          7.878633174723713,
+          15.244082094366211
+        ]
+      },
+      {
+        "bank": "brightness4",
+        "dimension": 4,
+        "loss": [
+          5.997842878664108,
+          11.121195300352483
+        ]
+      },
+      {
+        "bank": "contrasts6",
+        "dimension": 6,
+        "loss": [
+          6.938149127641633,
+          13.877644484091595
+        ]
+      },
+      {
+        "bank": "shape_brightness86",
+        "dimension": 86,
+        "loss": [
+          7.865065537404991,
+          15.663625031018993
+        ]
+      },
+      {
+        "bank": "optical_no_caps92",
+        "dimension": 92,
+        "loss": [
+          7.767309590747939,
+          14.345575364325109
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6B03206",
+    "sources": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "budget": "fusion",
+    "selected_CO2_CO": [
+      "fusion_brightness6",
+      "fusion_brightness6"
+    ],
+    "trials": [
+      {
+        "bank": "fusion95",
+        "dimension": 95,
+        "loss": [
+          5.930828374938464,
+          13.924399119470985
+        ]
+      },
+      {
+        "bank": "fusion_shape84",
+        "dimension": 84,
+        "loss": [
+          5.576486811572447,
+          13.924399119470985
+        ]
+      },
+      {
+        "bank": "fusion_brightness6",
+        "dimension": 6,
+        "loss": [
+          5.268074380532834,
+          11.081603606635968
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6C02057",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6C02057",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "budget": "process",
+    "selected_CO2_CO": [
+      "oxygen",
+      "process16"
+    ],
+    "trials": [
+      {
+        "bank": "oxygen",
+        "dimension": 1,
+        "loss": [
+          3.4482430827922532,
+          1.1988720702098499
+        ]
+      },
+      {
+        "bank": "process2",
+        "dimension": 2,
+        "loss": [
+          3.479052229246839,
+          1.200602844688389
+        ]
+      },
+      {
+        "bank": "process16",
+        "dimension": 16,
+        "loss": [
+          3.7113305771678493,
+          1.0181738848948816
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6C02057",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "budget": "optical",
+    "selected_CO2_CO": [
+      "contrasts6",
+      "contrasts6"
+    ],
+    "trials": [
+      {
+        "bank": "optical93",
+        "dimension": 93,
+        "loss": [
+          7.36729491202829,
+          1.869806902077661
+        ]
+      },
+      {
+        "bank": "shape82",
+        "dimension": 82,
+        "loss": [
+          7.458063566751641,
+          1.826823566125709
+        ]
+      },
+      {
+        "bank": "brightness4",
+        "dimension": 4,
+        "loss": [
+          6.991914672823796,
+          1.8578352257016846
+        ]
+      },
+      {
+        "bank": "contrasts6",
+        "dimension": 6,
+        "loss": [
+          6.591791452932472,
+          1.7194249122996716
+        ]
+      },
+      {
+        "bank": "shape_brightness86",
+        "dimension": 86,
+        "loss": [
+          7.391996914482045,
+          1.834512563077072
+        ]
+      },
+      {
+        "bank": "optical_no_caps92",
+        "dimension": 92,
+        "loss": [
+          7.36729491202829,
+          1.869806902077661
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6C02057",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "budget": "fusion",
+    "selected_CO2_CO": [
+      "fusion_brightness6",
+      "fusion_brightness6"
+    ],
+    "trials": [
+      {
+        "bank": "fusion95",
+        "dimension": 95,
+        "loss": [
+          4.070517696236371,
+          1.47615468335499
+        ]
+      },
+      {
+        "bank": "fusion_shape84",
+        "dimension": 84,
+        "loss": [
+          4.070517696236371,
+          1.2566504191245018
+        ]
+      },
+      {
+        "bank": "fusion_brightness6",
+        "dimension": 6,
+        "loss": [
+          3.613212785653269,
+          1.1918810818192314
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02059"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02059"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6C02059",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "budget": "process",
+    "selected_CO2_CO": [
+      "oxygen",
+      "process2"
+    ],
+    "trials": [
+      {
+        "bank": "oxygen",
+        "dimension": 1,
+        "loss": [
+          3.93315001245429,
+          10.037530956778893
+        ]
+      },
+      {
+        "bank": "process2",
+        "dimension": 2,
+        "loss": [
+          3.93315001245429,
+          10.00643879959756
+        ]
+      },
+      {
+        "bank": "process16",
+        "dimension": 16,
+        "loss": [
+          5.811795366410706,
+          10.133055505000387
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6C02059",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "budget": "optical",
+    "selected_CO2_CO": [
+      "brightness4",
+      "brightness4"
+    ],
+    "trials": [
+      {
+        "bank": "optical93",
+        "dimension": 93,
+        "loss": [
+          8.276459934937256,
+          12.72581031024292
+        ]
+      },
+      {
+        "bank": "shape82",
+        "dimension": 82,
+        "loss": [
+          8.422888426100856,
+          13.524645620222268
+        ]
+      },
+      {
+        "bank": "brightness4",
+        "dimension": 4,
+        "loss": [
+          7.583380019534381,
+          11.292306045025336
+        ]
+      },
+      {
+        "bank": "contrasts6",
+        "dimension": 6,
+        "loss": [
+          8.828125380456592,
+          11.653951914798915
+        ]
+      },
+      {
+        "bank": "shape_brightness86",
+        "dimension": 86,
+        "loss": [
+          8.273256182851746,
+          13.869264195926567
+        ]
+      },
+      {
+        "bank": "optical_no_caps92",
+        "dimension": 92,
+        "loss": [
+          8.276459934937256,
+          12.72581031024292
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  },
+  {
+    "horizon_s": 0,
+    "held": "6C02059",
+    "sources": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "budget": "fusion",
+    "selected_CO2_CO": [
+      "fusion_brightness6",
+      "fusion_brightness6"
+    ],
+    "trials": [
+      {
+        "bank": "fusion95",
+        "dimension": 95,
+        "loss": [
+          6.728695253109564,
+          12.040383373011574
+        ]
+      },
+      {
+        "bank": "fusion_shape84",
+        "dimension": 84,
+        "loss": [
+          6.728695253109564,
+          11.792894564501934
+        ]
+      },
+      {
+        "bank": "fusion_brightness6",
+        "dimension": 6,
+        "loss": [
+          6.102245395114692,
+          11.020476387828042
+        ]
+      }
+    ],
+    "inner_folds": [
+      {
+        "training_heats": [
+          "6B03205",
+          "6B03206"
+        ],
+        "validation_heats": [
+          "6C02057"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03205",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03206"
+        ]
+      },
+      {
+        "training_heats": [
+          "6B03206",
+          "6C02057"
+        ],
+        "validation_heats": [
+          "6B03205"
+        ]
+      }
+    ]
+  }
+]

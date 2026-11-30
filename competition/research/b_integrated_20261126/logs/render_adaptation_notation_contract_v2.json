@@ -1,0 +1,41 @@
+{
+  "original": "competition\\src\\b\\full10\\render_report.py",
+  "original_sha256": "979b3915894eabecee201e16d79a7d2eb54b2ada63390d383b55a418a17a8d8b",
+  "driver": "competition\\research\\b_integrated_20261126\\logs\\render_driver_notation_contract_v2.py",
+  "driver_sha256": "82759f74d865eb7e40febdd18d65e77d1b04340bd7bbef459dcb912955c5d218",
+  "replacements": [
+    {
+      "old": "from refinement_common import ROOT,LOG,save,digest",
+      "new": "from common import ROOT as PARENT_ROOT,STAGE,save,digest\nROOT=STAGE\nLOG=STAGE/'logs'",
+      "count": 1
+    },
+    {
+      "old": "PANDOC=ROOT/",
+      "new": "PANDOC=PARENT_ROOT/",
+      "count": 1
+    },
+    {
+      "old": "OUT=ROOT/'competition/results/b_full10_20261126'",
+      "new": "OUT=STAGE/'results/reports'",
+      "count": 1
+    },
+    {
+      "old": "[('题目分析报告.md','B_full10_detailed_solution'),('术语表格.md','B_full10_notation')]",
+      "new": "[('术语表格.md', 'B_integrated_notation')]",
+      "count": 1
+    },
+    {
+      "old": "if name=='题目分析报告.md':",
+      "new": "if True:",
+      "count": 1
+    },
+    {
+      "old": "'fontsize=10pt'",
+      "new": "'fontsize=11pt'",
+      "count": 1
+    }
+  ],
+  "returncode": 0,
+  "stdout": "[\n  {\n    \"source\": \"术语表格.md\",\n    \"source_sha256\": \"a67a80c08d361a92126dece67ecbb5c111d4147bc577974471e1d24e1850415e\",\n    \"derived\": \"logs/B_integrated_notation_notation_contract_v2.md\",\n    \"derived_sha256\": \"a47821cc20bfacbde6ca365f59024b4b5d5cb9639f0246a97ab50f6bac3077fc\",\n    \"returncode\": 0,\n    \"stderr\": \"\",\n    \"figures\": 0,\n    \"short_tables\": 0,\n    \"output\": \"results/reports/B_integrated_notation_notation_contract_v2.pdf\",\n    \"output_sha256\": \"b77593dcd24456e24b40054772ea5e513b605a484cf4f743b42f01998976f2ea\",\n    \"pages\": 1\n  }\n]\n",
+  "stderr": ""
+}

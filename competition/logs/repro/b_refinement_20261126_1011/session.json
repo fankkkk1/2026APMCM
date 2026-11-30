@@ -1,0 +1,60 @@
+{
+  "task": "Second two-hour B-problem refinement incorporating independently appraised external proposal",
+  "started_at": "2026-11-26T10:11:32+08:00",
+  "planned_finish_not_before": "2026-11-26T12:11:32+08:00",
+  "actual_finished_at": "2026-11-26T15:11:58.895206+08:00",
+  "status": "complete",
+  "scope": "Detailed modeling contracts plus targeted developmental verification; not complete P2 or manuscript",
+  "plan": [
+    {
+      "step": "Reconcile data facts, mask semantics and model contracts",
+      "status": "complete"
+    },
+    {
+      "step": "Independent extension M1/P1 and targeted real-data experiments",
+      "status": "complete"
+    },
+    {
+      "step": "Interpret results, refine report/glossary and inspect MATLAB figures",
+      "status": "complete"
+    },
+    {
+      "step": "Final independent review and evidence freeze after two hours",
+      "status": "complete"
+    }
+  ],
+  "input_policy": "Original inputs read only; blind heat gas placeholders excluded",
+  "installations": [],
+  "user_renewed_two_hour_request_at": "2026-11-26T13:11:22+08:00",
+  "current_active_window_start": "2026-11-26T13:11:22+08:00",
+  "current_planned_finish_not_before": "2026-11-26T15:11:22+08:00",
+  "interruption_note": "Earlier turn was explicitly interrupted during permission/context changes. Uninstrumented inactive interval is not counted as completed analysis.",
+  "M1_extension": "PASS",
+  "M1_report_sha256": "0db1d3b286cdccdbb6b9b0f8455c84cdae61cfa4bb3b74d3649d4e4994c17e1b",
+  "last_progress_at": "2026-11-26T14:25:00.690875+08:00",
+  "completed_experiments": [
+    "onset_local_v1",
+    "spectral_blocks_v2",
+    "counter_nested_v1",
+    "causal_coarse_v1",
+    "common_horizon_v1",
+    "clock_expanded_v2",
+    "featurebank93_v1",
+    "gas_offline_v1",
+    "blind_candidates_v1",
+    "fusion_fixed_v1",
+    "blind_oxygen_v1",
+    "saturation_budget_v1",
+    "runtime_optical93_v1"
+  ],
+  "final_integrated_M1": "PASS",
+  "numerical_notes": [
+    "clock_expanded_v1 had ConvergenceWarning; v2 resolved numerical convergence with max323/2000, choices unchanged",
+    "spectral low-rank remains a bounded unconverged diagnostic; not accepted for physical peak-height inference"
+  ],
+  "active_window_elapsed_seconds": 7236.895206,
+  "final_report_sha256": "0db1d3b286cdccdbb6b9b0f8455c84cdae61cfa4bb3b74d3649d4e4994c17e1b",
+  "final_glossary_sha256": "bc59cb505a2a1ce12ee91bab2a32bb43e61219dab9a296215bddaf55a2a46572",
+  "initial_M1_report_sha256": "6252ea6b4cebe781325b8b0a029ea14e277f49545b244391c897f61f05b82de3",
+  "completion_scope": "Two-hour analysis refinement, fixed developmental experiments, bounded QC and local deliverables; not full P2 or submission manuscript"
+}

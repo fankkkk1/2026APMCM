@@ -1,0 +1,2932 @@
+{
+  "status": "PASS",
+  "checked_groups": 100,
+  "groups": [
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02057",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 5.551115123125783e-17,
+        "volume_error": 6.938893903907228e-18
+      },
+      "windows": {
+        "10": {
+          "value": 89.08141756444128,
+          "difference": 0.0,
+          "windows": 635
+        },
+        "30": {
+          "value": 239.31997001647943,
+          "difference": 0.0,
+          "windows": 595
+        },
+        "60": {
+          "value": 445.0930191382369,
+          "difference": 0.0,
+          "windows": 535
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02057",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 4.440892098500626e-16,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 39.039932205911875,
+          "difference": 7.105427357601002e-15,
+          "windows": 635
+        },
+        "30": {
+          "value": 106.25996585959628,
+          "difference": 1.4210854715202004e-14,
+          "windows": 595
+        },
+        "60": {
+          "value": 208.65546627376685,
+          "difference": 5.684341886080802e-14,
+          "windows": 535
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02057",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.6653345369377348e-16,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 81.81738211520405,
+          "difference": 0.0,
+          "windows": 635
+        },
+        "30": {
+          "value": 222.50828410589526,
+          "difference": 2.842170943040401e-14,
+          "windows": 595
+        },
+        "60": {
+          "value": 420.4316032706129,
+          "difference": 0.0,
+          "windows": 535
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02057",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.6653345369377348e-16,
+        "volume_error": 1.3877787807814457e-16
+      },
+      "windows": {
+        "10": {
+          "value": 34.45333745916298,
+          "difference": 0.0,
+          "windows": 635
+        },
+        "30": {
+          "value": 88.99458017357199,
+          "difference": 1.4210854715202004e-14,
+          "windows": 595
+        },
+        "60": {
+          "value": 171.34547583474486,
+          "difference": 2.842170943040401e-14,
+          "windows": 535
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02058",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 55.061030426525136,
+          "difference": 7.105427357601002e-15,
+          "windows": 1203
+        },
+        "30": {
+          "value": 164.05459119430594,
+          "difference": 0.0,
+          "windows": 1163
+        },
+        "60": {
+          "value": 319.85243842577955,
+          "difference": 5.684341886080802e-14,
+          "windows": 1103
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02058",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 19.176161154926227,
+          "difference": 3.552713678800501e-15,
+          "windows": 1203
+        },
+        "30": {
+          "value": 56.91296276403567,
+          "difference": 0.0,
+          "windows": 1163
+        },
+        "60": {
+          "value": 111.23833800414882,
+          "difference": 2.842170943040401e-14,
+          "windows": 1103
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02058",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 2.0816681711721685e-17
+      },
+      "windows": {
+        "10": {
+          "value": 48.484980258024855,
+          "difference": 0.0,
+          "windows": 1203
+        },
+        "30": {
+          "value": 143.2219164313296,
+          "difference": 0.0,
+          "windows": 1163
+        },
+        "60": {
+          "value": 276.0209500637012,
+          "difference": 0.0,
+          "windows": 1103
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02058",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 21.65664157503631,
+          "difference": 0.0,
+          "windows": 1203
+        },
+        "30": {
+          "value": 64.91062612507298,
+          "difference": 0.0,
+          "windows": 1163
+        },
+        "60": {
+          "value": 128.96737342725592,
+          "difference": 0.0,
+          "windows": 1103
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02059",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 89.51504233415695,
+          "difference": 0.0,
+          "windows": 1415
+        },
+        "30": {
+          "value": 244.67902804630072,
+          "difference": 0.0,
+          "windows": 1375
+        },
+        "60": {
+          "value": 409.75288255739974,
+          "difference": 5.684341886080802e-14,
+          "windows": 1315
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02059",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 1.6653345369377348e-16,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 43.383997025038774,
+          "difference": 7.105427357601002e-15,
+          "windows": 1415
+        },
+        "30": {
+          "value": 117.70760174225254,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1375
+        },
+        "60": {
+          "value": 186.94812524877634,
+          "difference": 2.842170943040401e-14,
+          "windows": 1315
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02059",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 95.0339512444857,
+          "difference": 0.0,
+          "windows": 1415
+        },
+        "30": {
+          "value": 259.8965369775707,
+          "difference": 0.0,
+          "windows": 1375
+        },
+        "60": {
+          "value": 428.6651966790923,
+          "difference": 0.0,
+          "windows": 1315
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02059",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 42.882717972044276,
+          "difference": 7.105427357601002e-15,
+          "windows": 1415
+        },
+        "30": {
+          "value": 115.3120634933293,
+          "difference": 0.0,
+          "windows": 1375
+        },
+        "60": {
+          "value": 178.67005194508047,
+          "difference": 2.842170943040401e-14,
+          "windows": 1315
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02060",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 73.51728371633664,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1233
+        },
+        "30": {
+          "value": 219.24364311321426,
+          "difference": 2.842170943040401e-14,
+          "windows": 1193
+        },
+        "60": {
+          "value": 434.11323513823396,
+          "difference": 5.684341886080802e-14,
+          "windows": 1133
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02060",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 24.135859078984776,
+          "difference": 1.0658141036401503e-14,
+          "windows": 1233
+        },
+        "30": {
+          "value": 72.35643814093869,
+          "difference": 2.842170943040401e-14,
+          "windows": 1193
+        },
+        "60": {
+          "value": 143.69587569169286,
+          "difference": 2.842170943040401e-14,
+          "windows": 1133
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02060",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 6.852157730108388e-17
+      },
+      "windows": {
+        "10": {
+          "value": 61.24143374829626,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1233
+        },
+        "30": {
+          "value": 180.99220150563264,
+          "difference": 0.0,
+          "windows": 1193
+        },
+        "60": {
+          "value": 352.8351036658723,
+          "difference": 5.684341886080802e-14,
+          "windows": 1133
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02060",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 20.27228594850184,
+          "difference": 3.552713678800501e-15,
+          "windows": 1233
+        },
+        "30": {
+          "value": 60.37927465473159,
+          "difference": 0.0,
+          "windows": 1193
+        },
+        "60": {
+          "value": 117.10447894369119,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1133
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02107",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 4.0766001685454967e-17
+      },
+      "windows": {
+        "10": {
+          "value": 64.61818401994407,
+          "difference": 0.0,
+          "windows": 1319
+        },
+        "30": {
+          "value": 193.65557601350574,
+          "difference": 2.842170943040401e-14,
+          "windows": 1279
+        },
+        "60": {
+          "value": 383.2356375583801,
+          "difference": 5.684341886080802e-14,
+          "windows": 1219
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02107",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 9.540979117872439e-17
+      },
+      "windows": {
+        "10": {
+          "value": 21.709409310395905,
+          "difference": 0.0,
+          "windows": 1319
+        },
+        "30": {
+          "value": 65.05903799210343,
+          "difference": 0.0,
+          "windows": 1279
+        },
+        "60": {
+          "value": 128.8838360029381,
+          "difference": 0.0,
+          "windows": 1219
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02107",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 9.71445146547012e-17
+      },
+      "windows": {
+        "10": {
+          "value": 63.9096250688287,
+          "difference": 0.0,
+          "windows": 1319
+        },
+        "30": {
+          "value": 192.01276981273645,
+          "difference": 0.0,
+          "windows": 1279
+        },
+        "60": {
+          "value": 381.7065691337059,
+          "difference": 0.0,
+          "windows": 1219
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02107",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.6653345369377348e-16,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 22.731072690212166,
+          "difference": 3.552713678800501e-15,
+          "windows": 1319
+        },
+        "30": {
+          "value": 68.09738136945313,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1279
+        },
+        "60": {
+          "value": 134.62691476368855,
+          "difference": 0.0,
+          "windows": 1219
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02108",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 75.84597735812706,
+          "difference": 0.0,
+          "windows": 1321
+        },
+        "30": {
+          "value": 228.76138269539027,
+          "difference": 2.842170943040401e-14,
+          "windows": 1281
+        },
+        "60": {
+          "value": 460.42269766297625,
+          "difference": 0.0,
+          "windows": 1221
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02108",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 9.71445146547012e-17
+      },
+      "windows": {
+        "10": {
+          "value": 18.6136298031349,
+          "difference": 7.105427357601002e-15,
+          "windows": 1321
+        },
+        "30": {
+          "value": 55.488753552877355,
+          "difference": 7.105427357601002e-15,
+          "windows": 1281
+        },
+        "60": {
+          "value": 108.8084237690309,
+          "difference": 2.842170943040401e-14,
+          "windows": 1221
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02108",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 86.87847698170681,
+          "difference": 0.0,
+          "windows": 1321
+        },
+        "30": {
+          "value": 261.98872463257953,
+          "difference": 0.0,
+          "windows": 1281
+        },
+        "60": {
+          "value": 527.6489108586139,
+          "difference": 0.0,
+          "windows": 1221
+        }
+      }
+    },
+    {
+      "protocol": "6B>6C",
+      "heat": "6C02108",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 0.0,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 17.68448428987804,
+          "difference": 3.552713678800501e-15,
+          "windows": 1321
+        },
+        "30": {
+          "value": 52.632463500595236,
+          "difference": 7.105427357601002e-15,
+          "windows": 1281
+        },
+        "60": {
+          "value": 102.94709447299488,
+          "difference": 0.0,
+          "windows": 1221
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03205",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 0.0
+      },
+      "windows": {
+        "10": {
+          "value": 97.25247457383485,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1339
+        },
+        "30": {
+          "value": 288.42110586391095,
+          "difference": 5.684341886080802e-14,
+          "windows": 1299
+        },
+        "60": {
+          "value": 577.8637099762849,
+          "difference": 2.2737367544323206e-13,
+          "windows": 1239
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03205",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 5.898059818321144e-17
+      },
+      "windows": {
+        "10": {
+          "value": 24.38300378566337,
+          "difference": 0.0,
+          "windows": 1339
+        },
+        "30": {
+          "value": 71.0801771866218,
+          "difference": 0.0,
+          "windows": 1299
+        },
+        "60": {
+          "value": 136.50087917296523,
+          "difference": 0.0,
+          "windows": 1239
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03205",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 107.84462727420825,
+          "difference": 2.842170943040401e-14,
+          "windows": 1339
+        },
+        "30": {
+          "value": 320.5820468845758,
+          "difference": 5.684341886080802e-14,
+          "windows": 1299
+        },
+        "60": {
+          "value": 643.6851768755575,
+          "difference": 1.1368683772161603e-13,
+          "windows": 1239
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03205",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 28.67483621172984,
+          "difference": 0.0,
+          "windows": 1339
+        },
+        "30": {
+          "value": 84.51891649690515,
+          "difference": 0.0,
+          "windows": 1299
+        },
+        "60": {
+          "value": 165.44433651196036,
+          "difference": 0.0,
+          "windows": 1239
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03206",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.249000902703301e-16
+      },
+      "windows": {
+        "10": {
+          "value": 65.38194829552636,
+          "difference": 0.0,
+          "windows": 1171
+        },
+        "30": {
+          "value": 195.58283585463417,
+          "difference": 2.842170943040401e-14,
+          "windows": 1131
+        },
+        "60": {
+          "value": 387.21135395751065,
+          "difference": 0.0,
+          "windows": 1071
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03206",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 29.51021569832225,
+          "difference": 7.105427357601002e-15,
+          "windows": 1171
+        },
+        "30": {
+          "value": 88.27823503178782,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1131
+        },
+        "60": {
+          "value": 172.6178052656611,
+          "difference": 2.842170943040401e-14,
+          "windows": 1071
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03206",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 2.0816681711721685e-17
+      },
+      "windows": {
+        "10": {
+          "value": 65.52262239490891,
+          "difference": 0.0,
+          "windows": 1171
+        },
+        "30": {
+          "value": 196.23510303528332,
+          "difference": 0.0,
+          "windows": 1131
+        },
+        "60": {
+          "value": 389.4725925519986,
+          "difference": 0.0,
+          "windows": 1071
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03206",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 2.220446049250313e-16,
+        "volume_error": 0.0
+      },
+      "windows": {
+        "10": {
+          "value": 27.06564538470733,
+          "difference": 0.0,
+          "windows": 1171
+        },
+        "30": {
+          "value": 80.71871829534878,
+          "difference": 0.0,
+          "windows": 1131
+        },
+        "60": {
+          "value": 155.92132750989677,
+          "difference": 0.0,
+          "windows": 1071
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03270",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 81.2562481355198,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1273
+        },
+        "30": {
+          "value": 238.898972383673,
+          "difference": 2.842170943040401e-14,
+          "windows": 1233
+        },
+        "60": {
+          "value": 454.8640561084109,
+          "difference": 1.7053025658242404e-13,
+          "windows": 1173
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03270",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 2.220446049250313e-16,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 28.793392323391984,
+          "difference": 1.0658141036401503e-14,
+          "windows": 1273
+        },
+        "30": {
+          "value": 85.2442807370436,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1233
+        },
+        "60": {
+          "value": 163.47628250680924,
+          "difference": 5.684341886080802e-14,
+          "windows": 1173
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03270",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 89.45904795892714,
+          "difference": 0.0,
+          "windows": 1273
+        },
+        "30": {
+          "value": 263.92521250272483,
+          "difference": 0.0,
+          "windows": 1233
+        },
+        "60": {
+          "value": 507.9435910671317,
+          "difference": 0.0,
+          "windows": 1173
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03270",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 7.632783294297951e-17
+      },
+      "windows": {
+        "10": {
+          "value": 23.193532576007097,
+          "difference": 0.0,
+          "windows": 1273
+        },
+        "30": {
+          "value": 67.92391455608893,
+          "difference": 0.0,
+          "windows": 1233
+        },
+        "60": {
+          "value": 127.61393897782601,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1173
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03271",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 65.95527845324136,
+          "difference": 0.0,
+          "windows": 1280
+        },
+        "30": {
+          "value": 198.17110524448302,
+          "difference": 2.842170943040401e-14,
+          "windows": 1240
+        },
+        "60": {
+          "value": 393.48870890806074,
+          "difference": 5.684341886080802e-14,
+          "windows": 1180
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03271",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 27.526631281071765,
+          "difference": 0.0,
+          "windows": 1280
+        },
+        "30": {
+          "value": 82.59909969355155,
+          "difference": 0.0,
+          "windows": 1240
+        },
+        "60": {
+          "value": 165.94200252061742,
+          "difference": 0.0,
+          "windows": 1180
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03271",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 6.938893903907228e-18
+      },
+      "windows": {
+        "10": {
+          "value": 64.61988935319488,
+          "difference": 0.0,
+          "windows": 1280
+        },
+        "30": {
+          "value": 194.30428328664718,
+          "difference": 2.842170943040401e-14,
+          "windows": 1240
+        },
+        "60": {
+          "value": 385.72296286866015,
+          "difference": 0.0,
+          "windows": 1180
+        }
+      }
+    },
+    {
+      "protocol": "6C>6B",
+      "heat": "6B03271",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 23.19244513502066,
+          "difference": 0.0,
+          "windows": 1280
+        },
+        "30": {
+          "value": 68.97858447891356,
+          "difference": 0.0,
+          "windows": 1240
+        },
+        "60": {
+          "value": 137.0480018535774,
+          "difference": 2.842170943040401e-14,
+          "windows": 1180
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03205",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 0.0
+      },
+      "windows": {
+        "10": {
+          "value": 102.24510721525786,
+          "difference": 0.0,
+          "windows": 1459
+        },
+        "30": {
+          "value": 302.44200513825996,
+          "difference": 5.684341886080802e-14,
+          "windows": 1419
+        },
+        "60": {
+          "value": 603.8332716864937,
+          "difference": 0.0,
+          "windows": 1359
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03205",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 6.245004513516506e-17
+      },
+      "windows": {
+        "10": {
+          "value": 26.079896005034684,
+          "difference": 3.552713678800501e-15,
+          "windows": 1459
+        },
+        "30": {
+          "value": 76.2634881014513,
+          "difference": 0.0,
+          "windows": 1419
+        },
+        "60": {
+          "value": 147.98620020322664,
+          "difference": 0.0,
+          "windows": 1359
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03205",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 103.34419989777959,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1459
+        },
+        "30": {
+          "value": 305.57673482122345,
+          "difference": 0.0,
+          "windows": 1419
+        },
+        "60": {
+          "value": 610.0847494010013,
+          "difference": 1.1368683772161603e-13,
+          "windows": 1359
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03205",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 30.098677112198427,
+          "difference": 3.552713678800501e-15,
+          "windows": 1459
+        },
+        "30": {
+          "value": 89.05903055185607,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1419
+        },
+        "60": {
+          "value": 175.10639534651037,
+          "difference": 0.0,
+          "windows": 1359
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03205",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 106.56988887536068,
+          "difference": 0.0,
+          "windows": 1459
+        },
+        "30": {
+          "value": 315.7895957971137,
+          "difference": 0.0,
+          "windows": 1419
+        },
+        "60": {
+          "value": 630.4007312002351,
+          "difference": 0.0,
+          "windows": 1359
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03205",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 7.632783294297951e-17
+      },
+      "windows": {
+        "10": {
+          "value": 25.387224724591697,
+          "difference": 0.0,
+          "windows": 1459
+        },
+        "30": {
+          "value": 73.39153442087743,
+          "difference": 0.0,
+          "windows": 1419
+        },
+        "60": {
+          "value": 139.4069262762289,
+          "difference": 2.842170943040401e-14,
+          "windows": 1359
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03206",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 51.137954794762884,
+          "difference": 7.105427357601002e-15,
+          "windows": 1291
+        },
+        "30": {
+          "value": 151.85243946398623,
+          "difference": 0.0,
+          "windows": 1251
+        },
+        "60": {
+          "value": 296.96041009532513,
+          "difference": 5.684341886080802e-14,
+          "windows": 1191
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03206",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 22.867536330958757,
+          "difference": 3.552713678800501e-15,
+          "windows": 1291
+        },
+        "30": {
+          "value": 68.15985105464254,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1251
+        },
+        "60": {
+          "value": 133.1943367924373,
+          "difference": 2.842170943040401e-14,
+          "windows": 1191
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03206",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 55.24107403211096,
+          "difference": 0.0,
+          "windows": 1291
+        },
+        "30": {
+          "value": 164.97845672004294,
+          "difference": 2.842170943040401e-14,
+          "windows": 1251
+        },
+        "60": {
+          "value": 325.3941842554136,
+          "difference": 0.0,
+          "windows": 1191
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03206",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 9.71445146547012e-17
+      },
+      "windows": {
+        "10": {
+          "value": 23.19502305322535,
+          "difference": 0.0,
+          "windows": 1291
+        },
+        "30": {
+          "value": 69.07569402533235,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1251
+        },
+        "60": {
+          "value": 134.27103771960583,
+          "difference": 0.0,
+          "windows": 1191
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03206",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 53.105532836866274,
+          "difference": 0.0,
+          "windows": 1291
+        },
+        "30": {
+          "value": 156.03617049129613,
+          "difference": 0.0,
+          "windows": 1251
+        },
+        "60": {
+          "value": 302.54781555036686,
+          "difference": 0.0,
+          "windows": 1191
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03206",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 24.010052863595813,
+          "difference": 3.552713678800501e-15,
+          "windows": 1291
+        },
+        "30": {
+          "value": 71.36898662492108,
+          "difference": 0.0,
+          "windows": 1251
+        },
+        "60": {
+          "value": 139.3936092817444,
+          "difference": 0.0,
+          "windows": 1191
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03270",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 79.83796563702366,
+          "difference": 0.0,
+          "windows": 1393
+        },
+        "30": {
+          "value": 235.0368521665274,
+          "difference": 0.0,
+          "windows": 1353
+        },
+        "60": {
+          "value": 447.1702827210529,
+          "difference": 0.0,
+          "windows": 1293
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03270",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 2.6454533008646308e-17
+      },
+      "windows": {
+        "10": {
+          "value": 20.18637673865862,
+          "difference": 0.0,
+          "windows": 1393
+        },
+        "30": {
+          "value": 57.78386415788434,
+          "difference": 7.105427357601002e-15,
+          "windows": 1353
+        },
+        "60": {
+          "value": 102.70287856710776,
+          "difference": 0.0,
+          "windows": 1293
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03270",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 77.19694109410192,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1393
+        },
+        "30": {
+          "value": 225.98568665785473,
+          "difference": 8.526512829121202e-14,
+          "windows": 1353
+        },
+        "60": {
+          "value": 426.6400462414827,
+          "difference": 5.684341886080802e-14,
+          "windows": 1293
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03270",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 9.020562075079397e-17
+      },
+      "windows": {
+        "10": {
+          "value": 20.819678813073438,
+          "difference": 3.552713678800501e-15,
+          "windows": 1393
+        },
+        "30": {
+          "value": 60.22811157399706,
+          "difference": 0.0,
+          "windows": 1353
+        },
+        "60": {
+          "value": 110.84065543125226,
+          "difference": 0.0,
+          "windows": 1293
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03270",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 85.94701981315734,
+          "difference": 0.0,
+          "windows": 1393
+        },
+        "30": {
+          "value": 254.6884947389776,
+          "difference": 0.0,
+          "windows": 1353
+        },
+        "60": {
+          "value": 489.2385783003308,
+          "difference": 0.0,
+          "windows": 1293
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03270",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 7.28583859910259e-17
+      },
+      "windows": {
+        "10": {
+          "value": 20.683589095780384,
+          "difference": 0.0,
+          "windows": 1393
+        },
+        "30": {
+          "value": 58.73144258094233,
+          "difference": 0.0,
+          "windows": 1353
+        },
+        "60": {
+          "value": 101.79012594287929,
+          "difference": 0.0,
+          "windows": 1293
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03271",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 54.365491755224255,
+          "difference": 0.0,
+          "windows": 1400
+        },
+        "30": {
+          "value": 161.95289241670733,
+          "difference": 0.0,
+          "windows": 1360
+        },
+        "60": {
+          "value": 319.4578242981497,
+          "difference": 0.0,
+          "windows": 1300
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03271",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 15.642359113207037,
+          "difference": 1.7763568394002505e-15,
+          "windows": 1400
+        },
+        "30": {
+          "value": 45.422410947773756,
+          "difference": 7.105427357601002e-15,
+          "windows": 1360
+        },
+        "60": {
+          "value": 86.7420756587468,
+          "difference": 0.0,
+          "windows": 1300
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03271",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 56.94805437904708,
+          "difference": 0.0,
+          "windows": 1400
+        },
+        "30": {
+          "value": 170.79451907019714,
+          "difference": 2.842170943040401e-14,
+          "windows": 1360
+        },
+        "60": {
+          "value": 338.777134956087,
+          "difference": 0.0,
+          "windows": 1300
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03271",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 19.383609686180453,
+          "difference": 3.552713678800501e-15,
+          "windows": 1400
+        },
+        "30": {
+          "value": 57.018817331591364,
+          "difference": 7.105427357601002e-15,
+          "windows": 1360
+        },
+        "60": {
+          "value": 111.89210397279705,
+          "difference": 0.0,
+          "windows": 1300
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03271",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 57.68108658448476,
+          "difference": 0.0,
+          "windows": 1400
+        },
+        "30": {
+          "value": 168.76488288688194,
+          "difference": 0.0,
+          "windows": 1360
+        },
+        "60": {
+          "value": 327.09142362763447,
+          "difference": 0.0,
+          "windows": 1300
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6B03271",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 14.802824361945436,
+          "difference": 0.0,
+          "windows": 1400
+        },
+        "30": {
+          "value": 42.29934567514387,
+          "difference": 0.0,
+          "windows": 1360
+        },
+        "60": {
+          "value": 78.18522100337324,
+          "difference": 0.0,
+          "windows": 1300
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02057",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 3.469446951953614e-17
+      },
+      "windows": {
+        "10": {
+          "value": 49.18378290014761,
+          "difference": 7.105427357601002e-15,
+          "windows": 755
+        },
+        "30": {
+          "value": 124.5828864944696,
+          "difference": 0.0,
+          "windows": 715
+        },
+        "60": {
+          "value": 235.70734322945168,
+          "difference": 0.0,
+          "windows": 655
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02057",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 1.1102230246251565e-16
+      },
+      "windows": {
+        "10": {
+          "value": 25.30853034186488,
+          "difference": 0.0,
+          "windows": 755
+        },
+        "30": {
+          "value": 69.94634578697854,
+          "difference": 1.4210854715202004e-14,
+          "windows": 715
+        },
+        "60": {
+          "value": 139.99894270478825,
+          "difference": 0.0,
+          "windows": 655
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02057",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.1102230246251565e-16
+      },
+      "windows": {
+        "10": {
+          "value": 53.2679234542062,
+          "difference": 1.4210854715202004e-14,
+          "windows": 755
+        },
+        "30": {
+          "value": 147.28647548275546,
+          "difference": 2.842170943040401e-14,
+          "windows": 715
+        },
+        "60": {
+          "value": 280.45202446268735,
+          "difference": 1.1368683772161603e-13,
+          "windows": 655
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02057",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 25.542328252933462,
+          "difference": 3.552713678800501e-15,
+          "windows": 755
+        },
+        "30": {
+          "value": 72.12116618110124,
+          "difference": 1.4210854715202004e-14,
+          "windows": 715
+        },
+        "60": {
+          "value": 143.01353584569222,
+          "difference": 0.0,
+          "windows": 655
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02057",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 42.74930933913727,
+          "difference": 0.0,
+          "windows": 755
+        },
+        "30": {
+          "value": 116.99732674625226,
+          "difference": 0.0,
+          "windows": 715
+        },
+        "60": {
+          "value": 217.55981884785902,
+          "difference": 2.842170943040401e-14,
+          "windows": 655
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02057",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 25.960252215150994,
+          "difference": 0.0,
+          "windows": 755
+        },
+        "30": {
+          "value": 66.50628896225678,
+          "difference": 0.0,
+          "windows": 715
+        },
+        "60": {
+          "value": 131.44392270838003,
+          "difference": 0.0,
+          "windows": 655
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02058",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 1.0408340855860843e-16
+      },
+      "windows": {
+        "10": {
+          "value": 38.17008096652009,
+          "difference": 7.105427357601002e-15,
+          "windows": 1323
+        },
+        "30": {
+          "value": 112.77231306264902,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1283
+        },
+        "60": {
+          "value": 217.79213553214004,
+          "difference": 0.0,
+          "windows": 1223
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02058",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 0.0,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 12.475730933809395,
+          "difference": 3.552713678800501e-15,
+          "windows": 1323
+        },
+        "30": {
+          "value": 35.90566853791337,
+          "difference": 7.105427357601002e-15,
+          "windows": 1283
+        },
+        "60": {
+          "value": 64.6594673930079,
+          "difference": 0.0,
+          "windows": 1223
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02058",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 27.072937869860898,
+          "difference": 7.105427357601002e-15,
+          "windows": 1323
+        },
+        "30": {
+          "value": 78.43876000275567,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1283
+        },
+        "60": {
+          "value": 146.02378682730938,
+          "difference": 5.684341886080802e-14,
+          "windows": 1223
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02058",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 17.142128584391802,
+          "difference": 3.552713678800501e-15,
+          "windows": 1323
+        },
+        "30": {
+          "value": 51.557447717673774,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1283
+        },
+        "60": {
+          "value": 102.99219573478554,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1223
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02058",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 57.15148422841888,
+          "difference": 0.0,
+          "windows": 1323
+        },
+        "30": {
+          "value": 170.05385655102452,
+          "difference": 0.0,
+          "windows": 1283
+        },
+        "60": {
+          "value": 334.4523185200177,
+          "difference": 0.0,
+          "windows": 1223
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02058",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 9.540979117872439e-17
+      },
+      "windows": {
+        "10": {
+          "value": 18.685709807203853,
+          "difference": 0.0,
+          "windows": 1323
+        },
+        "30": {
+          "value": 53.73022271893305,
+          "difference": 0.0,
+          "windows": 1283
+        },
+        "60": {
+          "value": 97.98134934163075,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1223
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02059",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 0.0,
+        "volume_error": 0.0
+      },
+      "windows": {
+        "10": {
+          "value": 57.092042784983505,
+          "difference": 7.105427357601002e-15,
+          "windows": 1535
+        },
+        "30": {
+          "value": 152.8929005670566,
+          "difference": 0.0,
+          "windows": 1495
+        },
+        "60": {
+          "value": 234.61279816253358,
+          "difference": 2.842170943040401e-14,
+          "windows": 1435
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02059",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 27.033779638758375,
+          "difference": 3.552713678800501e-15,
+          "windows": 1535
+        },
+        "30": {
+          "value": 73.91722418831722,
+          "difference": 0.0,
+          "windows": 1495
+        },
+        "60": {
+          "value": 117.83682789457765,
+          "difference": 2.842170943040401e-14,
+          "windows": 1435
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02059",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 67.03977871490692,
+          "difference": 4.263256414560601e-14,
+          "windows": 1535
+        },
+        "30": {
+          "value": 181.03379386926338,
+          "difference": 5.684341886080802e-14,
+          "windows": 1495
+        },
+        "60": {
+          "value": 281.4901205675699,
+          "difference": 1.7053025658242404e-13,
+          "windows": 1435
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02059",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 27.2895435697471,
+          "difference": 0.0,
+          "windows": 1535
+        },
+        "30": {
+          "value": 74.15133278538778,
+          "difference": 0.0,
+          "windows": 1495
+        },
+        "60": {
+          "value": 116.75448466441682,
+          "difference": 2.842170943040401e-14,
+          "windows": 1435
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02059",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 8.881784197001252e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 2.0816681711721685e-17
+      },
+      "windows": {
+        "10": {
+          "value": 63.86534871620742,
+          "difference": 0.0,
+          "windows": 1535
+        },
+        "30": {
+          "value": 169.53446193505283,
+          "difference": 0.0,
+          "windows": 1495
+        },
+        "60": {
+          "value": 267.0630064399175,
+          "difference": 0.0,
+          "windows": 1435
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02059",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 31.463624747265587,
+          "difference": 0.0,
+          "windows": 1535
+        },
+        "30": {
+          "value": 85.32389266951981,
+          "difference": 0.0,
+          "windows": 1495
+        },
+        "60": {
+          "value": 134.57173262059231,
+          "difference": 0.0,
+          "windows": 1435
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02060",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 39.196597721829875,
+          "difference": 7.105427357601002e-15,
+          "windows": 1353
+        },
+        "30": {
+          "value": 115.3880480640875,
+          "difference": 0.0,
+          "windows": 1313
+        },
+        "60": {
+          "value": 226.42904980239518,
+          "difference": 2.842170943040401e-14,
+          "windows": 1253
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02060",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 10.987727014768703,
+          "difference": 0.0,
+          "windows": 1353
+        },
+        "30": {
+          "value": 32.02730838569323,
+          "difference": 7.105427357601002e-15,
+          "windows": 1313
+        },
+        "60": {
+          "value": 60.53231053815266,
+          "difference": 2.1316282072803006e-14,
+          "windows": 1253
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02060",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 2.220446049250313e-16,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 42.46716561415181,
+          "difference": 7.105427357601002e-15,
+          "windows": 1353
+        },
+        "30": {
+          "value": 125.1187172680485,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1313
+        },
+        "60": {
+          "value": 243.07843763139,
+          "difference": 0.0,
+          "windows": 1253
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02060",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 7.632783294297951e-17
+      },
+      "windows": {
+        "10": {
+          "value": 12.917610304988795,
+          "difference": 1.7763568394002505e-15,
+          "windows": 1353
+        },
+        "30": {
+          "value": 38.24054900684063,
+          "difference": 0.0,
+          "windows": 1313
+        },
+        "60": {
+          "value": 73.57628783634365,
+          "difference": 0.0,
+          "windows": 1253
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02060",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 6.938893903907228e-17
+      },
+      "windows": {
+        "10": {
+          "value": 43.1580528667093,
+          "difference": 0.0,
+          "windows": 1353
+        },
+        "30": {
+          "value": 126.89437059142575,
+          "difference": 0.0,
+          "windows": 1313
+        },
+        "60": {
+          "value": 249.38055342467138,
+          "difference": 2.842170943040401e-14,
+          "windows": 1253
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02060",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 13.755559407860972,
+          "difference": 3.552713678800501e-15,
+          "windows": 1353
+        },
+        "30": {
+          "value": 40.49890952027736,
+          "difference": 7.105427357601002e-15,
+          "windows": 1313
+        },
+        "60": {
+          "value": 78.67920635938516,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1253
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02107",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 5.551115123125783e-17
+      },
+      "windows": {
+        "10": {
+          "value": 31.961923230909722,
+          "difference": 3.552713678800501e-15,
+          "windows": 1439
+        },
+        "30": {
+          "value": 94.54503790556322,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1399
+        },
+        "60": {
+          "value": 184.08295463995992,
+          "difference": 0.0,
+          "windows": 1339
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02107",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 18.849095423,
+          "difference": 3.552713678800501e-15,
+          "windows": 1439
+        },
+        "30": {
+          "value": 55.67991824887614,
+          "difference": 2.1316282072803006e-14,
+          "windows": 1399
+        },
+        "60": {
+          "value": 109.80800678077357,
+          "difference": 2.842170943040401e-14,
+          "windows": 1339
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02107",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 3.469446951953614e-17
+      },
+      "windows": {
+        "10": {
+          "value": 39.71998922783894,
+          "difference": 0.0,
+          "windows": 1439
+        },
+        "30": {
+          "value": 118.60377560341296,
+          "difference": 0.0,
+          "windows": 1399
+        },
+        "60": {
+          "value": 232.45610417249222,
+          "difference": 2.842170943040401e-14,
+          "windows": 1339
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02107",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 20.732332197679188,
+          "difference": 3.552713678800501e-15,
+          "windows": 1439
+        },
+        "30": {
+          "value": 61.95591436641103,
+          "difference": 0.0,
+          "windows": 1399
+        },
+        "60": {
+          "value": 122.89900522794117,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1339
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02107",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 32.859580659566426,
+          "difference": 0.0,
+          "windows": 1439
+        },
+        "30": {
+          "value": 94.75059528779454,
+          "difference": 0.0,
+          "windows": 1399
+        },
+        "60": {
+          "value": 182.1066065700226,
+          "difference": 0.0,
+          "windows": 1339
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02107",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 2.220446049250313e-16,
+        "r2": 0.0,
+        "volume_error": 4.163336342344337e-17
+      },
+      "windows": {
+        "10": {
+          "value": 17.198626666570238,
+          "difference": 3.552713678800501e-15,
+          "windows": 1439
+        },
+        "30": {
+          "value": 50.515318942487134,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1399
+        },
+        "60": {
+          "value": 98.97933753485344,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1339
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02108",
+      "model": "fusion",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 2.7755575615628914e-17
+      },
+      "windows": {
+        "10": {
+          "value": 56.3851813139675,
+          "difference": 0.0,
+          "windows": 1441
+        },
+        "30": {
+          "value": 162.02808024885124,
+          "difference": 0.0,
+          "windows": 1401
+        },
+        "60": {
+          "value": 318.61011635773485,
+          "difference": 0.0,
+          "windows": 1341
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02108",
+      "model": "fusion",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 6.245004513516506e-17
+      },
+      "windows": {
+        "10": {
+          "value": 14.221389297825029,
+          "difference": 3.552713678800501e-15,
+          "windows": 1441
+        },
+        "30": {
+          "value": 36.762197917657474,
+          "difference": 7.105427357601002e-15,
+          "windows": 1401
+        },
+        "60": {
+          "value": 67.73674098938966,
+          "difference": 1.4210854715202004e-14,
+          "windows": 1341
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02108",
+      "model": "process",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 72.08499867070343,
+          "difference": 0.0,
+          "windows": 1441
+        },
+        "30": {
+          "value": 209.7344390834876,
+          "difference": 0.0,
+          "windows": 1401
+        },
+        "60": {
+          "value": 415.6901875632964,
+          "difference": 0.0,
+          "windows": 1341
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02108",
+      "model": "process",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 4.440892098500626e-16,
+        "r2": 1.1102230246251565e-16,
+        "volume_error": 6.938893903907228e-18
+      },
+      "windows": {
+        "10": {
+          "value": 17.356890909959898,
+          "difference": 0.0,
+          "windows": 1441
+        },
+        "30": {
+          "value": 47.10116044105364,
+          "difference": 0.0,
+          "windows": 1401
+        },
+        "60": {
+          "value": 91.12566430095607,
+          "difference": 0.0,
+          "windows": 1341
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02108",
+      "model": "v1_selected",
+      "gas": "CO",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 8.326672684688674e-17
+      },
+      "windows": {
+        "10": {
+          "value": 53.99856797526892,
+          "difference": 0.0,
+          "windows": 1441
+        },
+        "30": {
+          "value": 143.77954214465547,
+          "difference": 2.842170943040401e-14,
+          "windows": 1401
+        },
+        "60": {
+          "value": 275.25808232553356,
+          "difference": 5.684341886080802e-14,
+          "windows": 1341
+        }
+      }
+    },
+    {
+      "protocol": "full",
+      "heat": "6C02108",
+      "model": "v1_selected",
+      "gas": "CO2",
+      "raw_target_max_difference": 0.0,
+      "metric_differences": {
+        "rmse": 0.0,
+        "r2": 0.0,
+        "volume_error": 1.3877787807814457e-17
+      },
+      "windows": {
+        "10": {
+          "value": 17.260494869323043,
+          "difference": 0.0,
+          "windows": 1441
+        },
+        "30": {
+          "value": 38.230028174802825,
+          "difference": 0.0,
+          "windows": 1401
+        },
+        "60": {
+          "value": 65.32397047588576,
+          "difference": 0.0,
+          "windows": 1341
+        }
+      }
+    }
+  ],
+  "influence": [
+    {
+      "gas": "CO2",
+      "metric": "point_rmse",
+      "unit": "m3/s",
+      "mean": -0.19048329748298665,
+      "median": -0.16797894489987752,
+      "improving": 9,
+      "n": 10,
+      "frozen_OOF_mean_without_one_heat_min": -0.22209670192328032,
+      "frozen_OOF_mean_without_one_heat_max": -0.16205183355212754,
+      "interpretation": "Descriptive influence of already frozen OOF errors; not refitting, a new validation split, significance test or confidence interval."
+    },
+    {
+      "gas": "CO",
+      "metric": "point_rmse",
+      "unit": "m3/s",
+      "mean": -0.2767056509158075,
+      "median": -0.2416831583667165,
+      "improving": 7,
+      "n": 10,
+      "frozen_OOF_mean_without_one_heat_min": -0.42913985077379496,
+      "frozen_OOF_mean_without_one_heat_max": -0.134338983192424,
+      "interpretation": "Descriptive influence of already frozen OOF errors; not refitting, a new validation split, significance test or confidence interval."
+    }
+  ]
+}

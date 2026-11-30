@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "scope": "Record omissions only; data and exports unchanged",
+  "script_sha256": "9893e801a2f80f84b60ec4c64be9d86787b5ba25654a481364b49f1443131ce8",
+  "semantic_receipt": {
+    "path": "competition/logs/repro/b_full10_20261126/qa/P2_flow_semantics.json",
+    "sha256": "a703a3f6b3f7e26434d52e4269ab7f02c1c73ae9051185bf2727c64d80d3d2a5"
+  },
+  "preparation_replay": {
+    "path": "competition/logs/repro/b_full10_20261126/qa/base_preparation_replay.json",
+    "sha256": "2544628acd5bb277c1a0c9b8510cada73719fa4b47e165585cd7a632707c34ee"
+  },
+  "records": [
+    {
+      "path": "competition/logs/repro/B10_flow_q1_model.json",
+      "sha256": "2c1ce1783f7c6ba32303c7774d11769ee4d14be9bbaeff55aa9f9eb5c3cd2a1c"
+    },
+    {
+      "path": "competition/logs/repro/B10_flow_q2_model.json",
+      "sha256": "704991671e2d3eed269034c32263b3727b6e1032b75ba2eabcebef9cb3524ad1"
+    },
+    {
+      "path": "competition/logs/repro/B10_flow_q3_model.json",
+      "sha256": "06abf4fc0a3f021685ffc789782831f9fc960d1afb41512125be4745ab6b33b5"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q1_surfaces_1.json",
+      "sha256": "27f6a974785dde2c09c04e8a026d2e020f8ec2e41dbdd55cbd2af19d95259478"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q1_surfaces_2.json",
+      "sha256": "3b21e3122e38f896c80ed9c4ab6425f9b4e9a8d6accafbf4449f5129658fc37c"
+    },
+    {
+      "path": "competition/logs/repro/B10_process_q1_repair.json",
+      "sha256": "5e6d0e187a096c30d60330cf54b6330c7d86dd2b019305c56f749842911ece94"
+    },
+    {
+      "path": "competition/logs/repro/B10_process_q2_delay.json",
+      "sha256": "990eec312a0caf45d435e6697dfefd3de8c03a2929be3bf01cfef2469db9a6c8"
+    },
+    {
+      "path": "competition/logs/repro/B10_raw_q1_native.json",
+      "sha256": "c6d913db635f66e57ad1d44b4fb83424b5c2abcacc433cd63b38f43d91a2e201"
+    },
+    {
+      "path": "competition/logs/repro/B10_raw_q2_signals.json",
+      "sha256": "9e9093a6565007ac2cd0779ff84d1e6157b0bb46eb6bc318aaada6756910d743"
+    },
+    {
+      "path": "competition/logs/repro/B10_raw_q3_domains.json",
+      "sha256": "c39a094b6645a3441db7b4da4a7c41ac911c85fa08e925a01ace2ba643f8dc3f"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q1_blocks.json",
+      "sha256": "a6d2033b3df731fa51458af9a291efee1d040ecb76a15da4b6095c8d53881300"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_relations.json",
+      "sha256": "38cad431f48ba722786bc647f09aa36453ea8f52edca1ebd116f771de231493b"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6B03205.json",
+      "sha256": "913cf2148c9be28eade676e73f1b0f356b17207ab943830b48c7c82a30d55bf1"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6B03206.json",
+      "sha256": "2e933748db88cb09bd7ae6190dcce0173d6b68788e7f8aeffce1940bfa5a7427"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6B03270.json",
+      "sha256": "6321eee771c25a05dda2dbda8f99baeb5a923ef0e1047f2670fa5e224ef5b456"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6B03271.json",
+      "sha256": "02945dd8683547184b84f55c4212694c85279104caab1b9c6f718a3d3b9717b0"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6C02057.json",
+      "sha256": "4a5247d2fbea4bc45a8be9f653d16afc1333285252d11de66200947fa4e90372"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6C02058.json",
+      "sha256": "40caee768a36e7413669298c68af27798dc34d7fb8fcc8a4b2cff6a251d9c89f"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6C02059.json",
+      "sha256": "8bb98668315ca2bc5dd318f1703bd6c3ecaea6525f12911730a62fa00939374e"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6C02060.json",
+      "sha256": "de63e302bffb71b727118ef57603bc6cc4c3dcb338c79aae3ac20bc787f01b7d"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6C02107.json",
+      "sha256": "a963247f1458e512a55a72217285c2d6086e15e18e68116c77fb8886afe54e09"
+    },
+    {
+      "path": "competition/logs/repro/B10_result_q2_six_6C02108.json",
+      "sha256": "6ddf2ceb70fd3d06093c6d2a0a13bcd24704da411ec6032153078176148d9acc"
+    }
+  ],
+  "inherited_format_checks": [
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.png",
+        "sha256": "70efc992f2a0eb8a33dd54dbba5e33aaa4e665d8920577b5677838ef274145a2"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_1.png",
+        "sha256": "70efc992f2a0eb8a33dd54dbba5e33aaa4e665d8920577b5677838ef274145a2"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.svg",
+        "sha256": "894ed3a41c229be17305d5fc04a464d4a933fe16e49a1965dfb418b046256439"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_1.svg",
+        "sha256": "894ed3a41c229be17305d5fc04a464d4a933fe16e49a1965dfb418b046256439"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.pdf",
+        "sha256": "c78e9980f9f48b9b7d950f349549e2a51d512ab812c03cc65537581c19daa6e8"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_1.pdf",
+        "sha256": "c78e9980f9f48b9b7d950f349549e2a51d512ab812c03cc65537581c19daa6e8"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_1.fig",
+        "sha256": "590feb5b5fd5e97879c12045d313ef02b75bb1341197ab2630e5e0e32fadffed"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_1.fig",
+        "sha256": "590feb5b5fd5e97879c12045d313ef02b75bb1341197ab2630e5e0e32fadffed"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_2.png",
+        "sha256": "4d7be2412afcd097ad22ab19adf0ef81c3c3b364c1b77d1502be444f6983d103"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_2.png",
+        "sha256": "4d7be2412afcd097ad22ab19adf0ef81c3c3b364c1b77d1502be444f6983d103"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_2.svg",
+        "sha256": "2d16c18e16496260733cff023517ebe14dc14e3f45b854e5f20f12e1e7386a96"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_2.svg",
+        "sha256": "2d16c18e16496260733cff023517ebe14dc14e3f45b854e5f20f12e1e7386a96"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_2.pdf",
+        "sha256": "11ad663bd75a3f94bbe80d8e5c557b947452b1e74b682d6a368f0a5079ab3cf3"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_2.pdf",
+        "sha256": "11ad663bd75a3f94bbe80d8e5c557b947452b1e74b682d6a368f0a5079ab3cf3"
+      },
+      "equal": true
+    },
+    {
+      "original": {
+        "path": "competition/figures/first_draft_20261126/Q1_surfaces_2.fig",
+        "sha256": "a2dcbbb20591e055ad96322dafc8c0101cf873d68bd0a7e16dde956bc4f594e0"
+      },
+      "inherited": {
+        "path": "competition/figures/b_full10_20261126/result_q1_surfaces_2.fig",
+        "sha256": "a2dcbbb20591e055ad96322dafc8c0101cf873d68bd0a7e16dde956bc4f594e0"
+      },
+      "equal": true
+    }
+  ]
+}

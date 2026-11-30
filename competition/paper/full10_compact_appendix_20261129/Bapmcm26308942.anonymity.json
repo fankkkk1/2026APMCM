@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "before_sha256": "0b4d3a24a8731f2e4f518065d9afb740b8dfd682c09e0075718b506ba84a43b1",
+  "after_sha256": "31d930f79fd6a7cd6f29592e18405134e561a7f644c7d9670dcdc32f7118a79f",
+  "native_document_xml_unchanged": true,
+  "changes": [
+    {
+      "part": "word/settings.xml",
+      "edited_metadata_nodes": 3
+    },
+    {
+      "part": "docProps/core.xml",
+      "edited_metadata_nodes": 6
+    },
+    {
+      "part": "docProps/app.xml",
+      "edited_metadata_nodes": 2
+    }
+  ],
+  "scope": "Metadata only; no personal values copied into this report. Run after Word field update and before read-only PDF export."
+}

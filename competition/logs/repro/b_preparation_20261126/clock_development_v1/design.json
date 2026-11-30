@@ -1,0 +1,53 @@
+{
+  "candidates": [
+    {
+      "tau0_s": 0.0,
+      "k_m3": 0.0
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 25.0
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 50.0
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 100.0
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 150.0
+    },
+    {
+      "tau0_s": 10.0,
+      "k_m3": 0.0
+    },
+    {
+      "tau0_s": 10.0,
+      "k_m3": 25.0
+    },
+    {
+      "tau0_s": 10.0,
+      "k_m3": 50.0
+    },
+    {
+      "tau0_s": 10.0,
+      "k_m3": 100.0
+    },
+    {
+      "tau0_s": 10.0,
+      "k_m3": 150.0
+    }
+  ],
+  "fixed_PLS_components": 8,
+  "optical_state": "instantaneous spectral log-shape, mean, spread, saturation fraction; no long history, current time, oxygen value or gas input to response map",
+  "source_clock": "counter-based first-hit piecewise-linear inverse, with correct plateau-rise brackets",
+  "evaluation": "same receiving-clock samples for all candidates; nine outer held-out heats; three training-group folds select clock",
+  "minimum_source_history_s": 10,
+  "near_optimal_rule": "inner macro scaled-MAE <= 1.05 times observed minimum, descriptive not confidence",
+  "nonnegative_mapping": "same max(0,raw) for every candidate",
+  "code_sha256": "7676e1979739b275eef5cf2ad56b7ea7598043399c9c11d98788175497ede899",
+  "scope": "development follow-up; clock requires known current/past cumulative oxygen; sensor-scale proxy only"
+}

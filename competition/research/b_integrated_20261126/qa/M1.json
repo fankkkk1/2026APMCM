@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_incremental_model_contract_review",
+  "gate": "M1",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-27T01:27:09.010085+00:00",
+  "scope": "Read-only review of the integrated solution contract and notation, focused on the narrowly added full-H0 C_brightness5 validation and jointly selected5/6-input HGB; inherited Q1/Q2 evidence and current mathematical rendering checked. No new estimator implementation, P1, full computation or final-result acceptance is implied.",
+  "input_snapshots": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\题目分析报告.md",
+      "sha256": "51175f58e328dab84f6968872a20c89ab2f6f2aecfda9628972746e9de14683f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\术语表格.md",
+      "sha256": "a67a80c08d361a92126dece67ecbb5c111d4147bc577974471e1d24e1850415e"
+    }
+  ],
+  "source_evidence": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\q3_representation.py",
+      "sha256": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\feasibility.py",
+      "sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_counter.py",
+      "sha256": "1fac46115dc957e472069e5c5b4e70b57125e05d3f994ee115a0b2bcc4d7ac7c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2.json",
+      "sha256": "ecfccda0fbb299a0891e677667892a1fecf1d2b2af963f7a048de43bbb7a14c5"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_context_numeric.json",
+      "sha256": "3f626d489b91ae2c6751929a8d7aa6563ddb4a5d13f523349baea13c2f16e2d2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_reproduction_component.json",
+      "sha256": "6c34027b5d134a99c07c5b6c79c517c393bded0698dbf68e56339aed87531765"
+    }
+  ],
+  "independent_raw_counter_recheck": {
+    "record": {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\m1_onset_counter_recheck.json",
+      "sha256": "c90f64f0719c16b025e4835db9fa18170baf8aec4a07aaeb53fd90aa6550e039"
+    },
+    "per_heat": {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\m1_onset_counter_recheck.csv",
+      "sha256": "3190eed6a32d9c326c5ef8414a43c072146d1c20a7eeb01590424a2bcadc619a"
+    },
+    "mean_initial_counter_m3": 1.562,
+    "mean_event_counter_m3": 116.93,
+    "mean_event_progress_increment_m3": 115.368,
+    "threshold_CO2_m3_s": 1
+  },
+  "inherited_authorities": [
+    {
+      "path": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+      "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee",
+      "artifacts": 462
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\research_manifest.json",
+      "sha256": "6c4ee77f24b06db4e4cb5ac1a356721fa2854d6c8f2a3eee632d72e0f8f1277b",
+      "artifacts": 2365
+    }
+  ],
+  "status_evidence": {
+    "actual_PDF_renders": [
+      {
+        "record": {
+          "path": "competition\\research\\b_integrated_20261126\\logs\\render_contract_v7.json",
+          "sha256": "c9af87644d7f298d093139bed783621d26846bb0ecc5af3399f15e5b126e9974"
+        },
+        "output": {
+          "path": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_solution_contract_v7.pdf",
+          "sha256": "c409f41aed73c655477621a0c6497bbdf91e92907b69e629c679563de109aa9a"
+        },
+        "pages": 3,
+        "actual_exit_code": 0
+      },
+      {
+        "record": {
+          "path": "competition\\research\\b_integrated_20261126\\logs\\render_notation_contract_v2.json",
+          "sha256": "54525b0961958853b338221c7c2a29d1b4318b1302fa7b8a241fd94e6143cd07"
+        },
+        "output": {
+          "path": "competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_notation_notation_contract_v2.pdf",
+          "sha256": "b77593dcd24456e24b40054772ea5e513b605a484cf4f743b42f01998976f2ea"
+        },
+        "pages": 1,
+        "actual_exit_code": 0
+      }
+    ],
+    "visual_review": {
+      "contract_final_pages": 3,
+      "notation_final_pages": 1,
+      "actual_viewed_contract_v3_pages": [
+        1,
+        2,
+        3
+      ],
+      "actual_viewed_v5_pages": [
+        3
+      ],
+      "actual_viewed_final_v7_pages": [
+        2
+      ],
+      "final_v7_pages1_3_pixel_identical_to_viewed_v5": true,
+      "final_v5_pages1_2_pixel_identical_to_viewed_v3": true,
+      "actual_viewed_notation_v2_pages": [
+        1
+      ],
+      "notation_rows": 20,
+      "mathematical_symbols": "PASS: standard subscripts/superscripts, integrals, inverse clock and joint selection objective readable; no raw symbolic Markdown source remains in notation table",
+      "source_hash_visibility": "PASS: both64-character inherited manifest hashes now separately displayed without clipping"
+    },
+    "preview_comparisons": [
+      {
+        "path": "competition\\research\\b_integrated_20261126\\qa\\m1_render_v1\\v5_comparison.json",
+        "sha256": "7cfa406580dbea0d8ec857265e7812455ef38270e54ebf7ee048d188c201c200"
+      },
+      {
+        "path": "competition\\research\\b_integrated_20261126\\qa\\m1_render_v1\\v7_comparison.json",
+        "sha256": "7656c9a369dd9f3442ce3c61a38b0b4bbb43059e6cc9f2dc82f4e794a9336d7e"
+      }
+    ]
+  },
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "confirmed_contract": [
+    "Allthree original questions remain covered. Q1offline centered cleaning doesnotfeed Q3online features; piecewisebilinear interpolation preserves nodes/range onobservedcells, and saturatednodes remain recordedlowerbounds ratherthan identifiedlatentpeaks.",
+    "Q2qandChat shareone nonnegativeintegralspline. The stated scaledHuber objective and coefficientsecond-differencepenalty match feasibility.oxygen_spline and remain distinct from the later physicalcurvature experiment; C(0)offset, nonnegativegasclipping and exactintegrals have inheritedevidence.",
+    "The fixed10searlyOLS onsetscale and later generalizedinverseclock are separate estimands; qa=dCa/dt isnotinterchanged with offlineq. Independentrawthresholdrecheck distinguishes meanC(event)=116.930 from mean[C(event)-C(0)]=115.368 and k_on=110.869. Prior prediction-alignment preference isnotpromoted to purephysicaldelay.",
+    "The actual inherited93bank defines brightness as zero-based88:92 and contrasts82:88. C_brightness5 order[C/1000,brightness4] and fusion_brightness6 order[brightness4,C/1000,q10/10] match reviewedsource. Early q10 windows useonlyavailablehistory and startatzero.",
+    "HGBbudget isfixed150rounds/0.05/7leaves/minleaf50/L2=1/noearlystop/seed20261126, with separate gasestimators sharing one selectedinput. All inner/outer/finalfits useequalrowweights; losses arecalculated after nonnegativeclipping.",
+    "Ten outer heldheat folds isolate evaluation. ThreefoldGroupKFold isinsideeachsourcecollection. J compares gas-specificequalheatmacroRMSE relative to matching innerCbaselines; smallerJselects between5/6inputs withdeclared5-dimensionalties and explicitzero-denominator semantics. Fixedcandidate minima and nestedselector scores staydistinct.",
+    "Bothdomain-directions train/select solelyon sources; sourcefit,CVandtargetscore allusev>=60s. Finalalltenheatinputselection precedesalltenheatfit, whose trainingaccuracy isnotreported asvalidation.",
+    "ExistingC,contrast6andfusion_brightness6 fullH0predictions mustbereplayed perkey within1e-10. Fouractual180sprefixes/20rounds, independentonegasrefit, causalprefix/heldlabelmutations and groupledgerchecks precede fullruns.",
+    "Onlythe narrow newexperiment isauthorized by thiscontract; alltenheatsremain developmental. Inheritedcurves/figures arenotclaimed newlyrecomputed, and nofuturegeneralization/globaloptimality orformalpaper/submissionapproval isasserted."
+  ],
+  "closed_findings": [
+    {
+      "item": "Rawsymbols and setnotation",
+      "resolution": "Inline/displaymath delimiters and calS training-setnotation corrected in bothauthorMDfiles; actualformulas and20-rownotationtable viewed."
+    },
+    {
+      "item": "Executablecomparison details",
+      "resolution": "Equalrowweights, clippedJ, q10startuphistory and identicalsource/targetdomainsupport explicitly specified."
+    },
+    {
+      "item": "InheritedQ2penaltydefinition",
+      "resolution": "Scale and coefficientsecond-differenceobjective pinned to actualoldsource, withoutrelabeling itphysicalcurvature."
+    },
+    {
+      "item": "Sourcehashlineclipping",
+      "resolution": "Addinginlinespace alone leftv4unchanged. v5placedhashesonseparatelines; actualpage3view confirms closure and finalv7page3ispixelidentical. Priorfailedrenders/logs retained."
+    },
+    {
+      "item": "Rawcounterversusprogressincrement",
+      "resolution": "v6brieflycalled115.368theeventcountermean. Independentfirstthreshold-crossingdetectiononalltenrawNPZfilesconfirmed116.930rawcounter,1.562initialcounterand115.368incrementmeans; finalv7statesbothquantitiescorrectlyandremovestheincorrectold-nineheatattribution."
+    }
+  ],
+  "rework": {
+    "required": false,
+    "return_to_role": null,
+    "remaining": []
+  },
+  "next_gate": {
+    "allowed": "Implement and run the minimal P1 verticalslice only",
+    "full_run_requires": "Independent P1 PASS on the actual implementation",
+    "P1_checks": [
+      "Exact5/6columnorder,dtypeandoldfeaturesemantics",
+      "Trueprefixinvariance includingfirstframe/q10earlywindows",
+      "Heldgas-labelmutation leaves itsinputchoice/predictions unchanged",
+      "Innergroupdisjointness and equalheatJ recomputation",
+      "Atleastone independent20-roundsingle-gasfit",
+      "No fit/output writes into either frozenauthority"
+    ]
+  },
+  "limits": [
+    "M1 accepts the declared model/validation contract, not yet code or claimed numerical improvement.",
+    "KnownQ1/Q2method/results rely on the separately accepted frozen component scopes; no newall-modelrefit was run for thiscontractreview.",
+    "Any substantiveauthorcontract change after these hashes requires scopedM1reverification."
+  ],
+  "author_files_modified_by_reviewer": false
+}

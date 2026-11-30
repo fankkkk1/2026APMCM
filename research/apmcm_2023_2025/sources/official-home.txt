@@ -1,0 +1,1895 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>APMCM亚太地区大学生数学建模竞赛</title>
+    <meta name="keywords"
+          content="APMCM,亚太地区大学生数学建模竞赛,亚太赛"/>
+    <meta name="description"
+          content="APMCM亚太地区大学生数学建模竞赛官方网站"/>
+    <meta http-equiv="Expires" content="0"/>
+    <meta http-equiv="Cache-Control" content="no-cache"/>
+    <meta http-equiv="Pragma" content="no-cache"/>
+    <meta name="viewport"
+          content="width=device-width,target-densitydpi=medium-dpi,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="renderer" content="webkit" /> 
+    <link rel="Shortcut Icon" href="https://www.apmcm.org/static/apmcm/img/favicon.ico?v=2026060301">
+    <link rel="Shortcut Icon" href="https://www.apmcm.org/static/favicon.ico?v=2026060301"  type="image/x-icon" />
+    <link rel="icon" href="https://www.apmcm.org/static/favicon.ico?v=2026060301"  type="image/x-icon"/>
+    <link rel="stylesheet" type="text/css" href="https://www.apmcm.org/static/apmcm/css/index-2.0.css?v=1794914157">
+                <link rel="stylesheet" type="text/css" href="https://www.apmcm.org/static/apmcm/css/swiper.min.css?v=2026060301">
+            <script>
+        window.WJ_STA_DOMAIN = "https://www.apmcm.org/static/";
+        window.WJ_IMG_DOMAIN = "http://www.apmcm.org/static/";
+        window.WJ_WEB_DOMAIN = "http://www.apmcm.org/";
+    </script>
+    <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?c14c3278023ce579ccb2d7f6a9980832";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script>
+
+</head>
+<body>
+<!--body-wrap-->
+<div class="body-wrap">
+    <div class="body-main main-wrap">
+        <div class="nav-box">
+            <div class="common-box nav-con">
+                <!-- logo的显示 -->
+                <a href="/index" class="yts-logo">
+                    <img src="https://www.apmcm.org/static/img/yataisai/apmcm_logo.png?v=2026060301" />
+                </a>
+
+                <div class="item active ">
+                    <a href="/index" class="item-link" title="首页">首页</a>
+                </div>
+                                                            <div class="item  js_item_nav">
+                            <a href="/list/aboutcontest"
+                               class="item-link" title="竞赛组织"  >
+                                竞赛组织                                                            <span class="jiantou-tip"></span>
+                                                        </a>
+                                                        <div class="item-sub-nav">                              
+                                                                            <a href="/list/introduction"
+                                           class="item-sub-link"
+                                           title="竞赛简介" >竞赛简介</a>
+                                                                            <a href="/list/regulation"
+                                           class="item-sub-link"
+                                           title="竞赛章程" >竞赛章程</a>
+                                                                            <a href="/list/organization"
+                                           class="item-sub-link"
+                                           title="组织机构" >组织机构</a>
+                                                                            <a href="/list/contact"
+                                           class="item-sub-link"
+                                           title="联系我们" >联系我们</a>
+                                                           
+                            </div>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="/list/information"
+                               class="item-link" title="资讯通知"  >
+                                资讯通知                                                        </a>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="/list/problem_prize"
+                               class="item-link" title="赛题评奖"  >
+                                赛题评奖                                                            <span class="jiantou-tip"></span>
+                                                        </a>
+                                                        <div class="item-sub-nav">                              
+                                                                            <a href="/list/problems"
+                                           class="item-sub-link"
+                                           title="竞赛题目" >竞赛题目</a>
+                                                                            <a href="/list/prize"
+                                           class="item-sub-link"
+                                           title="获奖名单" >获奖名单</a>
+                                                           
+                            </div>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="http://www.apmcm.org/cert"
+                               class="item-link" title="证书下载"  target="_blank">
+                                证书下载                                                            <span class="jiantou-tip"></span>
+                                                        </a>
+                                                        <div class="item-sub-nav">                              
+                                                                            <a href="http://www.apmcm.org/active/cert_index"
+                                           class="item-sub-link"
+                                           title="获奖证书下载" target="_blank">获奖证书下载</a>
+                                                                            <a href="http://www.apmcm.org/volunteer/cert_index"
+                                           class="item-sub-link"
+                                           title="志愿者证书下载" target="_blank">志愿者证书下载</a>
+                                                                            <a href="http://www.apmcm.org/certificate/verify"
+                                           class="item-sub-link"
+                                           title="获奖证书验证" target="_blank">获奖证书验证</a>
+                                                                            <a href="/list/outstanding_teachers"
+                                           class="item-sub-link"
+                                           title="优秀指导教师证书" >优秀指导教师证书</a>
+                                                                            <a href="/list/outstanding_organization"
+                                           class="item-sub-link"
+                                           title="优秀组织单位证书" >优秀组织单位证书</a>
+                                                           
+                            </div>
+                                                    </div>
+                                            <div class="item  js_item_nav">
+                            <a href="https://www.saikr.com/act/4781"
+                               class="item-link" title="志愿者招募"  target="_blank">
+                                志愿者招募                                                        </a>
+                                                    </div>
+                                                    <!-- 如果是报名竞赛，样式与其他导航不同  summer  -->
+                <div class="item">
+                    <a target="_blank" href="https://www.saikr.com/vse/apmcm26" class="item-link enrolment-competition" title="报名竞赛">报名竞赛</a>
+                </div>
+                <!-- 中英文 summer -->
+                <div class="item lang-item">
+                    <img src="https://www.apmcm.org/static/img/earth_icon@3x.png?v=2026060301" class="switch-language" alt=""><a href="?language=en" class="lang-en" title="En">En</a>/<a href="?language=cn" class="lang-chinese" title="中文">中文</a>
+                </div>
+            </div>
+            <!-- mobile nav -->
+            <div class="m-nav-con" id="mNavCon">
+                <!-- logo的显示 -->
+                <a href="/index" class="yts-logo">
+                    <img src="https://www.apmcm.org/static/img/yataisai/apmcm_logo.png?v=2026060301" />
+                </a>
+                <a href="javascript:;" class="fr h-nu-btn" id="hNuBtn">
+                            <span class="h-nu-default-icon">
+                                <span class="h-line"></span>
+                                <span class="h-line"></span>  
+                                <span class="h-line"></span>
+                            </span>
+                    <i class="h-nu-close-icon"></i>
+                </a>
+                <div class="h-nu-box">
+                    <div class="h-nav-box">
+                        <a href="/" title="首页" class="item">
+                            首页                        </a>
+                                                                                    <a href="/list/aboutcontest"
+                                   title="竞赛组织" class="item">
+                                    竞赛组织                                </a>
+                                <div class="item-sub-nav">
+                                                                                                                        <a href="/list/introduction"
+                                               class="item-sub-link"
+                                               title="竞赛简介">竞赛简介</a>
+                                                                                    <a href="/list/regulation"
+                                               class="item-sub-link"
+                                               title="竞赛章程">竞赛章程</a>
+                                                                                    <a href="/list/organization"
+                                               class="item-sub-link"
+                                               title="组织机构">组织机构</a>
+                                                                                    <a href="/list/contact"
+                                               class="item-sub-link"
+                                               title="联系我们">联系我们</a>
+                                                                                                            </div>
+                                                            <a href="/list/information"
+                                   title="资讯通知" class="item">
+                                    资讯通知                                </a>
+                                <div class="item-sub-nav">
+                                                                    </div>
+                                                            <a href="/list/problem_prize"
+                                   title="赛题评奖" class="item">
+                                    赛题评奖                                </a>
+                                <div class="item-sub-nav">
+                                                                                                                        <a href="/list/problems"
+                                               class="item-sub-link"
+                                               title="竞赛题目">竞赛题目</a>
+                                                                                    <a href="/list/prize"
+                                               class="item-sub-link"
+                                               title="获奖名单">获奖名单</a>
+                                                                                                            </div>
+                                                            <a href="http://www.apmcm.org/cert"
+                                   title="证书下载" class="item">
+                                    证书下载                                </a>
+                                <div class="item-sub-nav">
+                                                                                                                        <a href="http://www.apmcm.org/active/cert_index"
+                                               class="item-sub-link"
+                                               title="获奖证书下载">获奖证书下载</a>
+                                                                                    <a href="http://www.apmcm.org/volunteer/cert_index"
+                                               class="item-sub-link"
+                                               title="志愿者证书下载">志愿者证书下载</a>
+                                                                                    <a href="http://www.apmcm.org/certificate/verify"
+                                               class="item-sub-link"
+                                               title="获奖证书验证">获奖证书验证</a>
+                                                                                    <a href="/list/outstanding_teachers"
+                                               class="item-sub-link"
+                                               title="优秀指导教师证书">优秀指导教师证书</a>
+                                                                                    <a href="/list/outstanding_organization"
+                                               class="item-sub-link"
+                                               title="优秀组织单位证书">优秀组织单位证书</a>
+                                                                                                            </div>
+                                                            <a href="https://www.saikr.com/act/4781"
+                                   title="志愿者招募" class="item">
+                                    志愿者招募                                </a>
+                                <div class="item-sub-nav">
+                                                                    </div>
+                                                                            <!-- 报名竞赛 summer -->
+                        <a href="https://www.saikr.com/vse/apmcm26" title="报名竞赛" class="item">
+                            报名竞赛 
+                        </a>
+                        <!-- 中英文 summer -->
+                        <a href="?language=en" title="En" class="item">
+                            En
+                        </a>
+                        <a href="?language=cn" title="中文" class="item">
+                            中文
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div><div class="white-box">
+
+    <!-- 轮播图 -->
+    <div class="swiper-container sk-banner-box">
+        <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                <a href="https://new.saikr.com/vse/apmcm26?ces=gw" target="_blank">
+                    <img
+                        src="https://www.apmcm.org/uploads/files/2ae0718eff6bc08724338bdbdbbd0a55.png">
+                </a>   
+            </div>
+                                </div>
+        <!-- 分页 -->
+        <div class="swiper-pagination"></div>
+    </div>
+    <!-- 轮播图end -->
+
+
+    <div class="index-box clearfix">
+         <!-- 竞赛简介 -->
+        <div class="fl index-left-con clearfix">         
+            <div class="item ">
+                <span class="dayingsai-title-bg fl">竞赛简介</span>
+                <div class="item-title-box clearfix  ">
+                    <a href="/list/introduction" class="fr item-link show"
+                        target="_blank" title="竞赛简介">更多></a>
+                </div>
+                <div class="item-con ">
+                    <div class="item-tab-con show item-content">
+                    <p style="padding: 0px; margin-top: 0px; margin-bottom: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: 16px; color: rgb(102, 102, 102); font-family: &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft YaHei&quot;, STHeiti, &quot;WenQuanYi Micro Hei&quot;, SimSun, sans-serif; white-space: normal; text-indent: 2em;">亚太地区大学生数学建模竞赛(以下简称“竞赛”)是由中国国际科技促进会物联网工作委员会和北京图象图形学学会联合主办的亚太地区大学生学科类竞赛，竞赛由亚太地区大学生数学建模竞赛组委会负责组织，欢迎各高等院校按照竞赛章程及有关规定组织同学报名参赛。&nbsp;</p><p style="padding: 0px; margin-top: 0px; margin-bottom: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: 16px; color: rgb(102, 102, 102); font-family: &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft YaHei&quot;, STHeiti, &quot;WenQuanYi Micro Hei&quot;, SimSun, sans-serif; white-space: normal; text-indent: 2em;">竞赛每年有<span style="color: rgb(255, 0, 0);"><strong>近10000支队伍，30000名选手</strong></span>参加比赛。参赛高校覆盖北京大学、清华大学、浙江大学、同济大学、上海交通大学、复旦大学、四川大学、大连理工大学等全部的<span style="color: rgb(255, 0, 0);"><strong style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit;">39所985高校</strong></span>和<span style="color: rgb(255, 0, 0);"><strong style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit;">114所211高校</strong></span>。</p><p style="padding: 0px; margin-top: 0px; margin-bottom: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: 16px; color: rgb(102, 102, 102); font-family: &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft YaHei&quot;, STHeiti, &quot;WenQuanYi Micro Hei&quot;, SimSun, sans-serif; white-space: normal;">&nbsp; &nbsp; &nbsp; &nbsp;除中国大陆高校外，本次参赛队伍还有来自美国的加州大学伯克利分校、约翰斯霍普金斯大学、纽约大学；英国的密德萨斯大学、牛津大学、利物浦大学、诺丁汉大学、爱丁堡大学；法国的巴黎先贤祠-阿萨斯大学；澳门地区的澳门城市大学、澳门大学；香港地区的北京师范大学-香港浸会大学联合国际学院、香港中文大学、香港科技大学、香港理工大学；中外合作的宁波诺丁汉大学、深圳北理莫斯科大学、西安交通利物浦大学等高校。</p><p style="padding: 0px; margin-top: 0px; margin-bottom: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: 16px; color: rgb(102, 102, 102); font-family: &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft YaHei&quot;, STHeiti, &quot;WenQuanYi Micro Hei&quot;, SimSun, sans-serif; white-space: normal;">&nbsp; &nbsp; &nbsp; &nbsp;目前竞赛具有较高的国际影响力，在国内高校中是作为<span style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit; color: rgb(255, 0, 0);"><strong style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit;">美赛热身赛</strong>、<strong style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit;">保研加分</strong>、<strong style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit;">综合测评加分</strong>、<strong style="padding: 0px; margin: 0px; word-break: break-all; overflow-wrap: break-word; list-style: none; font-size: inherit;">创新奖学金</strong></span>等评定竞赛之一。</p>                    </div>
+                </div>
+            </div>           
+        </div>
+        <!-- 最新通知 -->
+        <div class="fl index-left-con clearfix">         
+            <div class="item ">
+                <span class="dayingsai-title-bg fl">资讯通知</span>
+                <div class="item-title-box clearfix  ">
+                    <a href="/list/information" class="fr item-link show"
+                        target="_blank" title="资讯通知">更多></a>
+                </div>
+                <div class="item-con ">
+                    <div class="item-tab-con show">
+                                                <ul class="item-ul">
+                                                        <li>
+                                <a href="/detail/2513" target="_blank" title="APMCM竞赛通知丨参赛规则"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛通知丨参赛规则                                    </span>
+                                    <span class="fr item-li-time">2026-10-20</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2512" target="_blank" title="2026年第十六届APMCM亚太地区大学生数学建模竞赛报名通知"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">2026年第十六届APMCM亚太地区大学生数学建模竞赛报名通知                                    </span>
+                                    <span class="fr item-li-time">2026-09-15</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2509" target="_blank" title="【高校组织单位招募】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">【高校组织单位招募】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）                                    </span>
+                                    <span class="fr item-li-time">2026-05-28</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2508" target="_blank" title="【报名通知】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">【报名通知】2026年第十六届APMCM亚太地区大学生数学建模竞赛（中文赛项）                                    </span>
+                                    <span class="fr item-li-time">2026-05-28</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2503" target="_blank" title="2025年第十五届亚太地区大学生数学建模竞赛（APMCM）最佳编程奖、最佳排版奖、最佳新媒体奖获奖名单公布"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">2025年第十五届亚太地区大学生数学建模竞赛（APMCM）最佳编程奖、最佳排版奖、最佳新媒体奖获奖名单公布                                    </span>
+                                    <span class="fr item-li-time">2026-03-03</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2502" target="_blank" title="“创新奖“、“最佳论文排版奖”、“最佳编程奖”和“最佳新媒体奖”申请方式通知"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">“创新奖“、“最佳论文排版奖”、“最佳编程奖”和“最佳新媒体奖”申请方式通知                                    </span>
+                                    <span class="fr item-li-time">2026-01-26</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2498" target="_blank" title="APMCM竞赛资讯丨竞赛专属课程领取"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛资讯丨竞赛专属课程领取                                    </span>
+                                    <span class="fr item-li-time">2025-10-15</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2497" target="_blank" title="APMCM竞赛资讯丨竞赛常见问题解答"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛资讯丨竞赛常见问题解答                                    </span>
+                                    <span class="fr item-li-time">2025-10-15</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2496" target="_blank" title="APMCM竞赛通知丨竞赛长期征题通知"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛通知丨竞赛长期征题通知                                    </span>
+                                    <span class="fr item-li-time">2025-10-15</span>
+                                </a>
+                            </li>
+                                                        <li>
+                                <a href="/detail/2495" target="_blank" title="APMCM竞赛通知丨高校组织单位招募"
+                                    class="clearfix">
+                                    <span class="fl item-li-title">
+                                        <img src="https://www.apmcm.org/static/img/yataisai/notice_icon@2x.png?v=2026060301" class="item-horn">APMCM竞赛通知丨高校组织单位招募                                    </span>
+                                    <span class="fr item-li-time">2025-10-15</span>
+                                </a>
+                            </li>
+                                                    </ul>
+                                            </div>
+                </div>
+            </div>           
+        </div>
+       
+    </div>
+
+    <!-- 4、APMCM亚太地区大学生数学建模竞赛高校巡回讲座展示照片 -->
+            <div class="index-box clearfix">
+            <div class="index-left-con clearfix" style="width: 100%;">
+                <div class="item"><span class="dayingsai-title-bg fl titlepc">高校巡回讲座展示</span><span class="dayingsai-title-bg fl titlem">高校巡回讲座展示</span><div class="item-title-box clearfix  ">
+
+                    </div>
+                    <!-- 图片区域 -->
+                    <div class="picture-wrap " title="picture-wrap1">
+                        <div class="list-content">
+                            <div class="p-content ">
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/a9c0b0c981165c25155f26e31ac007ad.jpg" data-name=" 同济大学"></img>
+                                        <div class="name">
+                                            同济大学                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/8ec97e6687005d09b4e8c0c2d9fdbd2d.jpg" data-name=" 北京化工大学"></img>
+                                        <div class="name">
+                                            北京化工大学                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/218faeffda35f77809eb8ddf7c8e9854.jpg" data-name=" 华北理工大学"></img>
+                                        <div class="name">
+                                            华北理工大学                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/8e6ac8ba36ec820eed8edd6560310485.JPG" data-name=" 山东理工大学"></img>
+                                        <div class="name">
+                                            山东理工大学                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/2c7a6ef0cc1afd004fb6c7548ef52a9f.jpg" data-name=" 青岛恒星科技学院"></img>
+                                        <div class="name">
+                                            青岛恒星科技学院                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/91bc2870ca0b9f754973914b26305d6d.jpg" data-name=" 山东科技大学"></img>
+                                        <div class="name">
+                                            山东科技大学                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/48bff97d1279602d1c2f6cce72e94b0d.jpg" data-name=" 华南理工大学"></img>
+                                        <div class="name">
+                                            华南理工大学                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/053ccd1db60ef197ed42bb363fb6102a.jpg" data-name=" 郑州西亚斯学院"></img>
+                                        <div class="name">
+                                            郑州西亚斯学院                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/155e1314b41cd514f2bb3ac42e0807c7.jpg" data-name=" 商丘师范学院"></img>
+                                        <div class="name">
+                                            商丘师范学院                                        </div>
+                                    </div>
+                                                                    <div class="p-item">
+                                        <img class="itemimg js_look_bigpicture" src="uploads/files/172735d4df8d08b00956520fdcd9a1ab.jpg" data-name=" 中国地址大学（北京）"></img>
+                                        <div class="name">
+                                            中国地址大学（北京）                                        </div>
+                                    </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- APMCM亚太地区大学生数学建模竞赛高校巡回讲座展示end -->
+
+    <!-- 申请线下讲座 -->
+    <div class="apply-lecture-box">
+        <a href="https://www.saikr.com/act/4784" target="_blank" class="apply-lecture-btn">
+            <img src="https://publicqn.saikr.com/ce5c06a0c58111a0c05560d76451fc0f1763457152705.png" class="apply-lecture-icon">
+            申请线下讲座
+        </a>
+    </div>
+
+    <!-- 1、APMCM亚太地区大学生数学建模竞赛历届颁奖典礼照片 -->
+        <div class="index-box clearfix">
+        <div class="index-left-con clearfix" style="width: 100%;">         
+            <div class="item"><span class="dayingsai-title-bg fl titlepc">APMCM亚太地区大学生数学建模竞赛历届颁奖典礼照片</span><span class="dayingsai-title-bg fl titlem">历届颁奖典礼照片</span><div class="item-title-box clearfix  ">
+                    
+                </div>
+                <!-- 图片区域 -->
+                <div class="picture-wrap " title="picture-wrap1">
+                    <div class="list-content">
+                    <div class="p-content ">
+                                            <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/aa80953944912854d30c8e0dbd50f054.png" data-name=" 第十二届颁奖典礼"></img>
+                            <div class="name">
+                                第十二届颁奖典礼                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/cd054614e29c097b6392c74bedbcc831.png" data-name=" 第十二届颁奖典礼"></img>
+                            <div class="name">
+                                第十二届颁奖典礼                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/01bac91c244add8c1046f95422aec7dd.png" data-name=" 第七届颁奖典礼合影"></img>
+                            <div class="name">
+                                第七届颁奖典礼合影                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/eaf8c96fe693bbc1b109d6f8ababcf1a.png" data-name=" 第七届颁奖典礼会议"></img>
+                            <div class="name">
+                                第七届颁奖典礼会议                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/a11981a1357cbae38f8f4b91aa4cdda8.png" data-name=" 第七届优秀组织奖颁奖"></img>
+                            <div class="name">
+                                第七届优秀组织奖颁奖                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/082c00c5b7c1d87ef23dd397a4ce545d.png" data-name=" 第十届颁奖典礼"></img>
+                            <div class="name">
+                                第十届颁奖典礼                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/678c7e92cdf86c29e66c5054442bf01e.png" data-name=" 第十届创新奖学生代表颁奖"></img>
+                            <div class="name">
+                                第十届创新奖学生代表颁奖                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/5362db571a70ef64b7b683247eb2e32e.png" data-name=" 第十届创新奖学生代表颁奖"></img>
+                            <div class="name">
+                                第十届创新奖学生代表颁奖                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/0603921386550e37e39ac452d84e00bd.png" data-name=" 第十届优秀获奖学生代表颁奖"></img>
+                            <div class="name">
+                                第十届优秀获奖学生代表颁奖                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f75af47edc089cc7a4e3207b3c67ed26.png" data-name=" 第十届优秀组织单位代表颁奖"></img>
+                            <div class="name">
+                                第十届优秀组织单位代表颁奖                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/28c152a71071bf2cb16dc3c6a1ab9b73.png" data-name=" 第十一届云颁奖"></img>
+                            <div class="name">
+                                第十一届云颁奖                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f025e0b393483fd4580b3e1c655f447e.png" data-name=" 云颁奖优秀组织单位"></img>
+                            <div class="name">
+                                云颁奖优秀组织单位                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/161b6a7b510c6d5ae7d2f88180bc1f41.png" data-name=" 会议现场"></img>
+                            <div class="name">
+                                会议现场                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/9aa26ec56de500d118eea936fd0b4127.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f999eca57369a3b128a42130bd242b55.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/ccae47e5e5416c083950710f1edc5161.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/7b61c2029dade0a75f4f3a0268fc5fac.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/e2689f2ef9fde0652bd75575b1e106fb.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/3ae978fcca97ed6bc25a8b2c84621ba2.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/cf0b535d40ea5175594c6fbdccba3b70.png" data-name=" 现场答辩"></img>
+                            <div class="name">
+                                现场答辩                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/5eb29999784c17a9e113d64a6269a5e5.png" data-name=" 第十三届颁奖典礼"></img>
+                            <div class="name">
+                                第十三届颁奖典礼                            </div>
+                        </div>
+                                                
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- APMCM亚太地区大学生数学建模竞赛历届颁奖典礼照片end -->
+
+
+    <!-- 2、APMCM亚太地区大学生数学建模竞赛优秀获奖选手风采 -->
+        <div class="index-box clearfix">
+        <div class="index-left-con clearfix" style="width: 100%;">         
+            <div class="item"><span class="dayingsai-title-bg fl titlepc">APMCM亚太地区大学生数学建模竞赛优秀获奖选手风采</span><span class="dayingsai-title-bg fl titlem">优秀获奖选手风采</span><div class="item-title-box clearfix  ">
+                    
+                </div>
+                <!-- 图片区域 -->
+                <div class="picture-wrap " title="picture-wrap2">
+                    <div class="list-content">
+                    <div class="p-content">
+                                            <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="http://www.apmcm.org/uploads/files/334d668a47c862d0d35e0226a1b8b81d.jpg" data-name=" 山东师范大学（创新奖）"></img>
+                            <div class="name">
+                                山东师范大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="http://www.apmcm.org/uploads/files/9b873d347ed0e23cd3480f2f3a22d5fa.jpg" data-name=" 暨南科技学院（创新奖）"></img>
+                            <div class="name">
+                                暨南科技学院（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="http://www.apmcm.org/uploads/files/648c2c467e83c0354f79435755e32f49.jpg" data-name=" 西安交通大学（创新奖）"></img>
+                            <div class="name">
+                                西安交通大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="http://www.apmcm.org/uploads/files/f371bce0df896356ec7faf3b60f87932.jpg" data-name=" 南京林业大学（创新奖）"></img>
+                            <div class="name">
+                                南京林业大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="http://www.apmcm.org/uploads/files/60b810e21cd96d40cfb75c897e627f56.png" data-name=" 山东财经大学（创新奖）"></img>
+                            <div class="name">
+                                山东财经大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="http://www.apmcm.org/uploads/files/b3a4409c3bbd3b5e74cbcb67d7776f71.jpg" data-name=" 中南大学（创新奖）"></img>
+                            <div class="name">
+                                中南大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/57a201146763e82ed76340c13a41c995.png" data-name=" 天津大学"></img>
+                            <div class="name">
+                                天津大学                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/a02c63bebd3d8e3b0b37c08c5498103c.png" data-name=" 武汉科技大学"></img>
+                            <div class="name">
+                                武汉科技大学                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f7d441ce87d05a6fc9d39056adced2d9.png" data-name=" 西安交通大学"></img>
+                            <div class="name">
+                                西安交通大学                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/669d1e2a4b3dfccf70002293b74abce0.png" data-name=" 东莞理工学院"></img>
+                            <div class="name">
+                                东莞理工学院                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/ff6ca4223a07f398a6a57396597e03db.png" data-name=" 中国地质大学（武汉）"></img>
+                            <div class="name">
+                                中国地质大学（武汉）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/08d63e2809ab9bf27c77fa151322ac0a.png" data-name=" 成都师范学院 缪国栋"></img>
+                            <div class="name">
+                                成都师范学院 缪国栋                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/ffb9302ca1dede807f459579b3d17c39.png" data-name=" 福州理工学院 黎雨强"></img>
+                            <div class="name">
+                                福州理工学院 黎雨强                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/6a5994dd67f841f05bf951747f37ea00.png" data-name=" 桂林电子科技大学 黄桂荣"></img>
+                            <div class="name">
+                                桂林电子科技大学 黄桂荣                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/291246514903a5d5a792fecdb67e2a98.png" data-name=" 桂林电子科技大学 黄焰"></img>
+                            <div class="name">
+                                桂林电子科技大学 黄焰                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/b65de6b166603422b46c348f3935e9f5.png" data-name=" 桂林电子科技大学 郑志盛"></img>
+                            <div class="name">
+                                桂林电子科技大学 郑志盛                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f2d711f5da563b0c8e75fe228464f0cb.png" data-name=" 国防科技大学 李湘源"></img>
+                            <div class="name">
+                                国防科技大学 李湘源                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/9cbfb17d0fa1b1e8314a928c7bfb4d52.png" data-name=" 河南大学 李和平"></img>
+                            <div class="name">
+                                河南大学 李和平                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/fe42d18e566aa164799fb9311f88e16e.png" data-name=" 辽宁工业大学 马骏龙"></img>
+                            <div class="name">
+                                辽宁工业大学 马骏龙                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f54d1dfd3db5b4c2e231128a6b3e0e54.png" data-name=" 辽宁石油化工大学 徐琦翔"></img>
+                            <div class="name">
+                                辽宁石油化工大学 徐琦翔                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/89460f91e7282e059b0be34577847b4e.png" data-name=" 山东师范大学 石玉"></img>
+                            <div class="name">
+                                山东师范大学 石玉                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/ec5372dac9843d607f90d3c74930a5a5.png" data-name=" 西安外国语大学 严晓池"></img>
+                            <div class="name">
+                                西安外国语大学 严晓池                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/23e36f20008c92df7a9524bd13797490.png" data-name=" 西南交通大学 杨鹏熙"></img>
+                            <div class="name">
+                                西南交通大学 杨鹏熙                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/aee92c579d00a77e4e963d4857b980f1.png" data-name=" 中国地质大学（武汉） 李辰星"></img>
+                            <div class="name">
+                                中国地质大学（武汉） 李辰星                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/8c016ef84719d51de298d0f64ad6d96d.png" data-name=" 中南大学 苗子阳"></img>
+                            <div class="name">
+                                中南大学 苗子阳                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/3e67168856d76450c3c8d82e62fdbbfa.png" data-name=" 中南大学 杨睿"></img>
+                            <div class="name">
+                                中南大学 杨睿                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/a89b4b7e891c58461e2a7d0102e8c172.png" data-name=" 重庆交通大学 丁玉盼"></img>
+                            <div class="name">
+                                重庆交通大学 丁玉盼                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/852944722b6993cd4b2ad9446185ad92.jpg" data-name=" 江苏科技大学（创新奖）"></img>
+                            <div class="name">
+                                江苏科技大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/2f62a3ec5b580cbf4145668c17bd0805.jpg" data-name=" 福建理工大学（创新奖）"></img>
+                            <div class="name">
+                                福建理工大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/4c94fb0e8b5ff36bef3a64856c791e9d.jpg" data-name=" 华东师范大学（创新奖）"></img>
+                            <div class="name">
+                                华东师范大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/f4ed16a02cbcb8bf17a8c9cb50d13995.jpg" data-name=" 河北工程大学（创新奖）"></img>
+                            <div class="name">
+                                河北工程大学（创新奖）                            </div>
+                        </div>
+                                                <div class="p-item">
+                            <img class="itemimg js_look_bigpicture" src="uploads/files/08a47942cdc100f2847f8cbc2eeb4204.png" data-name=" 中国海洋大学（创新奖）"></img>
+                            <div class="name">
+                                中国海洋大学（创新奖）                            </div>
+                        </div>
+                                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- APMCM亚太地区大学生数学建模竞赛优秀获奖选手风采 end -->
+    
+    <!-- 3、APMCM亚太地区大学生数学建模竞赛高校报道 -->
+        <div class="index-box clearfix">
+        <div class="index-left-con clearfix" style="width: 100%;">         
+            <div class="item"><span class="dayingsai-title-bg fl titlepc">APMCM亚太地区大学生数学建模竞赛高校报道</span><span class="dayingsai-title-bg fl titlem">高校报道</span><div class="item-title-box clearfix  ">
+                    
+                </div>
+                <!-- 图片区域 -->
+                <div class="picture-wrap " title="picture-wrap3">
+                    <div class="list-content">
+                    <div class="p-content">
+                                            <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/7f08afb0b0913f76560870a38a514e8b.png" data-name=" 河南省教育厅" ></img>
+                            <div class="name">
+                                河南省教育厅                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/d8c74fb4597eb11287ba4b5d2ffa5e02.png" data-name=" 安徽省教育厅" ></img>
+                            <div class="name">
+                                安徽省教育厅                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/52c15e7e5d27e81cfde538fddb4dba99.png" data-name=" 江西教育网" ></img>
+                            <div class="name">
+                                江西教育网                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/53d24186f97b3d1e370d2b5731880bb0.png" data-name=" 上海理工大学" ></img>
+                            <div class="name">
+                                上海理工大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/b013995fc40c86b21016c94ea3d415aa.png" data-name=" 燕山大学" ></img>
+                            <div class="name">
+                                燕山大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/1d5cc9bb55c84c3f0e6ac9342d5aad4a.png" data-name=" 西北农林科技大学" ></img>
+                            <div class="name">
+                                西北农林科技大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/8277d471d038e81d446eea0d051eeb84.png" data-name=" 西南交通大学" ></img>
+                            <div class="name">
+                                西南交通大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/f47f178f8e3fa4088976a76d6e628685.png" data-name=" 山西师范大学" ></img>
+                            <div class="name">
+                                山西师范大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/4cb08b156221ef540ceb310bdd1f098f.png" data-name=" 徐州医科大学" ></img>
+                            <div class="name">
+                                徐州医科大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/8e9cbc95cb1605baa6a6ef657ebb5996.png" data-name=" 云南大学" ></img>
+                            <div class="name">
+                                云南大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/b40ed38373714ad2146cb5bb82222423.png" data-name=" 长春大学" ></img>
+                            <div class="name">
+                                长春大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/2afe2e7bc197fd5807cc134aa61b6877.png" data-name=" 郑州大学" ></img>
+                            <div class="name">
+                                郑州大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/3219f2a8615183e31fb933d12da89e2a.png" data-name=" 北京化工大学" ></img>
+                            <div class="name">
+                                北京化工大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/8a19b82fbfd4f81a4433a1aedb3f194d.png" data-name=" 华南理工大学" ></img>
+                            <div class="name">
+                                华南理工大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/e524e66f5d27a724fa28b7cf89ca6800.png" data-name=" 上海对外经贸大学" ></img>
+                            <div class="name">
+                                上海对外经贸大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/022c9a35c2ad72a0ba7c14fc7bed48c1.png" data-name=" 上海师范大学" ></img>
+                            <div class="name">
+                                上海师范大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/cfb7a2f711a5eff60b6a7d4d7569b2a1.png" data-name=" 上海外国语大学" ></img>
+                            <div class="name">
+                                上海外国语大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/ee00016f49c5464e37870f8e978d5b9f.png" data-name=" 苏州科技大学" ></img>
+                            <div class="name">
+                                苏州科技大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/701db8f19c6bb6d12faefceed6f73158.png" data-name=" 南昌航空大学" ></img>
+                            <div class="name">
+                                南昌航空大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/3747e9072c19732b3bbd4a1a7ac14fa5.png" data-name=" 安庆师范大学" ></img>
+                            <div class="name">
+                                安庆师范大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/1affa366dcd93122e1e5334a88da572e.png" data-name=" 南开大学" ></img>
+                            <div class="name">
+                                南开大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/9898c56c4f70cfaa9295d274361ced74.png" data-name=" 安徽工程大学" ></img>
+                            <div class="name">
+                                安徽工程大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/e8853db15fc663236a3b9e19aa2be2b5.png" data-name=" 安徽文达信息工程学院" ></img>
+                            <div class="name">
+                                安徽文达信息工程学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/60ca5236d6f1b04820609cccd778a44f.png" data-name=" 池州学院" ></img>
+                            <div class="name">
+                                池州学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/c68ab42c820aed702cd066d19d647915.png" data-name=" 大连财经大学" ></img>
+                            <div class="name">
+                                大连财经大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/fdd650bbd17c665bbf2ebd6e242ee4b2.png" data-name=" 河南农业大学" ></img>
+                            <div class="name">
+                                河南农业大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/3068a608f02ca20ebafb2633aebb149b.png" data-name=" 黄河水利职业技术学院" ></img>
+                            <div class="name">
+                                黄河水利职业技术学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/35c254fc5d4a7560576300df51079530.png" data-name=" 江西工程学院" ></img>
+                            <div class="name">
+                                江西工程学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/c50441829dd0ffc51728edf90507e682.png" data-name=" 辽宁师范大学海华学院" ></img>
+                            <div class="name">
+                                辽宁师范大学海华学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/05e60d4032a456a3f2509df11677ecee.png" data-name=" 内蒙古农业大学" ></img>
+                            <div class="name">
+                                内蒙古农业大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/8e350a87361271fe9a8714b05867cbb7.png" data-name=" 三明学院" ></img>
+                            <div class="name">
+                                三明学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/da267199b16d2bf082b57b6d0ec637a9.png" data-name=" 山东财经大学" ></img>
+                            <div class="name">
+                                山东财经大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/c9135bdcb28bd15d5e912aee1ed13ebb.png" data-name=" 武汉科技大学" ></img>
+                            <div class="name">
+                                武汉科技大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/eeafab153b3735dddfdca41fb8ccecaa.png" data-name=" 新疆理工学院" ></img>
+                            <div class="name">
+                                新疆理工学院                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/9b671a365913d29dc042d45f3781fa4c.jpg" data-name=" 天津大学" ></img>
+                            <div class="name">
+                                天津大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/40a461e4d1337a97541d79f2b5fe0b7d.jpg" data-name=" 北京理工大学" ></img>
+                            <div class="name">
+                                北京理工大学                            </div>
+                        </div>
+                                                <div class="p-item low">
+                            <img class="itemimg itemimgHeight js_look_bigpicture" src="uploads/files/8d1857dee7fb34f4561bcf717b42a512.jpg" data-name=" 大连理工大学" ></img>
+                            <div class="name">
+                                大连理工大学                            </div>
+                        </div>
+                                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- APMCM亚太地区大学生数学建模竞赛高校报道 end -->
+
+    <!-- 4、第十一届APMCM亚太地区大学生数学建模竞赛参加院校 -->
+        <div class="index-box clearfix">
+        <div class="index-left-con clearfix" style="width: 100%;">         
+            <div class="item"><span class="dayingsai-title-bg titlepc fl">APMCM亚太地区大学生数学建模竞赛参加院校</span><span class="dayingsai-title-bg titlem fl">第十一届参加院校</span><div class="item-title-box clearfix  ">
+                    
+                </div>
+                <!-- 学院区域 -->
+                <div class="data-wrap">
+                                        <div class="d-item"> 阿尔伯塔大学</div>
+                                            <div class="d-item"> 安徽财经大学</div>
+                                            <div class="d-item"> 安徽大学</div>
+                                            <div class="d-item"> 安徽工程大学</div>
+                                            <div class="d-item"> 安徽工业大学</div>
+                                            <div class="d-item"> 安徽国际商务职业学院</div>
+                                            <div class="d-item"> 安徽建筑大学</div>
+                                            <div class="d-item"> 安徽理工大学</div>
+                                            <div class="d-item"> 安徽农业大学</div>
+                                            <div class="d-item"> 安徽三联学院</div>
+                                            <div class="d-item"> 安徽师范大学</div>
+                                            <div class="d-item"> 安徽文达信息工程学院</div>
+                                            <div class="d-item"> 安徽新华学院</div>
+                                            <div class="d-item"> 安徽信息工程学院</div>
+                                            <div class="d-item"> 安徽医科大学</div>
+                                            <div class="d-item"> 安徽中医药大学</div>
+                                            <div class="d-item"> 安庆师范大学</div>
+                                            <div class="d-item"> 安顺学院</div>
+                                            <div class="d-item"> 安阳学院</div>
+                                            <div class="d-item"> 澳大利亚国立大学</div>
+                                            <div class="d-item"> 澳门科技大学</div>
+                                            <div class="d-item"> 白俄罗斯国立信息与无线电电子大学</div>
+                                            <div class="d-item"> 蚌埠工商学院</div>
+                                            <div class="d-item"> 保定理工学院</div>
+                                            <div class="d-item"> 北方工大大学</div>
+                                            <div class="d-item"> 北方工业大学</div>
+                                            <div class="d-item"> 北方民族大学</div>
+                                            <div class="d-item"> 北华大学</div>
+                                            <div class="d-item"> 北华航天工业学院</div>
+                                            <div class="d-item"> 北京城市学院</div>
+                                            <div class="d-item"> 北京大学</div>
+                                            <div class="d-item"> 北京第二外国语学院</div>
+                                            <div class="d-item"> 北京工商大学</div>
+                                            <div class="d-item"> 北京工业大学</div>
+                                            <div class="d-item"> 北京航空航天大学</div>
+                                            <div class="d-item"> 北京化工大学</div>
+                                            <div class="d-item"> 北京建筑大学</div>
+                                            <div class="d-item"> 北京交通大学</div>
+                                            <div class="d-item"> 北京科技大学</div>
+                                            <div class="d-item"> 北京理工大学</div>
+                                            <div class="d-item"> 北京联合大学</div>
+                                            <div class="d-item"> 北京林业大学</div>
+                                            <div class="d-item"> 北京师范大学</div>
+                                            <div class="d-item"> 北京师范大学-香港浸会大学联合国际学院</div>
+                                            <div class="d-item"> 北京石油化工学院</div>
+                                            <div class="d-item"> 北京市石油化工学院</div>
+                                            <div class="d-item"> 北京体育大学</div>
+                                            <div class="d-item"> 北京外国语大学</div>
+                                            <div class="d-item"> 北京物资学院</div>
+                                            <div class="d-item"> 北京信息科技大学</div>
+                                            <div class="d-item"> 北京印刷学院</div>
+                                            <div class="d-item"> 北京邮电大学</div>
+                                            <div class="d-item"> 北京语言大学</div>
+                                            <div class="d-item"> 滨州医学院</div>
+                                            <div class="d-item"> 渤海大学</div>
+                                            <div class="d-item"> 沧州交通学院</div>
+                                            <div class="d-item"> 沧州师范学院</div>
+                                            <div class="d-item"> 常熟理工学院</div>
+                                            <div class="d-item"> 常州大学</div>
+                                            <div class="d-item"> 常州工学院</div>
+                                            <div class="d-item"> 常州信息职业技术学院</div>
+                                            <div class="d-item"> 成都大学</div>
+                                            <div class="d-item"> 成都东软学院</div>
+                                            <div class="d-item"> 成都纺织高等专科学校</div>
+                                            <div class="d-item"> 成都工业学院</div>
+                                            <div class="d-item"> 成都交通高级技工学校</div>
+                                            <div class="d-item"> 成都锦城学院</div>
+                                            <div class="d-item"> 成都理工大学</div>
+                                            <div class="d-item"> 成都师范学院</div>
+                                            <div class="d-item"> 成都信息工程大学</div>
+                                            <div class="d-item"> 成都中医药大学</div>
+                                            <div class="d-item"> 池州学院</div>
+                                            <div class="d-item"> 滁州学院</div>
+                                            <div class="d-item"> 川北医学院</div>
+                                            <div class="d-item"> 大连财经学院</div>
+                                            <div class="d-item"> 大连工业大学</div>
+                                            <div class="d-item"> 大连海事大学</div>
+                                            <div class="d-item"> 大连海洋大学</div>
+                                            <div class="d-item"> 大连交通大学</div>
+                                            <div class="d-item"> 大连理工大学</div>
+                                            <div class="d-item"> 大连民族大学</div>
+                                            <div class="d-item"> 大连名族大学</div>
+                                            <div class="d-item"> 大同大学</div>
+                                            <div class="d-item"> 帝国理工学院</div>
+                                            <div class="d-item"> 电子科技大学</div>
+                                            <div class="d-item"> 东北财经大学</div>
+                                            <div class="d-item"> 东北大学</div>
+                                            <div class="d-item"> 东北电力大学</div>
+                                            <div class="d-item"> 东北林业大学</div>
+                                            <div class="d-item"> 东北农业大学</div>
+                                            <div class="d-item"> 东北师范大学</div>
+                                            <div class="d-item"> 东北石油大学</div>
+                                            <div class="d-item"> 东莞理工学院</div>
+                                            <div class="d-item"> 东华大学</div>
+                                            <div class="d-item"> 东华理工大学</div>
+                                            <div class="d-item"> 东南大学</div>
+                                            <div class="d-item"> 杜伦大学</div>
+                                            <div class="d-item"> 对外经济贸易大学</div>
+                                            <div class="d-item"> 防灾科技学院</div>
+                                            <div class="d-item"> 佛山科学技术学院</div>
+                                            <div class="d-item"> 福建工程学院</div>
+                                            <div class="d-item"> 福建农林大学</div>
+                                            <div class="d-item"> 福建师范大学</div>
+                                            <div class="d-item"> 福建医科大学</div>
+                                            <div class="d-item"> 福州大学</div>
+                                            <div class="d-item"> 福州理工学院</div>
+                                            <div class="d-item"> 福州外语外贸学院</div>
+                                            <div class="d-item"> 阜阳师范大学</div>
+                                            <div class="d-item"> 复旦大学</div>
+                                            <div class="d-item"> 甘肃农业大学</div>
+                                            <div class="d-item"> 甘肃政法大学</div>
+                                            <div class="d-item"> 赣南师范大学科技学院</div>
+                                            <div class="d-item"> 广安职业技术学院</div>
+                                            <div class="d-item"> 广东财经大学</div>
+                                            <div class="d-item"> 广东第二师范学院</div>
+                                            <div class="d-item"> 广东工业大学</div>
+                                            <div class="d-item"> 广东海洋大学</div>
+                                            <div class="d-item"> 广东技术师范大学</div>
+                                            <div class="d-item"> 广东金融学院</div>
+                                            <div class="d-item"> 广东警官学院</div>
+                                            <div class="d-item"> 广东理工学院</div>
+                                            <div class="d-item"> 广东岭南职业技术学院</div>
+                                            <div class="d-item"> 广东培正学院</div>
+                                            <div class="d-item"> 广东生态工程职业学院</div>
+                                            <div class="d-item"> 广东省岭南职业技术学院</div>
+                                            <div class="d-item"> 广东石油化工学院</div>
+                                            <div class="d-item"> 广东外语外贸大学</div>
+                                            <div class="d-item"> 广东药科大学</div>
+                                            <div class="d-item"> 广东医科大学</div>
+                                            <div class="d-item"> 广西大学</div>
+                                            <div class="d-item"> 广西科技大学</div>
+                                            <div class="d-item"> 广西科技师范学院</div>
+                                            <div class="d-item"> 广西民族大学</div>
+                                            <div class="d-item"> 广西师范大学</div>
+                                            <div class="d-item"> 广州城市理工学院</div>
+                                            <div class="d-item"> 广州大学</div>
+                                            <div class="d-item"> 广州番禺职业技术学院</div>
+                                            <div class="d-item"> 广州航海学院</div>
+                                            <div class="d-item"> 广州南方学院</div>
+                                            <div class="d-item"> 广州应用科技学院</div>
+                                            <div class="d-item"> 广州中医药大学</div>
+                                            <div class="d-item"> 贵州财经大学</div>
+                                            <div class="d-item"> 贵州大学</div>
+                                            <div class="d-item"> 贵州民族大学</div>
+                                            <div class="d-item"> 贵州师范大学</div>
+                                            <div class="d-item"> 贵州应用技术职业学院</div>
+                                            <div class="d-item"> 桂林电子科技大学</div>
+                                            <div class="d-item"> 桂林航天工业学院</div>
+                                            <div class="d-item"> 桂林理工大学</div>
+                                            <div class="d-item"> 桂林理工大学南宁分校</div>
+                                            <div class="d-item"> 桂林信息科技学院</div>
+                                            <div class="d-item"> 国防科技大学</div>
+                                            <div class="d-item"> 国立航空大学</div>
+                                            <div class="d-item"> 哈尔滨工程大学</div>
+                                            <div class="d-item"> 哈尔滨工业大学</div>
+                                            <div class="d-item"> 哈尔滨华德学院</div>
+                                            <div class="d-item"> 哈尔滨剑桥学院</div>
+                                            <div class="d-item"> 哈尔滨理工大学</div>
+                                            <div class="d-item"> 哈尔滨商业大学</div>
+                                            <div class="d-item"> 哈尔滨师范大学</div>
+                                            <div class="d-item"> 哈尔滨医科大学</div>
+                                            <div class="d-item"> 海南大学</div>
+                                            <div class="d-item"> 海南经贸职业技术学院</div>
+                                            <div class="d-item"> 海南科技职业大学</div>
+                                            <div class="d-item"> 海南师范大学</div>
+                                            <div class="d-item"> 杭州电子科技大学</div>
+                                            <div class="d-item"> 杭州科技职业技术学院</div>
+                                            <div class="d-item"> 杭州师范大学钱江学院</div>
+                                            <div class="d-item"> 杭州医学院</div>
+                                            <div class="d-item"> 航天工程大学</div>
+                                            <div class="d-item"> 合肥工业大学</div>
+                                            <div class="d-item"> 河北大学</div>
+                                            <div class="d-item"> 河北地质大学</div>
+                                            <div class="d-item"> 河北工程大学</div>
+                                            <div class="d-item"> 河北工程技术学院</div>
+                                            <div class="d-item"> 河北工业大学</div>
+                                            <div class="d-item"> 河北轨道运输职业技术学院</div>
+                                            <div class="d-item"> 河北环境工程学院</div>
+                                            <div class="d-item"> 河北建筑工程学院</div>
+                                            <div class="d-item"> 河北金融学院</div>
+                                            <div class="d-item"> 河北经贸大学</div>
+                                            <div class="d-item"> 河北科技大学</div>
+                                            <div class="d-item"> 河北科技师范学院</div>
+                                            <div class="d-item"> 河北科技学院</div>
+                                            <div class="d-item"> 河北民族师范学院</div>
+                                            <div class="d-item"> 河北农业大学</div>
+                                            <div class="d-item"> 河北师范大学</div>
+                                            <div class="d-item"> 河北石油职业技术大学</div>
+                                            <div class="d-item"> 河北水利电力学院</div>
+                                            <div class="d-item"> 河池学院</div>
+                                            <div class="d-item"> 河海大学</div>
+                                            <div class="d-item"> 河南财经政法大学</div>
+                                            <div class="d-item"> 河南财政金融学院</div>
+                                            <div class="d-item"> 河南城建学院</div>
+                                            <div class="d-item"> 河南大学</div>
+                                            <div class="d-item"> 河南工学院</div>
+                                            <div class="d-item"> 河南工业大学</div>
+                                            <div class="d-item"> 河南开封科技传媒学院</div>
+                                            <div class="d-item"> 河南科技大学</div>
+                                            <div class="d-item"> 河南科技学院</div>
+                                            <div class="d-item"> 河南理工大学</div>
+                                            <div class="d-item"> 河南牧业经济学院</div>
+                                            <div class="d-item"> 河南农业大学</div>
+                                            <div class="d-item"> 河南师范大学</div>
+                                            <div class="d-item"> 菏泽学院</div>
+                                            <div class="d-item"> 贺州学院</div>
+                                            <div class="d-item"> 黑龙江八一农垦大学</div>
+                                            <div class="d-item"> 黑龙江大学</div>
+                                            <div class="d-item"> 黑龙江东方学院</div>
+                                            <div class="d-item"> 黑龙江科技大学</div>
+                                            <div class="d-item"> 黑龙江中医药大学</div>
+                                            <div class="d-item"> 衡阳师范学院</div>
+                                            <div class="d-item"> 红河学院</div>
+                                            <div class="d-item"> 呼和浩特民族学院</div>
+                                            <div class="d-item"> 湖北大学</div>
+                                            <div class="d-item"> 湖北第二师范学院</div>
+                                            <div class="d-item"> 湖北工业大学</div>
+                                            <div class="d-item"> 湖北经济学院</div>
+                                            <div class="d-item"> 湖北理工学院</div>
+                                            <div class="d-item"> 湖北民族大学</div>
+                                            <div class="d-item"> 湖北汽车工业学院</div>
+                                            <div class="d-item"> 湖北商贸学院</div>
+                                            <div class="d-item"> 湖北师范大学</div>
+                                            <div class="d-item"> 湖北师范大学文理学院</div>
+                                            <div class="d-item"> 湖北文理学院</div>
+                                            <div class="d-item"> 湖南财经工业职业技术学院</div>
+                                            <div class="d-item"> 湖南财经经济技术学院</div>
+                                            <div class="d-item"> 湖南城市学院</div>
+                                            <div class="d-item"> 湖南大学</div>
+                                            <div class="d-item"> 湖南工程学院</div>
+                                            <div class="d-item"> 湖南工商大学</div>
+                                            <div class="d-item"> 湖南工学院</div>
+                                            <div class="d-item"> 湖南工业大学</div>
+                                            <div class="d-item"> 湖南交通职业技术学院</div>
+                                            <div class="d-item"> 湖南科技大学</div>
+                                            <div class="d-item"> 湖南科技学院</div>
+                                            <div class="d-item"> 湖南理工学院</div>
+                                            <div class="d-item"> 湖南农业大学</div>
+                                            <div class="d-item"> 湖南师范大学</div>
+                                            <div class="d-item"> 湖南文理学院</div>
+                                            <div class="d-item"> 湖南信息学院</div>
+                                            <div class="d-item"> 湖南中医药大学</div>
+                                            <div class="d-item"> 华北电力大学</div>
+                                            <div class="d-item"> 华北科技学院</div>
+                                            <div class="d-item"> 华北理工大学</div>
+                                            <div class="d-item"> 华北水利水电大学</div>
+                                            <div class="d-item"> 华东交通大学</div>
+                                            <div class="d-item"> 华东理工大学</div>
+                                            <div class="d-item"> 华东师范大学</div>
+                                            <div class="d-item"> 华东政法大学</div>
+                                            <div class="d-item"> 华南理工大学</div>
+                                            <div class="d-item"> 华南农业大学</div>
+                                            <div class="d-item"> 华南师范大学</div>
+                                            <div class="d-item"> 华侨大学</div>
+                                            <div class="d-item"> 华中科技大学</div>
+                                            <div class="d-item"> 华中农业大学</div>
+                                            <div class="d-item"> 华中师范大学</div>
+                                            <div class="d-item"> 怀化学院</div>
+                                            <div class="d-item"> 淮北师范大学</div>
+                                            <div class="d-item"> 淮南师范学院</div>
+                                            <div class="d-item"> 淮阴工学院</div>
+                                            <div class="d-item"> 淮阴师范学院</div>
+                                            <div class="d-item"> 黄冈师范学院</div>
+                                            <div class="d-item"> 黄河科技学院</div>
+                                            <div class="d-item"> 黄河水利职业技术学院</div>
+                                            <div class="d-item"> 黄山学院</div>
+                                            <div class="d-item"> 徽商职业学院</div>
+                                            <div class="d-item"> 惠州学院</div>
+                                            <div class="d-item"> 吉林财经大学</div>
+                                            <div class="d-item"> 吉林大学</div>
+                                            <div class="d-item"> 吉林工商学院</div>
+                                            <div class="d-item"> 吉林建筑大学</div>
+                                            <div class="d-item"> 吉林建筑科技学院</div>
+                                            <div class="d-item"> 吉林农业大学</div>
+                                            <div class="d-item"> 吉林医药学院</div>
+                                            <div class="d-item"> 吉首大学</div>
+                                            <div class="d-item"> 集美大学</div>
+                                            <div class="d-item"> 济南大学</div>
+                                            <div class="d-item"> 济宁学院</div>
+                                            <div class="d-item"> 暨南大学</div>
+                                            <div class="d-item"> 佳木斯大学</div>
+                                            <div class="d-item"> 江汉大学</div>
+                                            <div class="d-item"> 江南大学</div>
+                                            <div class="d-item"> 江苏大学</div>
+                                            <div class="d-item"> 江苏大学京江学院</div>
+                                            <div class="d-item"> 江苏电子信息职业学院</div>
+                                            <div class="d-item"> 江苏海洋大学</div>
+                                            <div class="d-item"> 江苏建筑职业技术学院</div>
+                                            <div class="d-item"> 江苏科技大学</div>
+                                            <div class="d-item"> 江苏理工学院</div>
+                                            <div class="d-item"> 江苏师范大学</div>
+                                            <div class="d-item"> 江西财经大学</div>
+                                            <div class="d-item"> 江西工程学院</div>
+                                            <div class="d-item"> 江西理工大学</div>
+                                            <div class="d-item"> 江西农业大学</div>
+                                            <div class="d-item"> 江西软件职业技术大学</div>
+                                            <div class="d-item"> 江西师范大学</div>
+                                            <div class="d-item"> 江西水利职业学院</div>
+                                            <div class="d-item"> 江西外语外贸职业学院</div>
+                                            <div class="d-item"> 江西应用科技学院</div>
+                                            <div class="d-item"> 晋中信息学院</div>
+                                            <div class="d-item"> 井冈山大学</div>
+                                            <div class="d-item"> 九江学院</div>
+                                            <div class="d-item"> 空军预警学院</div>
+                                            <div class="d-item"> 昆明理工大学</div>
+                                            <div class="d-item"> 昆明文理学院</div>
+                                            <div class="d-item"> 昆明学院</div>
+                                            <div class="d-item"> 昆山杜克大学</div>
+                                            <div class="d-item"> 兰州财经大学</div>
+                                            <div class="d-item"> 兰州大学</div>
+                                            <div class="d-item"> 兰州交通大学</div>
+                                            <div class="d-item"> 兰州理工大学</div>
+                                            <div class="d-item"> 兰州信息科技学院</div>
+                                            <div class="d-item"> 乐山师范学院</div>
+                                            <div class="d-item"> 雷丁大学</div>
+                                            <div class="d-item"> 黎明大学</div>
+                                            <div class="d-item"> 黎明职业大学</div>
+                                            <div class="d-item"> 利物浦大学</div>
+                                            <div class="d-item"> 辽宁大学</div>
+                                            <div class="d-item"> 辽宁对外经贸学院</div>
+                                            <div class="d-item"> 辽宁工程技术大学</div>
+                                            <div class="d-item"> 辽宁工业大学</div>
+                                            <div class="d-item"> 辽宁警察学院</div>
+                                            <div class="d-item"> 辽宁科技大学</div>
+                                            <div class="d-item"> 辽宁师范大学</div>
+                                            <div class="d-item"> 辽宁石油化工大学</div>
+                                            <div class="d-item"> 聊城大学</div>
+                                            <div class="d-item"> 临沂大学</div>
+                                            <div class="d-item"> 柳州工学院</div>
+                                            <div class="d-item"> 陇东学院</div>
+                                            <div class="d-item"> 泸州职业技术学院</div>
+                                            <div class="d-item"> 鲁东大学</div>
+                                            <div class="d-item"> 陆军工程大学</div>
+                                            <div class="d-item"> 伦敦米德尔塞克斯大学</div>
+                                            <div class="d-item"> 洛阳理工学院</div>
+                                            <div class="d-item"> 马鞍山师范高等专科学校</div>
+                                            <div class="d-item"> 马来亚大学</div>
+                                            <div class="d-item"> 曼彻斯特大学</div>
+                                            <div class="d-item"> 米德塞克斯大学</div>
+                                            <div class="d-item"> 绵阳城市学院</div>
+                                            <div class="d-item"> 闽江师范高等专科学校</div>
+                                            <div class="d-item"> 闽江学院</div>
+                                            <div class="d-item"> 墨尔本大学</div>
+                                            <div class="d-item"> 南昌大学</div>
+                                            <div class="d-item"> 南昌航空大学</div>
+                                            <div class="d-item"> 南方科技大学</div>
+                                            <div class="d-item"> 南华大学</div>
+                                            <div class="d-item"> 南京财经大学</div>
+                                            <div class="d-item"> 南京大学</div>
+                                            <div class="d-item"> 南京工程学院</div>
+                                            <div class="d-item"> 南京工业大学</div>
+                                            <div class="d-item"> 南京航空航天大学</div>
+                                            <div class="d-item"> 南京航空航天大学金城学院</div>
+                                            <div class="d-item"> 南京交通职业技术学院</div>
+                                            <div class="d-item"> 南京理工大学</div>
+                                            <div class="d-item"> 南京林业大学</div>
+                                            <div class="d-item"> 南京农业大学</div>
+                                            <div class="d-item"> 南京审计大学</div>
+                                            <div class="d-item"> 南京师范大学</div>
+                                            <div class="d-item"> 南京晓庄学院</div>
+                                            <div class="d-item"> 南京信息工程大学</div>
+                                            <div class="d-item"> 南京医科大学</div>
+                                            <div class="d-item"> 南京邮电大学</div>
+                                            <div class="d-item"> 南京中医药大学</div>
+                                            <div class="d-item"> 南开大学</div>
+                                            <div class="d-item"> 南宁师范大学</div>
+                                            <div class="d-item"> 南宁学院</div>
+                                            <div class="d-item"> 南通大学</div>
+                                            <div class="d-item"> 南通理工学院</div>
+                                            <div class="d-item"> 南阳理工学院</div>
+                                            <div class="d-item"> 内蒙古财经大学</div>
+                                            <div class="d-item"> 内蒙古大学</div>
+                                            <div class="d-item"> 内蒙古大学创业学院</div>
+                                            <div class="d-item"> 内蒙古工业大学</div>
+                                            <div class="d-item"> 内蒙古科技大学</div>
+                                            <div class="d-item"> 内蒙古农业大学</div>
+                                            <div class="d-item"> 内蒙古师范大学</div>
+                                            <div class="d-item"> 宁波财经学院</div>
+                                            <div class="d-item"> 宁波大学</div>
+                                            <div class="d-item"> 宁波诺丁汉大学</div>
+                                            <div class="d-item"> 宁夏大学</div>
+                                            <div class="d-item"> 宁夏工业职业学院</div>
+                                            <div class="d-item"> 宁夏理工学院</div>
+                                            <div class="d-item"> 宁夏医科大学</div>
+                                            <div class="d-item"> 纽约大学</div>
+                                            <div class="d-item"> 萍乡学院</div>
+                                            <div class="d-item"> 齐鲁工业大学</div>
+                                            <div class="d-item"> 齐齐哈尔大学</div>
+                                            <div class="d-item"> 齐齐哈尔医学院</div>
+                                            <div class="d-item"> 青岛滨海学院</div>
+                                            <div class="d-item"> 青岛城市学院</div>
+                                            <div class="d-item"> 青岛大学</div>
+                                            <div class="d-item"> 青岛工学院</div>
+                                            <div class="d-item"> 青岛黄海学院</div>
+                                            <div class="d-item"> 青岛科技大学</div>
+                                            <div class="d-item"> 青岛理工大学</div>
+                                            <div class="d-item"> 青岛农业大学</div>
+                                            <div class="d-item"> 青岛校区</div>
+                                            <div class="d-item"> 青海大学</div>
+                                            <div class="d-item"> 青海师范大学</div>
+                                            <div class="d-item"> 清华大学</div>
+                                            <div class="d-item"> 曲阜师范大学</div>
+                                            <div class="d-item"> 曲阜师范大学日照校区</div>
+                                            <div class="d-item"> 衢州学院</div>
+                                            <div class="d-item"> 泉州师范学院</div>
+                                            <div class="d-item"> 泉州信息工程学院</div>
+                                            <div class="d-item"> 泉州职业技术大学</div>
+                                            <div class="d-item"> 三江学院</div>
+                                            <div class="d-item"> 三明学院</div>
+                                            <div class="d-item"> 三峡大学</div>
+                                            <div class="d-item"> 三亚学院</div>
+                                            <div class="d-item"> 厦门大学</div>
+                                            <div class="d-item"> 厦门大学嘉庚学院</div>
+                                            <div class="d-item"> 厦门工学院</div>
+                                            <div class="d-item"> 厦门理工学院</div>
+                                            <div class="d-item"> 山东财经大学</div>
+                                            <div class="d-item"> 山东大学</div>
+                                            <div class="d-item"> 山东工商学院</div>
+                                            <div class="d-item"> 山东管理学院</div>
+                                            <div class="d-item"> 山东建筑大学</div>
+                                            <div class="d-item"> 山东交通学院</div>
+                                            <div class="d-item"> 山东警察学院</div>
+                                            <div class="d-item"> 山东科技大学</div>
+                                            <div class="d-item"> 山东理工大学</div>
+                                            <div class="d-item"> 山东农业大学</div>
+                                            <div class="d-item"> 山东青年政治学院</div>
+                                            <div class="d-item"> 山东师范大学</div>
+                                            <div class="d-item"> 山东石油化工学院</div>
+                                            <div class="d-item"> 山东外国语职业技术大学</div>
+                                            <div class="d-item"> 山东中医药大学</div>
+                                            <div class="d-item"> 山西财经大学</div>
+                                            <div class="d-item"> 山西大同大学</div>
+                                            <div class="d-item"> 山西大学</div>
+                                            <div class="d-item"> 山西工商学院</div>
+                                            <div class="d-item"> 山西能源学院</div>
+                                            <div class="d-item"> 山西农业大学</div>
+                                            <div class="d-item"> 山西师范大学</div>
+                                            <div class="d-item"> 陕西工商职业学院</div>
+                                            <div class="d-item"> 陕西科技大学</div>
+                                            <div class="d-item"> 陕西理工大学</div>
+                                            <div class="d-item"> 陕西师范大学</div>
+                                            <div class="d-item"> 汕头大学</div>
+                                            <div class="d-item"> 上海财经大学</div>
+                                            <div class="d-item"> 上海大学</div>
+                                            <div class="d-item"> 上海第二工业大学</div>
+                                            <div class="d-item"> 上海电机学院</div>
+                                            <div class="d-item"> 上海电力大学</div>
+                                            <div class="d-item"> 上海对外经贸大学</div>
+                                            <div class="d-item"> 上海工程技术大学</div>
+                                            <div class="d-item"> 上海海事</div>
+                                            <div class="d-item"> 上海海事大学</div>
+                                            <div class="d-item"> 上海海洋大学</div>
+                                            <div class="d-item"> 上海建桥学院</div>
+                                            <div class="d-item"> 上海交通大学</div>
+                                            <div class="d-item"> 上海科技大学</div>
+                                            <div class="d-item"> 上海理工大学</div>
+                                            <div class="d-item"> 上海立信会计金融学院</div>
+                                            <div class="d-item"> 上海民航职业技术学院</div>
+                                            <div class="d-item"> 上海杉达学院</div>
+                                            <div class="d-item"> 上海商学院</div>
+                                            <div class="d-item"> 上海师范大学</div>
+                                            <div class="d-item"> 上海外国语大学</div>
+                                            <div class="d-item"> 上海应用技术大学</div>
+                                            <div class="d-item"> 韶关学院</div>
+                                            <div class="d-item"> 深圳北理莫斯科大学</div>
+                                            <div class="d-item"> 深圳大学</div>
+                                            <div class="d-item"> 深圳技术大学</div>
+                                            <div class="d-item"> 深圳信息职业技术学院</div>
+                                            <div class="d-item"> 深圳职业技术学院</div>
+                                            <div class="d-item"> 沈航航空航天大学</div>
+                                            <div class="d-item"> 沈阳城市建设学院</div>
+                                            <div class="d-item"> 沈阳城市学院</div>
+                                            <div class="d-item"> 沈阳大学</div>
+                                            <div class="d-item"> 沈阳工程学院</div>
+                                            <div class="d-item"> 沈阳工学院</div>
+                                            <div class="d-item"> 沈阳工业大学</div>
+                                            <div class="d-item"> 沈阳航空航天大学</div>
+                                            <div class="d-item"> 沈阳化工大学</div>
+                                            <div class="d-item"> 沈阳建筑大学</div>
+                                            <div class="d-item"> 沈阳理工大学</div>
+                                            <div class="d-item"> 沈阳师范大学</div>
+                                            <div class="d-item"> 沈阳药科大学</div>
+                                            <div class="d-item"> 圣彼得堡国立建筑大学</div>
+                                            <div class="d-item"> 圣路易斯华盛顿大学</div>
+                                            <div class="d-item"> 石河子大学</div>
+                                            <div class="d-item"> 石家庄铁道大学</div>
+                                            <div class="d-item"> 首都经济贸易大学</div>
+                                            <div class="d-item"> 首都师范大学</div>
+                                            <div class="d-item"> 首都师范大学科德学院</div>
+                                            <div class="d-item"> 首都医科大学</div>
+                                            <div class="d-item"> 思特雅大学</div>
+                                            <div class="d-item"> 四川大学</div>
+                                            <div class="d-item"> 四川工商学院</div>
+                                            <div class="d-item"> 四川民族学院</div>
+                                            <div class="d-item"> 四川农业大学</div>
+                                            <div class="d-item"> 四川轻化工大学</div>
+                                            <div class="d-item"> 四川师范大学</div>
+                                            <div class="d-item"> 四川外国语大学</div>
+                                            <div class="d-item"> 四川信息职业技术学院</div>
+                                            <div class="d-item"> 苏州城市学院</div>
+                                            <div class="d-item"> 苏州大学</div>
+                                            <div class="d-item"> 苏州科技大学</div>
+                                            <div class="d-item"> 宿迁学院</div>
+                                            <div class="d-item"> 绥化学院</div>
+                                            <div class="d-item"> 塔里木大学</div>
+                                            <div class="d-item"> 台州科技职业学院</div>
+                                            <div class="d-item"> 台州学院</div>
+                                            <div class="d-item"> 太原科技大学</div>
+                                            <div class="d-item"> 太原科技大学晋城校区</div>
+                                            <div class="d-item"> 太原理工大学</div>
+                                            <div class="d-item"> 太原师范学院</div>
+                                            <div class="d-item"> 泰山科技学院</div>
+                                            <div class="d-item"> 泰山学院</div>
+                                            <div class="d-item"> 唐山师范学院</div>
+                                            <div class="d-item"> 唐山学院</div>
+                                            <div class="d-item"> 天津财经大学</div>
+                                            <div class="d-item"> 天津城建大学</div>
+                                            <div class="d-item"> 天津大学</div>
+                                            <div class="d-item"> 天津大学仁爱学院</div>
+                                            <div class="d-item"> 天津工业大学</div>
+                                            <div class="d-item"> 天津工业职业学院</div>
+                                            <div class="d-item"> 天津科技大学</div>
+                                            <div class="d-item"> 天津理工大学</div>
+                                            <div class="d-item"> 天津农学院</div>
+                                            <div class="d-item"> 天津商业大学</div>
+                                            <div class="d-item"> 天津师范大学</div>
+                                            <div class="d-item"> 天津外国语大学</div>
+                                            <div class="d-item"> 天津职业技术师范大学</div>
+                                            <div class="d-item"> 天津中德应用技术大学</div>
+                                            <div class="d-item"> 天津中医药大学</div>
+                                            <div class="d-item"> 天水师范学院</div>
+                                            <div class="d-item"> 铁岭师范高等专科学校</div>
+                                            <div class="d-item"> 同济大学</div>
+                                            <div class="d-item"> 铜陵学院</div>
+                                            <div class="d-item"> 皖江工学院</div>
+                                            <div class="d-item"> 维克森林大学</div>
+                                            <div class="d-item"> 潍坊学院</div>
+                                            <div class="d-item"> 渭南师范学院</div>
+                                            <div class="d-item"> 温州肯恩大学</div>
+                                            <div class="d-item"> 温州理工学院</div>
+                                            <div class="d-item"> 无锡太湖学院</div>
+                                            <div class="d-item"> 五邑大学</div>
+                                            <div class="d-item"> 武汉大学</div>
+                                            <div class="d-item"> 武汉东湖学院</div>
+                                            <div class="d-item"> 武汉纺织大学</div>
+                                            <div class="d-item"> 武汉工程大学</div>
+                                            <div class="d-item"> 武汉工程科技学院</div>
+                                            <div class="d-item"> 武汉华夏理工学院</div>
+                                            <div class="d-item"> 武汉科技大学</div>
+                                            <div class="d-item"> 武汉理工大学</div>
+                                            <div class="d-item"> 武汉轻工大学</div>
+                                            <div class="d-item"> 武汉商学院</div>
+                                            <div class="d-item"> 武汉设计工程学院</div>
+                                            <div class="d-item"> 武汉学院</div>
+                                            <div class="d-item"> 武警工程大学</div>
+                                            <div class="d-item"> 武夷学院</div>
+                                            <div class="d-item"> 西安电力高等专科学校</div>
+                                            <div class="d-item"> 西安电子科技大学</div>
+                                            <div class="d-item"> 西安工程大学</div>
+                                            <div class="d-item"> 西安工业大学</div>
+                                            <div class="d-item"> 西安建筑科技大学</div>
+                                            <div class="d-item"> 西安交大</div>
+                                            <div class="d-item"> 西安交通大学</div>
+                                            <div class="d-item"> 西安交通工程学院</div>
+                                            <div class="d-item"> 西安科技大学</div>
+                                            <div class="d-item"> 西安欧亚学院</div>
+                                            <div class="d-item"> 西安石油大学</div>
+                                            <div class="d-item"> 西安思源学院</div>
+                                            <div class="d-item"> 西安外国语大学</div>
+                                            <div class="d-item"> 西安文理学院</div>
+                                            <div class="d-item"> 西安医学院</div>
+                                            <div class="d-item"> 西安邮电大学</div>
+                                            <div class="d-item"> 西北大学</div>
+                                            <div class="d-item"> 西北工业大学</div>
+                                            <div class="d-item"> 西北民族大学</div>
+                                            <div class="d-item"> 西北农林科技大学</div>
+                                            <div class="d-item"> 西北师范大学</div>
+                                            <div class="d-item"> 西藏大学</div>
+                                            <div class="d-item"> 西藏民族大学</div>
+                                            <div class="d-item"> 西华大学</div>
+                                            <div class="d-item"> 西华师范大学</div>
+                                            <div class="d-item"> 西交利物浦大学</div>
+                                            <div class="d-item"> 西南财经大学</div>
+                                            <div class="d-item"> 西南大学</div>
+                                            <div class="d-item"> 西南交通大学</div>
+                                            <div class="d-item"> 西南科技大学</div>
+                                            <div class="d-item"> 西南林业大学</div>
+                                            <div class="d-item"> 西南民族大学</div>
+                                            <div class="d-item"> 西南石油大学</div>
+                                            <div class="d-item"> 西南政法大学</div>
+                                            <div class="d-item"> 悉尼大学</div>
+                                            <div class="d-item"> 咸阳师范学院</div>
+                                            <div class="d-item"> 香港大学</div>
+                                            <div class="d-item"> 香港科技大学</div>
+                                            <div class="d-item"> 香港理工大学</div>
+                                            <div class="d-item"> 香港理工大學</div>
+                                            <div class="d-item"> 香港中文大学</div>
+                                            <div class="d-item"> 湘潭大学</div>
+                                            <div class="d-item"> 湘潭理工学院</div>
+                                            <div class="d-item"> 忻州师范学院</div>
+                                            <div class="d-item"> 新疆财经大学</div>
+                                            <div class="d-item"> 新疆大学</div>
+                                            <div class="d-item"> 新疆理工学院</div>
+                                            <div class="d-item"> 新疆农业大学</div>
+                                            <div class="d-item"> 新疆农业职业技术学院</div>
+                                            <div class="d-item"> 新疆生产建设兵团兴新职业技术学院</div>
+                                            <div class="d-item"> 新疆师范大学</div>
+                                            <div class="d-item"> 新疆天山职业技术大学</div>
+                                            <div class="d-item"> 新疆医科大学</div>
+                                            <div class="d-item"> 信息工程大学</div>
+                                            <div class="d-item"> 徐州工程学院</div>
+                                            <div class="d-item"> 徐州医科大学</div>
+                                            <div class="d-item"> 许昌学院</div>
+                                            <div class="d-item"> 烟台大学</div>
+                                            <div class="d-item"> 烟台理工学院</div>
+                                            <div class="d-item"> 烟台汽车工程职业学院</div>
+                                            <div class="d-item"> 延边大学</div>
+                                            <div class="d-item"> 盐城师范学院</div>
+                                            <div class="d-item"> 燕山大学</div>
+                                            <div class="d-item"> 扬州大学</div>
+                                            <div class="d-item"> 宜春学院</div>
+                                            <div class="d-item"> 银川科技学院</div>
+                                            <div class="d-item"> 银川能源学院</div>
+                                            <div class="d-item"> 英国诺丁汉大学</div>
+                                            <div class="d-item"> 营口理工学院</div>
+                                            <div class="d-item"> 云南财经大学</div>
+                                            <div class="d-item"> 云南大学</div>
+                                            <div class="d-item"> 云南民族大学</div>
+                                            <div class="d-item"> 云南农业大学</div>
+                                            <div class="d-item"> 云南师范大学</div>
+                                            <div class="d-item"> 运城学院</div>
+                                            <div class="d-item"> 湛江科技学院</div>
+                                            <div class="d-item"> 张家口学院</div>
+                                            <div class="d-item"> 长安大学</div>
+                                            <div class="d-item"> 长春财经学院</div>
+                                            <div class="d-item"> 长春大学</div>
+                                            <div class="d-item"> 长春电子科技学院</div>
+                                            <div class="d-item"> 长春工业大学</div>
+                                            <div class="d-item"> 长春建筑学院</div>
+                                            <div class="d-item"> 长春理工大学</div>
+                                            <div class="d-item"> 长春师范大学</div>
+                                            <div class="d-item"> 长春中医药大学</div>
+                                            <div class="d-item"> 长江大学</div>
+                                            <div class="d-item"> 长江师范学院</div>
+                                            <div class="d-item"> 长沙理工大学</div>
+                                            <div class="d-item"> 长沙民政职业技术学院</div>
+                                            <div class="d-item"> 长沙学院</div>
+                                            <div class="d-item"> 长治学院</div>
+                                            <div class="d-item"> 长治医学院</div>
+                                            <div class="d-item"> 浙江财经大学</div>
+                                            <div class="d-item"> 浙江大学</div>
+                                            <div class="d-item"> 浙江工商大学</div>
+                                            <div class="d-item"> 浙江工业大学</div>
+                                            <div class="d-item"> 浙江海洋大学</div>
+                                            <div class="d-item"> 浙江金融职业学院</div>
+                                            <div class="d-item"> 浙江科技学院</div>
+                                            <div class="d-item"> 浙江理工大学</div>
+                                            <div class="d-item"> 浙江农林大学</div>
+                                            <div class="d-item"> 浙江师范大学</div>
+                                            <div class="d-item"> 浙江水利水电学院</div>
+                                            <div class="d-item"> 郑州财经学院</div>
+                                            <div class="d-item"> 郑州大学</div>
+                                            <div class="d-item"> 郑州工程技术学院</div>
+                                            <div class="d-item"> 郑州航空工业管理学校</div>
+                                            <div class="d-item"> 郑州轻工业大学</div>
+                                            <div class="d-item"> 郑州铁路职业技术学院</div>
+                                            <div class="d-item"> 中北大学</div>
+                                            <div class="d-item"> 中国传媒大学</div>
+                                            <div class="d-item"> 中国地震局地震研究所</div>
+                                            <div class="d-item"> 中国地质大学</div>
+                                            <div class="d-item"> 中国海洋大学</div>
+                                            <div class="d-item"> 中国环境科学研究院</div>
+                                            <div class="d-item"> 中国计量大学</div>
+                                            <div class="d-item"> 中国科学技术大学</div>
+                                            <div class="d-item"> 中国科学院大学</div>
+                                            <div class="d-item"> 中国矿业大学</div>
+                                            <div class="d-item"> 中国民航大学</div>
+                                            <div class="d-item"> 中国民用航空飞行学院</div>
+                                            <div class="d-item"> 中国农业大学</div>
+                                            <div class="d-item"> 中国人民大学</div>
+                                            <div class="d-item"> 中国人民公安大学</div>
+                                            <div class="d-item"> 中国人民解放军国防科技大学</div>
+                                            <div class="d-item"> 中国人民解放军海军大连舰艇学院</div>
+                                            <div class="d-item"> 中国人民解放军空军预警学院</div>
+                                            <div class="d-item"> 中国人民解放军陆军航空兵学院</div>
+                                            <div class="d-item"> 中国人民警察大学</div>
+                                            <div class="d-item"> 中国人民武装警察部队工程大学</div>
+                                            <div class="d-item"> 中国石油大学</div>
+                                            <div class="d-item"> 中国刑事警察学院</div>
+                                            <div class="d-item"> 中国药科大学</div>
+                                            <div class="d-item"> 中国政法大学</div>
+                                            <div class="d-item"> 中华女子学院</div>
+                                            <div class="d-item"> 中南财经政法大学</div>
+                                            <div class="d-item"> 中南大学</div>
+                                            <div class="d-item"> 中南林业科技大学</div>
+                                            <div class="d-item"> 中南民族大学</div>
+                                            <div class="d-item"> 中山大学</div>
+                                            <div class="d-item"> 中上大学南方学院</div>
+                                            <div class="d-item"> 中央财经大学</div>
+                                            <div class="d-item"> 中央民族大学</div>
+                                            <div class="d-item"> 中原工学院</div>
+                                            <div class="d-item"> 中原科技学院</div>
+                                            <div class="d-item"> 仲恺农业工程学院</div>
+                                            <div class="d-item"> 重庆城市科技学院</div>
+                                            <div class="d-item"> 重庆大学</div>
+                                            <div class="d-item"> 重庆第二师范学院</div>
+                                            <div class="d-item"> 重庆对外经贸学院</div>
+                                            <div class="d-item"> 重庆工程学院</div>
+                                            <div class="d-item"> 重庆工商大学</div>
+                                            <div class="d-item"> 重庆工业职业技术学院</div>
+                                            <div class="d-item"> 重庆交通大学</div>
+                                            <div class="d-item"> 重庆科技学院</div>
+                                            <div class="d-item"> 重庆理工大学</div>
+                                            <div class="d-item"> 重庆三峡学院</div>
+                                            <div class="d-item"> 重庆师范大学</div>
+                                            <div class="d-item"> 重庆文理学院</div>
+                                            <div class="d-item"> 重庆移通学院</div>
+                                            <div class="d-item"> 重庆邮电大学</div>
+                                            <div class="d-item"> 珠海科技学院</div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+        <!-- 第十一届APMCM亚太地区大学生数学建模竞赛参加院校 end -->                          
+</div>
+</div>
+</div>
+
+    <div class="footer">
+        <div class="footer_element clearfix">
+            <div class="concert-us fl">
+                <div class="footer_title">报名咨询</div>
+                <div class="footer_content">联系人 : 林老师</div>
+                <div class="footer_content">联系电话 : 15600483352</div>
+                <div class="footer_content">QQ群 : 892280268</div>
+                <div class="footer_content">报名链接 : https://www.saikr.com/vse/apmcm26</div>
+            </div>
+            <div class="concert-us fl">
+                <div class="footer_title">竞赛合作</div>
+                <div class="footer_content">联系人 : 林老师</div>
+                <div class="footer_content">联系电话 : 15600483352</div>
+                <div class="footer_content">竞赛邮箱 : apmcm@mathor.com</div>
+                <div class="footer_content">竞赛官网 : http://www.apmcm.org</div>
+            </div>
+            <div class="code-one fr">
+                <div class="code_title">微信扫码关注公众号</div>
+                <div class="code_phone"><img src="https://www.apmcm.org/static/img/apmcm21.jpg?v=2026060301" class="code_img" />
+                </div>
+            </div>
+        </div>
+        <!-- 备案 -->
+        <div class="footer_line">
+            <div class="footer_copy">©2026 亚太地区大学生数学建模竞赛组委会 版权所有</div>
+            <div class="footer_copy">技术支持 : 校苑数模&nbsp;&nbsp;<a href="http://beian.miit.gov.cn" target="_blank" style="color: #fff;">京ICP备17056887号-1</a> </div>
+        
+    </div>
+
+    <!-- 图片弹窗 -->
+        <div class="pinchzomm" id="pinchzomm">
+            <div class="pinch-zoom-container">
+                <a href="javascript:void(0);" class="d-icon js-d-icon"></a>
+                <div class="bigbox"><img src="" id="bigimg"></div>
+                <p class="name" id="name"></p>
+            </div>
+        </div>
+    <!-- 图片弹窗 end-->
+</div>
+</body>
+
+</html>
+<script src="https://www.apmcm.org/static/js/jquery-1.10.2.min.js?v=2026060301"></script>
+<script src="https://www.apmcm.org/static/js/dist/swiper.min.js?v=2026060301"></script>
+<script src="https://www.apmcm.org/static/js/dist/jquery.nicescroll.min.js?v=2026060301"></script>
+<script>
+(function() {
+    $(function() {
+        /* 公共 */
+        var $hNuBtn = $('#hNuBtn'),
+            $mNavCon = $('#mNavCon');
+        $hNuBtn.off('click').on('click', function() {
+            $mNavCon.toggleClass('active');
+        });
+        var nowYear = new Date().getFullYear(),
+            $nowYear = $('#nowYear');
+        $nowYear.text(nowYear);
+        /* 图片滚动 */
+        /* var speed = 30;
+        var demo2 = document.getElementById("demo2");
+        var demo = document.getElementById("demo");
+        var demo1 = document.getElementById("demo1");
+        demo2.innerHTML = demo1.innerHTML
+
+        function Marquee() {
+            if (demo2.offsetWidth - demo.scrollLeft <= 0)
+                demo.scrollLeft -= demo1.offsetWidth
+            else {
+                demo.scrollLeft++
+            }
+        }
+        var MyMar = setInterval(Marquee, speed)
+        demo.onmouseover = function() {
+            clearInterval(MyMar)
+        }
+        demo.onmouseout = function() {
+            MyMar = setInterval(Marquee, speed)
+        }; */
+    });
+})();
+</script><script>
+(function() {
+    function commonTab() {
+        var $tabNav = $('.js_tab_nav'),
+            $thisTabNav,
+            $thisTabCon,
+            $thisTabBox,
+            now,
+            townow;
+        var $twolevel = $('.tab_twolevel');
+        $tabNav.off('mouseover', '.js_item').on('mouseover', '.js_item', function() {
+            var $t = $(this);
+            now = $t.index();
+            $thisTabBox = $t.parents('.js_tab_box');
+            $thisTabNav = $t.parents('.js_tab_nav');
+            $thisTabCon = $thisTabBox.find('.js_tab_con');
+            $thisTabNav.find('.js_item').removeClass('active');
+            $t.addClass('active');
+            $thisTabNav.find('.js_item_link').removeClass('show').eq(now).addClass('show');
+            $thisTabCon.find('.js_item').removeClass('show').eq(now).addClass('show');
+        });
+        // 三级标题
+        $twolevel.off('mouseover').on('mouseover', function() {
+            var $t = $(this);
+            townow = $t.index();
+            $twolevelBox = $t.parents('.twolevel-box').siblings('.twolevel-con-box');
+            $t.addClass('active').siblings().removeClass('active');
+            $twolevelBox.find('.twolevel-con').removeClass('show').eq(townow).addClass('show');
+        });
+    };
+    $(function() {
+        /* 首页 */
+        commonTab();
+        var swiper = new Swiper('.sk-banner-box', {
+            effect: 'fade',
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+        });
+
+        $(".item-content").niceScroll({
+            cursorcolor: "#D8D8D8 ",   
+            cursorborderradius: "5px",
+            cursoropacitymin: 0,
+            cursoropacitymax: 1, 
+            railpadding: {  // 设置轨道的内间距
+                top: 0,
+                right: 0,
+                left: 32,
+                bottom: 0
+            }
+        });
+
+
+        // 点击查看大图
+        $(document).off('click','.js_look_bigpicture').on('click','.js_look_bigpicture',function(){  
+            var _this=$(this),
+            name=_this.attr('data-name'),
+            //选择点击查看大图的img地址src
+            imgsrc=_this.attr('src');
+            //大图模版的区域显示
+            $('#pinchzomm').addClass('show');
+            $('#pinchzomm #bigimg').attr('src',imgsrc);
+            $('#pinchzomm #name').text(name);
+        });
+        $('#pinchzomm .js-d-icon').off('click').on('click',function(){
+            $('#pinchzomm').removeClass('show');
+        });
+
+        // 滚动
+            // 设置keyframes属性
+        function addKeyFrames(y) {
+            var style = document.createElement('style');
+            style.type = 'text/css';
+            var keyFrames = `
+            @-webkit-keyframes rowleft-A_Name_VALUE {
+            0% {
+            -webkit-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+            }
+
+            100% {
+            -webkit-transform: translate3d(A_DYNAMIC_VALUE, 0, 0);
+            transform: translate3d(A_DYNAMIC_VALUE, 0, 0);
+            }
+        }
+
+        @keyframes rowleft-A_Name_VALUE {
+            0% {
+            -webkit-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+            }
+
+            100% {
+            -webkit-transform: translate3d(A_DYNAMIC_VALUE, 0, 0);
+            transform: translate3d(A_DYNAMIC_VALUE, 0, 0);
+            }
+        }
+
+        .rowleft-A_Name_VALUE {
+            -webkit-animation: A_TIMER rowleft-A_Name_VALUE linear infinite normal;
+            animation: A_TIMER rowleft-A_Name_VALUE linear infinite normal;
+            position: relative;
+        }`;
+            // style.innerHTML = keyFrames.replace(/A_DYNAMIC_VALUE/g, y);
+            style.innerHTML = keyFrames.replace(/A_DYNAMIC_VALUE/g, `-${y}px`).replace(/A_TIMER/g, Math.floor(y / 50) + 's').replace(/A_Name_VALUE/g,y);
+            document.getElementsByTagName('head')[0].appendChild(style);
+        }
+
+        function init() {
+            // 判断有元素在执行
+            if ($('.picture-wrap').length > 0) {
+                // 利用this进行遍历
+                $('.picture-wrap').each(function () {
+                    console.log($(this).attr('title'));
+                    var $dataDomin = $(this);
+                    var html = $dataDomin.find('.list-content').html();
+                    $dataDomin.find('.list-content').html(html + html); // 复制一份数据
+                    var oneWidth = $dataDomin.find('.p-content').width(); // 一份数据的高度
+                    console.log('宽度：' + oneWidth);
+                    addKeyFrames(oneWidth);
+                    $dataDomin.find('.list-content').addClass('rowleft-'+oneWidth);
+                })
+                // var $dataDomin = $('.picture-wrap');
+                // var html = $dataDomin.find('.list-content').html();
+                // $dataDomin.find('.list-content').html(html + html); // 复制一份数据
+                // var oneWidth = $dataDomin.find('.p-content').width(); // 一份数据的高度
+                // console.log('宽度：' + oneWidth);
+                // addKeyFrames(oneWidth);
+                // $dataDomin.find('.list-content').addClass('rowleft');
+            }
+        }
+        init(); //图片左右滚动
+
+    });
+     
+})();
+</script>

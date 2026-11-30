@@ -1,0 +1,23 @@
+{
+  "declared_at": "2026-11-26T01:22:56.356276+00:00",
+  "declared_before_full_filter_experiment": true,
+  "input_choices_file": "filtering_development_v1/choices.json",
+  "candidate_time_constants_s": [
+    0,
+    5,
+    15
+  ],
+  "candidate_PLS_components": [
+    4,
+    8,
+    12
+  ],
+  "per_outer_heat_and_H_rule": "select minimum recorded inner training-heat macro scaled MAE across all filter/component pairs; exact ties prefer fewer components then shorter filter constant",
+  "outer_labels_used_to_select": false,
+  "prediction_extraction": "use already fitted full-outer-train PLS prediction for the chosen filter and component pair",
+  "fixed_horizons_evaluated_separately": [
+    0,
+    20
+  ],
+  "scope": "Nested selection within this declared refinement set; overall iterative study remains development, not untouched final test"
+}

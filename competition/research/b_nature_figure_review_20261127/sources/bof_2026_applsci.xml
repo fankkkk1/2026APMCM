@@ -1,0 +1,2183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.3 20210610//EN" "JATS-journalpublishing1-3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.3" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">applsci</journal-id>
+      <journal-title-group>
+        <journal-title>Applied Sciences</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">Appl. Sci.</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Applied Sciences</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2076-3417</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/app16063059</article-id>
+      <article-id pub-id-type="publisher-id">applsci-16-03059</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>A Physics-Aware and Interpretable Framework for Predicting Cumulative Decarburization in Basic Oxygen Furnace (BOF) Steelmaking</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0009-0003-8638-4243</contrib-id>
+          <name>
+            <surname>An</surname>
+            <given-names>Jiazhe</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing &#x2013; original draft</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+          <xref rid="af1-applsci-16-03059" ref-type="aff">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Tan</surname>
+            <given-names>Yuxin</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing &#x2013; original draft</role>
+          <xref rid="af1-applsci-16-03059" ref-type="aff">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Zhao</surname>
+            <given-names>Yicheng</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing &#x2013; original draft</role>
+          <xref rid="af1-applsci-16-03059" ref-type="aff">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Wu</surname>
+            <given-names>Xuezhi</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <xref rid="af2-applsci-16-03059" ref-type="aff">2</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Han</surname>
+            <given-names>Yang</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Resources" vocab-term-identifier="https://credit.niso.org/contributor-roles/resources/">Resources</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+          <xref rid="af2-applsci-16-03059" ref-type="aff">2</xref>
+          <xref rid="c1-applsci-16-03059" ref-type="corresp">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Yang</surname>
+            <given-names>Aimin</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role>
+          <xref rid="af3-applsci-16-03059" ref-type="aff">3</xref>
+        </contrib>
+      </contrib-group>
+      <contrib-group>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Santos</surname>
+            <given-names>Paulo</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-applsci-16-03059"><label>1</label>College of Artificial Intelligence, North China University of Science and Technology, Tangshan 063210, China<email>200536@stu.ncst.edu.cn</email> (Y.T.); </aff>
+      <aff id="af2-applsci-16-03059"><label>2</label>College of Metallurgy and Energy, North China University of Science and Technology, Tangshan 063210, China</aff>
+      <aff id="af3-applsci-16-03059"><label>3</label>College of Science, North China University of Science and Technology, Tangshan 063210, China</aff>
+      <author-notes>
+        <corresp id="c1-applsci-16-03059"><label>*</label>Correspondence: <email>hanyang@ncst.edu.cn</email></corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>22</day>
+        <month>03</month>
+        <year>2026</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>03</month>
+        <year>2026</year>
+      </pub-date>
+      <volume>16</volume>
+      <issue>6</issue>
+      <elocation-id>3059</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>25</day>
+          <month>02</month>
+          <year>2026</year>
+        </date>
+        <date date-type="rev-recd">
+          <day>16</day>
+          <month>03</month>
+          <year>2026</year>
+        </date>
+        <date date-type="accepted">
+          <day>19</day>
+          <month>03</month>
+          <year>2026</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2026 by the authors.</copyright-statement>
+        <copyright-year>2026</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution (CC BY) license</ext-link>.</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <p>Accurate endpoint control in basic oxygen furnace (BOF) steelmaking is essential for reducing production costs and improving steel quality. To overcome the limited mechanism support and poor transparency of purely data-driven models, this study proposes a physics-aware and interpretable framework for cumulative decarburization prediction based on real industrial data. Historical multi-heat data from the same converter were integrated, and an averaged full-spectrum cross-correlation method was used to estimate and correct the transport delay of off-gas signals, thereby constructing a heat-wise large-sample dataset. Key elemental features with clear physical significance were then extracted from high-dimensional flame spectra by incorporating their underlying radiation mechanisms. On this basis, a Stacking-based ensemble model was developed for cumulative decarburization prediction, and SHAP was introduced to interpret the model decision logic. Results show that the proposed framework outperforms conventional single models and purely data-driven dimensionality reduction methods. SHAP analysis further indicates that model decisions are mainly dominated by four core elemental spectral features, namely Fe, C, O, and Mn. Overall, the proposed method combines predictive performance, physical constraints, and interpretability, and provides a new solution for auxiliary soft sensing and decision support in BOF endpoint control.</p>
+      </abstract>
+      <kwd-group>
+        <kwd>converter steelmaking</kwd>
+        <kwd>endpoint control</kwd>
+        <kwd>physics-aware features</kwd>
+        <kwd>Stacking ensemble</kwd>
+        <kwd>Shapley Additive Explanations</kwd>
+      </kwd-group>
+      <funding-group>
+        <award-group>
+          <funding-source>Yanzhao Iron and Steel Laboratory</funding-source>
+          <award-id>YZISL2024036</award-id>
+        </award-group>
+        <award-group>
+          <funding-source>College Students&#x2019; Innovation and Entrepreneurship Training Program of North China University of Science and Technology</funding-source>
+          <award-id>X2025070</award-id>
+        </award-group>
+        <funding-statement>This work was supported by Yanzhao Iron and Steel Laboratory (YZISL2024036). College Students&#x2019; Innovation and Entrepreneurship Training Program of North China University of Science and Technology (X2025070).</funding-statement>
+      </funding-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1-applsci-16-03059" sec-type="intro">
+      <title>1. Introduction</title>
+      <p>The iron and steel industry is a cornerstone of the modern economy, and the efficiency and stability of its production processes are closely related to industrial productivity and product quality. According to World Steel in Figures published by the World Steel Association, the blast furnace&#x2013;basic oxygen furnace (BF&#x2013;BOF) route accounted for 70.4% of global crude steel production in 2023 [<xref ref-type="bibr" rid="B1-applsci-16-03059">1</xref>]. Given the dominant position of this route in crude steel production, improving the efficiency and control accuracy of the basic oxygen steelmaking process is of significant economic and technological importance. In industrial practice, failure in endpoint control may lead to costly re-blowing, additional deoxidizer consumption, and even more severe oxidation loss, with the hidden costs often exceeding the direct waste of resources [<xref ref-type="bibr" rid="B2-applsci-16-03059">2</xref>]. Therefore, achieving precise endpoint control is crucial for reducing production costs and ensuring stable steel quality [<xref ref-type="bibr" rid="B3-applsci-16-03059">3</xref>,<xref ref-type="bibr" rid="B4-applsci-16-03059">4</xref>].</p>
+      <p>Traditional endpoint-control methods mainly include operator experience, sublance measurement, and off-gas analysis [<xref ref-type="bibr" rid="B5-applsci-16-03059">5</xref>,<xref ref-type="bibr" rid="B6-applsci-16-03059">6</xref>]. The experience-based method is widely used in small- and medium-sized converters, relying primarily on operators&#x2019; observation of the converter-mouth flame combined with sampling analysis to judge the blowing endpoint. Owing to its low cost and operational simplicity, it has been widely adopted [<xref ref-type="bibr" rid="B7-applsci-16-03059">7</xref>]. However, it is strongly constrained by operator expertise, making precise endpoint control difficult, and the training cost for skilled operators is high. Sublance measurement is commonly applied in large converters; sensors installed on the sublance are used to measure bath composition and temperature, and the feedback is used to adjust oxygen blowing [<xref ref-type="bibr" rid="B6-applsci-16-03059">6</xref>]. Compared with the experience-based approach, this method significantly improves endpoint hit rate, reduces the number of reblows, and markedly lowers the dependence on highly specialized operators. Its major drawback, however, lies in the high sensor cost, and direct contact with the high-temperature molten bath substantially shortens probe lifetime. Off-gas analysis typically requires specialized instruments (e.g., mass spectrometers) to analyze furnace-gas composition and flowrate during refining, thereby enabling accurate endpoint control in conjunction with the bath decarburization rate [<xref ref-type="bibr" rid="B8-applsci-16-03059">8</xref>]. Compared with sublance measurement, this technique can not only track carbon and other impurities to ensure crude-steel quality, but also provide continuous, real-time information about the converter bath state. Nevertheless, flue gas analysis signals are readily affected by physical transmission delays, environmental noise, and sensor drift, thereby increasing the uncertainty of directly inferring the endpoint state based on a single flue gas signal.</p>
+      <p>Consequently, although traditional endpoint-control methods have been widely applied, they still suffer from notable limitations. The experience-based approach relies heavily on expert knowledge and is therefore highly subjective. Moreover, such experience-based models depend strongly on equipment parameters and lack generalizability across converters of different sizes or types, which restricts their adoption in standardized industrial production. While sublance measurement provides high-precision bath-state information via contact sensing, its intermittent, &#x201C;power-off&#x201D; measurements cannot capture the continuous dynamics of the bath during periods of intense reactions, and the high consumable cost of expensive probes limits the feasibility of high-frequency measurements. Although off-gas analysis enables non-contact, full-cycle continuous monitoring, practical industrial deployment faces a dual challenge of physical delay and environmental noise: on the one hand, the transport of off-gas from the bath through the duct to the analyzer introduces a non-negligible time lag; on the other hand, the high-temperature and complex duct environment can lead to signal drift and distortion.</p>
+      <p>In recent years, the rapid development of artificial intelligence and machine learning has brought transformative potential to intelligent and precise dynamic endpoint control, and an increasing number of researchers have proposed new data-driven soft-sensing schemes based on process data [<xref ref-type="bibr" rid="B9-applsci-16-03059">9</xref>,<xref ref-type="bibr" rid="B10-applsci-16-03059">10</xref>,<xref ref-type="bibr" rid="B11-applsci-16-03059">11</xref>,<xref ref-type="bibr" rid="B12-applsci-16-03059">12</xref>]. These approaches can be broadly categorized into two groups: (i) numerical models based on deep data mining, and (ii) spectral analysis models emphasizing physically meaningful features. Yang et al. proposed a soft-sensing model combining a deep residual supervised autoencoder (DRSupAE) and a just-in-time updating regression network (JITRN). The model extracts features highly correlated with the target variable via supervised pretraining and introduces a just-in-time updating strategy to adapt to frequent operating condition fluctuations, effectively mitigating the time-dependent degradation of static-model performance and improving endpoint-control accuracy [<xref ref-type="bibr" rid="B13-applsci-16-03059">13</xref>]. Chang et al. focused on the intrinsic coupling among endpoint elemental compositions and developed a multi-channel graph convolutional network (GCN) model. By constructing a graph structure through sparse coding, the approach explicitly describes and leverages inter-element correlations for collaborative prediction, significantly improving the prediction accuracy of key control elements [<xref ref-type="bibr" rid="B14-applsci-16-03059">14</xref>]. Liu et al. addressed the complexity and variability of flame textures by proposing a dynamic flame feature-driven prediction model based on three-dimensional multi-layer complex networks (3D-MLCN). By constructing edgeless and directed weighted complex networks, the method effectively extracts multi-scale, multi-directional dynamic texture features from flames, thereby improving prediction accuracy [<xref ref-type="bibr" rid="B15-applsci-16-03059">15</xref>]. Shao et al. attempted a non-contact prediction method based on flame spectral analysis and a multi-class support vector machine (SVM), which features low maintenance cost and minimal interference with production [<xref ref-type="bibr" rid="B16-applsci-16-03059">16</xref>]. Zhang et al., under an industrial cyber&#x2013;physical system (CPS) framework, developed an intelligent prediction model coupling SVM and support vector regression (SVR). Using process data such as converter-mouth flame features, the SVM classifier automatically selects the optimal SVR sub-model according to initial steelmaking conditions, enabling dynamic and accurate prediction of cumulative decarburization. This coupling strategy effectively addresses the poor cross-heat generalization of a single model [<xref ref-type="bibr" rid="B17-applsci-16-03059">17</xref>].</p>
+      <p>A review of existing studies shows that, compared with approaches that focus solely on numerical mining, extracting converter mouth flame features rich in process information, further establishing functional relationships between flame characteristic variables and key control elements, and thereby enabling continuous prediction of these key control elements to provide auxiliary information for endpoint judgment, represents an intelligent steelmaking route with high accuracy, strong reliability, and good stability [<xref ref-type="bibr" rid="B15-applsci-16-03059">15</xref>,<xref ref-type="bibr" rid="B16-applsci-16-03059">16</xref>,<xref ref-type="bibr" rid="B17-applsci-16-03059">17</xref>]. However, current studies on spectral information feature extraction remain largely confined to purely data-driven methods and lack sufficient integration with metallurgical mechanisms. As a result, the resulting models often exhibit black-box decision-making characteristics and fail to pay adequate attention to the underlying reaction mechanisms. To some extent, this limits the engineering credibility of such algorithms in complex industrial environments. Therefore, in line with the current trend of physics-informed machine learning [<xref ref-type="bibr" rid="B18-applsci-16-03059">18</xref>,<xref ref-type="bibr" rid="B19-applsci-16-03059">19</xref>], exploring flame spectrum feature extraction methods deeply integrated with metallurgical mechanisms, further developing prediction models that balance high accuracy and interpretability, and ultimately constructing an interpretable analytical framework for endpoint control assistance have become important research directions for promoting the intelligent and transparent development of the iron and steel industry.</p>
+      <p>To this end, this study proposes a converter steelmaking cumulative decarburization prediction framework that integrates physical awareness and interpretability. First, a physically informed flame spectrum feature extraction mechanism is introduced to incorporate mechanistic prior knowledge at the feature-source level, thereby preserving key information closely related to the blowing process. Next, a Stacking ensemble learning strategy is adopted to improve prediction accuracy and model robustness through the complementary strengths of multiple base learners. Finally, the SHAP method is employed to quantify the contribution patterns of elemental features throughout the entire blowing process and to compare these patterns with metallurgical theory, thereby enhancing the interpretability and engineering credibility of the model. The main contributions of this study are summarized as follows:<list list-type="order"><list-item><p>A physically informed flame spectrum feature extraction method is proposed. By combining the chemical reaction mechanisms of the converter blowing process, this method extracts key elemental features from continuous flame spectra and reduces feature redundancy through element-level dimensionality reduction, thereby overcoming the limitations of traditional purely data-driven methods in terms of insufficient metallurgical integration and limited engineering credibility.</p></list-item><list-item><p>A cumulative decarburization prediction model based on a Stacking ensemble learning strategy is developed, and its predictive performance and robustness are validated using multi-heat industrial data partitioned by heat. By cascading two Bagging models and two Boosting models, the proposed model effectively overcomes the performance bottlenecks of a single model.</p></list-item><list-item><p>The SHAP method is introduced to quantify the contribution patterns of key elemental features to model outputs. The model decision logic is further compared with metallurgical theories such as decarburization kinetics and oxygen distribution mechanisms, thereby improving the transparency and reliability of the model in industrial application scenarios.</p></list-item></list></p>
+    </sec>
+    <sec id="sec2-applsci-16-03059" sec-type="methods">
+      <title>2. Methods</title>
+      <sec id="sec2dot1-applsci-16-03059">
+        <title>2.1. Overall Workflow</title>
+        <p><xref ref-type="fig" rid="applsci-16-03059-f001">Figure 1</xref> illustrates the overall workflow of the cumulative decarburization prediction framework proposed in this study. Based on flame spectra and flue gas signals collected during the converter blowing process, the framework mainly consists of four steps: multi-source signal alignment, physically informed feature extraction, Stacking-based ensemble prediction, and SHAP-based interpretability analysis. First, the flame spectra and flue gas signals are synchronously acquired and preprocessed, and time-lag correction is performed to mitigate temporal misalignment between the multi-source signals. Subsequently, key elemental features are extracted by incorporating blowing mechanisms and prior knowledge of elemental spectra, and these features are combined with process variables to construct the model inputs. A Stacking-based cumulative decarburization prediction model is then developed on an industrial dataset partitioned by heat, so as to improve prediction accuracy and robustness under different heat conditions. Finally, SHAP is employed to analyze feature contribution patterns and to verify the consistency between the model decision logic and metallurgical mechanisms.</p>
+      </sec>
+      <sec id="sec2dot2-applsci-16-03059" sec-type="methods">
+        <title>2.2. Multisource Data Acquisition Methodology</title>
+        <p>The experimental data used in this study were collected from a real industrial production process of a basic oxygen furnace (BOF) in a steel plant. A synchronized data acquisition system was designed and deployed (<xref ref-type="fig" rid="applsci-16-03059-f002">Figure 2</xref>), which consists of two core components:<list list-type="bullet"><list-item><p>Converter-mouth flame spectral information</p></list-item></list></p>
+        <p>During BOF blowing, the converter-mouth flame carries abundant dynamic information related to the metallurgical reactions in the bath. In this study, flame radiation signals were continuously collected using a USB2000+ fiber-optic spectrometer (Ocean Insight, Dunedin, FL, USA), whose effective detection wavelength range is 300&#x2013;1100 nm. The spectrometer was operated in an online acquisition mode with a sampling interval of 0.5 s, so as to capture the rapid temporal evolution of the flame during the entire blowing process. Compared with conventional endpoint measurements, flame spectral monitoring provides a non-contact and continuous way to characterize process states, and therefore serves as an important information source for dynamic decarburization prediction.</p>
+        <list list-type="bullet">
+          <list-item>
+            <p>Off-gas composition data in the converter flue duct</p>
+          </list-item>
+        </list>
+        <p>In addition to flame spectra, off-gas composition data were collected in real time using a Raman gas analyzer (CUBIC INSTRUMENTS, Wuhan, Hubei, China). The analyzer monitored the key gaseous components, including CO, CO<sub>2</sub>, and O<sub>2</sub>, throughout the blowing process, with the same sampling interval of 0.5 s. Considering the extremely high temperature and harsh environment near the converter mouth, the gas analyzer was installed in the flue duct rather than directly at the converter mouth. This arrangement is more practical for industrial deployment and enables stable continuous monitoring of off-gas composition. From a metallurgical perspective, off-gas signals provide direct evidence of decarburization reactions, and are therefore highly relevant for both target construction and process-state analysis.</p>
+        <p>The flame spectral sequence and the off-gas composition sequence are physically correlated, because both of them originate from the same BOF reaction process. The flame reflects the radiative behavior of the reaction zone near the converter mouth, whereas the off-gas composition reflects the gaseous products generated by decarburization in the molten bath. Therefore, these two data streams provide complementary observations of the same metallurgical process from different perspectives. Their fusion is expected to improve the process representation ability of the model.</p>
+        <p>However, integrating these two data streams in industrial practice is nontrivial. Although the two sensors operate under a synchronized sampling frequency, the spatial separation between the converter mouth and the flue duct introduces a transport-induced delay in the off-gas signal. For this reason, temporal alignment are necessary before establishing a reliable mapping between flame spectra and decarburization behavior.</p>
+      </sec>
+      <sec id="sec2dot3-applsci-16-03059">
+        <title>2.3. Time-Lag Estimation Method</title>
+        <p>During the BOF blowing process, the converter-mouth flame is not characterized by a single isolated and stable emission peak; rather, it presents a dynamic composite spectrum jointly influenced by temperature variation, particle radiation, and the evolution of metallurgical reactions [<xref ref-type="bibr" rid="B20-applsci-16-03059">20</xref>]. Under such conditions, the conventional single-band cross-correlation method is highly susceptible to local fluctuations or incidental disturbances. To address this issue, this study proposes a time-lag determination method based on full-spectrum averaged cross-correlation. Specifically, the cross-correlation function is first calculated sequentially between the sequence <inline-formula><mml:math id="mm1"><mml:semantics><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mrow><mml:msub><mml:mi>&#x3BB;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> of each wavelength channel in the spectral matrix and the target gas concentration sequence <inline-formula><mml:math id="mm2"><mml:semantics><mml:mrow><mml:msub><mml:mi>Y</mml:mi><mml:mrow><mml:mi>g</mml:mi><mml:mi>a</mml:mi><mml:mi>s</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula>, after which the averaged cross-correlation curve is obtained. Its mathematical formulation is given as follows:<disp-formula id="FD1-applsci-16-03059"><label>(1)</label><mml:math display="block" id="mm3"><mml:semantics><mml:mrow><mml:msub><mml:mi>R</mml:mi><mml:mrow><mml:mi>m</mml:mi><mml:mi>e</mml:mi><mml:mi>a</mml:mi><mml:mi>n</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>&#x3C4;</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mn>1</mml:mn><mml:mi>N</mml:mi></mml:mfrac></mml:mstyle><mml:mstyle displaystyle="true"><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:mrow><mml:mfrac><mml:mrow><mml:mi>C</mml:mi><mml:mi>o</mml:mi><mml:mi>v</mml:mi><mml:mfenced><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mrow><mml:msub><mml:mi>&#x3BB;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>,</mml:mo><mml:msub><mml:mi>Y</mml:mi><mml:mrow><mml:mi>g</mml:mi><mml:mi>a</mml:mi><mml:mi>s</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mrow><mml:mi>t</mml:mi><mml:mo>+</mml:mo><mml:mi>&#x3C4;</mml:mi></mml:mrow></mml:mfenced></mml:mrow></mml:mfenced></mml:mrow><mml:mrow><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:msub><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mi>Y</mml:mi></mml:msub></mml:mrow></mml:mfrac></mml:mrow></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula>
+        where <inline-formula><mml:math id="mm4"><mml:semantics><mml:mi>N</mml:mi></mml:semantics></mml:math></inline-formula> denotes the total number of wavelength channels. Compared with single-band analysis, this method estimates the time lag by integrating information from all available wavelengths, thereby suppressing the influence of abnormalities in any individual band and improving the stability of the delay estimation. This is also consistent with the general conclusion in spectrochemometrics that, in the presence of band overlap and interference, full-spectrum or multivariate analysis is typically more robust than univariate analysis [<xref ref-type="bibr" rid="B21-applsci-16-03059">21</xref>].</p>
+      </sec>
+      <sec id="sec2dot4-applsci-16-03059">
+        <title>2.4. Flame Spectral Feature Extraction Method</title>
+        <p>Throughout the entire converter blowing process, a series of complex physicochemical reactions take place in the molten bath. During these reactions, specific ions in the reaction system emit light at characteristic wavelengths when transitioning from high-energy excited states to the ground state, thereby forming the flame spectrum observed in this study. Therefore, the spectrum is essentially an objective reflection of the chemical state of the molten bath. To accurately extract the most critical spectral features from high-dimensional data, it is necessary to develop a thorough understanding of the underlying formation mechanisms. This requires the construction of a feature extraction method guided by fundamental chemical principles, so as to identify spectral line features associated with key reactive elements and thereby truly capture the intrinsic state of the blowing process. The specific steps of the flame spectrum feature extraction method for converter steelmaking are as follows:</p>
+        <p>Step 1: First, based on metallurgical principles of BOF steelmaking and in conjunction with classical decarburization kinetic models, the major physicochemical reaction systems occurring in the bath are systematically reviewed and analyzed across different blowing stages (desiliconization stage, main decarburization stage, and final blowing stage). The purpose is to identify key elements that are directly or indirectly related to the process state, thereby providing a theoretical basis for subsequent spectral feature labeling.</p>
+        <p>Step 2: Next, according to the key reactive elements identified in Step 1, the NIST Atomic Spectra Database is used as the reference to systematically retrieve and label the characteristic emission lines of the atoms and ions of these elements within the target spectral range (380&#x2013;1024 nm).</p>
+        <p>Step 3: Then, based on the relative intensity (Rel-Int) provided by the NIST database, all labeled spectral lines for each atom are sorted in descending order. Lines with the highest relative intensities are selected to form a high-priority candidate feature set for subsequent matching and verification against the measured data.</p>
+        <p>Step 4: Subsequently, the candidate line wavelengths screened in Step 3 are matched and calibrated against the experimentally collected spectra. Considering peak broadening in industrial environments and the resolution limits of the spectrometer, a matching tolerance of &#xB1;0.01 nm is adopted. If the wavelength of a theoretical line falls within the tolerance window of the measured spectral data, the corresponding data point is regarded as associated with that theoretical line.</p>
+        <p>Step 5: Finally, the intensity data of the selected spectral lines for each element are integrated into a feature matrix. To address multicollinearity among spectral lines and reduce dimensionality, principal component analysis (PCA) is performed on the element-specific feature matrix. By setting a cumulative explained-variance threshold of 90%, the first k principal components that capture the major variability are extracted as new composite feature sequences, which are then used for constructing the subsequent large-sample dataset.</p>
+        <p>The schematic diagram of the proposed feature extraction method is shown in <xref ref-type="fig" rid="applsci-16-03059-f003">Figure 3</xref>:</p>
+      </sec>
+      <sec id="sec2dot5-applsci-16-03059">
+        <title>2.5. Stacking-Based Decarburization Prediction Model</title>
+        <sec id="sec2dot5dot1-applsci-16-03059">
+          <title>2.5.1. Base Model</title>
+          <p>Since the final standardized dataset constructed in this study exhibits tabular features, a moderate sample size, and complex nonlinear relationships among variables, and considering that the dataset inevitably contains a certain amount of industrial noise under complex operating conditions, four tree-based models&#x2014;Random Forest, Extra Trees, XGBoost, and CatBoost&#x2014;were selected as base learners for prediction. Compared with deep learning models, which generally require large-scale datasets, tree-based models tend to perform more stably on medium-sized industrial datasets and require less extensive hyperparameter tuning, making them well suited for industrial data characterized by noise and nonlinear relationships.</p>
+          <list list-type="bullet">
+            <list-item>
+              <p>Random Forest</p>
+            </list-item>
+          </list>
+          <p>Random Forest is an ensemble learning algorithm based on decision trees, whose core idea is to build and combine multiple independent decision trees to improve prediction accuracy and robustness [<xref ref-type="bibr" rid="B22-applsci-16-03059">22</xref>]. During training, each tree is learned from a randomly sampled subset of the data and a randomly selected subset of features; during inference, the predictions from all trees are averaged. The mathematical expression is given as follows:<disp-formula id="FD2-applsci-16-03059"><label>(2)</label><mml:math display="block" id="mm5"><mml:semantics><mml:mrow><mml:msub><mml:mi>P</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mfenced><mml:mi>x</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mn>1</mml:mn><mml:mi>N</mml:mi></mml:mfrac></mml:mstyle><mml:mstyle displaystyle="true"><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:mrow><mml:msub><mml:mi>r</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mfenced><mml:mi>x</mml:mi></mml:mfenced></mml:mrow></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula>Here <inline-formula><mml:math id="mm6"><mml:semantics><mml:mrow><mml:msub><mml:mi>P</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mfenced><mml:mi>x</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> denotes the prediction output of the <inline-formula><mml:math id="mm7"><mml:semantics><mml:mi>i</mml:mi></mml:semantics></mml:math></inline-formula>-th model trained on a subset of the dataset.</p>
+          <list list-type="bullet">
+            <list-item>
+              <p>ExtraTrees</p>
+            </list-item>
+          </list>
+          <p>ExtraTrees follows the same Bagging philosophy as Random Forest, but introduces a higher degree of randomness [<xref ref-type="bibr" rid="B23-applsci-16-03059">23</xref>]. Its core idea is to enhance generalization ability and robustness by constructing and aggregating a set of decision trees with greater diversity. ExtraTrees can further suppress overfitting while maintaining accuracy, and it also offers high training efficiency. Its mathematical formulation is given as follows:<disp-formula id="FD3-applsci-16-03059"><label>(3)</label><mml:math display="block" id="mm8"><mml:semantics><mml:mrow><mml:mi>P</mml:mi><mml:mfenced><mml:mi>x</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mn>1</mml:mn><mml:mi>N</mml:mi></mml:mfrac></mml:mstyle><mml:mstyle displaystyle="true"><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mfenced><mml:mi>x</mml:mi></mml:mfenced></mml:mrow></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula></p>
+          <list list-type="bullet">
+            <list-item>
+              <p>XGBoost</p>
+            </list-item>
+          </list>
+          <p>XGBoost is a machine learning model proposed by Tianqi Chen et al. in 2016 [<xref ref-type="bibr" rid="B24-applsci-16-03059">24</xref>]. Its core idea is to train weak learners in a stage-wise additive manner: at each iteration, a new tree is added to fit the residuals (or the negative gradient direction) of the current model, thereby continuously reducing the overall loss and improving predictive accuracy. The objective function is formulated as follows:<disp-formula id="FD4-applsci-16-03059"><label>(4)</label><mml:math display="block" id="mm9"><mml:semantics><mml:mrow><mml:msub><mml:mi>P</mml:mi><mml:mrow><mml:mi>o</mml:mi><mml:mi>b</mml:mi><mml:mi>j</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:msubsup><mml:mrow><mml:mi>L</mml:mi><mml:mfenced><mml:mrow><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mfenced><mml:mrow><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:mfenced></mml:mrow></mml:mstyle><mml:mo>+</mml:mo><mml:mstyle displaystyle="true"><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:msubsup><mml:mi mathvariant="normal">&#x3A9;</mml:mi></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula>Here <inline-formula><mml:math id="mm10"><mml:semantics><mml:mi>L</mml:mi></mml:semantics></mml:math></inline-formula> denotes the loss function, and <inline-formula><mml:math id="mm11"><mml:semantics><mml:mi mathvariant="normal">&#x3A9;</mml:mi></mml:semantics></mml:math></inline-formula> is the regularization term introduced to prevent overfitting.</p>
+          <list list-type="bullet">
+            <list-item>
+              <p>CatBoost</p>
+            </list-item>
+          </list>
+          <p>CatBoost belongs to the Boosting family together with XGBoost. Compared with other Boosting models, CatBoost employs a novel encoding strategy for categorical features, thereby improving model stability and generalization performance [<xref ref-type="bibr" rid="B25-applsci-16-03059">25</xref>]. Moreover, it is robust under default settings and typically requires less hyperparameter tuning. Its objective function can be expressed as follows:<disp-formula id="FD5-applsci-16-03059"><label>(5)</label><mml:math display="block" id="mm12"><mml:semantics><mml:mrow><mml:mi>&#x3BE;</mml:mi><mml:mfenced><mml:mi>F</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:msubsup><mml:mrow><mml:mi>L</mml:mi><mml:mfenced><mml:mrow><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mi>F</mml:mi><mml:mfenced><mml:mrow><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:mfenced></mml:mrow></mml:mstyle><mml:mo>+</mml:mo><mml:mstyle displaystyle="true"><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>K</mml:mi></mml:msubsup><mml:mrow><mml:mi mathvariant="normal">&#x3A9;</mml:mi><mml:mfenced><mml:mrow><mml:msub><mml:mi>f</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula>Here <inline-formula><mml:math id="mm13"><mml:semantics><mml:mi>L</mml:mi></mml:semantics></mml:math></inline-formula> denotes the loss function, <inline-formula><mml:math id="mm14"><mml:semantics><mml:mrow><mml:mi>F</mml:mi><mml:mfenced><mml:mi>x</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> is the model prediction output, and <inline-formula><mml:math id="mm15"><mml:semantics><mml:mrow><mml:mi mathvariant="normal">&#x3A9;</mml:mi><mml:mfenced><mml:mrow><mml:msub><mml:mi>f</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> represents the regularization term of the <inline-formula><mml:math id="mm16"><mml:semantics><mml:mi>k</mml:mi></mml:semantics></mml:math></inline-formula>-th weak learner.</p>
+        </sec>
+        <sec id="sec2dot5dot2-applsci-16-03059">
+          <title>2.5.2. Stacking Ensemble Framework</title>
+          <p>Stacked ensemble learning constructs a more powerful predictive model by cascading multiple base learners. Its core idea is to train the data with base learners first, and then feed their outputs as inputs to a meta-learner to optimize the final prediction [<xref ref-type="bibr" rid="B26-applsci-16-03059">26</xref>]. By integrating the strengths of different models, this approach not only improves accuracy and robustness, but also effectively reduces the risk of overfitting. In this study, two Bagging-based models (RandomForest and ExtraTrees) and two Boosting-based models (XGBoost and CatBoost) are selected as base learners, while ElasticNet is used as the meta-learner to fully exploit the complementary advantages of these base models and enhance predictive performance. The Stacking ensemble framework is illustrated in <xref ref-type="fig" rid="applsci-16-03059-f004">Figure 4</xref>.</p>
+        </sec>
+      </sec>
+      <sec id="sec2dot6-applsci-16-03059">
+        <title>2.6. SHAP Theory</title>
+        <p>SHAP (Shapley Additive Explanations) is a model interpretation method based on the Shapley value from game theory. Its core idea is to decompose the model prediction into the sum of the contributions of individual input features, thereby quantitatively measuring the positive or negative effect of each feature on the predicted output [<xref ref-type="bibr" rid="B27-applsci-16-03059">27</xref>]. Compared with conventional feature importance methods, SHAP can not only reflect the relative importance of features, but also reveal how changes in feature values influence both the direction and magnitude of model predictions. It therefore provides strong consistency as well as both local and global interpretability.</p>
+        <p>In this study, SHAP was mainly employed to interpret the prediction mechanism of the constructed model and to reveal the contribution patterns of different physics-aware and spectral features to the decarburization prediction results. On the one hand, SHAP can be used to identify the key variables that have the greatest impact on the model output, thereby validating the effectiveness of the proposed feature extraction method. On the other hand, SHAP can also illustrate the direction and strength of each feature&#x2019;s effect across different samples, which helps determine whether the model has captured physical variation patterns consistent with the BOF blowing process.</p>
+      </sec>
+    </sec>
+    <sec id="sec3-applsci-16-03059">
+      <title>3. Experiments</title>
+      <sec id="sec3dot1-applsci-16-03059">
+        <title>3.1. Data Description</title>
+        <p>Using the data acquisition method described in <xref ref-type="sec" rid="sec2dot2-applsci-16-03059">Section 2.2</xref>, a total of 13 valid heats from two different converters were ultimately obtained in this study. For ease of presentation, these converters are denoted as Converter A and Converter B, where Converter A contains valid data from 7 heats and Converter B contains valid data from 6 heats. For subsequent analysis and comparison, the heats are further labeled as A1&#x2013;A7 and B1&#x2013;B6. Since the raw data from a single heat cannot be directly used for model training, necessary preprocessing must be performed on the data from each heat before constructing the large-sample input dataset.</p>
+      </sec>
+      <sec id="sec3dot2-applsci-16-03059">
+        <title>3.2. Single-Heat Data Preprocessing</title>
+        <sec id="sec3dot2dot1-applsci-16-03059">
+          <title>3.2.1. Mathematical Formulation</title>
+          <p>The raw single-heat signals collected by the hardware system described above include not only high-dimensional spectral radiation intensities but also multicomponent flue gas concentration information, and therefore cannot be directly used for subsequent modeling. To effectively uncover the metallurgical patterns embedded in these multi-source heterogeneous data, the raw signals from each individual heat must first be transformed into a unified mathematical representation. In this study, using unified sampling instants as the reference, the discrete sampling points over the entire blowing process are sequentially reconstructed, and the transient spectral responses together with the flue gas components are represented as a two-dimensional time-series matrix. Taking heat A1 as an example, the reconstructed data matrix has a dimension of 1480 &#xD7; 2050, including 2048 columns of spectral intensity data and 2 columns of flue gas concentration data (<xref ref-type="table" rid="applsci-16-03059-t001">Table 1</xref>). This matrix-based representation provides a unified data foundation for subsequent time-lag correction, target variable construction, feature extraction, and model training.</p>
+        </sec>
+        <sec id="sec3dot2dot2-applsci-16-03059">
+          <title>3.2.2. Time-Lag Estimation</title>
+          <p>Although strict synchronization was achieved between the flame spectrum and flue gas data in terms of acquisition frequency, an unavoidable physical transmission delay still exists between the two time series due to the spatial separation in the physical system. Without analyzing this delay, it would be difficult to establish an accurate temporal correspondence between the spectral information used as model input and the decarburization state represented by the output, thereby weakening the physical consistency of subsequent modeling. To address this issue, the full-band average cross-correlation method described in <xref ref-type="sec" rid="sec2dot3-applsci-16-03059">Section 2.3</xref> was employed to estimate the time lag between the spectral signal and the flue gas signal.</p>
+          <p>Regarding the selection of the flue gas variable for time-lag estimation, compared with CO<sub>2</sub>, which is more susceptible to the influence of secondary combustion at the converter mouth, CO is the direct gaseous product of the primary decarburization reaction in the molten bath and thus has a more direct process-mapping relationship with the flame spectral intensity at the converter mouth. Therefore, the full-band spectral sequence and the flue gas CO concentration sequence were selected for cross-correlation analysis to identify the dominant time-lag characteristics between the two types of signals.</p>
+          <p>It should be noted that this subsection only uses single-heat data as an example to illustrate the specific implementation of time-lag estimation, rather than directly performing time-lag correction at this stage. Heat A1 is taken here as an example. As shown in <xref ref-type="fig" rid="applsci-16-03059-f005">Figure 5</xref>, the average cross-correlation function reaches its peak at a lag time of 24 s, indicating that there is an approximate time lag of 24 s between the spectral signal and the flue gas CO sequence for heat A1.</p>
+        </sec>
+        <sec id="sec3dot2dot3-applsci-16-03059">
+          <title>3.2.3. Construction of the Prediction Target</title>
+          <p>According to the metallurgical mechanism of BOF steelmaking, carbon in the molten bath is oxidized and released mainly in two gaseous forms, CO and CO<sub>2</sub>. To comprehensively capture the carbon removal process, the CO and CO<sub>2</sub> contents at the same time instant are first summed to construct an instantaneous total carbon-gas concentration series:<disp-formula id="FD6-applsci-16-03059"><label>(6)</label><mml:math display="block" id="mm28"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3C6;</mml:mi><mml:mi>C</mml:mi></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:msub><mml:mi>&#x3D5;</mml:mi><mml:mrow><mml:mi>C</mml:mi><mml:mi>O</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>+</mml:mo><mml:msub><mml:mi>&#x3D5;</mml:mi><mml:mrow><mml:mi>C</mml:mi><mml:msub><mml:mi>O</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula>
+          where <inline-formula><mml:math id="mm29"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3D5;</mml:mi><mml:mrow><mml:mi>C</mml:mi><mml:mi>O</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm30"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3D5;</mml:mi><mml:mrow><mml:mi>C</mml:mi><mml:msub><mml:mi>O</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> denote the instantaneous flow rates of CO and CO<sub>2</sub> at time <inline-formula><mml:math id="mm31"><mml:semantics><mml:mi>t</mml:mi></mml:semantics></mml:math></inline-formula>, respectively. To obtain the cumulative decarburization over the entire blowing period, the composite trapezoidal rule is then employed to discretely integrate the instantaneous decarburization-rate sequence. The cumulative decarburization <inline-formula><mml:math id="mm32"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>u</mml:mi><mml:mi>m</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> at an arbitrary time <inline-formula><mml:math id="mm33"><mml:semantics><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> is calculated as follows:<disp-formula id="FD7-applsci-16-03059"><label>(7)</label><mml:math display="block" id="mm34"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>u</mml:mi><mml:mi>m</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:mrow><mml:msubsup><mml:mo>&#x222B;</mml:mo><mml:mn>0</mml:mn><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:mrow></mml:msubsup><mml:mrow><mml:msub><mml:mi>&#x3C6;</mml:mi><mml:mi>C</mml:mi></mml:msub><mml:mfenced><mml:mi>&#x3C4;</mml:mi></mml:mfenced><mml:mi>d</mml:mi><mml:mi>&#x3C4;</mml:mi></mml:mrow></mml:mrow></mml:mstyle><mml:mo>&#x2248;</mml:mo><mml:mstyle displaystyle="true"><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>k</mml:mi></mml:munderover><mml:mrow><mml:mfrac><mml:mrow><mml:msub><mml:mi>&#x3C6;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mfenced><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mrow><mml:mi>i</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:mfenced><mml:mo>+</mml:mo><mml:msub><mml:mi>&#x3C6;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mfenced><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow><mml:mn>2</mml:mn></mml:mfrac><mml:mo>&#x22C5;</mml:mo><mml:mo>&#x25B3;</mml:mo><mml:mi>t</mml:mi></mml:mrow></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula>
+          where <inline-formula><mml:math id="mm35"><mml:semantics><mml:mrow><mml:mi mathvariant="normal">&#x394;</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> is the system sampling interval (0.5 s), and <inline-formula><mml:math id="mm36"><mml:semantics><mml:mi>k</mml:mi></mml:semantics></mml:math></inline-formula> is the sample-point index corresponding to the current time. The resulting <inline-formula><mml:math id="mm37"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>u</mml:mi><mml:mi>m</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> can fully describe the cumulative decarburization from the start of blowing up to the current moment. <xref ref-type="table" rid="applsci-16-03059-t002">Table 2</xref> shows part of the data for <inline-formula><mml:math id="mm38"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3C6;</mml:mi><mml:mi>C</mml:mi></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm39"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>u</mml:mi><mml:mi>m</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> for heat A1.</p>
+        </sec>
+      </sec>
+      <sec id="sec3dot3-applsci-16-03059">
+        <title>3.3. Construction and Processing of the Large-Sample Dataset</title>
+        <p>After the necessary data preprocessing is completed at the single-heat level, the data from all heats of the same converter can be further integrated to construct a large-sample dataset for modeling. On this basis, unified time-lag correction and feature construction are subsequently performed on the large-sample dataset to generate a standardized sample set that can be directly used as input to the prediction model, and model training is then carried out accordingly. Since Converters A and B follow the same workflow for large-sample dataset construction, preprocessing, and subsequent modeling, the specific experimental procedure described hereafter is mainly illustrated using Converter A as an example in order to avoid repetition.</p>
+        <sec id="sec3dot3dot1-applsci-16-03059">
+          <title>3.3.1. Construction of the Large-Sample Dataset</title>
+          <p>For the seven heats A1&#x2013;A7, the large-sample dataset was constructed by taking each heat as the basic unit of partition. Specifically, all heats were first randomly shuffled, and one heat was randomly selected as the test heat, with its corresponding data forming the test set of the large-sample dataset. The remaining six heats were then integrated at the sample level to form the training set of the large-sample dataset. On this basis, all subsequent unified time-lag correction, standardization, and feature construction procedures strictly followed the principle of fitting only on the training set and then applying the fitted transformations to the test set.</p>
+        </sec>
+        <sec id="sec3dot3dot2-applsci-16-03059">
+          <title>3.3.2. Time-Lag Correction for the Large-Sample Dataset</title>
+          <p>Based on the single-heat time-lag estimation results in <xref ref-type="sec" rid="sec3dot2dot2-applsci-16-03059">Section 3.2.2</xref>, a unified time-lag correction strategy was adopted during the construction of the large-sample dataset. Considering that the time lag among heats within the same converter is mainly determined by equipment layout, flue gas transmission path, and sampling system configuration, it is generally expected to remain relatively stable. Therefore, in this study, the unified compensation value was determined solely from the time-lag estimation results of the training heats and then applied to the correction of the test-set data, without separately estimating the time lag for the test heat. This strategy not only avoids information leakage from the test set, but also better reflects the practical industrial procedure in which time-lag calibration is conducted based on historical heats. To reduce the influence of individual abnormal heats, the median of the time-lag estimation results from the training set was adopted as the unified compensation value. Taking Converter A as an example, the estimated time lags of the training heats were 24.0, 23.0, 24.5, 22.5, 25.0, and 22.0 s, yielding a unified compensation value of 23.5 s. Through this treatment, the spectral signals and flue gas signals can be uniformly aligned in the time dimension without introducing any information from the test set, thereby providing a consistent temporal basis for subsequent modeling.</p>
+        </sec>
+        <sec id="sec3dot3dot3-applsci-16-03059">
+          <title>3.3.3. Physically Informed Feature Extraction</title>
+          <p>The raw flame spectrum matrix in the large-sample dataset is extremely high-dimensional, with each sampling instance covering 2048 discrete wavelength channels over the range of 300&#x2013;1100 nm. If the raw dataset is directly used as the input to the prediction model, severe signal redundancy and multicollinearity among adjacent bands will be introduced, which would not only substantially increase the computational burden of the model but also lead to overfitting and weaken its generalization ability. Therefore, in order to construct a high-quality, low-redundancy, and interpretable standardized large-sample dataset, precise feature extraction is essential.</p>
+          <list list-type="bullet">
+            <list-item>
+              <p>Mechanism-driven identification of key elements</p>
+            </list-item>
+          </list>
+          <p>According to the feature extraction strategy described in <xref ref-type="sec" rid="sec2dot4-applsci-16-03059">Section 2.4</xref>, this study first performs a mechanism-based analysis of the three key stages of BOF blowing. By reviewing the major chemical reactions occurring in the molten bath, the characteristic elements that directly participate in these reactions are identified; on this basis, auxiliary indicator elements that are sensitive to environmental variations are further incorporated, thereby constructing a comprehensive spectral feature space.</p>
+          <list list-type="order">
+            <list-item>
+              <p>Early blowing stage&#x2013;desiliconization stage</p>
+            </list-item>
+          </list>
+          <p>In the initial stage of blowing, because Si has a much stronger affinity for oxygen than C at relatively low temperatures, oxidation reactions of Si and Mn occur preferentially in the molten bath. This process releases a large amount of chemical heat, rapidly increasing the bath temperature and thereby creating favorable thermodynamic conditions for the subsequent oxidation of carbon. The main reactions are as follows:<disp-formula id="FD8-applsci-16-03059"><label>(8)</label><mml:math display="block" id="mm46"><mml:semantics><mml:mtable><mml:mtr><mml:mtd><mml:mi>Si</mml:mi><mml:mo>+</mml:mo><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>&#x2192;</mml:mo><mml:mi>Si</mml:mi></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:mn>2</mml:mn><mml:mi>Mn</mml:mi><mml:mo>+</mml:mo><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>&#x2192;</mml:mo><mml:mn>2</mml:mn><mml:mi>MnO</mml:mi></mml:mtd></mml:mtr></mml:mtable></mml:semantics></mml:math></disp-formula>Thus, the spectral line intensities of Si and Mn can serve as key indicators for determining the completion of the initial-stage reactions.</p>
+          <list list-type="order">
+            <list-item>
+              <label>2.</label>
+              <p>Mid blowing stage&#x2013;main decarburization stage</p>
+            </list-item>
+          </list>
+          <p>As the bath temperature rises, decarburization becomes the dominant reaction. Meanwhile, to remove the impurity phosphorus, lime is added for slag formation; at this stage, the furnace gas is rich in CO, and secondary combustion occurs near the converter mouth. The main reactions are as follows:<disp-formula id="FD9-applsci-16-03059"><label>(9)</label><mml:math display="block" id="mm47"><mml:semantics><mml:mtable><mml:mtr><mml:mtd><mml:mfenced close="]" open="["><mml:mi mathvariant="normal">C</mml:mi></mml:mfenced><mml:mo>+</mml:mo><mml:mfenced close="]" open="["><mml:mi mathvariant="normal">O</mml:mi></mml:mfenced><mml:mo>&#x2192;</mml:mo><mml:mi>CO</mml:mi><mml:mfenced><mml:mi>g</mml:mi></mml:mfenced></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:mn>2</mml:mn><mml:mi>CO</mml:mi><mml:mo>+</mml:mo><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>&#x2192;</mml:mo><mml:mn>2</mml:mn><mml:msub><mml:mi>CO</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:mn>2</mml:mn><mml:mi mathvariant="normal">P</mml:mi><mml:mo>+</mml:mo><mml:mn>5</mml:mn><mml:mfenced close="]" open="["><mml:mi mathvariant="normal">O</mml:mi></mml:mfenced><mml:mo>+</mml:mo><mml:mn>3</mml:mn><mml:mfenced><mml:mrow><mml:mi>CaO</mml:mi></mml:mrow></mml:mfenced><mml:mo>&#x2192;</mml:mo><mml:mfenced><mml:mrow><mml:mn>3</mml:mn><mml:mi>CaO</mml:mi><mml:mo>&#x22C5;</mml:mo><mml:msub><mml:mi mathvariant="normal">P</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>5</mml:mn></mml:msub></mml:mrow></mml:mfenced></mml:mtd></mml:mtr></mml:mtable></mml:semantics></mml:math></disp-formula>Thus, C, O, Ca, and P can be selected as the primary characteristic elements to represent the key features of the mid-stage BOF blowing process.</p>
+          <list list-type="order">
+            <list-item>
+              <label>3.</label>
+              <p>Final blowing stage&#x2013;endpoint control stage</p>
+            </list-item>
+          </list>
+          <p>When the carbon content in the molten bath decreases to a low level, oxygen begins to react extensively with iron. The main reactions are as follows:<disp-formula id="FD10-applsci-16-03059"><label>(10)</label><mml:math display="block" id="mm48"><mml:semantics><mml:mrow><mml:mi>Fe</mml:mi><mml:mo>+</mml:mo><mml:mfenced close="]" open="["><mml:mi mathvariant="normal">O</mml:mi></mml:mfenced><mml:mo>&#x2192;</mml:mo><mml:mfenced><mml:mrow><mml:mi>FeO</mml:mi></mml:mrow></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula>Thus, a sharp increase in the Fe atomic line intensity serves as the key indicator for identifying the blowing endpoint.</p>
+          <list list-type="order">
+            <list-item>
+              <label>4.</label>
+              <p>Supplementary auxiliary indicator elements</p>
+            </list-item>
+          </list>
+          <p>In addition to the elements that directly participate in the metallurgical reactions, some alkali metals are present in the ore and fluxes. Although these elements do not take part in the core metallurgical reactions, they are highly sensitive to temperature variations and can therefore be used to characterize temperature-related information in the molten bath. The main elements include K and Na.</p>
+          <list list-type="order">
+            <list-item>
+              <label>5.</label>
+              <p>Summary of characteristic spectral bands</p>
+            </list-item>
+          </list>
+          <p>Based on the above mechanistic analysis, nine elements&#x2014;C, Si, Mn, P, Fe, O, Ca, Na, and K&#x2014;were ultimately selected in this study to construct the feature subspace. Using the NIST Atomic Spectra Database, the characteristic strong spectral bands of each element within the range of 300&#x2013;1100 nm were identified. The core elemental information is shown in <xref ref-type="table" rid="applsci-16-03059-t003">Table 3</xref>.</p>
+          <list list-type="bullet">
+            <list-item>
+              <p>Matching of spectral feature wavelengths</p>
+            </list-item>
+          </list>
+          <p>To map theoretical wavelengths to measurable data features, the NIST standard spectral lines must be calibrated against experimental spectra. Considering the limited spectral resolution of the spectrometer and the peak-broadening effect caused by environmental noise, a matching tolerance window of &#xB1;0.01 nm is adopted in this study. A theoretical wavelength that falls within this window and aligns with a measured spectral peak is extracted as a candidate feature. To further reduce redundancy, a relative-intensity filtering mechanism is introduced: candidate features are ranked in descending order of relative intensity, and the top 30% strongest bands are retained to form the final feature subset. The screened candidate spectral lines for each key element are listed in <xref ref-type="table" rid="applsci-16-03059-t004">Table 4</xref>.</p>
+          <list list-type="bullet">
+            <list-item>
+              <p>Element-wise principal component analysis (PCA)</p>
+            </list-item>
+          </list>
+          <p>Through the above mechanistic screening, a total of 59 feature variables corresponding to 9 key elements were extracted in this study. Since the characteristic spectral lines of the same element all originate from its specific energy-level transitions, strong linear correlations exist among the original wavelength variables. Directly feeding such high-dimensional redundant features into the prediction model can easily lead to computational instability and overfitting. Therefore, according to the element-level PCA strategy proposed in <xref ref-type="sec" rid="sec2dot4-applsci-16-03059">Section 2.4</xref>, the number of retained principal components was determined based on a cumulative explained variance ratio of 90%, and principal component analysis was performed independently on the feature matrix of each elemental category, thereby effectively eliminating multicollinearity.</p>
+          <p>To avoid information leakage from the test set, the PCA models were fitted using only the training-set data. Then, to ensure consistency of the feature space, the trained PCA models were applied to transform the test-set data. <xref ref-type="fig" rid="applsci-16-03059-f006">Figure 6</xref> shows the number of spectral features in the large-sample dataset of Converter A before and after PCA.</p>
+        </sec>
+        <sec id="sec3dot3dot4-applsci-16-03059">
+          <title>3.3.4. Standardized Large-Sample Dataset</title>
+          <p>Based on the above time-lag correction and feature engineering procedures, the preprocessing of the large-sample dataset was completed in this study. The final standardized large-sample dataset contains the following three parts: (1) spectral features composed of the independent principal component series of nine elements, including C, Fe, and Si, obtained in <xref ref-type="sec" rid="sec3dot3dot3-applsci-16-03059">Section 3.3.3</xref> (30 dimensions); (2) the key process parameter, oxygen consumption, which together with the spectral features forms the model input vector (X); and (3) the cumulative decarburization sequence (Y), calculated in <xref ref-type="sec" rid="sec3dot2dot3-applsci-16-03059">Section 3.2.3</xref>, which serves as the prediction target.</p>
+          <p>After integration, the final large-sample training set for Converter A has an overall dimension of 8612 &#xD7; 32, and its sample structure is shown in <xref ref-type="table" rid="applsci-16-03059-t005">Table 5</xref>. After standardization, this training set is used for subsequent model training.</p>
+        </sec>
+      </sec>
+      <sec id="sec3dot4-applsci-16-03059">
+        <title>3.4. Hyperparameter Optimization and Model Training</title>
+        <sec id="sec3dot4dot1-applsci-16-03059">
+          <title>3.4.1. Hyperparameter Optimization of Base Learners</title>
+          <p>In ensemble models, the hyperparameter settings of the base learners have a significant influence on overall model performance. To fully exploit the predictive capability of each base learner, this study employed grid search combined with five-fold cross-validation to optimize the hyperparameters of the four base learners: Random Forest, Extra Trees, XGBoost, and CatBoost. Specifically, the hyperparameter search was conducted exclusively on the training set. For each candidate hyperparameter combination, five-fold cross-validation was first performed on the training set, and the average RMSE over the five validation folds was calculated as the evaluation metric for that combination. Subsequently, the parameter combination yielding the lowest average RMSE among all candidates was selected as the optimal hyperparameter setting for the corresponding base learner. It should be emphasized that the test set was not involved in hyperparameter selection at this stage and was used only for the final performance evaluation of the model.</p>
+          <p><xref ref-type="fig" rid="applsci-16-03059-f007">Figure 7</xref> shows the variation in the cross-validation results of the four base learners on the training set of Converter A during the hyperparameter optimization process. In the figure, the horizontal axis represents the iteration order of different candidate hyperparameter combinations, while the vertical axis represents the corresponding average RMSE obtained from five-fold cross-validation. Each node denotes a candidate hyperparameter combination, and the point labeled &#x201C;Optimal&#x201D; indicates the optimal parameter combination that minimizes the average cross-validation RMSE. This figure intuitively illustrates the parameter search and performance convergence process of each base learner within the training set.</p>
+        </sec>
+        <sec id="sec3dot4dot2-applsci-16-03059">
+          <title>3.4.2. Prediction Model Training</title>
+          <p>Before the large-sample training set of Converter A was fed into the Stacking ensemble model, the four base learners&#x2014;Random Forest, Extra Trees, XGBoost, and CatBoost&#x2014;were configured using the optimal hyperparameter combinations obtained in <xref ref-type="sec" rid="sec3dot4dot1-applsci-16-03059">Section 3.4.1</xref>. The final hyperparameter settings selected for the Stacking model are listed in <xref ref-type="table" rid="applsci-16-03059-t006">Table 6</xref>.</p>
+          <p>Based on the Python 3.9.23 environment, a Stacking model was constructed using the above hyperparameter settings through the sklearn library. The standardized large-sample training set corresponding to Converter A was then fed into the Stacking model to complete the training of the cumulative decarburization prediction model.</p>
+        </sec>
+      </sec>
+    </sec>
+    <sec id="sec4-applsci-16-03059" sec-type="results">
+      <title>4. Results and Discussion</title>
+      <p>Using the dataset from Converter B, the six heats B1&#x2013;B6 were partitioned into a test set containing one heat and a training set containing the remaining five heats. By repeating the experimental procedure described in <xref ref-type="sec" rid="sec3-applsci-16-03059">Section 3</xref>, the trained prediction model for Converter B was obtained. Subsequently, based on the trained prediction models for Converters A and B, together with their respective test sets, the proposed prediction framework was further validated and discussed in this study.</p>
+      <sec id="sec4dot1-applsci-16-03059">
+        <title>4.1. Performance Validation of the Prediction Framework</title>
+        <p>To compare and validate the performance of the proposed framework, this study evaluates it from two aspects: model performance validation and feasibility validation of the feature extraction method.</p>
+        <p>For model performance validation, four tree-based base models&#x2014;Random Forest, Extra Trees, XGBoost, and CatBoost&#x2014;were constructed, together with two representative non-tree models, namely support vector regression (SVR) and a fully connected neural network (FCNN), and their performances were compared with that of the Stacking model.</p>
+        <p>For the SVR model, the radial basis function (RBF) kernel was adopted, and the hyperparameters <inline-formula><mml:math id="mm60"><mml:semantics><mml:mi>C</mml:mi></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm61"><mml:semantics><mml:mi>&#x3B3;</mml:mi></mml:semantics></mml:math></inline-formula> were optimized [<xref ref-type="bibr" rid="B17-applsci-16-03059">17</xref>]. For the FCNN model, the number of layers, the number of hidden units, and the batch size were optimized [<xref ref-type="bibr" rid="B8-applsci-16-03059">8</xref>]. Both baseline models employed the same hyperparameter optimization strategy as that used for the tree-based base learners in <xref ref-type="sec" rid="sec3dot4dot1-applsci-16-03059">Section 3.4.1</xref>.</p>
+        <p>As shown in <xref ref-type="fig" rid="applsci-16-03059-f008">Figure 8</xref>, the model performance comparison demonstrates that the proposed Stacking framework achieved the lowest RMSE and MAE in both experimental groups, exhibiting the strongest overall predictive capability. Among the single models, Extra Trees and Random Forest outperformed XGBoost, CatBoost, SVR, and FCNN, indicating that Bagging-based methods are more suitable for the converter industrial data considered in this study. Moreover, the four tree-based models all performed better than SVR and FCNN, suggesting that traditional kernel methods and fully connected neural networks are less appropriate than ensemble tree models under the current sample size, feature structure, and industrial noise conditions. At the same time, the Stacking model still showed consistent improvement over the best single model, indicating that the fusion of heterogeneous base learners can effectively exploit complementary predictive information and further enhance the accuracy and robustness of cumulative decarburization prediction.</p>
+        <p>To verify the effectiveness of the physically informed feature extraction method proposed in this study, three conventional purely data-driven baseline methods&#x2014;traditional PCA, Kernel PCA, and AutoEncoder&#x2014;were introduced for horizontal comparison. To ensure fair evaluation and reproducibility of the results, all three baseline methods adopted explicit dimensionality selection strategies to determine their optimal dimensionality-reduction results. Specifically, for PCA, the number of retained principal components was determined according to a cumulative explained variance threshold; for Kernel PCA, the reduced dimensionality was treated as a hyperparameter and jointly optimized together with the kernel parameters through five-fold cross-validation on the training set, with the minimum average RMSE used as the selection criterion; for AutoEncoder, the bottleneck dimensionality was treated as the key structural hyperparameter and searched under the same training&#x2013;validation protocol, with the latent-space dimensionality corresponding to the minimum validation error taken as the final result. On this basis, the prediction errors obtained by combining different feature extraction methods with the Stacking model were further compared, and the results are as follows.</p>
+        <p>As shown in <xref ref-type="fig" rid="applsci-16-03059-f009">Figure 9</xref>, the validation results of the feature extraction methods indicate that the physically informed feature extraction method proposed in this study achieved the lowest RMSE and MAE in both experimental groups, demonstrating the best predictive support capability. Compared with the three purely data-driven methods&#x2014;PCA, Kernel PCA, and AutoEncoder&#x2014;the proposed method is able to preserve key information while more effectively highlighting physical process features closely related to cumulative decarburization, thereby significantly improving the prediction accuracy of the subsequent model. Meanwhile, the errors of PCA, Kernel PCA, and AutoEncoder gradually decreased as model complexity increased, suggesting that nonlinear feature learning has certain advantages over traditional linear dimensionality reduction. These results verify the effectiveness of the proposed physically informed feature extraction strategy in terms of feature representation capability and model applicability.</p>
+      </sec>
+      <sec id="sec4dot2-applsci-16-03059">
+        <title>4.2. Model Interpretability</title>
+        <p>Although the performance and feasibility of the proposed framework have been validated, the metallurgical mechanisms captured by the prediction model remain unclear. To further verify the interpretability of the framework, and benefiting from the element-level dimensionality reduction described in <xref ref-type="sec" rid="sec3dot3dot3-applsci-16-03059">Section 3.3.3</xref>, this study employs SHAP theory to clarify the contribution patterns of each feature in the model prediction process, thereby making the model&#x2019;s decision-making process more transparent.</p>
+        <p><xref ref-type="fig" rid="applsci-16-03059-f010">Figure 10</xref> presents the SHAP summary plots for Converters A and B, in which the feature names are arranged along the vertical axis in descending order of mean SHAP value. The SHAP value of each feature is shown on the horizontal axis. These SHAP values quantify the influence of each feature on the cumulative decarburization amount. Positive values indicate an increase in cumulative decarburization, while negative values indicate a decrease. The points in the figure are color-coded according to the magnitude of the feature values, where blue represents lower feature values and red represents higher feature values. In addition, for features corresponding to the same element, different numerical suffixes denote different principal components of that element captured by PCA, each of which contains distinct information.</p>
+        <p>The SHAP beeswarm plots in <xref ref-type="fig" rid="applsci-16-03059-f010">Figure 10</xref>a&#x2013;h show that feature contributions are not uniformly distributed across the models, but instead exhibit a clear &#x201C;head-concentration&#x201D; pattern, meaning that the model outputs are primarily driven by a limited number of key features. This indicates that the models are not making predictions based on random noise, but are instead extracting dominant information closely related to the BOF blowing process from the multidimensional spectral features. At the elemental level, for both Converters A and B, the highly important features under the four models are mainly concentrated in principal components related to Fe, C, O, and Mn, accompanied by several features associated with Si, P, Na, Ca, and K ranking among the leading positions. This suggests that the models have learned a composite information system centered on the main decarburization reaction, oxygen redistribution and transfer, metal oxidation behavior, and the high-temperature radiative environment at the converter mouth.</p>
+        <p>For Converter A (<xref ref-type="fig" rid="applsci-16-03059-f010">Figure 10</xref>a&#x2013;d), the leading features show high consistency across the four models. Principal components related to Fe, C, Mn, Si, and O repeatedly appear among the top-ranked features in different models and generally exhibit broad SHAP value distributions. This indicates that, for Converter A, the models are most sensitive to spectral information capable of characterizing the intensity of the carbon&#x2013;oxygen reaction, changes in blowing stage, and the oxidation behavior of metallic elements. From a metallurgical perspective, C-related features correspond directly to the main decarburization reaction during BOF blowing and therefore naturally serve as the core basis for predicting cumulative decarburization. Fe-related features, by contrast, more strongly reflect the migration of oxygen distribution from preferential decarburization to metal oxidation during the middle and late blowing stages. Especially near the endpoint, Fe-related spectra are often associated with liquid metal droplet oxidation, enhanced radiative intensity at the converter mouth, and changes in endpoint oxygen potential. As an active oxidizing element, Mn participates in the reaction already in the early and middle blowing stages; therefore, its spectral features can characterize both the oxygen potential of the molten bath and the progression of the process stage. Meanwhile, although the overall importance of Si, P, and Na is lower than that of Fe, C, and Mn, these elements still rank among the leading features in multiple models, indicating that they provide supplementary information on slag evolution, process environment, and changes in background radiation.</p>
+        <p>For Converter B (<xref ref-type="fig" rid="applsci-16-03059-f010">Figure 10</xref>e&#x2013;h), the overall pattern is similar to that of Converter A, in that highly important features are likewise concentrated in a few key elements, especially principal components related to Fe, O, and Mn, which still occupy central positions. This indicates that the models also successfully captured the key metallurgical information of BOF blowing in the other converter. However, compared with Converter A, the importance of O-, K-, and Na-related features is more pronounced in Converter B, suggesting that the models rely more heavily on direct characterization of the converter-mouth flame environment, furnace gas state, and oxygen-involved processes in Converter B. Mechanistically, this may imply that process-state variations in Converter B are more strongly reflected at the spectral level by oxygen-related features and environment-related auxiliary features, rather than being expressed mainly through carbon- or iron-related signals. Nevertheless, at the elemental level, Converters A and B still exhibit clear consistency, in that the models in both converters mainly establish predictive relationships around the core elements Fe, C, O, and Mn.</p>
+        <p>From the perspective of model type, the Bagging-based models (RF and ET) and the Boosting-based models (XG and CB) also show certain differences in the shapes of their SHAP distributions. The SHAP point clouds of RF and ET are generally more concentrated and have shorter tails, indicating a stronger averaging effect on sample perturbations and local noise, and thus relatively more stable interpretability. In contrast, some features in XG and CB exhibit longer tails and more pronounced local scattered points, suggesting that Boosting models are more likely to learn stronger nonlinearities and interactions within local operating condition intervals, thereby forming sharper marginal contribution patterns. This difference is consistent with the characteristics of industrial process data: under conditions involving noise, operating condition drift, and strong variable correlations, Bagging models tend to achieve more stable generalization performance, whereas Boosting models are better at mining complex local patterns.</p>
+        <p>Overall, this set of SHAP results indicates that although different models differ in local contribution patterns and exact feature rankings, they exhibit high consistency in terms of the dominant elemental patterns and the underlying metallurgical logic. The models for both converters mainly rely on feature groups related to Fe, C, O, and Mn to make predictions, demonstrating that the constructed spectral features can effectively characterize the key reaction information during the BOF blowing process. The detailed differences across converters and model types mainly arise from the different feature spaces formed by independent PCA modeling, as well as variations in process response patterns under different operating conditions. This interpretative pattern of &#x201C;consistent mainline, but different details&#x201D; suggests that the models not only preserve a common perception of BOF metallurgical behavior, but also retain the flexibility to adapt to different converters and different data distributions.</p>
+      </sec>
+      <sec id="sec4dot3-applsci-16-03059">
+        <title>4.3. Practical Deployment Feasibility and Engineering Significance</title>
+        <p>In practical applications, the model proposed in this study can be developed offline based on historical multi-heat converter data and further deployed as an online inference module in a process monitoring system. During the blowing process, the preprocessed and time-lag-corrected flame spectra and flue gas signals can be continuously fed into the trained model, thereby enabling real-time updates of the estimated cumulative decarburization amount. In this sense, the real-time capability of the proposed framework lies primarily in online prediction rather than online retraining, making it more suitable as an auxiliary soft-sensing module for BOF endpoint determination. This module can continuously provide decarburization-state information during blowing, helping to identify the current refining stage and its proximity to the target endpoint, and thus offering continuous support for operational decision-making.</p>
+        <p>More importantly, the industrial value of the proposed method lies in improving the reliability of decarburization-state estimation. Although improvements in prediction error should not be interpreted in isolation solely from their absolute numerical values, more accurate prediction of cumulative decarburization in the late blowing stage&#x2014;which is highly sensitive to endpoint judgment&#x2014;still has clear practical significance. It can help improve the stability of endpoint determination and reduce the risks of under-blowing, over-blowing, and unnecessary re-blowing. Compared with methods based solely on flue gas analysis, the proposed framework integrates flame spectral information, performs time-lag correction, and constructs physically informed features. As a result, it not only enhances the model&#x2019;s resistance to signal delay and local disturbances, but also improves the interpretability of the prediction results, making it more suitable as an auxiliary soft-sensing and decision-support tool for endpoint determination.</p>
+      </sec>
+      <sec id="sec4dot4-applsci-16-03059">
+        <title>4.4. Limitations and Future Work</title>
+        <p>Although the proposed framework demonstrates good accuracy and robustness in cumulative decarburization prediction, its application boundaries still need to be further clarified. First, the target variable in this study is derived from industrial flue gas measurement signals. Although methods such as time-lag correction have been used to mitigate the effect of signal misalignment, the target variable may still be affected by sensor drift, environmental noise, and process disturbances, and therefore inevitably contains a certain degree of measurement uncertainty. Accordingly, the proposed model should be understood more appropriately as a soft-sensing method for industrial applications rather than as a reconstruction of an ideal ground truth. Second, although the framework has been validated on a limited number of heats and has shown cross-heat prediction capability, the current validation scale remains relatively limited, and the evidence supporting its generalization ability under a wider range of operating conditions is still insufficient. Future work will further expand the dataset to include more heats and more diverse operating conditions, systematically investigate the cross-heat generalization performance of the model, and improve its reliability and application potential by incorporating higher-quality reference data.</p>
+      </sec>
+    </sec>
+    <sec id="sec5-applsci-16-03059" sec-type="conclusions">
+      <title>5. Conclusions</title>
+      <p>To address the problems of insufficient integration of mechanistic information, lack of physical constraints in feature representation, and limited model interpretability in BOF endpoint control, this study proposes a cumulative decarburization prediction framework incorporating physically informed features. Using flame spectra and flue gas process data as the main information sources, the framework enables continuous modeling of the cumulative decarburization state during the blowing process through multi-source signal temporal alignment, key elemental feature construction, ensemble-model prediction, and interpretability analysis.</p>
+      <p>In terms of feature construction, this study goes beyond the limitations of traditional, purely data-driven dimensionality reduction methods, which mainly rely on statistical compression. By integrating blowing-reaction mechanisms with prior knowledge of elemental spectra, key elemental features are extracted from continuous flame spectra, and element-level dimensionality reduction is applied to reduce feature redundancy and multicollinearity. Experimental results show that, compared with purely data-driven methods such as PCA, Kernel PCA, and AutoEncoder, the proposed physically informed feature extraction strategy achieves lower prediction errors under different experimental settings, indicating that it can preserve key information while more effectively supporting the cumulative decarburization prediction task.</p>
+      <p>In terms of model construction, a Stacking ensemble prediction architecture with ElasticNet as the meta-learner was established and validated on an industrial dataset partitioned by heat. The results show that Bagging-based models overall outperform comparison models such as Boosting methods, SVR, and fully connected neural networks under the current BOF operating condition data, while the Stacking model further integrates the complementary strengths of the base learners and achieves the best predictive performance in both experimental groups, demonstrating good accuracy and robustness.</p>
+      <p>In terms of model interpretation, SHAP analysis was further employed to reveal the contribution patterns of key features to the model output. The results show that the four core elemental features&#x2014;Fe, C, O, and Mn&#x2014;play dominant roles in cumulative decarburization prediction, indicating that the model mainly relies on a small number of key spectral features with clear physical significance rather than on random noise or redundant variables. This demonstrates that the proposed framework not only has strong predictive capability, but also maintains interpretability that is, to some extent, consistent with actual metallurgical mechanisms.</p>
+      <p>Overall, the prediction framework proposed in this study provides a practical route for modeling cumulative decarburization in the BOF steelmaking process while balancing predictive performance, robustness, and physical interpretability. It can serve as an auxiliary soft-sensing and decision-support tool for endpoint control. Future work will incorporate larger-scale industrial datasets covering more diverse operating conditions, further systematically investigate the model&#x2019;s cross-heat generalization ability, and continue improving both the quality of the target variable and the framework&#x2019;s adaptability under practical deployment conditions.</p>
+    </sec>
+  </body>
+  <back>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, J.A. and Y.T.; methodology, J.A.; software, J.A., Y.T. and Y.Z.; validation, J.A., Y.T. and Y.Z.; formal analysis, X.W. and Y.H.; investigation, Y.Z.; resources, Y.H.; data curation, X.W.; writing&#x2014;original draft preparation, J.A., Y.T. and Y.Z.; writing&#x2014;review and editing, X.W., Y.H. and A.Y.; visualization, J.A.; supervision, Y.H.; project administration, A.Y.; funding acquisition, A.Y. All authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Institutional Review Board Statement</title>
+      <p>Not applicable.</p>
+    </notes>
+    <notes>
+      <title>Informed Consent Statement</title>
+      <p>Not applicable.</p>
+    </notes>
+    <notes>
+      <title>Data Availability Statement</title>
+      <p>The datasets presented in this article are not readily available because the data are part of an ongoing study.</p>
+    </notes>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declare no conflicts of interest.</p>
+    </notes>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-applsci-16-03059">
+        <label>1.</label>
+        <element-citation publication-type="web">
+          <article-title>World Steel in Figures 2025</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf" ext-link-type="uri">https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2026-02-25">(accessed on 25 February 2026)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B2-applsci-16-03059">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lv</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Yang</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Wei</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>Research Progress on Injection Technology in Converter Steelmaking Process</article-title>
+          <source>Metals</source>
+          <year>2022</year>
+          <volume>12</volume>
+          <elocation-id>1918</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/met12111918</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-applsci-16-03059">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Iida</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Emoto</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Ogawa</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Masuda</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Onishi</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Yamada</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Fully Automatic Blowing Technique for Basic Oxygen Steelmaking Furnace</article-title>
+          <source>Trans. Iron Steel Inst. Jpn.</source>
+          <year>1984</year>
+          <volume>24</volume>
+          <fpage>540</fpage>
+          <lpage>546</lpage>
+          <pub-id pub-id-type="doi">10.2355/isijinternational1966.24.540</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B4-applsci-16-03059">
+        <label>4.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Han</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Cao</surname>
+              <given-names>Z.</given-names>
+            </name>
+          </person-group>
+          <article-title>Hybrid Intelligent Control of BOF Oxygen Volume and Coolant Addition</article-title>
+          <source>Neurocomputing</source>
+          <year>2014</year>
+          <volume>123</volume>
+          <fpage>415</fpage>
+          <lpage>423</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.neucom.2013.08.003</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5-applsci-16-03059">
+        <label>5.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Li</surname>
+              <given-names>G.-H.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Present Status and Prospect of BOF Steelmaking Process Control</article-title>
+          <source>J. Iron Steel Res.</source>
+          <year>2013</year>
+          <volume>25</volume>
+          <fpage>1</fpage>
+          <lpage>4</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B6-applsci-16-03059">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Wei</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Review of End-Point Carbon Prediction for BOF Steelmaking Process</article-title>
+          <source>High Temp. Mater. Process.</source>
+          <year>2020</year>
+          <volume>39</volume>
+          <fpage>653</fpage>
+          <lpage>662</lpage>
+          <pub-id pub-id-type="doi">10.1515/htmp-2020-0098</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-applsci-16-03059">
+        <label>7.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Liu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Xiong</surname>
+              <given-names>X.</given-names>
+            </name>
+          </person-group>
+          <article-title>Basic Oxygen Furnace Steelmaking End-Point Prediction Based on Computer Vision and General Regression Neural Network</article-title>
+          <source>Optik</source>
+          <year>2014</year>
+          <volume>125</volume>
+          <fpage>5241</fpage>
+          <lpage>5248</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.ijleo.2014.05.004</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8-applsci-16-03059">
+        <label>8.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Gao</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Dong</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Wu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Han</surname>
+              <given-names>Y.</given-names>
+            </name>
+          </person-group>
+          <article-title>Dynamic Prediction of Flue Gas Information Driven by Converter Mouth Flame Spectral Information</article-title>
+          <source>Ironmak. Steelmak.</source>
+          <year>2024</year>
+          <volume>53</volume>
+          <pub-id pub-id-type="doi">10.1177/03019233241273473</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-applsci-16-03059">
+        <label>9.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Schlueter</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Odenthal</surname>
+              <given-names>H.-J.</given-names>
+            </name>
+            <name>
+              <surname>Uebber</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Bloom</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Morik</surname>
+              <given-names>K.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Novel Data-Driven Prediction Model for BOF Endpoint</article-title>
+          <source>Proceedings of the Iron &amp; Steel Technology Conference</source>
+          <conf-loc>Pittsburgh, PA, USA</conf-loc>
+          <conf-date>6&#x2013;9 May 2013</conf-date>
+          <fpage>923</fpage>
+          <lpage>928</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B10-applsci-16-03059">
+        <label>10.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Liu</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Chu</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Gao</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>End-Point Prediction of 260 Tons Basic Oxygen Furnace (BOF) Steelmaking Based on WNPSVR and WOA</article-title>
+          <source>J. Intell. Fuzzy Syst.</source>
+          <year>2021</year>
+          <volume>41</volume>
+          <fpage>2923</fpage>
+          <lpage>2937</lpage>
+          <pub-id pub-id-type="doi">10.3233/JIFS-210007</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11-applsci-16-03059">
+        <label>11.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Bae</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>St&#xE5;hl</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Mathiason</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Kojola</surname>
+              <given-names>N.</given-names>
+            </name>
+          </person-group>
+          <article-title>Using Machine Learning for Robust Target Prediction in a Basic Oxygen Furnace System</article-title>
+          <source>Metall. Mater. Trans. B</source>
+          <year>2020</year>
+          <volume>51</volume>
+          <fpage>1632</fpage>
+          <lpage>1645</lpage>
+          <pub-id pub-id-type="doi">10.1007/s11663-020-01853-5</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B12-applsci-16-03059">
+        <label>12.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Laha</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Ren</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Suganthan</surname>
+              <given-names>P.N.</given-names>
+            </name>
+          </person-group>
+          <article-title>Modeling of Steelmaking Process with Effective Machine Learning Techniques</article-title>
+          <source>Expert Syst. Appl.</source>
+          <year>2015</year>
+          <volume>42</volume>
+          <fpage>4687</fpage>
+          <lpage>4696</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.eswa.2015.01.030</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B13-applsci-16-03059">
+        <label>13.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Yang</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Just-in-Time Updating Soft Sensor Model of Endpoint Carbon Content and Temperature in BOF Steelmaking Based on Deep Residual Supervised Autoencoder</article-title>
+          <source>Chemom. Intell. Lab. Syst.</source>
+          <year>2022</year>
+          <volume>231</volume>
+          <fpage>104679</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.chemolab.2022.104679</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14-applsci-16-03059">
+        <label>14.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chang</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhou</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Fu</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Qiao</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Multi-Channel Graph Convolutional Network Based End-Point Element Composition Prediction of Converter Steelmaking</article-title>
+          <source>IFAC-PapersOnLine</source>
+          <year>2021</year>
+          <volume>54</volume>
+          <fpage>152</fpage>
+          <lpage>157</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.ifacol.2021.08.234</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B15-applsci-16-03059">
+        <label>15.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Liu</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Su</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Xue</surname>
+              <given-names>X.</given-names>
+            </name>
+          </person-group>
+          <article-title>Dynamic Flame Feature-Driven Prediction Model for Basic Oxygen Furnace Steelmaking Endpoint Carbon Content Based on Three-Dimensional Multi-Layer Complex Networks</article-title>
+          <source>Eng. Appl. Artif. Intell.</source>
+          <year>2025</year>
+          <volume>139</volume>
+          <fpage>109564</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.engappai.2024.109564</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B16-applsci-16-03059">
+        <label>16.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shao</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>K.</given-names>
+            </name>
+          </person-group>
+          <article-title>Applying Flame Spectral Analysis and Multi-Class Classification Algorithm on the BOS Endpoint Carbon Content Prediction</article-title>
+          <source>Optik</source>
+          <year>2015</year>
+          <volume>126</volume>
+          <fpage>4539</fpage>
+          <lpage>4543</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.ijleo.2015.08.073</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B17-applsci-16-03059">
+        <label>17.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>C.-J.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.-C.</given-names>
+            </name>
+            <name>
+              <surname>Han</surname>
+              <given-names>Y.</given-names>
+            </name>
+          </person-group>
+          <article-title>Industrial Cyber-Physical System Driven Intelligent Prediction Model for Converter End Carbon Content in Steelmaking Plants</article-title>
+          <source>J. Ind. Inf. Integr.</source>
+          <year>2022</year>
+          <volume>28</volume>
+          <fpage>100356</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.jii.2022.100356</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B18-applsci-16-03059">
+        <label>18.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Xu</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Shi</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Bamber</surname>
+              <given-names>J.L.</given-names>
+            </name>
+            <name>
+              <surname>Tuo</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Ludwig</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>X.X.</given-names>
+            </name>
+          </person-group>
+          <article-title>Physics-Aware Machine Learning Revolutionizes Scientific Paradigm for Process-Based Modeling in Hydrology</article-title>
+          <source>Earth-Sci. Rev.</source>
+          <year>2025</year>
+          <volume>271</volume>
+          <fpage>105276</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.earscirev.2025.105276</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B19-applsci-16-03059">
+        <label>19.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wang</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Yu</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Physics-Guided Deep Learning for Dynamical Systems: A Survey</article-title>
+          <source>ACM Comput. Surv.</source>
+          <year>2025</year>
+          <volume>58</volume>
+          <pub-id pub-id-type="doi">10.1145/3766887</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B20-applsci-16-03059">
+        <label>20.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhao</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Wu</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Yao</surname>
+              <given-names>T.</given-names>
+            </name>
+          </person-group>
+          <article-title>Research on prediction model of converter temperature and carbon content based on spectral feature extraction</article-title>
+          <source>Sci. Rep.</source>
+          <year>2023</year>
+          <volume>13</volume>
+          <fpage>14409</fpage>
+          <pub-id pub-id-type="doi">10.1038/s41598-023-41751-9</pub-id>
+          <pub-id pub-id-type="pmid">37660162</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B21-applsci-16-03059">
+        <label>21.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wang</surname>
+              <given-names>H.-P.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Dai</surname>
+              <given-names>J.-W.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Xu</surname>
+              <given-names>Y.-P.</given-names>
+            </name>
+            <name>
+              <surname>Chu</surname>
+              <given-names>X.</given-names>
+            </name>
+          </person-group>
+          <article-title>Recent advances of chemometric calibration methods in modern spectroscopy: Algorithms, strategy, and related issues</article-title>
+          <source>TrAC Trends Anal. Chem.</source>
+          <year>2022</year>
+          <volume>153</volume>
+          <fpage>116648</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.trac.2022.116648</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B22-applsci-16-03059">
+        <label>22.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Breiman</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Random Forests</article-title>
+          <source>Mach. Learn.</source>
+          <year>2001</year>
+          <volume>45</volume>
+          <fpage>5</fpage>
+          <lpage>32</lpage>
+          <pub-id pub-id-type="doi">10.1023/A:1010933404324</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B23-applsci-16-03059">
+        <label>23.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Geurts</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Ernst</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Wehenkel</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Extremely Randomized Trees</article-title>
+          <source>Mach. Learn.</source>
+          <year>2006</year>
+          <volume>63</volume>
+          <fpage>3</fpage>
+          <lpage>42</lpage>
+          <pub-id pub-id-type="doi">10.1007/s10994-006-6226-1</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B24-applsci-16-03059">
+        <label>24.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chen</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Guestrin</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>XGBoost: A Scalable Tree Boosting System</article-title>
+          <source>Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)</source>
+          <conf-loc>San Francisco, CA, USA</conf-loc>
+          <conf-date>13&#x2013;17 August 2016</conf-date>
+          <fpage>785</fpage>
+          <lpage>794</lpage>
+          <pub-id pub-id-type="doi">10.1145/2939672.2939785</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B25-applsci-16-03059">
+        <label>25.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Prokhorenkova</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Gusev</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Vorobev</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Dorogush</surname>
+              <given-names>A.V.</given-names>
+            </name>
+            <name>
+              <surname>Gulin</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>CatBoost: Unbiased Boosting with Categorical Features</article-title>
+          <source>Proceedings of the 32nd Conference on Neural Information Processing Systems (NeurIPS 2018), Advances in Neural Information Processing Systems</source>
+          <conf-loc>Montreal, QC, Canada</conf-loc>
+          <conf-date>3&#x2013;8 December 2018</conf-date>
+          <fpage>6638</fpage>
+          <pub-id pub-id-type="doi">10.48550/arXiv.1706.09516</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B26-applsci-16-03059">
+        <label>26.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wolpert</surname>
+              <given-names>D.H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Stacked Generalization</article-title>
+          <source>Neural Netw.</source>
+          <year>1992</year>
+          <volume>5</volume>
+          <fpage>241</fpage>
+          <lpage>259</lpage>
+          <pub-id pub-id-type="doi">10.1016/S0893-6080(05)80023-1</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B27-applsci-16-03059">
+        <label>27.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lundberg</surname>
+              <given-names>S.M.</given-names>
+            </name>
+            <name>
+              <surname>Lee</surname>
+              <given-names>S.-I.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Unified Approach to Interpreting Model Predictions</article-title>
+          <source>Proceedings of the NIPS&#x2019;17: Proceedings of the 31st International Conference on Neural Information Processing Systems, Advances in Neural Information Processing Systems (NeurIPS)</source>
+          <conf-loc>Long Beach, CA, USA</conf-loc>
+          <conf-date>4&#x2013;9 December 2017</conf-date>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <sec sec-type="display-objects">
+      <title>Figures and Tables</title>
+      <fig id="applsci-16-03059-f001" position="float">
+        <label>Figure 1</label>
+        <caption>
+          <p>Overall workflow of the proposed physics-aware and interpretable prediction framework.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g001.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f002" position="float">
+        <label>Figure 2</label>
+        <caption>
+          <p>Multisource data acquisition methodology.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g002.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f003" position="float">
+        <label>Figure 3</label>
+        <caption>
+          <p>Flame Spectral Feature Extraction Method.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g003.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f004" position="float">
+        <label>Figure 4</label>
+        <caption>
+          <p>Stacking Ensemble Framework.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g004.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f005" position="float">
+        <label>Figure 5</label>
+        <caption>
+          <p>Optimal CCF for heat A1.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g005.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f006" position="float">
+        <label>Figure 6</label>
+        <caption>
+          <p>Number of spectral features of heat A1 after PCA.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g006.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f007" position="float">
+        <label>Figure 7</label>
+        <caption>
+          <p>Hyperparameter optimization of the base learners for Converter A, (<bold>a</bold>) RandomForest, (<bold>b</bold>) ExtraTrees, (<bold>c</bold>) XGBoost, (<bold>d</bold>) CatBoost.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g007.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f008" position="float">
+        <label>Figure 8</label>
+        <caption>
+          <p>Model Performance Validation, (<bold>a</bold>) Converter A, (<bold>b</bold>) Converter B.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g008.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f009" position="float">
+        <label>Figure 9</label>
+        <caption>
+          <p>Comparison with Data-Driven Dimensionality Reduction Methods, (<bold>a</bold>) Converter A, (<bold>b</bold>) Converter B.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g009.tif"/>
+      </fig>
+      <fig id="applsci-16-03059-f010" position="float">
+        <label>Figure 10</label>
+        <caption>
+          <p>SHAP Analysis of the Models, (<bold>a</bold>) RandomForest of Converter A, (<bold>b</bold>) ExtraTrees of Converter A, (<bold>c</bold>) XGBoost of Converter A, (<bold>d</bold>) CatBoost of Converter A, (<bold>e</bold>) RandomForest of Converter B, (<bold>f</bold>) ExtraTrees of Converter B, (<bold>g</bold>) XGBoost of Converter B, (<bold>h</bold>) CatBoost of Converter B.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-16-03059-g010.tif"/>
+      </fig>
+      <table-wrap id="applsci-16-03059-t001" position="float">
+        <object-id pub-id-type="pii">applsci-16-03059-t001_Table 1</object-id>
+        <label>Table 1</label>
+        <caption>
+          <p>Time-series data matrix of heat A1.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2" align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Time</th>
+              <th colspan="4" align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Spectral Intensity</th>
+              <th colspan="2" align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Flue Gas</th>
+            </tr>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin">339.390</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">339.764</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm62">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mo>&#x2026;</mml:mo>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">1023.303</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">CO (%)</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">CO<sub>2</sub> (%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">0.0</td>
+              <td align="center" valign="middle">276</td>
+              <td align="center" valign="middle">276</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm63">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">698</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.05</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">0.5</td>
+              <td align="center" valign="middle">269</td>
+              <td align="center" valign="middle">269</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm64">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">904</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.05</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">1.0</td>
+              <td align="center" valign="middle">249</td>
+              <td align="center" valign="middle">249</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm65">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">954</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.05</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm66">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm67">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm68">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm69">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm70">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm71">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm72">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">740</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">231</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">231</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm73">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">1946</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">36.2</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">14.16</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="applsci-16-03059-t002" position="float">
+        <object-id pub-id-type="pii">applsci-16-03059-t002_Table 2</object-id>
+        <label>Table 2</label>
+        <caption>
+          <p><inline-formula><mml:math id="mm138"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3C6;</mml:mi><mml:mi>C</mml:mi></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm139"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>u</mml:mi><mml:mi>m</mml:mi></mml:mrow></mml:msub><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></inline-formula> for heat A1.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Time</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm75">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">&#x3D5;</mml:mi>
+                            <mml:mrow>
+                              <mml:mi mathvariant="bold-italic">C</mml:mi>
+                              <mml:mi mathvariant="bold-italic">O</mml:mi>
+                            </mml:mrow>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm76">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">&#x3D5;</mml:mi>
+                            <mml:mrow>
+                              <mml:mi mathvariant="bold-italic">C</mml:mi>
+                              <mml:msub>
+                                <mml:mi mathvariant="bold-italic">O</mml:mi>
+                                <mml:mn>2</mml:mn>
+                              </mml:msub>
+                            </mml:mrow>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm77">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">&#x3C6;</mml:mi>
+                            <mml:mi mathvariant="bold-italic">C</mml:mi>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm78">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">C</mml:mi>
+                            <mml:mrow>
+                              <mml:mi mathvariant="bold-italic">s</mml:mi>
+                              <mml:mi mathvariant="bold-italic">u</mml:mi>
+                              <mml:mi mathvariant="bold-italic">m</mml:mi>
+                            </mml:mrow>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">0.0</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.05</td>
+              <td align="center" valign="middle">0.05</td>
+              <td align="center" valign="middle">0.00</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">0.5</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.07</td>
+              <td align="center" valign="middle">0.07</td>
+              <td align="center" valign="middle">0.03</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">1.0</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.07</td>
+              <td align="center" valign="middle">0.07</td>
+              <td align="center" valign="middle">0.07</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm79">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm80">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm81">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm82">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm83">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">715.5</td>
+              <td align="center" valign="middle">36.2</td>
+              <td align="center" valign="middle">14.16</td>
+              <td align="center" valign="middle">50.36</td>
+              <td align="center" valign="middle">33,428.02</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">716.0</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">36.2</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">14.16</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">50.36</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">33,436.04</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="applsci-16-03059-t003" position="float">
+        <object-id pub-id-type="pii">applsci-16-03059-t003_Table 3</object-id>
+        <label>Table 3</label>
+        <caption>
+          <p>Core elements of the converting process.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Element</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Key Wavelength</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Rel-Int</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">C</td>
+              <td align="center" valign="middle">426.725</td>
+              <td align="center" valign="middle">2600</td>
+              <td align="left" valign="middle">The primary product of the main decarburization stage, indicative of the decarburization reaction rate.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Ca</td>
+              <td align="center" valign="middle">353.778</td>
+              <td align="center" valign="middle">2600</td>
+              <td align="left" valign="middle">Flux melting, indicative of slag formation and the dephosphorization environment.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Fe</td>
+              <td align="center" valign="middle">374.556</td>
+              <td align="center" valign="middle">25,100</td>
+              <td align="left" valign="middle">Molten-steel matrix; a sharp late-stage intensity surge serves as a key endpoint indicator.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">K</td>
+              <td align="center" valign="middle">340.419</td>
+              <td align="center" valign="middle">25</td>
+              <td align="left" valign="middle">Auxiliary elements with long-wavelength temperature-indicative features.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Mn</td>
+              <td align="center" valign="middle">403.075</td>
+              <td align="center" valign="middle">27,000</td>
+              <td align="left" valign="middle">Early-stage oxidation and manganese reversion, reflecting the early process state.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Na</td>
+              <td align="center" valign="middle">353.306</td>
+              <td align="center" valign="middle">1500</td>
+              <td align="left" valign="middle">Auxiliary elements serving as highly sensitive temperature tracers.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">O</td>
+              <td align="center" valign="middle">725.445</td>
+              <td align="center" valign="middle">450</td>
+              <td align="left" valign="middle">Oxidant, indicative of oxygen-supply intensity and the secondary-combustion state.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">P</td>
+              <td align="center" valign="middle">954.518</td>
+              <td align="center" valign="middle">1500</td>
+              <td align="left" valign="middle">Removal of a harmful impurity, associated with slag basicity and oxidizing potential.</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Si</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">504.102</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">1000</td>
+              <td align="left" valign="middle" style="border-bottom:solid thin">Exothermic desiliconization, a marker of the early-stage temperature rise.</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="applsci-16-03059-t004" position="float">
+        <object-id pub-id-type="pii">applsci-16-03059-t004_Table 4</object-id>
+        <label>Table 4</label>
+        <caption>
+          <p>Candidate Feature Spectrum.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Element</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Dimension</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Relevant Characteristic Spectral Line Wavelength (nm)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">C</td>
+              <td align="center" valign="middle">11</td>
+              <td align="left" valign="middle">392.908, 407.659, 418.689, 432.618, 432.984, 474.477, 511.939, 513.731, 673.116, 711.313, 711.984</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Ca</td>
+              <td align="center" valign="middle">6</td>
+              <td align="left" valign="middle">425.660, 433.350, 450.873, 495.057, 606.998, 963.887</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">K</td>
+              <td align="center" valign="middle">4</td>
+              <td align="left" valign="middle">404.713, 496.496, 511.223, 691.099</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Mn</td>
+              <td align="center" valign="middle">4</td>
+              <td align="left" valign="middle">361.023, 384.403, 475.563, 476.649</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Na</td>
+              <td align="center" valign="middle">3</td>
+              <td align="left" valign="middle">391.800, 408.764, 444.675</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">O</td>
+              <td align="center" valign="middle">4</td>
+              <td align="left" valign="middle">543.690, 595.835, 715.672, 822.179</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">P</td>
+              <td align="center" valign="middle">4</td>
+              <td align="left" valign="middle">424.926, 438.469, 442.121, 605.605</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Si</td>
+              <td align="center" valign="middle">3</td>
+              <td align="left" valign="middle">412.810, 719.354, 774.277</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Fe</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">20</td>
+              <td align="left" valign="middle" style="border-bottom:solid thin">356.555, 362.139, 379.959, 382.182, 388.843, 395.124, 396.601<break/>410.971, 415.383, 421.625, 427.125, 429.690, 430.788, 444.311<break/>447.593, 487.127, 493.976, 513.373, 526.959, 542.980</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="applsci-16-03059-t005" position="float">
+        <object-id pub-id-type="pii">applsci-16-03059-t005_Table 5</object-id>
+        <label>Table 5</label>
+        <caption>
+          <p>The final large-sample training set for Converter A.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2" align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Index</th>
+              <th colspan="5" align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Input Feature(X)</th>
+              <th rowspan="2" align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Output(Y)</th>
+            </tr>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm84">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">C</mml:mi>
+                            <mml:mrow>
+                              <mml:mi mathvariant="bold-italic">p</mml:mi>
+                              <mml:mi mathvariant="bold-italic">c</mml:mi>
+                              <mml:mn>1</mml:mn>
+                            </mml:mrow>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm85">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">C</mml:mi>
+                            <mml:mrow>
+                              <mml:mi mathvariant="bold-italic">p</mml:mi>
+                              <mml:mi mathvariant="bold-italic">c</mml:mi>
+                              <mml:mn>2</mml:mn>
+                            </mml:mrow>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm86">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mo>&#x2026;</mml:mo>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm87">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:mi mathvariant="bold-italic">F</mml:mi>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">e</mml:mi>
+                            <mml:mrow>
+                              <mml:mi mathvariant="bold-italic">P</mml:mi>
+                              <mml:mi mathvariant="bold-italic">C</mml:mi>
+                              <mml:mn>10</mml:mn>
+                            </mml:mrow>
+                          </mml:msub>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm88">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mrow>
+                          <mml:msub>
+                            <mml:mi mathvariant="bold-italic">O</mml:mi>
+                            <mml:mrow>
+                              <mml:mn>2</mml:mn>
+                              <mml:mo>_</mml:mo>
+                            </mml:mrow>
+                          </mml:msub>
+                          <mml:mi mathvariant="bold-italic">c</mml:mi>
+                          <mml:mi mathvariant="bold-italic">o</mml:mi>
+                          <mml:mi mathvariant="bold-italic">n</mml:mi>
+                          <mml:mi mathvariant="bold-italic">s</mml:mi>
+                        </mml:mrow>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">1</td>
+              <td align="center" valign="middle">&#x2212;2.2439</td>
+              <td align="center" valign="middle">1.8701</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm89">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.7714</td>
+              <td align="center" valign="middle">0.00</td>
+              <td align="center" valign="middle">0.00</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">2</td>
+              <td align="center" valign="middle">&#x2212;2.3702</td>
+              <td align="center" valign="middle">1.9551</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm90">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">&#x2212;0.5782</td>
+              <td align="center" valign="middle">1.20</td>
+              <td align="center" valign="middle">0.03</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">3</td>
+              <td align="center" valign="middle">&#x2212;2.0638</td>
+              <td align="center" valign="middle">2.1045</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm91">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">&#x2212;0.4765</td>
+              <td align="center" valign="middle">5.28</td>
+              <td align="center" valign="middle">0.07</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm92">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm93">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm94">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm95">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm96">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm97">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm98">
+                    <mml:semantics>
+                      <mml:mo>&#x22EE;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">8612</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">&#x2212;0.8237</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">&#x2212;0.0677</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm99">
+                    <mml:semantics>
+                      <mml:mo>&#x2026;</mml:mo>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.0853</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">3406.13</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">32,400.42</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="applsci-16-03059-t006" position="float">
+        <object-id pub-id-type="pii">applsci-16-03059-t006_Table 6</object-id>
+        <label>Table 6</label>
+        <caption>
+          <p>Model hyperparameter settings for converter A.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Hyperparameter</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Description</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="left" valign="middle">
+                <bold>RandomForest</bold>
+              </td>
+              <td align="left" valign="middle"> </td>
+              <td align="left" valign="middle"> </td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">max_depth</td>
+              <td align="left" valign="middle">Maximum depth of each tree</td>
+              <td align="left" valign="middle">20</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">min_samples_leaf</td>
+              <td align="left" valign="middle">Minimum number of samples required to be at a leaf node</td>
+              <td align="left" valign="middle">2</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">min_samples_split</td>
+              <td align="left" valign="middle">Minimum number of samples required to split an internal node</td>
+              <td align="left" valign="middle">2</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">n_estimators</td>
+              <td align="left" valign="middle">Number of trees in the ensemble</td>
+              <td align="left" valign="middle">200</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">
+                <bold>ExtraTrees</bold>
+              </td>
+              <td align="left" valign="middle"> </td>
+              <td align="left" valign="middle"> </td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">bootstrap</td>
+              <td align="left" valign="middle">Whether bootstrap samples are used when building trees</td>
+              <td align="left" valign="middle">False</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">max_depth</td>
+              <td align="left" valign="middle">Maximum depth of each tree</td>
+              <td align="left" valign="middle">30</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">max_features</td>
+              <td align="left" valign="middle">Number of features considered when looking for best split</td>
+              <td align="left" valign="middle">1.0</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">min_samples_leaf</td>
+              <td align="left" valign="middle">Minimum number of samples required to be at a leaf node</td>
+              <td align="left" valign="middle">1</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">min_samples_split</td>
+              <td align="left" valign="middle">Minimum number of samples required to split an internal node</td>
+              <td align="left" valign="middle">5</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">n_estimators</td>
+              <td align="left" valign="middle">Number of trees in the ensemble</td>
+              <td align="left" valign="middle">500</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">XGBoost</td>
+              <td align="left" valign="middle"> </td>
+              <td align="left" valign="middle"> </td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">colsample_bytree</td>
+              <td align="left" valign="middle">Subsample ratio of columns when constructing each tree</td>
+              <td align="left" valign="middle">1.0</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">learning_rate</td>
+              <td align="left" valign="middle">Boosting learning rate</td>
+              <td align="left" valign="middle">0.05</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">max_depth</td>
+              <td align="left" valign="middle">Maximum depth of each tree</td>
+              <td align="left" valign="middle">4</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">min_child_weight</td>
+              <td align="left" valign="middle">Minimum sum of instance weight needed in a child</td>
+              <td align="left" valign="middle">3</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">n_estimators</td>
+              <td align="left" valign="middle">Number of boosting iterations</td>
+              <td align="left" valign="middle">1000</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">reg_lambda</td>
+              <td align="left" valign="middle">L2 regularization term on weights</td>
+              <td align="left" valign="middle">0.0</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">subsample</td>
+              <td align="left" valign="middle">Subsample ratio of training instances</td>
+              <td align="left" valign="middle">0.8</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">
+                <bold>CatBoost</bold>
+              </td>
+              <td align="left" valign="middle"> </td>
+              <td align="left" valign="middle"> </td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">depth</td>
+              <td align="left" valign="middle">Maximum depth of each tree</td>
+              <td align="left" valign="middle">5</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">iterations</td>
+              <td align="left" valign="middle">Number of boosting iterations</td>
+              <td align="left" valign="middle">2000</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">l2_leaf_reg</td>
+              <td align="left" valign="middle">L2 regularization coefficient</td>
+              <td align="left" valign="middle">5</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">learning_rate</td>
+              <td align="left" valign="middle">Boosting learning rate</td>
+              <td align="left" valign="middle">0.05</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">subsample</td>
+              <td align="left" valign="middle">Subsample ratio of training instances</td>
+              <td align="left" valign="middle">1.0</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">ElasticNet</td>
+              <td align="left" valign="middle"> </td>
+              <td align="left" valign="middle"> </td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">l1_ratio</td>
+              <td align="left" valign="middle">ElasticNet mixing parameter</td>
+              <td align="left" valign="middle">0.95</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">alpha</td>
+              <td align="left" valign="middle">Regularization strength</td>
+              <td align="left" valign="middle">0.0001</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">
+                <bold>Stacking</bold>
+              </td>
+              <td align="left" valign="middle"> </td>
+              <td align="left" valign="middle"> </td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle">base_models</td>
+              <td align="left" valign="middle">Base models used in stacking</td>
+              <td align="left" valign="middle">{RandomForest, ExtraTrees, XGBoost, CatBoost}</td>
+            </tr>
+            <tr>
+              <td align="left" valign="middle" style="border-bottom:solid thin">final_estimator</td>
+              <td align="left" valign="middle" style="border-bottom:solid thin">Meta-model used for final prediction</td>
+              <td align="left" valign="middle" style="border-bottom:solid thin">ElasticNet</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+    </sec>
+    <fn-group>
+      <fn>
+        <p><bold>Disclaimer/Publisher&#x2019;s Note:</bold> The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>

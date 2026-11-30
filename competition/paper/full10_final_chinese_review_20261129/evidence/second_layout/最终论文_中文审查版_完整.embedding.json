@@ -1,0 +1,980 @@
+{
+  "status": "PASS",
+  "source_word_pdf": "competition/paper/full10_final_chinese_review_20261129/evidence/chinese_word_export.pdf",
+  "source_sha256": "d288940d9a0984ea3cf4a6310263504718f364941dab52e5dd13f98ba2c964e5",
+  "final_pdf": "competition/paper/full10_final_chinese_review_20261129/\u6700\u7ec8\u8bba\u6587_\u4e2d\u6587\u5ba1\u67e5\u7248_\u5b8c\u6574.pdf",
+  "final_sha256": "da115c08529dba4f02ed22b7e8363a3dcfeba9532d18222911c438892bc22808",
+  "pages": 286,
+  "figures": [
+    {
+      "number": 1,
+      "id": "flow_overall_model",
+      "page": 3,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/flow_overall_model.pdf",
+      "source_sha256": "cd1b477b43d1f1d3e81156a0c9482e151c42e89455fdad76b7115d9a3320b34d",
+      "source_streams": [
+        "51f8f184199d3c66b01a90ccdd5d917ee900841f500687772317405840ffae55"
+      ],
+      "source_fonts": [
+        {
+          "name": "Arial-BoldMT",
+          "format": "ttf",
+          "bytes": 13452,
+          "sha256": "88013f31ba4fea3d92ccbfa23c0876f6f2ab07056b070bf3d42c2e0d5094b5ad"
+        },
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 17680,
+          "sha256": "54ff57d859d0dd1b824b9a0b2d359daef1765e93e40c7e649392868bbbfd2efd"
+        },
+        {
+          "name": "Tahoma",
+          "format": "ttf",
+          "bytes": 5832,
+          "sha256": "763b27c9bffcaf96e1b3ccd033365b346787e26bf336273ce545ac50e56169be"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 77,
+      "bbox": [
+        90.7249984741211,
+        320.760009765625,
+        504.5150146484375,
+        575.510009765625
+      ],
+      "proportional_scale": 0.9990196078431373,
+      "source_page_size": [
+        414.0,
+        255.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24015,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24014,
+          "name": "fullpage",
+          "sha256": "51f8f184199d3c66b01a90ccdd5d917ee900841f500687772317405840ffae55"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 2,
+      "id": "raw_q1_coherent_change",
+      "page": 6,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/raw_q1_coherent_change.png",
+      "source_sha256": "bef19b8b54c1438436d1b41535341f11bc42c03a2c65c9f253789b872508180c",
+      "bbox": [
+        90.7249984741211,
+        73.39999389648438,
+        504.57501220703125,
+        351.3999938964844
+      ],
+      "effective_dpi": 400.1438848920863,
+      "original_pixels": [
+        2300,
+        1545
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 3,
+      "id": "process_q1_gain_stress",
+      "page": 7,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/process_q1_gain_stress.png",
+      "source_sha256": "16ddafe108b006e9ccfdd2f6cfdde7bc7f439461bbb5fd0a75392bd5263e5754",
+      "bbox": [
+        90.7249984741211,
+        75.219970703125,
+        504.57501220703125,
+        333.969970703125
+      ],
+      "effective_dpi": 400.1391304347826,
+      "original_pixels": [
+        2300,
+        1438
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 4,
+      "id": "result_q1_surfaces_1",
+      "page": 8,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/result_q1_surfaces_1.png",
+      "source_sha256": "7d4042fc33cf46bb5e66a9a159be77fb264e7cf5f37cb67d19406f31563368c8",
+      "bbox": [
+        90.7249984741211,
+        76.00003051757812,
+        504.5350036621094,
+        520.4000244140625
+      ],
+      "effective_dpi": 400.1800234979861,
+      "original_pixels": [
+        2300,
+        2470
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 5,
+      "id": "result_q1_surfaces_2",
+      "page": 9,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/result_q1_surfaces_2.png",
+      "source_sha256": "9998726848e481118c1d08813dde5adb1069d83c3bf185d08de5092501f16328",
+      "bbox": [
+        90.7249984741211,
+        76.00003051757812,
+        504.5350036621094,
+        520.4000244140625
+      ],
+      "effective_dpi": 400.1800234979861,
+      "original_pixels": [
+        2300,
+        2470
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 6,
+      "id": "result_q1_lowrank_blocks",
+      "page": 10,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q1_lowrank_blocks.pdf",
+      "source_sha256": "41de6f708e6155affd19c110c6eaf318999ebb8de1a2bc900939e8306ae7b94b",
+      "source_streams": [
+        "0c40c9f710c1ceb0b5c5fc03e78d67f3afd3882899995d4ec70eeb1d76145e21"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 17836,
+          "sha256": "469d071072852d0ca37ab8131e73e3f459e0fef6b7b7c96bfc5a98a4d52c8eeb"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 120,
+      "bbox": [
+        90.7249984741211,
+        304.53997802734375,
+        504.57501220703125,
+        621.5899658203125
+      ],
+      "proportional_scale": 0.9970125402294615,
+      "source_page_size": [
+        414.0,
+        318.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24032,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24031,
+          "name": "fullpage",
+          "sha256": "0c40c9f710c1ceb0b5c5fc03e78d67f3afd3882899995d4ec70eeb1d76145e21"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 7,
+      "id": "result_q2_six_6B03270",
+      "page": 13,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03270.pdf",
+      "source_sha256": "03c3e0a40b47e9e696fd8af8bc29353c967fa773447c2635ac5f3b991cceb6f5",
+      "source_streams": [
+        "f98f864dc97b612f1742cdd4d9d67f6d4786a8332793d19d75a350c4396ca7cc"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16336,
+          "sha256": "0563361eeaada8ad93245f7c871e95d6d82995cdcfa95e5e6f7d87b41b166bec"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24056,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24055,
+          "name": "fullpage",
+          "sha256": "f98f864dc97b612f1742cdd4d9d67f6d4786a8332793d19d75a350c4396ca7cc"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 8,
+      "id": "result_q2_six_6C02057",
+      "page": 13,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02057.pdf",
+      "source_sha256": "20158a41d7842e92cdd07281ad88e2183a74a0986490b4a1a043c3f9b0917940",
+      "source_streams": [
+        "2787ac36dde06c4f21768b64fcee3a38db27b4ab03acaa211baae94695dcaae2"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16148,
+          "sha256": "2c03056fc3f17f47196ba2689f9070735b2755abf09c52d35633733c71adbc87"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 77,
+      "bbox": [
+        90.7249984741211,
+        422.39996337890625,
+        504.5249938964844,
+        714.3999633789062
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24072,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24071,
+          "name": "fullpage",
+          "sha256": "2787ac36dde06c4f21768b64fcee3a38db27b4ab03acaa211baae94695dcaae2"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 9,
+      "id": "result_q2_progress_relations",
+      "page": 14,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.pdf",
+      "source_sha256": "62f32007eabb2f473839690137a1ba263de4492da80a36f70a89f8c02d8a6c01",
+      "source_streams": [
+        "609a8d9dd8c7958673167376a5ffb7ae16f801a3c942048c0bbe12d0df3416ff"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16368,
+          "sha256": "bea17248db2d5ccd86b1b40c49feed551ebfe9df78ba4c684139e67d951a949a"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 91,
+      "bbox": [
+        90.7249984741211,
+        319.39996337890625,
+        504.5249938964844,
+        611.3999633789062
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24096,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24095,
+          "name": "fullpage",
+          "sha256": "609a8d9dd8c7958673167376a5ffb7ae16f801a3c942048c0bbe12d0df3416ff"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 10,
+      "id": "result_q2_onset",
+      "page": 16,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_onset.pdf",
+      "source_sha256": "16b4891c9aa15fd2e262110e5f9e85ce46065c1afe3ae4b44c5289bf562d23b8",
+      "source_streams": [
+        "d488349a3cb0628c86f76e450a88409d16d7089b4f2c746cdf52cce2de648802"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16956,
+          "sha256": "b6315d4bc1f504b0b35820ee1cce7295ef3a1de394749ca32991b76b4820d409"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 51,
+      "bbox": [
+        90.7249984741211,
+        77.77000427246094,
+        504.56500244140625,
+        315.82000732421875
+      ],
+      "proportional_scale": 0.9960251173713716,
+      "source_page_size": [
+        414.0,
+        239.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24113,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24112,
+          "name": "fullpage",
+          "sha256": "d488349a3cb0628c86f76e450a88409d16d7089b4f2c746cdf52cce2de648802"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 11,
+      "id": "result_q2_clock_profiles",
+      "page": 17,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/result_q2_clock_profiles.png",
+      "source_sha256": "df6ae1bf9e0f2c352de4228a50c3e7b251e415b39cabbc1a76eebdb7d81ad8a6",
+      "bbox": [
+        90.7249984741211,
+        254.510009765625,
+        504.57501220703125,
+        571.5599975585938
+      ],
+      "effective_dpi": 400.1387947784475,
+      "original_pixels": [
+        2300,
+        1762
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 12,
+      "id": "result_q3_lowdim_comparison",
+      "page": 21,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q3_lowdim_comparison.pdf",
+      "source_sha256": "66881ddcc0381aa9a89135065ba0f04ae1b4030e319aa1a89385208a766aa964",
+      "source_streams": [
+        "4556d54174ec9882f351ee63bfa547e009c45d22c9e98cc2e487dd6434b5d887"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16924,
+          "sha256": "aa9228ed33bfb2c0d8c0e02d3ab2cc8e9d7424983e49e6fb5f099dfe7ccf1f50"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 174,
+      "bbox": [
+        90.7249984741211,
+        78.49996948242188,
+        504.57501220703125,
+        361.8999938964844
+      ],
+      "proportional_scale": 0.9978874099086708,
+      "source_page_size": [
+        414.0,
+        284.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24131,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24130,
+          "name": "fullpage",
+          "sha256": "4556d54174ec9882f351ee63bfa547e009c45d22c9e98cc2e487dd6434b5d887"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 13,
+      "id": "result_q3_oof_examples",
+      "page": 22,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q3_oof_examples.pdf",
+      "source_sha256": "afbc4daa553414052a1c26c269438f67d696e6c427cdbcc96eeff056b4e5619c",
+      "source_streams": [
+        "2c57c9bbd2f9a8bf5b21beb176837196d35470a5ece5e422866e189634c98d51"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16180,
+          "sha256": "8c8b2d7c64c05db90188b500a60a36d2787d36ad05db6a13d6c47832b5ee56a9"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 112,
+      "bbox": [
+        90.7249984741211,
+        76.26995849609375,
+        504.5350036621094,
+        410.91998291015625
+      ],
+      "proportional_scale": 0.9989552967583956,
+      "source_page_size": [
+        414.0,
+        335.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24149,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24148,
+          "name": "fullpage",
+          "sha256": "2c57c9bbd2f9a8bf5b21beb176837196d35470a5ece5e422866e189634c98d51"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 14,
+      "id": "process_q3_horizons",
+      "page": 23,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/process_q3_horizons.pdf",
+      "source_sha256": "169d2c09c3235b409075a685d454059cb17511a482ab71250f2cca786e9e175c",
+      "source_streams": [
+        "98126fe90924f8897b9410408e3f5cc82416982ecf2a146101dd290b6acc5e38"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 17000,
+          "sha256": "4a0068d35ca5c12904b5e59641e1b550b74cb581980f57db48a592befd9249f5"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 128,
+      "bbox": [
+        90.7249984741211,
+        72.0999755859375,
+        504.5350036621094,
+        383.8999938964844
+      ],
+      "proportional_scale": 0.9993590330466245,
+      "source_page_size": [
+        414.0,
+        312.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24167,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24166,
+          "name": "fullpage",
+          "sha256": "98126fe90924f8897b9410408e3f5cc82416982ecf2a146101dd290b6acc5e38"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 15,
+      "id": "result_q2_six_6B03205",
+      "page": 27,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03205.pdf",
+      "source_sha256": "9f26ade1b79d6e5f912445ff01abd32fc62c7d82cf47cdd8697230494afe6531",
+      "source_streams": [
+        "92f3ccf99acf381e19027906d8d1da9bafdb6f969fd949e04a249f96adea3673"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16268,
+          "sha256": "94ceff70089c32db40a7022655b93a1635ba7c5eb9a542b6e5ace63ffa6638aa"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        268.699951171875,
+        504.5249938964844,
+        560.699951171875
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24191,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24190,
+          "name": "fullpage",
+          "sha256": "92f3ccf99acf381e19027906d8d1da9bafdb6f969fd949e04a249f96adea3673"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 16,
+      "id": "result_q2_six_6B03206",
+      "page": 28,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03206.pdf",
+      "source_sha256": "9c69f9110b4cb1fb83130affe1ee19c70bfcbb17204579934a5d1670af6b5c27",
+      "source_streams": [
+        "ee3e72e394ac8e8c0badfeba353dba9028439a1c4839d42b83b2c6e88598a068"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16472,
+          "sha256": "2df29539722feca8101f24471e1d7ac0b260eff88a37d27e933134854bfca46a"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 74,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24208,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24207,
+          "name": "fullpage",
+          "sha256": "ee3e72e394ac8e8c0badfeba353dba9028439a1c4839d42b83b2c6e88598a068"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 17,
+      "id": "result_q2_six_6B03271",
+      "page": 28,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03271.pdf",
+      "source_sha256": "cabb7fcfa1f744c66b5aee8cd0aa42ac8b626e85486cc69122a6430bf2025c98",
+      "source_streams": [
+        "fa4582b17b8436fc50e6d18406a9b584fd405d9f63b2a1f5b7bff8ae5879edb3"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16336,
+          "sha256": "36742cd609fe6484a5bb43181d3e0f81ee0d5b61f50f91f2059776e20017ed1c"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 72,
+      "bbox": [
+        90.7249984741211,
+        406.79998779296875,
+        504.5249938964844,
+        698.7999877929688
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24230,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24229,
+          "name": "fullpage",
+          "sha256": "fa4582b17b8436fc50e6d18406a9b584fd405d9f63b2a1f5b7bff8ae5879edb3"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 18,
+      "id": "result_q2_six_6C02058",
+      "page": 29,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02058.pdf",
+      "source_sha256": "b9df0c4cb44d195b4a638d21f44012f40590553d2db74ed77fa96e9bc7bb88fc",
+      "source_streams": [
+        "1565076ec2fef9b63ebeea44948def423d01c37aeff3ae746fdb2de5ca8dd48e"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16284,
+          "sha256": "f0c64b528e59e98700ed57927fcff3a850f5beefafeb09b48f67a1930dc08990"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24254,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24253,
+          "name": "fullpage",
+          "sha256": "1565076ec2fef9b63ebeea44948def423d01c37aeff3ae746fdb2de5ca8dd48e"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 19,
+      "id": "result_q2_six_6C02059",
+      "page": 29,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02059.pdf",
+      "source_sha256": "aaab69a479b0e2e1fd8291cbf4485a37b468bcf4a0821aef2d2116d8f38084fb",
+      "source_streams": [
+        "d32a554288bb0dc3bad094f50b2842d0b523c8ecae94241b8b507aeb14f871b8"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16472,
+          "sha256": "3a21d2c6f42ce860b7fa6bb5be5c029d8df4a54e89aca45a29cba24eef81b8a7"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 79,
+      "bbox": [
+        90.7249984741211,
+        406.79998779296875,
+        504.5249938964844,
+        698.7999877929688
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24277,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24276,
+          "name": "fullpage",
+          "sha256": "d32a554288bb0dc3bad094f50b2842d0b523c8ecae94241b8b507aeb14f871b8"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 20,
+      "id": "result_q2_six_6C02060",
+      "page": 30,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02060.pdf",
+      "source_sha256": "481d243f7ac6222b1d97b46dd0a899c936ebb265be31c7abf849a12c2380bda1",
+      "source_streams": [
+        "77a8c26b29520de017634e6448b90d9d63a2e62c45bddb450c74311e701be440"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16156,
+          "sha256": "528b4bb07bc84a375e6cef1b2b771999f0a4033b92f7b529df0fcb3e5974ec1c"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 75,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24301,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24300,
+          "name": "fullpage",
+          "sha256": "77a8c26b29520de017634e6448b90d9d63a2e62c45bddb450c74311e701be440"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 21,
+      "id": "result_q2_six_6C02107",
+      "page": 30,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02107.pdf",
+      "source_sha256": "91f22f38aecd116c19e659bfba8e825b84942bd7c4463a1a10af16bc10be12a6",
+      "source_streams": [
+        "bc1288c9b3ad2883343e33219bb7bad90a4d065a2ca8998d33537cceb7deeab9"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16148,
+          "sha256": "030201a19ca3f3049e7e9fcd5c72ce8c1dc504fb3c7105be583b774edb87950d"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 72,
+      "bbox": [
+        90.7249984741211,
+        406.79998779296875,
+        504.5249938964844,
+        698.7999877929688
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24323,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24322,
+          "name": "fullpage",
+          "sha256": "bc1288c9b3ad2883343e33219bb7bad90a4d065a2ca8998d33537cceb7deeab9"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 22,
+      "id": "result_q2_six_6C02108",
+      "page": 31,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02108.pdf",
+      "source_sha256": "6dcd61bbc9d43d0f03ac640064711a86372bccae1141f1dce959827286fed880",
+      "source_streams": [
+        "276eb7a57289aeac7a4bdbbfc03850f04815564aa75cf25d389cfaac5d086a08"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16284,
+          "sha256": "5706de559aa28eaae05aa6d43ca9e069a0c093c1b8ef0f0aedc35b64c905bda4"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 24347,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f"
+        },
+        {
+          "xref": 24346,
+          "name": "fullpage",
+          "sha256": "276eb7a57289aeac7a4bdbbfc03850f04815564aa75cf25d389cfaac5d086a08"
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    }
+  ],
+  "vector_figure_count": 17,
+  "png_figure_count": 5,
+  "native_word_words_positions_preserved": true,
+  "page_geometry_outline_links_preserved": true,
+  "limitation": "Scientific content originates from MATLAB. Vector Forms may include source raster components; each source is reported. This is not a blanket all-vector or journal acceptance claim."
+}

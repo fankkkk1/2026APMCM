@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "comparisons": [
+    {
+      "model": "optical_mix",
+      "gas": "CO2",
+      "max_abs_difference": 3.552713678800501e-15
+    },
+    {
+      "model": "optical_mix",
+      "gas": "CO",
+      "max_abs_difference": 7.105427357601002e-15
+    },
+    {
+      "model": "process_mix",
+      "gas": "CO2",
+      "max_abs_difference": 3.552713678800501e-15
+    },
+    {
+      "model": "process_mix",
+      "gas": "CO",
+      "max_abs_difference": 7.105427357601002e-15
+    }
+  ]
+}

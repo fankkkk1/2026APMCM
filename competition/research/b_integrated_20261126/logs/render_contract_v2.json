@@ -1,0 +1,33 @@
+[
+  {
+    "source": "题目分析报告.md",
+    "source_sha256": "6b5475d5f8e8db7264adc053633f9e6b504bb9a1c957670fdc511eb382c1ac14",
+    "derived": "logs/B_integrated_solution_contract_v2.md",
+    "derived_sha256": "233387adb223e3725c0b8e74640db3cca22ba878a4079af269abe8430b9b57ab",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\logs\\B_integrated_solution_contract_v2.md",
+      "--standalone",
+      "--pdf-engine=E:\\texlive\\2023\\bin\\windows\\xelatex.exe",
+      "-H",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\logs\\typeset_header.tex",
+      "-V",
+      "mainfont=Calibri",
+      "-V",
+      "CJKmainfont=Microsoft YaHei",
+      "-V",
+      "geometry:margin=15mm",
+      "-V",
+      "papersize=a4",
+      "-V",
+      "fontsize=11pt",
+      "-o",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_solution_contract_v2.pdf"
+    ],
+    "returncode": 43,
+    "stdout": "",
+    "stderr": "Error producing PDF.\n! Missing $ inserted.\n<inserted text> \n                $\nl.140 \\min\n\n",
+    "figures": 0,
+    "short_tables": 1
+  }
+]

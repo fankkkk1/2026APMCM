@@ -1,0 +1,29 @@
+{
+  "gate": "W2",
+  "status": "REVISION_REQUIRED",
+  "scope": "Read-only review of pre-layout-refinement checkpoint",
+  "reviewer": "independent revision_evidence_review agent",
+  "docx_sha256": "595b3032838c84294209d4f2d73763cbef9f756107b16f0b5e93bb066f509bba",
+  "pdf_sha256": "e2f1fdaf3bef04ab65ae138f5b97a08d929e73ddf18ca1de22f0603ddf6ce4d8",
+  "findings": [
+    {
+      "page": 6,
+      "figure": 2,
+      "description": "Band legend intersects curve and zero-time line."
+    },
+    {
+      "page": 22,
+      "figure": 13,
+      "description": "Upper xlabel intersects lower panel title."
+    }
+  ],
+  "passed_checks": [
+    "283pages/nonappendix25/A26/B34",
+    "19equations/22figures/15tables/72sources9282lines DOCXandPDFcomplete",
+    "17Formstreams/sourcefonts exact;5PNGpixel exact;30fontfiles",
+    "All283nativeWord geometry,links,outline,38068tokens unchanged",
+    "28TOCdestinations and citation1\u201310order",
+    "Q3compression technicalmeaning preserved"
+  ],
+  "followup": "TwoMATLABlayoutrefinements then localP2 and newhashW2"
+}

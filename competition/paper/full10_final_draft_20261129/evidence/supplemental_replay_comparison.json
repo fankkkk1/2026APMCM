@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "tables": [
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/block_metrics.csv",
+      "reference_sha256": "40a0f4b2bd009ac7c0aa2a820c84ef2aae7f176484d4164c58e238f90320d3f4",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/block_metrics.csv",
+      "replay_sha256": "40a0f4b2bd009ac7c0aa2a820c84ef2aae7f176484d4164c58e238f90320d3f4",
+      "rows": 240,
+      "max_absolute_differences": {
+        "fraction": 0.0,
+        "n_hidden": 0.0,
+        "rmse": 0.0,
+        "mae": 0.0,
+        "negative_raw_fraction": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/per_heat_metrics.csv",
+      "reference_sha256": "fbb93a06f06bc9635c13d97f87ac55f559f34a2db4d14bf8434ece3d71dda4e2",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/per_heat_metrics.csv",
+      "replay_sha256": "fbb93a06f06bc9635c13d97f87ac55f559f34a2db4d14bf8434ece3d71dda4e2",
+      "rows": 60,
+      "max_absolute_differences": {
+        "rmse": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/macro_metrics.csv",
+      "reference_sha256": "37e7fe3f30c525074d271dcc4f007dff2062169cf69cccc546c42fbf192725b4",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/macro_metrics.csv",
+      "replay_sha256": "37e7fe3f30c525074d271dcc4f007dff2062169cf69cccc546c42fbf192725b4",
+      "rows": 6,
+      "max_absolute_differences": {
+        "rmse": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/offline_signals.csv",
+      "reference_sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/offline_signals.csv",
+      "replay_sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c",
+      "rows": 13589,
+      "max_absolute_differences": {
+        "time_s": 0.0,
+        "C_m3": 0.0,
+        "q_m3_s": 0.0,
+        "co2_raw": 0.0,
+        "co_raw": 0.0,
+        "co2_fit": 0.0,
+        "co_fit": 0.0,
+        "G_co2_m3": 0.0,
+        "G_co_m3": 0.0,
+        "quality_keep": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/integration_checks.csv",
+      "reference_sha256": "9d1c66d104c5ca44fd23a95c1de7256cfd7586a6afacce93d437d7ecd96ff2a6",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/integration_checks.csv",
+      "replay_sha256": "9d1c66d104c5ca44fd23a95c1de7256cfd7586a6afacce93d437d7ecd96ff2a6",
+      "rows": 20,
+      "max_absolute_differences": {
+        "exact_volume_m3": 0.0,
+        "grid_005_volume_m3": 0.0,
+        "integration_discrepancy_m3": 0.0,
+        "min_flow": 0.0,
+        "positive_segments": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/oxygen_relations.csv",
+      "reference_sha256": "7065361c0f9f74ec13a24352eaf644140def90de6ae8b5ed5b4020d325747438",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/oxygen_relations.csv",
+      "replay_sha256": "7065361c0f9f74ec13a24352eaf644140def90de6ae8b5ed5b4020d325747438",
+      "rows": 80,
+      "max_absolute_differences": {
+        "pearson": 0.0,
+        "spearman": 0.0
+      }
+    },
+    {
+      "reference": "competition/logs/repro/b_full10_20261126/gas_offline_v1/stage_slopes.csv",
+      "reference_sha256": "63e0148f5d0e3d996114d8efcbca0ec5f22b937bbca893f93281603b5b450270",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/gas_validation_full/stage_slopes.csv",
+      "replay_sha256": "63e0148f5d0e3d996114d8efcbca0ec5f22b937bbca893f93281603b5b450270",
+      "rows": 120,
+      "max_absolute_differences": {
+        "C_lo": 0.0,
+        "C_hi": 0.0,
+        "slope": 0.0,
+        "r2": 0.0
+      }
+    },
+    {
+      "reference": "competition/research/b_deep5h_20261126/results/physical_gaps_v1/gap_metrics.csv",
+      "reference_sha256": "87c4b5bf6ada8e94a75a16b9cb9e8f1c1af02ac1e30cd90b4d48ab6ff28e1222",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/curvature_validation_full/gap_metrics.csv",
+      "replay_sha256": "87c4b5bf6ada8e94a75a16b9cb9e8f1c1af02ac1e30cd90b4d48ab6ff28e1222",
+      "rows": 240,
+      "max_absolute_differences": {
+        "outer_fraction": 0.0,
+        "spacing_s": 0.0,
+        "eta": 0.0,
+        "rmse_m3": 0.0,
+        "q_max": 0.0,
+        "iterations": 0.0,
+        "projected_gradient_max": 0.0
+      }
+    },
+    {
+      "reference": "competition/paper/full10_second_draft_20261127_q1_resolved/results/q1_consensus_injections.csv",
+      "reference_sha256": "40f41ab4262cdfbe282a46d39b992b781c0adf125e1a35f369c35a0190e1f074",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/boundary_validation_full/results/q1_consensus_injections.csv",
+      "replay_sha256": "40f41ab4262cdfbe282a46d39b992b781c0adf125e1a35f369c35a0190e1f074",
+      "rows": 120,
+      "max_absolute_differences": {
+        "factor": 0.0,
+        "n": 0.0,
+        "hit": 0.0,
+        "sse": 0.0,
+        "untreated_sse": 0.0,
+        "off_injection_new": 0.0
+      }
+    },
+    {
+      "reference": "competition/paper/full10_second_draft_20261127_q1_resolved/results/q1_consensus_injections_by_heat.csv",
+      "reference_sha256": "5f542180ea7cdb0374cd1e7fda09667c6b2387c02b08913cc4dd2b33d70eb6b5",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/boundary_validation_full/results/q1_consensus_injections_by_heat.csv",
+      "replay_sha256": "5f542180ea7cdb0374cd1e7fda09667c6b2387c02b08913cc4dd2b33d70eb6b5",
+      "rows": 60,
+      "max_absolute_differences": {
+        "factor": 0.0,
+        "n": 0.0,
+        "hit": 0.0,
+        "sse": 0.0,
+        "untreated_sse": 0.0,
+        "off_injection_new": 0.0,
+        "recall": 0.0,
+        "recovery_ratio": 0.0
+      }
+    },
+    {
+      "reference": "competition/paper/full10_second_draft_20261127_q1_resolved/figure_inputs/q1_consensus_injection_macro.csv",
+      "reference_sha256": "cce20673c2718699b8906939672e68665df204c08827fea140f3877c317ca6ad",
+      "replay": "competition/paper/full10_final_draft_20261129/runs/boundary_validation_full/figure_inputs/q1_consensus_injection_macro.csv",
+      "replay_sha256": "cce20673c2718699b8906939672e68665df204c08827fea140f3877c317ca6ad",
+      "rows": 6,
+      "max_absolute_differences": {
+        "factor": 0.0,
+        "recall": 0.0,
+        "recovery_ratio": 0.0,
+        "off_injection_new": 0.0
+      }
+    }
+  ],
+  "curvature_choices_and_support_match": true,
+  "scope": "Supplemental reproduction of retained numerical results, no new data or parameter choice."
+}

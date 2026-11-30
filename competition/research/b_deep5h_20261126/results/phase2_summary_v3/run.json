@@ -1,0 +1,139 @@
+{
+  "status": "complete",
+  "study_status": {
+    "representation_v1": "complete",
+    "wavelength_jitter_v1": "complete",
+    "gain_compare_v1": "complete",
+    "gain_natural_v1": "complete",
+    "physical_curvature_v1": "complete",
+    "physical_gaps_v1": "complete",
+    "lowrank_blocks_v1": "complete",
+    "sample_clock_v1": "complete",
+    "clock_hgb_full_v1": "complete"
+  },
+  "inputs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\representation_v1\\run.json",
+      "sha256": "0e8b235b666b4e5276d342b2df8023adc2cabcd989d6561f44901f8df6d22c84"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\representation_v1\\macro_metrics.csv",
+      "sha256": "3e6fa95553aa1de33f12e8b8f09a50d5e4ece32a3b10b828b72a6ffa6e39de41"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\representation_v1\\per_heat_metrics.csv",
+      "sha256": "902cad4333511e5140a2f6bf234671ad2f4d2a57b47736f9c218b836b2494da9"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\representation_v1\\choices.json",
+      "sha256": "531a64c0f05b38e3c7a6ab682cdfd7d477bb0d33dd7dd018cb2539ea1e962d44"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\wavelength_jitter_v1\\run.json",
+      "sha256": "45edee372d40a063b6ac33df49a9d1a787d42513b7ec8d29ba1e8f9441ed819d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\wavelength_jitter_v1\\macro_metrics.csv",
+      "sha256": "cf0fee8cbbf1b36022d578b0dd4222cd559d11303e68fb363721cac210af79b7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\gain_compare_v1\\run.json",
+      "sha256": "2a4bbcb6c0c976c87c503ac410259f7e5fb21a4b96113a69fde0b3eeff10d34d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\gain_compare_v1\\matched_cases.csv",
+      "sha256": "7f70e22dab3e0f594fd51802fc8c11c3527947084967653369fcddd8a99275fd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\gain_natural_v1\\run.json",
+      "sha256": "e89b8c1a864122eeecb2e7c7fcce3743467879cc67ab0629764cfb3b19f7dc6c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\gain_natural_v1\\natural_repair_audit.csv",
+      "sha256": "119fd1b2ba9cfd6b35a7dc8c1e3eee54296ea0ab4a0fc6bfb4834a8eff190154"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\run.json",
+      "sha256": "1fe3a6f39f7bee25463b1c3fc1635f1de8fa47ccad05e1b5aac672f8aa2b22ab"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\metrics.csv",
+      "sha256": "48dd578934f570491cfb56e4e92a3a737fa7e9af71ee1f856d2c5219646b900c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_gaps_v1\\run.json",
+      "sha256": "41d5a971f0e38637bd990b163c90b75f80dd4d4d82742b0a2b99afc17f760805"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_gaps_v1\\gap_metrics.csv",
+      "sha256": "87c4b5bf6ada8e94a75a16b9cb9e8f1c1af02ac1e30cd90b4d48ab6ff28e1222"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\lowrank_blocks_v1\\run.json",
+      "sha256": "9863f645bdebd102dca417962cdc24cc0d7776425a76b29ef63e15210ac7a1f6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\lowrank_blocks_v1\\macro_metrics.csv",
+      "sha256": "8e65754d071ef9db7e4b05213de0ed3f4cae87d355b5ab99b49f5e1ad6fd6430"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\lowrank_blocks_v1\\by_heat.csv",
+      "sha256": "2e11bba9a067e052c710d5dccc24f70dc43d91fa583987d3d25007061a8eac48"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\lowrank_blocks_v1\\choices.json",
+      "sha256": "c9dc8e62f2d6e3fd203d52f6db64e8a5be5296d0be823af7483df3639d72e03b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\sample_clock_v1\\run.json",
+      "sha256": "a61079e1e413bff13c61cb2af012f6ebe3d6b9ce70947079e9bd431961f5f7d7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\sample_clock_v1\\recorded_change_audit.csv",
+      "sha256": "9b093175a05f9260fa64c77138c6d9efed2367690743be1440736dda66efaff3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\run.json",
+      "sha256": "6a9233224428d28fa55f3e8cbe7e0be4c9e7f49dfc91ab631091efa0342c8199"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\macro_metrics.csv",
+      "sha256": "12925c8653616f4912da89f634b4ed3c4d8aeaa00de6c23a248be8c39e99d81d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\per_heat_metrics.csv",
+      "sha256": "9fedafeb228b5d893ab26697170d17ef58b667c34113acd8f992776e47106072"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\choices.json",
+      "sha256": "0f0cf0d309005cf6fb80c6ed972b67d30d35232cf4a1301e5d3b10465f80dc05"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\per_heat_metrics.csv",
+      "sha256": "9fedafeb228b5d893ab26697170d17ef58b667c34113acd8f992776e47106072"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_full10_20261126\\clock_expanded_v2\\macro_metrics.csv",
+      "sha256": "afcd0c3be93ede5ab697353881f96cd19640552a265066031e4248b5cab93222"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_full10_20261126\\clock_expanded_v2\\choices.json",
+      "sha256": "29dcd98b6aa32d686be2e4f67fd0c567b53a9b5d5b3de9c929aff86e8c157327"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_full10_20261126\\clock_expanded_v2\\oof_predictions.csv",
+      "sha256": "e4ced4393f6513288690f3f80125ec6d788be9a2120fcb410ac776d6e5a07851"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\predictions.csv",
+      "sha256": "a20359b066d619606798bec93e559650ac95471a2cc4f4c928257bbdc9c2a47b"
+    }
+  ],
+  "source_sha256": "7ed1c790e842314e1cb0df5003c39ffae2e1527f461b65a7643a65a0784ced14",
+  "seconds": 0.6079552000010153,
+  "notes": [
+    "Equal-heat summaries; all predeclared candidates retained",
+    "No improvement claim inferred by choosing a lowest held-out score",
+    "Pending optional experiments are not completed evidence"
+  ]
+}

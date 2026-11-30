@@ -1,0 +1,165 @@
+{
+  "checks": {
+    "constant_flow_analytic_max_abs_s": 0.0,
+    "constant_flow_definition": "q=5 m3/s, tau0=10s, k=100m3 gives total 30s",
+    "plateau_queries": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "plateau_inverse_actual": [
+      0.25,
+      0.5,
+      1.25
+    ],
+    "plateau_inverse_expected": [
+      0.25,
+      0.5,
+      1.25
+    ],
+    "missing_history_all_nan": true,
+    "future_perturbation_source_time_max_abs_s": 0.0,
+    "future_perturbation_optical_pair_max_abs": 0.0,
+    "valid_prefix_counts_by_candidate": [
+      381,
+      361,
+      340,
+      301,
+      266,
+      361,
+      341,
+      320,
+      281,
+      246
+    ],
+    "scope": "Constructed/structural checks, not empirical physical delay truth"
+  },
+  "common_support": [
+    {
+      "heat": "6B03206",
+      "n_receipts": 1151,
+      "first_receipt_s": 80.0,
+      "last_receipt_s": 655.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03270",
+      "n_receipts": 1251,
+      "first_receipt_s": 81.0,
+      "last_receipt_s": 706.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03271",
+      "n_receipts": 1260,
+      "first_receipt_s": 80.0,
+      "last_receipt_s": 709.5,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02057",
+      "n_receipts": 702,
+      "first_receipt_s": 36.5,
+      "last_receipt_s": 387.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02058",
+      "n_receipts": 1183,
+      "first_receipt_s": 80.0,
+      "last_receipt_s": 671.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02059",
+      "n_receipts": 1400,
+      "first_receipt_s": 77.5,
+      "last_receipt_s": 777.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02060",
+      "n_receipts": 1215,
+      "first_receipt_s": 79.0,
+      "last_receipt_s": 686.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02107",
+      "n_receipts": 1300,
+      "first_receipt_s": 79.5,
+      "last_receipt_s": 729.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02108",
+      "n_receipts": 1301,
+      "first_receipt_s": 80.0,
+      "last_receipt_s": 730.0,
+      "same_for_all_candidates": true
+    }
+  ],
+  "held_out_heat": "6C02059",
+  "training_heats": [
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "metrics": [
+    {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "gas": "CO2",
+      "n": 1400,
+      "mae": 3.5671502674922335,
+      "rmse": 5.575871242586176,
+      "r2": -0.05870057642428139,
+      "negative_before_map_fraction": 0.0,
+      "observed_integral_m3": 9729.8875,
+      "predicted_integral_m3": 10448.001417487443
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "gas": "CO",
+      "n": 1400,
+      "mae": 10.713254191076087,
+      "rmse": 14.2108490130883,
+      "r2": 0.3017732293342267,
+      "negative_before_map_fraction": 0.0007142857142857143,
+      "observed_integral_m3": 20236.4625,
+      "predicted_integral_m3": 23897.295410745744
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 100.0,
+      "gas": "CO2",
+      "n": 1400,
+      "mae": 3.433860642044722,
+      "rmse": 5.363771486980142,
+      "r2": 0.0203110466901969,
+      "negative_before_map_fraction": 0.0,
+      "observed_integral_m3": 9729.8875,
+      "predicted_integral_m3": 10475.910508545076
+    },
+    {
+      "tau0_s": 0.0,
+      "k_m3": 100.0,
+      "gas": "CO",
+      "n": 1400,
+      "mae": 10.418521610860026,
+      "rmse": 13.98349594790552,
+      "r2": 0.32393575586471046,
+      "negative_before_map_fraction": 0.0035714285714285713,
+      "observed_integral_m3": 20236.4625,
+      "predicted_integral_m3": 23999.557453012487
+    }
+  ],
+  "code_sha256": "7676e1979739b275eef5cf2ad56b7ea7598043399c9c11d98788175497ede899",
+  "scope": "Bounded forward-observation implementation; not source-flow or future-arrival truth"
+}

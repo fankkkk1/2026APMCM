@@ -1,0 +1,25 @@
+ordinary RMSE:                  CO2       CO
+method                       
+GCV          0.08143  0.21077
+linear       0.08621  0.20792
+oxygen_jump  0.08143  0.21077
+event centred width20:    heat support  length  offset  start      method  gated      CO2       CO
+6C02057    tail      20       0    742         GCV   True 3.368628 7.743287
+6C02057    tail      20       0    742      linear   True 3.772544 8.757879
+6C02057    tail      20       0    742 oxygen_jump   True 0.067794 0.754977
+6C02059    tail      20       0   1425         GCV   True 3.225967 8.443893
+6C02059    tail      20       0   1425      linear   True 3.571814 9.603956
+6C02059    tail      20       0   1425 oxygen_jump   True 0.045924 0.828225
+gate triggered regular 0 of 40
+event average per width across three placements then two heats:                       CO2      CO
+length method                    
+10     GCV          4.011   9.782
+       linear       4.202  10.435
+       oxygen_jump  0.051   0.512
+20     GCV          3.495   8.431
+       linear       3.802   9.459
+       oxygen_jump  0.072   0.855
+30     GCV          3.299   8.254
+       linear       3.706   9.241
+       oxygen_jump  0.114   1.181
+event before/after every masked signal is NaN

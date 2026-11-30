@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "not_competition_evidence": true,
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "transfer_review": "Three hypothetical designs clearly distinguished from completed studies; teaching rubrics not competition rules.",
+  "M22_scope": {
+    "physical_pages": [
+      91,
+      92,
+      93,
+      102,
+      103,
+      104,
+      105,
+      106,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "printed_pages": [
+      89,
+      90,
+      91,
+      100,
+      101,
+      102,
+      103,
+      104,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "overlap_with_first_read": [
+      91
+    ],
+    "all_guide_pages": 236,
+    "unique_combined_selected_pages": 23
+  },
+  "current_source_counts": {
+    "retrieval": 73,
+    "downloaded": 63,
+    "failed": 10,
+    "scoped_notes": 59,
+    "extended_notes": 21
+  },
+  "source_checks": "Metadata join/current states verified; prior62 payload QA reused, only newI01 payload hashed.",
+  "original_stage_check_groups": {
+    "python": [
+      3,
+      10,
+      2
+    ],
+    "MATLAB": 5,
+    "total": 20,
+    "not_independent_studies": true
+  },
+  "robust_exact_results": [
+    {
+      "gamma": "0",
+      "support": "0",
+      "t": "3/2",
+      "P_strict_violation": "1/2"
+    },
+    {
+      "gamma": "1",
+      "support": "4",
+      "t": "15/14",
+      "P_strict_violation": "1/4"
+    },
+    {
+      "gamma": "3/2",
+      "support": "5",
+      "t": "1",
+      "P_strict_violation": "1/8"
+    },
+    {
+      "gamma": "3",
+      "support": "7",
+      "t": "15/17",
+      "P_strict_violation": "0"
+    }
+  ],
+  "time_guard": {
+    "isolated_one_second_early_completion_rejected": true,
+    "fixture_writes_after_rejection": 0,
+    "failed_integrity_guard_rejected": true,
+    "real_completion_not_invoked": true,
+    "duration_certification": false
+  },
+  "integrity_checker_scope": "File identity, syntax, links and selected-source binding; not scientific validity or competition certification.",
+  "sha256": {
+    "题型迁移推演.md": "bc1d4e08a2b4f2af110c665e873b01e4b6d64b672645f6624e9cee74bc505d67",
+    "建模沟通补读.md": "bf7c164723ecae432894e5aef729d7406e8b0112b33f167985f8ecb4791a4af5",
+    "学习报告.md": "8342bc3378b51508c89076e91fc7e9fc3f183e4a2d3adc434f4f28fca0180b6b",
+    "来源目录.md": "d47a101d67ea204905f0aa4c49a1add8b72d6a77542c91f9c015f25ad0ae9f58",
+    "qa/综合复核.md": "777a05ff7254daa4adc5e3a2ae2bbf1e4045c11013c04e5d2042e923e070cde0",
+    "build_source_index.py": "8fc537f0d36f10eef2c3d0cfd3cfe9a7bf93af6168cff0cf94b70364d56f1cf5",
+    "verify_study_artifacts.py": "4cbf9d4d71be8024e9000d60d1899b805206dfdf4dc3b4a8cb40997141f21f08",
+    "all_sources_index.json": "3191ac2378e6b46ec97b7f1c669e4aa2b1898457d733dca6c1e2c3f964298d44",
+    "全部来源索引.md": "018063705ca180a94ecec62466946808296b0adbaf6db19b7effb908498073e7",
+    "extended_reading_notes.json": "a153e04f251c6ff579bc136b160642594cb8b5d8fa53d4474dcb9848c12c2abb",
+    "鲁棒保证与概率风险.md": "02e585c4752b6ca23d90e46cb41a1e8b9686483917e86a93eabc3c0c43cef652",
+    "experiments/robust_budget_checks.py": "ccdb8ad58387347fad3f500bb63acfa0a54d0065791a0a3a92d299153d67f1e2",
+    "experiments/results/robust_budget_run1/results.json": "9ea9077516b97583b9c72219f765404c1aed2765aa5ee611df738d2df4275085",
+    "extracted/M22.pages.json": "de764032208b10b452034b94f00c97e647a45b115d078898cc562659632c1672",
+    "late_robustness_source_manifest.json": "948fcef80b09fce31a0d7657d1f8fe22364306c67801b528d4f0aa5fbdb1337a"
+  }
+}

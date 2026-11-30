@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>B problem method review</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">B problem method review</h1>
+</header>
+<h1 id="apmcm-b-题分析报告">2026 APMCM B 题分析报告</h1>
+<p>研究对象：转炉炼钢过程的双模态时序信息融合。2026-11-26。当前为解题方案与可行性研究，不是已完成的比赛论文。数值性发现仅来自已运行的数据审计；以下待执行实验不写成结果。</p>
+<h2 id="题意与主线">1. 题意与主线</h2>
+<p>题目要建立一条完整链：<strong>离散观测的稳健连续重建 →
+供氧流率、烟气积分量及流量相关时延 →
+跨炉整合的实时光谱软测量</strong>。第一问为后两问提供可计算函数；第二问解决两种信息不同步的问题；第三问必须证明对未参与拟合的炉次也适用，不能用十套单炉拟合替代泛化。</p>
+<p>题面四页已逐页阅读并查看原页。特别是第三页已把名为“浓度”的字段定义为
+CO₂、CO 瞬时体积流量，单位
+m³/s。按此定义计算，不再将其当作未决单位错误。附件 1
+的待预测用途来自用户补充确认，题面本身没有单独写明。详细题目—要求对应见
+<code>competition/logs/repro/b_preparation_20261126/reading_notes.md</code>。</p>
+<h2 id="输入审计与数据合同">2. 输入审计与数据合同</h2>
+<p>只读原件：<code>C:/Users/DELL/Desktop/2026 APMCM Problems/2026 APMCM Problem B/</code>。题面
+PDF SHA-256 为
+<code>d53b4fa89e7a77f3018f57e9e1febb56e394a2785019b2d444f08ec2557f947c</code>。压缩数据复制解压到
+<code>competition/data/raw/B_2026/Data/</code>，逐文件哈希、首末行、工作表和完整统计见
+<code>competition/logs/repro/b_preparation_20261126/data_audit.json</code>。</p>
+<p>共有十炉、13,589 行、每行 2047 个光谱通道。用户确认附件
+1（6B03205）是待预测炉次，其烟气零列是标签占位；其余九炉 12,110
+行可用于监督训练与逐炉验证。零占位只对这个已确认的文件成立，其他炉次的真实零流量仍保留。</p>
+<table>
+<thead>
+<tr>
+<th>附件</th>
+<th>炉号</th>
+<th style="text-align: right;">观测数</th>
+<th style="text-align: right;">观测跨度/s</th>
+<th>实际波长范围/nm</th>
+<th>烟气用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>6B03205</td>
+<td style="text-align: right;">1479</td>
+<td style="text-align: right;">739</td>
+<td>340.535—1027.963</td>
+<td>仅预测，无真值评分</td>
+</tr>
+<tr>
+<td>2</td>
+<td>6B03206</td>
+<td style="text-align: right;">1311</td>
+<td style="text-align: right;">655</td>
+<td>340.535—1027.963</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>3</td>
+<td>6B03270</td>
+<td style="text-align: right;">1413</td>
+<td style="text-align: right;">706</td>
+<td>340.535—1027.963</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>4</td>
+<td>6B03271</td>
+<td style="text-align: right;">1420</td>
+<td style="text-align: right;">709.5</td>
+<td>340.535—1027.963</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>5</td>
+<td>6C02057</td>
+<td style="text-align: right;">775</td>
+<td style="text-align: right;">387</td>
+<td>339.390—1023.303</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>6</td>
+<td>6C02058</td>
+<td style="text-align: right;">1343</td>
+<td style="text-align: right;">671</td>
+<td>339.390—1023.303</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>7</td>
+<td>6C02059</td>
+<td style="text-align: right;">1555</td>
+<td style="text-align: right;">777</td>
+<td>339.390—1023.303</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>8</td>
+<td>6C02060</td>
+<td style="text-align: right;">1373</td>
+<td style="text-align: right;">686</td>
+<td>339.390—1023.303</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>9</td>
+<td>6C02107</td>
+<td style="text-align: right;">1459</td>
+<td style="text-align: right;">729</td>
+<td>339.390—1023.303</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+<tr>
+<td>10</td>
+<td>6C02108</td>
+<td style="text-align: right;">1461</td>
+<td style="text-align: right;">730</td>
+<td>339.390—1023.303</td>
+<td>训练与整炉隔离验证</td>
+</tr>
+</tbody>
+</table>
+<p>时间坐标取首条记录为 0 s，即
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mi>i</mi></msub><mo>=</mo><mn>0.5</mn><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">t_i=0.5(i-1)</annotation></semantics></math>
+s；绝对开炉时刻未提供。6B 与 6C 的波长网格不同，跨炉仅在共同波段
+340.535—1023.303 nm
+按真实波长重采样，不允许按列号拼接或在范围外外推。所有炉次的前 3
+个光谱列数值完全相同，保留原始记录并在特征构造中检查冗余，不把同值列当独立证据。</p>
+<p>实际供氧累计量全部非减，但存在阶梯更新；烟气读数也大量重复保持。应以平滑导数推流量，不能对原始阶梯直接差分后解释每个尖峰。有光谱值恰为
+65535
+的平台，先标为疑似饱和，不自动判为异常，也不声称可恢复其不可观测的真实峰值。第
+5 炉 775 行明显较短，依然按题设 0.5
+s；没有依据时不改采样间隔，不从最终总时长推定实时阶段。</p>
+<h2 id="模型合同">3. 模型合同</h2>
+<p>下列是拟实施方法，尚未构成性能结论。每问最多两个独立模型族；清洗、积分、验证和作图是配套步骤。</p>
+<h3 id="第一问保持真实谱线的连续重建">3.1
+第一问：保持真实谱线的连续重建</h3>
+<p>记第
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+炉观测为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mi>i</mi></msub><mo>,</mo><msub><mi>λ</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">I_h(t_i,\lambda_j)</annotation></semantics></math>，单位按题面为
+W/cm²。先在时间方向以局部中位数与 MAD
+标记孤立候选偏差，再结合邻近波长的同步变化检查。持续窄谱线与跨波长一致的瞬态变化不能仅因强度大而删除。上限平台单列质量掩码。阈值、窗口和替换数量必须记录，窗口尺度通过训练炉内的块遮盖检查选择。</p>
+<p>基线是经相同清洗的分段线性插值；主方法是保形分段三次 Hermite
+插值（PCHIP）在真实波长和时间坐标上的连续重建。[2] 清洗值记为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>I</mi><mo accent="true">̃</mo></mover><mi>h</mi></msub><annotation encoding="application/x-tex">\widetilde I_h</annotation></semantics></math>，定义</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi mathvariant="script">𝒫</mi><mi>t</mi></msub><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi mathvariant="script">𝒫</mi><mi>λ</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>I</mi><mo accent="true">̃</mo></mover><mi>h</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">
+F_h(t,\lambda)=\mathcal P_t\!\left[\mathcal P_\lambda(\widetilde I_h)\right](t,\lambda),
+</annotation></semantics></math></p>
+<p>其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="script">𝒫</mi><annotation encoding="application/x-tex">\mathcal P</annotation></semantics></math>
+表示指定坐标上的 PCHIP
+插值，按先波长、后时间的顺序构造；保留区间内的分段多项式表示，范围外返回缺失。该函数连续；保形不是无噪声保证，插值也不增加真实采样信息。十炉三维图必须由函数在较密网格求值后绘制，不以散点连接替代函数定义。</p>
+<p>验证：分别遮盖完整短时间段和连续波段块，比较
+MAE/RMSE、峰位与局部积分量变化，遮盖设计限于训练数据；原始观测本身有噪声，不称其为干净真值。模拟脉冲污染仅用于实现和稳健性检查，单独标为合成实验，不能代替真实测量验证。</p>
+<h3 id="第二问流率与累计量一致时延可检查">3.2
+第二问：流率与累计量一致、时延可检查</h3>
+<p>令
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C_h(t)</annotation></semantics></math>
+为累计供氧，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q_h(t)</annotation></semantics></math>
+为氧枪流量，两个烟气流量为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mn>2</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">g_{h,2}(t)</annotation></semantics></math>（CO₂）与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">g_{h,1}(t)</annotation></semantics></math>（CO）。供氧采用非负
+B 样条流量及其积分：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munder><mo>∑</mo><mi>r</mi></munder><msub><mi>a</mi><mrow><mi>h</mi><mi>r</mi></mrow></msub><msub><mi>B</mi><mi>r</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>a</mi><mrow><mi>h</mi><mi>r</mi></mrow></msub><mo>≥</mo><mn>0</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>C</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><msub><mi>q</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mi>s</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+q_h(t)=\sum_r a_{hr}B_r(t),\quad a_{hr}\ge0,\qquad
+C_h(t)=C_h(0)+\int_0^tq_h(s)\,\mathrm ds.
+</annotation></semantics></math></p>
+<p>用稳健损失拟合累计供氧观测，以系数二阶差分惩罚控制流量波动。IRLS
+每步为有界线性最小二乘；检查求解状态、非负性、累计量残差及导数—积分一致性。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C_h(0)</annotation></semantics></math>
+采用首个记录值，在首点质量不足时应进入稳健截距估计，不强行设为零。末值、窗口累计增量
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>C</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C_h(T)-C_h(0)</annotation></semantics></math>
+和拟合残差分别报告。</p>
+<p>两个烟气流量在去异常后做非负平滑重建，保形插值为可复现基线。观测窗口内累计体积为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mrow><mi>h</mi><mo>,</mo><mi>j</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mi>j</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mi>s</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>j</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+G_{h,j}(t)=\int_0^t g_{h,j}(s)\,\mathrm ds,\qquad j\in\{1,2\}.
+</annotation></semantics></math></p>
+<p>因此六类曲线对应
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>h</mi></msub><mo>,</mo><msub><mi>C</mi><mi>h</mi></msub><mo>,</mo><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>G</mi><mrow><mi>h</mi><mo>,</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>G</mi><mrow><mi>h</mi><mo>,</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">q_h,C_h,g_{h,2},g_{h,1},G_{h,2},G_{h,1}</annotation></semantics></math>。积分单位为
+m³。传感器观测窗口的累计体积与炉口完整生产周期的真实排放不混称；起止窗口和时延造成的边界缺失必须注明。两个累计量的高相关不作为因果证据。</p>
+<p>时延研究先对流量与烟气变化去趋势，在有实际变化的窗口计算正时延相关剖面，记录相关符号、峰值、峰宽、多峰及搜索边界命中；无信息窗口不强行指定
+0 s。比较零时延、固定时延和流量相关时延。正流量区间的候选结构为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo stretchy="false" form="prefix">(</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>τ</mi><mn>0</mn></msub><mo>+</mo><mfrac><mi>k</mi><mi>q</mi></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>τ</mi><mn>0</mn></msub><mo>≥</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>k</mi><mo>≥</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\tau(q)=\tau_0+\frac{k}{q},\qquad \tau_0\ge0,\ k\ge0.
+</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+为
+m³/s，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>τ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\tau_0</annotation></semantics></math>
+为
+s，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+为
+m³。反比项是题设“供氧流量越大，时延越小”的简化先验；不声称已由相关性独立证明。只在训练炉有信息的流量范围拟合，不向近零流量外推。使用训练炉分块验证和参数损失剖面检查该关系；若缺少可辨识的流量变化，保留固定时延基线和不可辨识说明，不编造精确曲线。</p>
+<p>时延是包含反应、输运和仪表响应的表观有效滞后；无示踪与管路参数时，不能分别声称识别了这些成分。相关峰宽、参数近优候选范围先作描述性不确定范围，不冒充统计置信区间。未来若做
+bootstrap，应按独立炉次与时间相关结构设计，不能把每行当独立重复。</p>
+<h3 id="第三问共享模型及严格实时输入">3.3
+第三问：共享模型及严格实时输入</h3>
+<p>主基线为动态 PLS
+多输出回归，备选为树提升回归；二者是仅有的两个预测模型族。[3]
+同一族内的当前光谱/过去摘要是输入消融。优先用低复杂度共享模型，再以训练内分组验证判断非线性是否必要。十个独立拟合的训练高分不作为备选交付。</p>
+<p>共同波段对齐后，构造当前光谱与过去短窗的摘要、差分或滞后特征。光谱强度和谱形分别保留；如用逐行标准化，需要保留总强度特征，不能无证据地抹去与烟气有关的亮度变化。标准化、PLS、波段选择和超参数都在训练划分内拟合。PCA
+解释方差高不能替代烟气预测验证，故不以固定高方差比例直接裁掉所有低方差信息。</p>
+<p>定义因果光谱特征向量
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="bold-italic">𝝓</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\boldsymbol\phi_h(t)</annotation></semantics></math>，仅含当前与过去数据。传感器时刻预测写为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi mathvariant="bold-italic">𝒈</mi><mo accent="true">̂</mo></mover><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>+</mo><mi>H</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>f</mi><mi>θ</mi></msub><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi mathvariant="bold-italic">𝝓</mi><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><msub><mi mathvariant="bold-italic">𝒈</mi><mi>h</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>g</mi><mrow><mi>h</mi><mo>,</mo><mn>1</mn></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mi mathvariant="sans-serif">𝖳</mi></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\widehat{\boldsymbol g}_h(t+H)=f_\theta\!\left(\boldsymbol\phi_h(t)\right),\quad
+\boldsymbol g_h=(g_{h,2},g_{h,1})^{\mathsf T}.
+</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H=0</annotation></semantics></math>
+是同期传感器软测量；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H&gt;0</annotation></semantics></math>
+是明确提前期的预测。候选提前期从相应训练炉的时延范围确定，再用相同目标时刻比较模型。不能把未来真实烟气左移后称实时预测。由第二问得到的流量相关时延用于解释对齐和确定候选提前期；如要做变化提前期
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>τ</mi><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>q</mi><mo accent="true">̂</mo></mover><mi>h</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">H(t)=\tau(\widehat q_h(t))</annotation></semantics></math>，必须用当前可得的因果供氧流量估计，单列其额外供氧输入条件，并检查时间映射是否单调。不能使用从
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+到未来到达时刻的真实供氧来确定在线提前期。</p>
+<p>离线双侧重建用于 Q1、Q2 的事后分析；Q3
+输入仅使用波长方向当时可得处理与单侧时间处理。禁止用测试炉全程平滑结果、最终供氧、最终总时长、未来光谱或未来烟气构造特征。主模型仅需要光谱；使用供氧的辅助模型和信息预算分开报告。若尝试
+PLS 加树残差，训练残差必须交叉拟合，该组合仅在独立验证支持时采用。</p>
+<p>验证按九个有标签炉次执行外层逐炉留出，内层只在其余八炉中分组选择参数。[4–5]
+同时隔离预处理、时延校准和特征选择。外层表现用于开发结构时，必须标为开发性对照，不能继续将其称未触碰最终测试。结构冻结后用九炉训练并预测附件
+1；没有附件 1 真值时不报告它的真实误差。</p>
+<p>主指标为每炉、每种气体的
+MAE、RMSE（m³/s），同时报告九炉宏平均与最差炉；行加权总体值单独标注。补充累计体积误差（m³）及真值积分非零时的相对误差、工况变化附近误差和预测期。主评分采用原始观测标签；冻结质量规则下的清洗标签评分列为次结果。常值目标上的
+R² 不定义，不用默认有限值修正掩盖。</p>
+<h2 id="假设风险与回退">4. 假设、风险与回退</h2>
+<p>关键假设 K1：按题设 0.5 s 和实际 Sequence
+能建立一致的炉内时钟；附件未提供绝对时标。若发现不同采样机制，重新标定时间，不悄悄改间隔。</p>
+<p>关键假设
+K2：用户确认的盲测划分成立；其余九炉的烟气为可用观测标签。若有补充说明，重建数据合同及受影响评估。</p>
+<p>关键假设
+K3：存在可从当前/过去光谱迁移到其他炉次的关系。其成立性由整炉隔离验证检验，不能从样本内拟合推定。</p>
+<p>可放宽
+A1：反比时延仅在有限流量范围近似适用；通过约束/非约束候选剖面和预测用途检验，证据不足回退固定滞后并缩小结论。</p>
+<p>可放宽
+A2：稀疏异常可与真实瞬态、谱线和上限平台区别；通过保峰检查、阈值敏感性和原数据邻域核对，误删时回退少改动方案。</p>
+<p>可放宽
+A3：共同波段重采样保留关键预测信息；比较原波长带积分与不同网格步长，训练内选择，禁止外推。</p>
+<p>可放宽
+A4：九炉足以拟合低复杂度共享模型；若跨炉差异大，先检查波长/量纲/仪器组，再考虑基于可观测工况的分组整合；分组不能依赖未知烟气真值。</p>
+<p>可放宽
+A5：局部平稳窗口可支持时延相关估计；多峰和低激励窗口标信息不足，不将其计入精确时延样本。</p>
+<h2 id="验证与实施顺序">5. 验证与实施顺序</h2>
+<ol type="1">
+<li>固定题面、数据划分、字段语义和输入哈希；本轮已完成只读数值审计。</li>
+<li>完成本报告与术语表的独立 M1 审查，再进入求解原型。</li>
+<li>最小闭环覆盖：一炉光谱清洗/连续求值、供氧正流率与积分、一次整炉留出预测；先检查输入输出、单位、非负性与时间因果性。</li>
+<li>根据最小闭环的独立 P1
+检查决定是否开展有界的跨炉可行性对照。当前任务是两小时准备，不宣称完成正式代码/P2、论文/W1/W2或提交。</li>
+<li>所有方法与超参数探索均记录为开发；结果支持后再冻结正式实验方案。不得从多个尝试中只保留最好一炉或最好气体。</li>
+</ol>
+<p>现有环境：Python <code>.venv/Scripts/python.exe</code>；NumPy
+2.5.5、SciPy 1.18.1、scikit-learn 1.9.1；Excel COM 只读读取 XLSB。MATLAB
+R2026b 基础图形可用；本轮 <code>help</code> 提示
+csaps、sgolayfilt、delayest 所需专用工具箱不可用，计算用已存在的
+SciPy/NumPy/sklearn，全部比赛图仍由 MATLAB
+绘制与导出。无新增软件或依赖安装。</p>
+<p>后续图件按证据职责组织：Q1 十炉三维函数图及局部保峰/异常检查；Q2
+六类连续量、流量条件下时延剖面与关系；Q3
+因果输入与标签时钟、逐炉误差及盲炉预测。每张实际图使用项目逐图模板，保存数据、计算、MATLAB
+源码、图注和主张的对应。正式纸面嵌入前必须在最终尺寸复核；当前未把计划图当作已完成图。</p>
+<p>官方六页规则在本轮重新获取，其 SHA-256
+与项目既有记录一致；截止为北京时间 2026-11-30 09:00。内部内容冻结 11 月
+29 日 21:00、导出目标 11 月 30 日 06:00、上传目标 07:30
+仍是项目计划而非官方截止。当前两小时任务不生成可提交论文，后续需尽早形成完整可打开的检查点；具体提交与排版继续按项目规定及有效补充要求核对。</p>
+<h2 id="来源与证据范围">6. 来源与证据范围</h2>
+<p>[1] 2026 APMCM Problem B，用户提供四页题面，PDF 哈希见第 2
+节；数值审计见
+<code>competition/logs/repro/b_preparation_20261126/data_audit.json</code>，盲炉用途来源见同目录
+<code>data_contract.json</code>。</p>
+<p>[2] SciPy 官方 PchipInterpolator
+文档，已读取单调性、无过冲、导数连续性与不外推设置；另读
+make_smoothing_spline 文档核对平滑惩罚定义。访问日期
+2026-11-26。原始页面及 URL/哈希保存在同目录
+<code>sources/manifest.json</code>。本报告使用保形方法的性质，不声称插值恢复真实无噪信号。</p>
+<p>[3] scikit-learn 官方 PLSRegression 文档，已核对多输出
+PLS2、训练缩放、成分数及迭代参数。Wold, S.; Sjöström, M.; Eriksson, L.
+(2001). PLS-regression: a basic tool of chemometrics. Chemometrics and
+Intelligent Laboratory Systems, 58(2), 109–130. DOI:
+10.1016/S0169-7439(01)00155-1。原论文仅核对 Crossref
+书目信息，未冒称全文审读；实现定义以已读取官方文档为据。</p>
+<p>[4] scikit-learn 官方 LeaveOneGroupOut 文档，访问日期
+2026-11-26，原页已保存；分组验证由研究对象和部署场景确定，不把 API
+本身当成无泄漏证明。</p>
+<p>[5] scikit-learn 官方 Common pitfalls 文档，访问日期
+2026-11-26，已读预处理、训练/测试隔离和 Pipeline
+的适用边界。未来特征与未来时长泄漏须由本题时间合同另外检查。</p>
+<p>[6] 2026 APMCM 官方参赛规则及 AI
+工具补充规定：用于协作记录与提交核对，原件及访问记录保存在
+sources，不替代本报告的研究证据。用户单独准备相关说明的安排继续保留；本轮真实使用记录另存，不写虚假的未使用声明。</p>
+<p>文献发现实际调用 OpenAlex 与 AnySearch
+双引擎，后者未返回可用条目，本轮无交叉匹配结果；不声称完成双源交叉核验。MDPI
+候选炼钢论文的出版页/PDF请求返回 403，仅核对其 DOI
+元数据，未将其未读内容当本题方法依据。程序技能与此前合成学习材料只作为协作方法参考，不能算本题验证结果。</p>
+<h2 id="本轮状态">7. 本轮状态</h2>
+<p>题面重读、十炉只读审计、用户补充划分和现有环境检查已完成。模型性能、时延数值、整炉泛化和附件
+1 预测尚待实际运行验证；实际进展和门禁状态以
+<code>competition/logs/repro/b_preparation_20261126/session.json</code>
+及独立回执为准。</p>
+</body>
+</html>

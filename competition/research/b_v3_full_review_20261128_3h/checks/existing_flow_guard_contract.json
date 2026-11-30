@@ -1,0 +1,89 @@
+{
+  "status": "PASS_EXISTING_RULE_FROZEN_RESCORING",
+  "flags": [
+    {
+      "heat": "6B03205",
+      "early_flow_m3_s": 2.427766233766234,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6B03206",
+      "early_flow_m3_s": 2.435038961038961,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6B03270",
+      "early_flow_m3_s": 2.475506493506493,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6B03271",
+      "early_flow_m3_s": 2.512415584415584,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6C02057",
+      "early_flow_m3_s": 7.197896103896104,
+      "source_min": 1.999194805194805,
+      "source_max": 2.512415584415584,
+      "flagged": true,
+      "gated_rows": 755
+    },
+    {
+      "heat": "6C02058",
+      "early_flow_m3_s": 2.154883116883117,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6C02059",
+      "early_flow_m3_s": 2.1698181818181816,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6C02060",
+      "early_flow_m3_s": 1.999194805194805,
+      "source_min": 2.154883116883117,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6C02107",
+      "early_flow_m3_s": 2.372441558441558,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    },
+    {
+      "heat": "6C02108",
+      "early_flow_m3_s": 2.173012987012987,
+      "source_min": 1.999194805194805,
+      "source_max": 7.197896103896104,
+      "flagged": false,
+      "gated_rows": 0
+    }
+  ],
+  "predictive_models_refitted": 0,
+  "source_sha256": "7283b0fb0b8ba0c5c2a02c35a5980b5fe7580698dea9ea9f1a6f20e6aa2cdac8",
+  "old_rule_source": "competition/research/b_paper_review_20261127/src/q3_process_templates.py",
+  "interpretation": "Same previously explored rule, recovered from fixed outputs. Only A5 changes. First-10-s target flow is used only once origin t>=10 s; earlier outputs stay frozen. One flagged high-flow heat cannot validate general guard reliability or justify claiming a new independent optimum. Whole-heat CO volume error must remain visible."
+}

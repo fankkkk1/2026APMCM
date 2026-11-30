@@ -1,0 +1,23 @@
+{
+  "gate": "P1 representation extension",
+  "status": "PASS",
+  "reviewer": "independent b_m1_review subagent",
+  "code_sha256": "10bd1753ef4e8660e7a2b02cfd15ca38cc43c11ac6c922db819dcea6e42e2760",
+  "independent_command": ".venv/Scripts/python.exe -X utf8 competition/src/b/representation_study.py smoke --output qa_representations_smoke_v2",
+  "exit_code": 0,
+  "checks": [
+    "Future optical and oxygen perturbation leaves all past features unchanged for five variants",
+    "Oxygen-clock-only branch invariant to optical replacement",
+    "Three pure-optical branches invariant to oxygen perturbation",
+    "Observable grid experts use 2 other B-grid or 5 other C-grid heats, no held-out label selection",
+    "Two-group inner tuning really isolates whole heats",
+    "Raw/nonnegative predictions and 20s targets agree with independent calculations"
+  ],
+  "comparison_boundaries": [
+    "Extra oxygen/time input must be declared",
+    "Compare new representations to rerun log baseline under same component grid; oxygen-only skips infeasible 24 components",
+    "Observed grid grouping is not proof of different instruments or causal source of error",
+    "Only two B-grid training heats give weak evidence for robust generalization"
+  ],
+  "clock_model_M1_included": false
+}

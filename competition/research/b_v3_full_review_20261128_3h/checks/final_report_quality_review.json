@@ -1,0 +1,153 @@
+{
+  "status": "PASS_WITH_NONBLOCKING_CLARIFICATIONS",
+  "reviewer": "independent v2_review agent",
+  "scope": "Final-stage language, argument and classification QC of the review report. Numerical audits and paper-production gates from prior passes were not repeated. Newly supplied audit receipts were read statically only.",
+  "reviewed_report": {
+    "path": "competition/research/b_v3_full_review_20261128_3h/第三版全文审阅与提升建议.md",
+    "sha256": "7cd295dcd0bb375b6575a49342a63ac1b34581cda18873e63a9c17a5f1cbf17b",
+    "line_count": 377,
+    "reading_process": "All sections 1-11 were read in the staged review. After author updates, the final overall classification, flow-guard section 2.5 and updated sections 6-11 were read back. The final updated report explicitly distinguishes content reorganization from pure polish."
+  },
+  "overall_assessment": "The report accurately separates a confirmed reproduction-instruction issue, local ambiguities, existing evidence that can be reported more fully, exploratory frozen-output diagnostics, optional extensions and withdrawn accusations. No blocking scientific-scope or classification defect was found in the final readback. The remaining suggestions are local clarity refinements.",
+  "classification_checks": [
+    {
+      "topic": "Confirmed versus optional issues",
+      "assessment": "PASS",
+      "evidence": "Section 1 distinguishes the fixed-output-path mismatch from local wording/protocol clarifications and evidence-organization opportunities, and rejects interpreting the issue count as equally serious errors."
+    },
+    {
+      "topic": "Completed and withdrawn matters",
+      "assessment": "PASS",
+      "evidence": "The seven Q1 decisions remain closed; unsupported missing-parser/source accusations are rejected; the unrelated DOI is not presented as an error in the current reference list; existing component/lead work is not called unperformed."
+    },
+    {
+      "topic": "Scoring groups and independence",
+      "assessment": "PASS",
+      "evidence": "Section 8 names protocol/heat/model/gas groups, within-heat score groups, source-array nodes and score records as such. It explicitly says that the 100 score groups are not 100 independent heats and that the checks add no independent industrial heat."
+    },
+    {
+      "topic": "Algebraic branch recovery",
+      "assessment": "PASS",
+      "evidence": "Section 2.1 gives tree=2*mixture-reference and says Q3 trees were not retrained. Section 8 identifies algebraic decomposition and explicitly states that the second QC did not independently execute HGB trees. The identity is not presented as a new independent test."
+    },
+    {
+      "topic": "Process strata and tail omission",
+      "assessment": "PASS",
+      "evidence": "C cutpoints are descriptive, not physical stages or endpoints. Tail omission changes scoring support only. The report preserves adverse high-progress CO results, sparse/confounded cap support and the prohibition on selecting a gate from outer scores."
+    },
+    {
+      "topic": "Future/finished state",
+      "assessment": "PASS",
+      "evidence": "Proposed paper text and future modifications remain labeled as suggestions. Existing calculations are separated from prospective source-only selection or further data collection. Actual final end time and final integrity receipt are left to the close of the requested review window."
+    }
+  ],
+  "flow_guard_section_2_5": {
+    "assessment": "SCOPE_CONSISTENT_WITH_STATIC_SOURCE_AND_RECEIPT",
+    "inspected": [
+      "src/rescore_existing_flow_guard.py",
+      "checks/existing_flow_guard_contract.json",
+      "checks/existing_flow_guard_macro.csv"
+    ],
+    "confirmed_interpretation": [
+      "The rule is a previously explored developmental alternative, not a newly selected final optimum.",
+      "After 10 s the flag uses the target's first-10-s early oxygen slope and the other source heats' early-rate support; earlier predictions remain the fixed mixture.",
+      "The fallback is the five-input oxygen-plus-brightness tree, not a pure-oxygen model.",
+      "Only A5 is flagged; the other nine predictions are unchanged, so the average benefit does not provide ten independent guard activations.",
+      "CO whole-heat volume error is worse, 9.148% rather than 9.097%, and the report retains that tradeoff.",
+      "No new threshold selection or general protection-reliability claim is made."
+    ],
+    "optional_precision": "Write the admissible interval explicitly as [0.8 min_source q_early, 1.2 max_source q_early]. Because the early-rate flag is fixed for the heat, a flagged heat uses the five-input tree from t=10 s onward; the current rule is not a continuously reevaluated instantaneous-flow gate. The report's present description is broadly accurate but can make these details more explicit.",
+    "scores_recomputed_in_this_stage": false
+  },
+  "english_suggestion_checks": [
+    {
+      "section": "6.1",
+      "assessment": "PASS",
+      "reason": "The bridge uses Q1/Q2 as design motivation, recomputes online features from allowed prefixes and keeps physical-delay interpretation separate from optimal forecast lead. It does not declare Q3 unanswered or infer that H=0 must be optimal."
+    },
+    {
+      "section": "6.2",
+      "assessment": "PASS",
+      "reason": "The revised sentence limits monotonicity to the oxygen-range component of the penalty, preserving the distinction from total mismatch and normalized weight."
+    },
+    {
+      "section": "6.4",
+      "assessment": "PASS_WITH_STATED_INSERTION_CONTEXT",
+      "reason": "The final English sentence explicitly labels exploratory pointwise-RMSE stratification. Its surrounding instruction requires the cutpoints, support and developmental status when used in the paper. Preserve that context; do not turn high progress into a physical endpoint label."
+    },
+    {
+      "section": "6.5",
+      "assessment": "PASS_AS_MIXED_LOCAL_CLARIFICATION_OPTIONS",
+      "reason": "The candidate-retention, integrated-model antecedent and Table 10 referent suggestions repair real ambiguities. The spectral-only statement clarifies evidence/protocol scope. Adding the four fractional locations is a verified method-detail clarification, not pure grammar. Declarative procedural wording, frame terminology and acronym expansion remain optional; their current forms are not numerical defects."
+    },
+    {
+      "section": "6.6",
+      "assessment": "PASS_AS_CONTENT_REORGANIZATION_CANDIDATE",
+      "reason": "The final version attributes 2.004/5.777 and 55.19/161.35 to the fixed half-and-half fusion, preserves adverse outcomes and ten-reused-heat status, and explicitly says that newly concentrated conclusion numbers make this more than pure grammatical polishing.",
+      "optional_precision": "In the 25-channel result sentence, say relative to linear interpolation so that the 0.0763 baseline is identifiable when the conclusion is read alone. Keep matched recorded-domain tests and the natural-peak limitation."
+    }
+  ],
+  "static_receipt_reviews": [
+    {
+      "path": "checks/q1_saved_array_audit.json",
+      "assessment": "SCOPE_CONSISTENT",
+      "reason": "The receipt distinguishes saved native arrays, stored perturbation scores and saved block scores from re-executing detectors/SVD or obtaining natural clean truth. Report Section 8 uses record/node counts without treating them as independent experimental units.",
+      "underlying_checker_reexecuted": false
+    },
+    {
+      "path": "checks/remaining_q3_controls_receipt.json",
+      "assessment": "SCOPE_CONSISTENT",
+      "reason": "The 42 paper-number records and 420 within-heat groups are saved-control rescoring on current labels; fixed companion controls remain separate from final optical fusion and physical-delay identification.",
+      "underlying_checker_reexecuted": false
+    },
+    {
+      "path": "checks/pls_and_expert_score_receipt.json",
+      "assessment": "SCOPE_CONSISTENT",
+      "reason": "The 40 PLS and 80 expert within-heat score groups bind existing outputs to current labels. The final report records them as existing-control arithmetic, without claiming new data or new model selection.",
+      "underlying_checker_reexecuted": false
+    },
+    {
+      "path": "checks/q1_ridge_independent_receipt.json",
+      "assessment": "SCOPE_CONSISTENT_BY_STATIC_RECEIPT_READING",
+      "reason": "The receipt describes 150 fixed augmented least-squares fits and 2400 score records, with no new method/parameter selection, independent heat, natural clean truth or uncapped peak information. The report's row uses this bounded interpretation.",
+      "underlying_checker_reexecuted": false,
+      "new_fit_results_independently_recomputed_in_this_stage": false
+    }
+  ],
+  "keep": [
+    "The report does not collapse all review items into a list of equally serious errors.",
+    "Main complete-support outcomes, adverse volume/group-transfer outcomes and reused-heat limits remain visible.",
+    "Existing lead experiments are not falsely called absent or substituted for the differently labeled Figure 14 controls.",
+    "Median and mean timing baselines are retained together rather than retrospectively exchanging the declared comparison.",
+    "Section 8 explicitly limits solver checks to a fixed numerical target and does not call static QC an independent reconstruction of unsaved new solver coefficients.",
+    "The report preserves the conservative page-budget rule and says actual repagination is required after future edits.",
+    "New data/metrics/code used in a future revision must enter the relevant source/evidence closure; the report does not claim that a modified paper already exists."
+  ],
+  "artifact_locator_note": "narrative_paragraphs.json has accurate paragraph indices/text but a noninformative all-Front-matter section field and TOC duplicates. The QC uses actual PDF pages and paragraph text instead. This is a review-artifact locator limitation, not an error in the paper's heading structure.",
+  "not_covered": [
+    "Fresh verification of external papers, DOI metadata, publisher abstracts or their full methodological contents; only the report's distinctions among metadata, abstract and full-text access were assessed.",
+    "Re-running any new receipt, numeric audit, predictor, optimizer, detector, SVD, fixed ridge implementation, figure export or document-production stage.",
+    "Certification that the requested three-hour window has already elapsed or that final submission/eligibility steps are complete.",
+    "Any later report or manuscript version whose hash differs from the reviewed snapshot."
+  ],
+  "blocking_scope_errors": [],
+  "authoritative_paper_modified": false,
+  "review_report_modified_by_reviewer": false,
+  "source_or_result_files_modified": false,
+  "predictive_models_trained": 0,
+  "figures_created": 0,
+  "completed_utc": "2026-11-28T03:34:15.625065+00:00",
+  "evidence_sha256": {
+    "competition\\research\\b_v3_full_review_20261128_3h\\第三版全文审阅与提升建议.md": "7cd295dcd0bb375b6575a49342a63ac1b34581cda18873e63a9c17a5f1cbf17b",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\english_argument_review.json": "5bb021d8202ce471d1035e724481ac43230dffc37eb02d2a879814693cdbab80",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\q1_saved_array_audit.json": "d408ebd72021f9dff73bb9406aadc942b4878742411c4958626ba15c87c07bfa",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\remaining_q3_controls_receipt.json": "014fa699d91b8c7217b88896a620301bb2db8548c081524a5fde42bef2d90c18",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\pls_and_expert_score_receipt.json": "f16c9fe332a8cc76ca217633f92480829ccc629bb16e9172fa97a1dff67692e1",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\q1_ridge_independent_receipt.json": "8d0c48db6452075143842fccdee5e8c738c4a15e37998ee93a31fea0dc9fa324",
+    "competition\\research\\b_v3_full_review_20261128_3h\\src\\rescore_existing_flow_guard.py": "7283b0fb0b8ba0c5c2a02c35a5980b5fe7580698dea9ea9f1a6f20e6aa2cdac8",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\existing_flow_guard_contract.json": "8ba1a6cb4f6b6115b437d203ec5c586a59b48be8e2bb00fce9a4d9750c7f9ac4",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\existing_flow_guard_macro.csv": "661c147fd589f60c03d8f0d3644e46bd741b8719842118a156b23f346320a1df",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\independent_review_pass1.json": "b078c40ed85a28b81720ccd09a9c5a0dd8d4c10d780a7c9afed8633b9bce8cce",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\independent_review_pass2.json": "1d06a302237be530669af0bb2b12433533cb57a170f2411c908922b61a6068f4"
+  }
+}

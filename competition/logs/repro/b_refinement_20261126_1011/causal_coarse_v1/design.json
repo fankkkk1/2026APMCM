@@ -1,0 +1,39 @@
+{
+  "code_sha256": "ae173b3ea0a8e0769a4d35cc6f6eca93f9812deb80bfabc1f747330fbb013234",
+  "common_sha256": "d4134cfe1471261857dd09633e66efc20ceaf2059de6def9efcc84f879122de0",
+  "horizons": [
+    0.0,
+    20.0
+  ],
+  "filters": [
+    0.0,
+    5.0,
+    15.0,
+    60.0
+  ],
+  "HGB": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261126
+  },
+  "PLS_components": [
+    4,
+    8,
+    12
+  ],
+  "seed": 20261126,
+  "primary_labels": "raw recorded receiver gas; no tail deletion in primary training",
+  "information_budgets": [
+    "optical",
+    "oxygen",
+    "process",
+    "fusion"
+  ],
+  "targets": "full paired support separately per H; common receipt horizon scan is a distinct study",
+  "sample_weighting": "training rows equal; model selection and reported macro metrics equal by heat",
+  "quality_mask": "manual sensitivity at target t>=376 for 6C02057; t>=717.5 for 6C02059"
+}

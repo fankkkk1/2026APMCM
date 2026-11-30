@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\begin{document}
+\begin{center}\textbf{M1 delta 2: selected contract notation audit}\end{center}
+\noindent Scope: A/B/C contract only. This is QA, not an empirical result or a scientific figure.
+
+\noindent A: gain and composition of raw-data supports.
+\[
+L_{i\lambda}=\log(1+I_{i\lambda}),\quad
+g_i=\operatorname{med}_{\lambda}\!\left[L_{i\lambda}-
+\operatorname{med}_{t,31}(L)_{i\lambda}\right],\quad R=L-g.
+\]
+\[
+r_{\rm raw}=15+r_R\in\{19,17,30\},\qquad
+z_{\rm center}z_{\rm neighbor}>0,\quad|z_{\rm neighbor}|\ge3.
+\]
+\noindent Current observed caps are excluded from statistics and preserved. Evaluation
+uses common injection nodes with 30 original frames of context on both sides.
+
+\medskip
+\noindent B: exact objective extracted from the revised contract.
+\[
+\frac1{|O|}\sum_{i\in O}\rho_{1.345}\!\left(
+\frac{C(0)+Q_s\sum_r\beta_r\int_0^{t_i}B_r(s)ds-C_i}{s_C}
+\right)
++\frac{\eta T_s^3}{2}\int\left(\sum_r\beta_rB_r''(t)\right)^2dt.
+\]
+\[
+q(t)=Q_s\sum_r\beta_rB_r(t),\quad
+Q_s=5\ \mathrm{m^3\,s^{-1}},\quad T_s=10\ \mathrm s,\quad\beta_r\ge0.
+\]
+\[
+\frac{\eta T_s^3}{2}\int\left(\sum_r\beta_rB_r''\right)^2dt
+=\frac{\eta T_s^3}{2Q_s^2}\int(q'')^2dt.
+\]
+\noindent Since $B_r''$ is linear on each cubic-spline knot interval, its pairwise
+product has degree two; two-point Gauss quadrature is exact on that interval.
+The two objective terms are dimensionless. Inner fitting and scale construction
+exclude both outer and current inner gaps.
+
+\medskip
+\noindent C: shape normalization for edge/quadrature variants.
+\[
+s^{(a)}_{ib}=\log\!\max\{\operatorname{med}_{t,5}B^{(a)}_{ib},1\}
+-b^{(0)}_i,\qquad a\in\{\mathrm{edge},\mathrm{quad}\}.
+\]
+\noindent Here $b^{(0)}$ is the original-box brightness on the same input and wavelength
+shift. Only the 82 filtered shape columns change; the other 11 columns agree with
+the original 93 on that same input and shift.
+\[
+41\ \text{bins},\quad40\ \text{internal edges},\quad
+[350,1006]\ \mathrm{nm},\quad(\Delta\lambda_1,\Delta\lambda_{41})=(24,8)\ \mathrm{nm}.
+\]
+\noindent D is explicitly deferred and is not accepted by this gate.
+\end{document}

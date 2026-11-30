@@ -1,0 +1,28 @@
+{
+  "scope": "Q1 developmental checks, no known noise-free truth and no sensor-label use",
+  "time_missing_point_counts": [
+    2,
+    4,
+    10
+  ],
+  "time_block_center_fractions": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "wavelength_block_centers_nm": [
+    403,
+    600,
+    800
+  ],
+  "wavelength_missing_channels": 10,
+  "interpolants": [
+    "piecewise_linear",
+    "PCHIP"
+  ],
+  "no_extrapolation": true,
+  "heldout_leakage_rule": "Remove whole held-out blocks before interpolant construction; no full-data cleaning is used for block validation",
+  "coherence_candidate_rule": "strict 9-point temporal MAD, abs z>6, keep if >=2 same-sign neighbours within +-2 wavelengths exceed abs z=3; also keep broad rows and 65535 platforms",
+  "coherence_interpretation": "support pattern only, not proof of physical spectral line or true noise",
+  "code_sha256": "b904d44837c1cb96889cd57ec305488f1ceed406f874821146a2959ae4c78834"
+}

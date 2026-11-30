@@ -1,0 +1,217 @@
+[
+  {
+    "heat": "6B03205",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 2,
+    "min_dense_flow": 0.7155515829765805,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 1.738302904335,
+    "q_mean_m3_s": 4.587328378533288,
+    "objective_history": [
+      0.0740849506369166,
+      0.0740849506369166
+    ],
+    "scale_c": 4.730000000000018,
+    "scale_q": 9.460000000000036
+  },
+  {
+    "heat": "6B03206",
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 4,
+    "min_dense_flow": 1.5493211411726637,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 1.7763568394002505e-15,
+    "cumulative_fit_rmse_m3": 1.90899154133163,
+    "q_mean_m3_s": 5.067092975590814,
+    "objective_history": [
+      0.0811039816070729,
+      0.0811026881905359,
+      0.08110267510159179,
+      0.08110267497205728
+    ],
+    "scale_c": 4.75,
+    "scale_q": 9.5
+  },
+  {
+    "heat": "6B03270",
+    "spacing_s": 10,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 3,
+    "min_dense_flow": 1.9237445975822518,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 2.1518066362667843,
+    "q_mean_m3_s": 4.716708416780091,
+    "objective_history": [
+      0.10424997829607514,
+      0.10424945685655128,
+      0.10424945594161222
+    ],
+    "scale_c": 4.720000000000027,
+    "scale_q": 9.440000000000055
+  },
+  {
+    "heat": "6B03271",
+    "spacing_s": 20,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 5,
+    "min_dense_flow": 2.3221180274627544,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 2.56912784199284,
+    "q_mean_m3_s": 4.828097075703113,
+    "objective_history": [
+      0.14713710665971386,
+      0.14702274786395428,
+      0.1470190441445452,
+      0.14701885495375341,
+      0.14701884318168612
+    ],
+    "scale_c": 4.730000000000018,
+    "scale_q": 9.460000000000036
+  },
+  {
+    "heat": "6C02057",
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "solver_status": 1,
+    "solver_message": "The first-order optimality measure is less than `tol`.",
+    "irls_iterations": 8,
+    "min_dense_flow": 0.09594719930409808,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 3.552713678800501e-15,
+    "cumulative_fit_rmse_m3": 4.379451088277101,
+    "q_mean_m3_s": 9.137448297805081,
+    "objective_history": [
+      0.37801784585829873,
+      0.3756409716212967,
+      0.3752292998972064,
+      0.37514060788648773,
+      0.37513036084064183,
+      0.37512946684554255,
+      0.3751293845875726,
+      0.3751293762018143
+    ],
+    "scale_c": 4.7400000000002365,
+    "scale_q": 9.480000000000473
+  },
+  {
+    "heat": "6C02058",
+    "spacing_s": 10,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 8,
+    "min_dense_flow": 2.179008912157262,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 1.7763568394002505e-15,
+    "cumulative_fit_rmse_m3": 2.535217471901287,
+    "q_mean_m3_s": 4.975307530652333,
+    "objective_history": [
+      0.14199505890521127,
+      0.1408870215871636,
+      0.14073723301608604,
+      0.14072095314536914,
+      0.14071927998576558,
+      0.14071911110000293,
+      0.1407190941490657,
+      0.1407190924507464
+    ],
+    "scale_c": 4.739999999999895,
+    "scale_q": 9.47999999999979
+  },
+  {
+    "heat": "6C02059",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 8,
+    "min_dense_flow": 1.3959217960981012,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 1.9242437426853387,
+    "q_mean_m3_s": 4.634730050379278,
+    "objective_history": [
+      0.08611002357294989,
+      0.08605195860661798,
+      0.0860452724701062,
+      0.08604390755076194,
+      0.08604362946770669,
+      0.08604357285391873,
+      0.08604356133112363,
+      0.08604355898608759
+    ],
+    "scale_c": 4.740000000000009,
+    "scale_q": 9.480000000000018
+  },
+  {
+    "heat": "6C02060",
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "solver_status": 1,
+    "solver_message": "The first-order optimality measure is less than `tol`.",
+    "irls_iterations": 3,
+    "min_dense_flow": 0.0,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 1.8587829915358927,
+    "q_mean_m3_s": 4.821451467483334,
+    "objective_history": [
+      0.07785965891589708,
+      0.07785955325580436,
+      0.07785955218043158
+    ],
+    "scale_c": 4.720000000000027,
+    "scale_q": 9.440000000000055
+  },
+  {
+    "heat": "6C02107",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 2,
+    "min_dense_flow": 0.4939834303926798,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 1.8180972524251853,
+    "q_mean_m3_s": 4.6715057723790165,
+    "objective_history": [
+      0.07932965971438864,
+      0.07932965971438864
+    ],
+    "scale_c": 4.720000000000255,
+    "scale_q": 9.44000000000051
+  },
+  {
+    "heat": "6C02108",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "solver_status": 3,
+    "solver_message": "The unconstrained solution is optimal.",
+    "irls_iterations": 2,
+    "min_dense_flow": 1.4121358110777884,
+    "max_C_difference_from_frozen_m3": 4.547473508864641e-13,
+    "max_q_difference_from_frozen_m3_s": 8.881784197001252e-16,
+    "cumulative_fit_rmse_m3": 1.825624822559481,
+    "q_mean_m3_s": 4.778858396990222,
+    "objective_history": [
+      0.07958098641055408,
+      0.07958098641055408
+    ],
+    "scale_c": 4.7299999999999045,
+    "scale_q": 9.459999999999809
+  }
+]

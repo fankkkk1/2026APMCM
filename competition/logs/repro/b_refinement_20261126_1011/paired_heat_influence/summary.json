@@ -1,0 +1,94 @@
+{
+  "code_sha256": "de5ee11fd2ad1b52b2c84d803d7842f8cd9f58c2a33b7ed44cd662fb393f86e8",
+  "input_sha256": "7e0bd0e2f101d8dffb2e8c60b85e2f7a9cb6b41b6b45f73346cf0791d17f5e79",
+  "results": [
+    {
+      "evaluation": "full",
+      "gas": "CO",
+      "comparison": "optical93 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 0,
+      "mean_rmse_difference": 5.929770480274738,
+      "fixed_prediction_delete_one_min": 3.6010540047228567,
+      "fixed_prediction_delete_one_max": 6.662905499415416,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "full",
+      "gas": "CO",
+      "comparison": "fusion93_process2 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 4,
+      "mean_rmse_difference": 0.8550022083223793,
+      "fixed_prediction_delete_one_min": 0.5484813769606485,
+      "fixed_prediction_delete_one_max": 1.1296239511008253,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "full",
+      "gas": "CO2",
+      "comparison": "optical93 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 1,
+      "mean_rmse_difference": 1.3799967899312764,
+      "fixed_prediction_delete_one_min": 0.9104352998284,
+      "fixed_prediction_delete_one_max": 1.6089742094063197,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "full",
+      "gas": "CO2",
+      "comparison": "fusion93_process2 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 2,
+      "mean_rmse_difference": 0.42227001808529274,
+      "fixed_prediction_delete_one_min": 0.26927224180729686,
+      "fixed_prediction_delete_one_max": 0.5513730689001404,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "quality_masked",
+      "gas": "CO",
+      "comparison": "optical93 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 0,
+      "mean_rmse_difference": 5.561867772906051,
+      "fixed_prediction_delete_one_min": 3.187163458933083,
+      "fixed_prediction_delete_one_max": 6.249014953625642,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "quality_masked",
+      "gas": "CO",
+      "comparison": "fusion93_process2 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 4,
+      "mean_rmse_difference": 0.4919788893624389,
+      "fixed_prediction_delete_one_min": 0.14008014313071554,
+      "fixed_prediction_delete_one_max": 0.798965302711093,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "quality_masked",
+      "gas": "CO2",
+      "comparison": "optical93 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 2,
+      "mean_rmse_difference": 1.3216585679750308,
+      "fixed_prediction_delete_one_min": 0.8448048001276236,
+      "fixed_prediction_delete_one_max": 1.5433437097055434,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    },
+    {
+      "evaluation": "quality_masked",
+      "gas": "CO2",
+      "comparison": "fusion93_process2 minus oxygen",
+      "paired_heats": 9,
+      "improved_heats": 2,
+      "mean_rmse_difference": 0.35424372339157206,
+      "fixed_prediction_delete_one_min": 0.1927426602768611,
+      "fixed_prediction_delete_one_max": 0.4748434873697046,
+      "scope": "Descriptive influence with OOF predictions frozen; not refitted CV or confidence interval"
+    }
+  ]
+}

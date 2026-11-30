@@ -1,0 +1,25 @@
+{
+  "gate": "P2",
+  "status": "PASS",
+  "reviewer": "independent revision_evidence_review agent",
+  "scope": "Initial full scientific evidence plus supplemental replays and corrected progress label. Excludes final manuscript W2.",
+  "initial_receipt": "qa/P2_initial.json",
+  "supplemental_snapshot_sha256": "1547e7d0e4caa1747710aafe441143694ce5f23beecde0e3e138a876d297ab4e",
+  "authoritative_sha256": {
+    "evidence/scientific_source_closure.json": "dd9f351599947e151d6fd40cc65c1df8123517eaee17cbaf5da59726e2e99147",
+    "evidence/figure_bindings.json": "d84e930c1d0ef91190113d251f2e62dccc20fe11325fdba89128b6ac457d6490",
+    "evidence/final_replay_comparison.json": "b2a070101892eb559449429ab6a047eb2bda934e1fbdc4f74ae1078ace4c7aa8",
+    "evidence/supplemental_replay_comparison.json": "d30734c21570119a7227c5c5d4bd2517a8abc493549e478837d20106d8753690",
+    "evidence/final_equation_bank.docx": "7c3f6dd24a1fc95375b1bec63effef1c536c0383686d24de691bc6d515fca28d"
+  },
+  "evidence": [
+    "11 supplemental result tables byte-identical;20gasNPZ/100arrays equal",
+    "Independent gas integral maxdiff5.09e-11;80relations maxdiff3.33e-16;120slopes maxdiff7.99e-15",
+    "Curvature160selections/960candidates/support equal;unequal24vs9budget retained",
+    "Boundary320uniquepositions/960pairedinterventions independent macro check",
+    "Progress4xlabels nowm\u00b3;40objects/120dataattributes unchanged",
+    "72sources9282lines and25figures409hashbindings verified"
+  ],
+  "findings": [],
+  "remaining_scope": "W2 must verify actual PDF embedding and update inherited figure-record language."
+}

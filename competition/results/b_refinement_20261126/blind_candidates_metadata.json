@@ -1,0 +1,41 @@
+{
+  "code_sha256": "cec5060d4a2b21f4000442e7963c26d8a40a6bbca1776fe82e6f80547dd06c56",
+  "output": "competition/results/b_refinement_20261126/blind_6B03205_all_candidates.csv",
+  "sha256": "e56a2c344442f3f3c401c0a8773849f28a2597f81d9cbe186dd25a0ebd153000",
+  "rows": 14790,
+  "candidates": 10,
+  "observations_per_candidate": 1479,
+  "heat": "6B03205",
+  "blind_truth_available": false,
+  "time_start_s": 0,
+  "time_end_s": 739,
+  "dt_s": 0.5,
+  "horizon_s": 0,
+  "columns": {
+    "candidate_id": "Input budget, historical training policy and row/heat weighting; categorical identifier",
+    "Sequence": "Original one-based sequence, not a feature containing future duration",
+    "origin_time_s": "Current/past input cutoff; seconds from first record",
+    "target_time_s": "Receiver-clock target time in seconds",
+    "co2_pred_raw": "Raw model CO2 prediction, m3/s",
+    "co_pred_raw": "Raw model CO prediction, m3/s",
+    "co2_pred": "Nonnegative CO2 prediction, m3/s",
+    "co_pred": "Nonnegative CO prediction, m3/s",
+    "G_co2_m3": "Trapezoid cumulative prediction on receiver clock, m3",
+    "G_co_m3": "Trapezoid cumulative prediction on receiver clock, m3"
+  },
+  "sources": [
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/blind_candidates_v1/heat_6B03205_candidates.csv",
+      "sha256": "286e3e3997c46252b9c64744dba41909ea6d7f53a63353754959846c09035c15"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/blind_oxygen_v1/heat_6B03205_oxygen_baselines.csv",
+      "sha256": "44aab8b44782043b7f38c0decbdb298a1971ac93380562d35f54e014ebe9ead7"
+    }
+  ],
+  "notes": [
+    "No observed gas labels or accuracy scores exist for this heat.",
+    "Candidate spread is sensitivity to inputs/weighting/training policy, not a prediction interval.",
+    "Optical marginal coverage diagnostics are stored separately in blind_candidates_v1, and are not error probabilities."
+  ]
+}

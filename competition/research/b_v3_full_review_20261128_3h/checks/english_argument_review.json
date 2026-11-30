@@ -1,0 +1,186 @@
+{
+  "status": "COMPLETE_READ_ONLY_REVIEW_WITH_LOCAL_CLARIFICATIONS",
+  "reviewer": "independent v2_review agent",
+  "scope": "English narrative and captions on actual PDF pages 1-25, cross-referenced to narrative_paragraphs.json. This is a language/argument pass, not a repeated numerical audit, paper production gate or rewrite.",
+  "paper_pdf_sha256": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+  "paper_docx_sha256": "bd016fd965b5562e1e8a77783e556e226089a1086ec0eb07ec93a641b38e0077",
+  "narrative_json_sha256": "de36a43b47b9f9f6a270167fc754516263f94111bbf6c730948277c57b68f845",
+  "reading_coverage": {
+    "actual_PDF_pages_fully_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "material": "Summary, contents, introduction, data/notation, Q1-Q3 narrative, displayed table/figure captions, discussion, conclusion and references.",
+    "narrative_records_text_bound_to_DOCX": 274,
+    "non_appendix_narrative_records": 185,
+    "main_figure_captions": 14,
+    "main_scientific_table_captions": 8,
+    "locator_note": "The narrative JSON's section field labels every record Front matter and includes TOC duplicates. It was not used as a section locator. Actual PDF pages and paragraph_index0/text provide the anchors; the actual Appendix A heading is paragraph 185, distinct from its TOC entry at paragraph 32."
+  },
+  "overall_assessment": "No new major grammar defect or scientific conclusion reversal was found in this language pass. Several local referents, one unidiomatic comparison subject and two protocol/evidence phrases can be made more explicit. These findings do not establish a new numerical error.",
+  "findings": [
+    {
+      "id": "E01",
+      "severity": "MINOR",
+      "type": "referent_ambiguity",
+      "page": 6,
+      "section": "3.1",
+      "paragraph_index0": 62,
+      "original": "A candidate is also retained if at least two of the four neighboring channels...",
+      "reason": "Retaining a candidate could mean keeping it in the repair set; the described operation retains the original observation instead.",
+      "suggestion": "The original observation is also retained if at least two of the four neighboring channels...",
+      "change_class": "Local referent clarification; keep the complete support condition unchanged."
+    },
+    {
+      "id": "E02",
+      "severity": "MINOR",
+      "type": "pronoun_antecedent",
+      "page": 12,
+      "section": "4.1",
+      "paragraph_index0": 92,
+      "original": "...the same outer points are used by the linear baseline. Its heat-averaged cumulative-volume RMSE is 3.545 m³ versus 3.618 m³ for linear interpolation...",
+      "reason": "The nearest grammatical antecedent of Its is the linear baseline, whereas 3.545 belongs to the integrated model.",
+      "suggestion": "The integrated model's heat-averaged cumulative-volume RMSE is 3.545 m³, compared with 3.618 m³ for linear interpolation (Table 3).",
+      "change_class": "Referent clarification with unchanged values, metric and comparison."
+    },
+    {
+      "id": "E03",
+      "severity": "MINOR",
+      "type": "unidiomatic_comparison_subject",
+      "page": 12,
+      "section": "4.2",
+      "paragraph_index0": 98,
+      "original": "The same routine outer gaps compare gas smoothers without fitting hidden target values.",
+      "reason": "The gaps are the comparison design, rather than the entity performing the comparison. The current subject makes the sentence unnecessarily hard to parse.",
+      "suggestion": "Gas smoothers are compared using the same routine outer gaps, with hidden target values excluded from fitting.",
+      "change_class": "Local language clarification; does not change the validation design."
+    },
+    {
+      "id": "E04",
+      "severity": "MINOR",
+      "type": "cross_reference_referent",
+      "page": 24,
+      "section": "6",
+      "paragraph_index0": 173,
+      "original": "...leaving 46 adopted repairs. Their data-processing actions are specified in Table 10.",
+      "reason": "Their can naturally refer to the 46 repairs, but Table 10 lists the seven vetoed proposals and retained observations.",
+      "suggestion": "The seven veto decisions and retained records are listed in Table 10.",
+      "change_class": "Explicitly identifies the existing table's contents; no decision or count changes."
+    },
+    {
+      "id": "E05",
+      "severity": "MINOR_CLARIFICATION",
+      "type": "protocol_term_ambiguity",
+      "page": 12,
+      "section": "4.1",
+      "paragraph_index0": 92,
+      "original": "An outer validation hides 20 adjacent samples at each of four progress positions.",
+      "reason": "Progress elsewhere denotes cumulative oxygen. Here the positions are locations along the observation record.",
+      "suggestion": "An outer validation hides 20 adjacent samples at each of four locations along the recorded time axis.",
+      "change_class": "Protocol terminology clarification. If the 20/40/60/80% locations are added, identify them as verified method details, not a purely grammatical substitution."
+    },
+    {
+      "id": "E06",
+      "severity": "MINOR_CLARIFICATION",
+      "type": "evidence_scope_bridge",
+      "page": 24,
+      "section": "5.5",
+      "paragraph_index0": 171,
+      "original": "Its reported spectral-only accuracy remains applicable.",
+      "reason": "The surrounding output-equivalence/prefix check establishes implementation behavior. The accuracy statement should point separately to the existing whole-heat-out evaluation, rather than appear to follow from equality of all-data outputs.",
+      "suggestion": "The corresponding whole-heat-out spectral-only results are reported in Table 6.",
+      "change_class": "Evidence/protocol clarification, not proof that any reported score is wrong. Preserve the following statement that all-data fitting adds no independent test observation."
+    }
+  ],
+  "optional_improvements": [
+    {
+      "location": "Page 6, paragraph 61; first MAD use",
+      "suggestion": "Expand median absolute deviation (MAD) once.",
+      "boundary": "A helpful definition, not a scientific or numerical fault. RMSE is common enough that its expansion is optional."
+    },
+    {
+      "location": "Abstract",
+      "suggestion": "13,589 spectral frames is more specific than 13,589 observations.",
+      "boundary": "The current text does not call those observations independent; do not turn this optional specificity edit into an accusation of pseudoreplication."
+    },
+    {
+      "location": "Abstract paragraph 6 and page 21 paragraph 156",
+      "suggestion": "Use matched process architecture/model when that is the actual comparator, rather than the looser oxygen alone or process controls.",
+      "boundary": "Comparator-name consistency; the current context already supplies the comparison, so this is not a demonstrated result error."
+    },
+    {
+      "location": "Page 4 Attachment 1 description and architecture labels",
+      "suggestion": "A stable supplied-revision description can replace now. Architecture/input/weighting names can replace chronological Original/Revised labels if done consistently.",
+      "boundary": "Optional self-contained presentation. Preserve distinct control identities and protocols; avoid global relabeling that erases them."
+    },
+    {
+      "location": "Pages 6-7 and 19 procedural instructions",
+      "suggestion": "Declarative forms may improve prose flow if desired.",
+      "boundary": "Compare, Veto and Retain are valid procedural English, not grammar errors requiring correction."
+    }
+  ],
+  "previously_reviewed_technical_phrases_not_retested": [
+    "H/J symbol reuse",
+    "Normalized reference weight need not decrease",
+    "M0-M3 are full rule variants, not a single-factor gain ablation",
+    "Q1/Q2-to-online design bridge and receiver-time target definition"
+  ],
+  "keep": [
+    "The distinction between full-record offline reconstruction and causal raw-prefix prediction is clear and should remain.",
+    "Recorded-domain cap and natural-clean-truth limits are necessary scientific qualifications, not empty defensive wording.",
+    "The bilinear surface's node preservation, value-range property and continuity are stated with appropriate domain limits.",
+    "Counter reconstruction, gas integration and physical sensor accuracy are appropriately distinguished.",
+    "Onset timing, predictive clock alignment and physical transport identification are not conflated.",
+    "The sole-high-flow support gap, A5-removal ranking reversal and whole-group transfer limits remain visible.",
+    "Current readout, lead-time prediction and furnace-source interpretation are explicitly separated.",
+    "CO whole-heat volume and cross-group CO2 adverse outcomes, overlapping-window dependence and reused-heat status should be retained."
+  ],
+  "not_issues_by_themselves": [
+    "The word yielding",
+    "Ordinary scientific hyphens or negative sentences",
+    "Common abbreviations",
+    "Absence of confidence intervals in these explicitly developmental descriptive comparisons",
+    "Procedural imperatives or mathematically necessary qualifications"
+  ],
+  "not_covered": [
+    "Appendix prose/source-language beyond page 25, except the already known Table 10 cross-reference context",
+    "New bibliographic or external-source verification",
+    "Repeated numerical scoring, fitting, figure production, visual pagination gates or manuscript edits"
+  ],
+  "authoritative_files_modified": false,
+  "predictive_models_trained": 0,
+  "completed_utc": "2026-11-28T03:34:15.625065+00:00",
+  "review_guidance": [
+    "competition/写作规定.md",
+    "C:/Users/DELL/.codex/skills/paper-polish/SKILL.md"
+  ],
+  "evidence_sha256": {
+    "competition\\paper\\full10_third_draft_20261128\\Bapmcm26308942.pdf": "3ae0847922763cdec9b601bd3055d0a43cacda831428038462874c73508079eb",
+    "competition\\paper\\full10_third_draft_20261128\\Bapmcm26308942.docx": "bd016fd965b5562e1e8a77783e556e226089a1086ec0eb07ec93a641b38e0077",
+    "competition\\research\\b_v3_full_review_20261128_3h\\evidence\\narrative_paragraphs.json": "de36a43b47b9f9f6a270167fc754516263f94111bbf6c730948277c57b68f845",
+    "competition\\写作规定.md": "b0e73d6367d149c191699208de4fe9f302524580575f8132186c6a61a0b250ee"
+  }
+}

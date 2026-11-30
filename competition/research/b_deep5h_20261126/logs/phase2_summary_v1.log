@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\competition\research\b_deep5h_20261126\src\summarize_second.py", line 173, in <module>
+    p=argparse.ArgumentParser();p.add_argument("--output",required=True);a=p.parse_args();main(a.output)
+                                                                                          ^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\competition\research\b_deep5h_20261126\src\summarize_second.py", line 114, in main
+    c.groupby(["axis","size","selected_rank"],as_index=False).size().to_csv(out/"lowrank_choice_counts.csv",index=False)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\pandas\core\groupby\groupby.py", line 3086, in size
+    result = result.rename("size").reset_index()  # type: ignore[assignment]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\pandas\core\series.py", line 1782, in reset_index
+    return df.reset_index(
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\pandas\core\frame.py", line 6494, in reset_index
+    new_obj.insert(
+  File "C:\Users\DELL\Documents\ChatGPT\2026APMCM\.venv\Lib\site-packages\pandas\core\frame.py", line 5180, in insert
+    raise ValueError(f"cannot insert {column}, already exists")
+ValueError: cannot insert size, already exists

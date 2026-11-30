@@ -1,0 +1,129 @@
+{
+  "contest": "2026 APMCM",
+  "parsed_on": "2026-11-25",
+  "provenance": "User-supplied local archive; online organizer provenance not independently checked in this task.",
+  "source_archive_sha256": "b3a476ac0a3da491eff67684c98c38537f3bb9627e0eb44d01ff2d8a1c67415e",
+  "source_document": "originals/2026 APMCM Essay format and submission specifications.pdf",
+  "not_an_active_submission_configuration": true,
+  "requirements": [
+    {
+      "id": "problem",
+      "source_pdf_page": 1,
+      "value": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "condition": "Choose one; platform selection must match actual paper."
+    },
+    {
+      "id": "paper_format",
+      "source_pdf_page": 1,
+      "value": "PDF"
+    },
+    {
+      "id": "paper_filename",
+      "source_pdf_page": 1,
+      "value": "<problem><full_team_id>.pdf",
+      "note": "Use complete real team ID; one printed example omits a zero."
+    },
+    {
+      "id": "paper_structure",
+      "source_pdf_page": 1,
+      "value": [
+        "summary (first page, usually one page)",
+        "contents (begins second page)",
+        "main text after contents"
+      ]
+    },
+    {
+      "id": "main_body_page_limit",
+      "source_pdf_page": 1,
+      "value": 25,
+      "source_wording": "The main body of the solution paper should be controlled within 25 pages, the appendix is no limit",
+      "counting_of_summary_contents_references": "not specified"
+    },
+    {
+      "id": "appendix_page_limit",
+      "source_pdf_page": 1,
+      "value": null,
+      "interpretation": "No limit stated for appendix."
+    },
+    {
+      "id": "conservative_budget_suggestion",
+      "value": "All non-appendix pages <=25",
+      "status": "editorial recommendation, not an exact official counting definition"
+    },
+    {
+      "id": "language",
+      "source_pdf_page": 1,
+      "value": "English",
+      "scope": "main text, charts, etc.; no Chinese words"
+    },
+    {
+      "id": "font_size",
+      "source_pdf_page": 1,
+      "value": [
+        11,
+        12
+      ],
+      "strength": "usually; readable fonts"
+    },
+    {
+      "id": "header",
+      "source_pdf_page": 1,
+      "value": [
+        "team number",
+        "page number"
+      ],
+      "excluded": [
+        "personal identity",
+        "school information"
+      ]
+    },
+    {
+      "id": "control_sheet",
+      "source_pdf_page": 1,
+      "value": "Print, obtain each actual member signature, scan PDF or photograph JPG",
+      "filename": "<problem><full_team_id>cns.<pdf|jpg>"
+    },
+    {
+      "id": "support_upload",
+      "source_pdf_page": 1,
+      "condition": "Do not submit unless expressly required in problem; reconcile with other applicable requirements and upload platform.",
+      "filename": "<problem><full_team_id>fj.<zip|rar>",
+      "possible_contents": [
+        "programs",
+        "derived data",
+        "results"
+      ],
+      "excluded": [
+        "original competition data"
+      ]
+    },
+    {
+      "id": "citations",
+      "source_pdf_page": 2,
+      "value": "Numbered square brackets; reference order follows appearance; books include pages; web resources include visit date."
+    },
+    {
+      "id": "software_and_code",
+      "source_pdf_page": 2,
+      "value": "List software and all computer source code (if any) in appendix; retain source code until final winners announced."
+    },
+    {
+      "id": "other_layout",
+      "source_pdf_page": 2,
+      "value": "Unspecified font, spacing, color etc. have no specific uniform requirements; maintain clear attractive layout."
+    }
+  ],
+  "unresolved": [
+    "Organizer download provenance and current supplementary notices",
+    "Counting of summary, contents, references toward 25 pages",
+    "Upload fields and file size limits",
+    "Support upload condition versus existing local own_code requirement",
+    "PNG pledge acceptance beyond PDF/JPG listed in this package"
+  ],
+  "current_project_configuration_updated": false
+}

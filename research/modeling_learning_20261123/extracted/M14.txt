@@ -1,0 +1,3455 @@
+SALib.analyze package
+#
+Submodules
+#
+SALib.analyze.common_args module
+#
+SALib.analyze.common_args.
+create
+(
+cli_parser
+=
+None
+)
+[source]
+#
+SALib.analyze.common_args.
+load_inputs
+(
+problem
+,
+args
+,
+check_num_vars
+=
+True
+)
+[source]
+#
+Load the model inputs X and outputs Y named on the command line.
+Applies the checks
+ProblemSpec
+makes on samples and results: X must
+have one column per parameter and as many rows as Y. FF samples carry
+dummy columns, so
+ff
+passes
+check_num_vars=False
+.
+SALib.analyze.common_args.
+run_cli
+(
+cli_parser
+,
+run_analysis
+,
+known_args
+=
+None
+)
+[source]
+#
+SALib.analyze.common_args.
+setup
+(
+parser
+)
+[source]
+#
+SALib.analyze.delta module
+#
+exception
+SALib.analyze.delta.
+AnalysisError
+(
+cmd
+,
+note
+=
+None
+)
+[source]
+#
+Bases:
+Exception
+SALib.analyze.delta.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+num_resamples
+:
+int
+=
+100
+,
+conf_level
+:
+float
+=
+0.95
+,
+print_to_console
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+None
+=
+None
+,
+y_resamples
+:
+int
+|
+None
+=
+None
+,
+method
+:
+str
+=
+'all'
+,
+bootstrap_savedf
+:
+str
+|
+None
+=
+None
+,
+bins_specs
+:
+Dict
+=
+{}
+)
+→
+Dict
+[source]
+#
+Perform Delta Moment-Independent Analysis on model outputs.
+Returns a dictionary with keys:
+- ‘delta_balanced’
+- ‘delta_balanced_conf’
+- ‘delta_raw’
+- ‘delta_raw_conf’
+- ‘delta_step’
+- ‘delta_step_conf’
+- ‘S1’
+- ‘S1_conf’
+- ‘names’
+where each entry is a list containing the indices in the same order as the
+input file and ‘names’. If groups are defined, results are reported per group.
+The different delta configurations/methods ‘balanced’, ‘step’, ‘raw’, their
+corresponding confidence scores (
+*
+_conf), and other keys in returned dictionary:
+‘names’
+input column/feature names in X
+‘notes’
+Notes and insights on analysis, warnings, errors, etc.
+‘balanced’
+Divides the input into bins during bootstrapping (default 10) and divides bootstrap subset equally among those bins
+‘step’
+Generates all entries in the input into 1 (X>0) or 0 (X<=0) and bootstrap subset is approximately 50%
+‘raw’
+Estimates delta on a random subset drawn without replacement (all rows by default);
+only the bootstrap replicates for the confidence interval sample with replacement
+‘S1’
+Sobol’ first indices, on raw dataset with no bootstrap manipulations (random, with replacement)
+Notes
+Compatible with:
+all samplers
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Interpretation:
+‘balanced’ tells us how important variation in that input feature is on the output feature.
+Answers the question: “How important is input feature X on output Y?”
+‘step’ tells us how important that input feature as active (versus inactive) is on the output feature.
+Answers the question: “What is the impact of input feature X when it is greater than zero/active,
+versus inactive, regardless of its actual value?”
+‘raw’ tells us how much the input feature affects variation in the output feature, specifically in this
+dataset and its composition. This score may be skewed or biased toward frequently occurring values
+in the dataset. (eg. if most values of the input feature lie between 15-20 in your dataset, then the
+delta score will likely primarily be biased toward influence within that range, rather than its total
+influence over its entire input range)
+- Answers the question: “How important is input feature X, and how prominent is its influence specifically
+in my dataset?”
+Is a valid interpretation for real-world scenario, if the input data is representative of the
+real-world sample and variability without inconsistent or incomplete sampling (rare for real-world data capture)
+‘notes’ contains flags, warnings, or error messages.
+Will raise a flag if ‘balanced’ and ‘raw’ delta scores differ by >0.1. This suggests that the input dataset is
+likely skewed or biased with frequently occuring values in a specific range.
+Raises errors if binning cannot be executed, if there aren’t enough/any zeroes/>0s present to do step analysis, etc.
+Guides user with results interpretation
+Examples
+>>>
+X
+=
+latin
+.
+sample
+(
+problem
+,
+1000
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+delta
+.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+print_to_console
+=
+True
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.matrix
+) – A NumPy matrix containing the model inputs
+Y
+(
+numpy.array
+) – A NumPy array containing the model outputs
+num_resamples
+(
+int
+) – The number of resamples when computing confidence intervals (default 100)
+conf_level
+(
+float
+) – The confidence interval level (default 0.95)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+y_resamples
+(
+int
+,
+optional
+) – Number of samples to use when resampling (bootstrap) (default None)
+method
+(
+{"all"
+,
+"delta"
+,
+"sobol"}
+,
+optional
+) – Whether to compute “delta”, “sobol” or both (“all”) indices (default “all”)
+bootstrap_savedf
+(
+str
+,
+optional
+) – User inputs path or filename if they want to save a bootstrap sample to inspect subset composition
+bins_specs
+(
+dict
+,
+optional
+) –
+Dict with parameter title as key and bin_input as entry.
+If bin_input is an int, number of bins.
+If bin_input is a list, it specifies bin boundaries ( number of bins = len(list)+1 )
+Default is 10 bins equally distributed across input feature range
+References
+Borgonovo, E. (2007). “A new uncertainty importance measure.”
+Reliability Engineering & System Safety, 92(6):771-784,
+doi:10.1016/j.ress.2006.04.015.
+Plischke, E., E. Borgonovo, and C. L. Smith (2013). “Global
+sensitivity measures from given data.” European Journal of
+Operational Research, 226(3):536-550, doi:10.1016/j.ejor.2012.11.047.
+SALib.analyze.delta.
+bias_reduced_delta
+(
+Y
+,
+Ygrid
+,
+X
+,
+m
+,
+num_resamples
+,
+conf_level
+,
+y_resamples
+,
+mode
+,
+bin_edges
+,
+paramname
+,
+min_class_size
+)
+[source]
+#
+Plischke et al. 2013 bias reduction technique (eqn 30)
+SALib.analyze.delta.
+calc_delta
+(
+Y
+,
+Ygrid
+,
+X
+,
+m
+)
+[source]
+#
+Plischke et al. (2013) delta index estimator (eqn 26) for d_hat.
+SALib.analyze.delta.
+check_specified_bininfo
+(
+bininfo
+,
+Xmin
+,
+Xmax
+,
+paramname
+)
+[source]
+#
+Validate user-specified bin edges or number of bins; fallback to default if invalid.
+SALib.analyze.delta.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.delta.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.delta.
+custom_warning_formatter
+(
+message
+,
+category
+,
+filename
+,
+lineno
+,
+line
+=
+None
+)
+[source]
+#
+SALib.analyze.delta.
+exception_handler
+(
+e
+,
+name
+,
+Ysize
+)
+[source]
+#
+SALib.analyze.delta.
+obtain_bins_indices
+(
+bin_edges
+,
+X
+,
+min_class_size
+)
+[source]
+#
+Returns indices for all specified bins, ensuring
+that all bins are at least minimum_class_size
+SALib.analyze.delta.
+obtain_resampled_subset
+(
+X
+,
+y_resamples
+,
+mode
+,
+bin_edges
+,
+paramname
+,
+min_class_size
+,
+warn_print
+=
+False
+)
+[source]
+#
+Returns subset indices for X
+SALib.analyze.delta.
+sobol_first
+(
+Y
+,
+X
+,
+m
+)
+[source]
+#
+SALib.analyze.delta.
+sobol_first_conf
+(
+Y
+,
+X
+,
+m
+,
+num_resamples
+,
+conf_level
+,
+y_resamples
+)
+[source]
+#
+SALib.analyze.dgsm module
+#
+SALib.analyze.dgsm.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+num_resamples
+=
+100
+,
+conf_level
+=
+0.95
+,
+print_to_console
+=
+False
+,
+seed
+=
+None
+)
+[source]
+#
+Calculates Derivative-based Global Sensitivity Measure on model outputs.
+Returns a dictionary with keys ‘vi’, ‘vi_std’, ‘dgsm’, and ‘dgsm_conf’,
+where each entry is a list containing the indices in the same order as the
+parameter file. If groups are defined, results are reported per group.
+Notes
+Compatible with:
+finite_diff
+:
+SALib.sample.finite_diff.sample()
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Examples
+>>>
+X
+=
+finite_diff
+.
+sample
+(
+problem
+,
+1000
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+dgsm
+.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+print_to_console
+=
+False
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.matrix
+) – The NumPy matrix containing the model inputs
+Y
+(
+numpy.array
+) – The NumPy array containing the model outputs
+num_resamples
+(
+int
+) – The number of resamples used to compute the confidence
+intervals (default 1000)
+conf_level
+(
+float
+) – The confidence interval level (default 0.95)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+seed
+(
+int
+) – Seed to generate a random number
+References
+Sobol, I. M. and S. Kucherenko (2009). “Derivative based global
+sensitivity measures and their link with global sensitivity
+indices.” Mathematics and Computers in Simulation, 79(10):3009-3017,
+doi:10.1016/j.matcom.2009.01.023.
+SALib.analyze.dgsm.
+calc_dgsm
+(
+base
+,
+perturbed
+,
+x_delta
+,
+bounds
+,
+num_resamples
+,
+conf_level
+)
+[source]
+#
+v_i sensitivity measure following Sobol and Kucherenko (2009).
+For comparison, total order S_tot <= dgsm
+SALib.analyze.dgsm.
+calc_vi_mean
+(
+base
+,
+perturbed
+,
+x_delta
+)
+[source]
+#
+Calculate v_i mean.
+Same as calc_vi_stats but only returns the mean.
+SALib.analyze.dgsm.
+calc_vi_stats
+(
+base
+,
+perturbed
+,
+x_delta
+)
+[source]
+#
+Calculate v_i mean and std.
+v_i sensitivity measure following Sobol and Kucherenko (2009)
+For comparison, Morris mu* < sqrt(v_i)
+Same as calc_vi_mean but returns standard deviation as well.
+SALib.analyze.dgsm.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.dgsm.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.discrepancy module
+#
+SALib.analyze.discrepancy.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+method
+:
+str
+=
+'WD'
+,
+print_to_console
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+None
+=
+None
+)
+[source]
+#
+Discrepancy indices.
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.ndarray
+) – An array of model inputs and outputs.
+Y
+(
+numpy.ndarray
+) – An array of model inputs and outputs.
+method
+(
+{"WD"
+,
+"CD"
+,
+"MD"
+,
+"L2-star"}
+) – Type of discrepancy. Refer to
+scipy.stats.qmc.discrepancy
+for more
+details. Default is “WD”.
+print_to_console
+(
+bool
+,
+optional
+) – Print results directly to console (default False)
+seed
+(
+int
+,
+optional
+) – Seed value to ensure deterministic results
+Unused, but defined to maintain compatibility with other functions.
+Notes
+Compatible with:
+all samplers
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Based on 2D sub projections of
+[Xi,Y]
+, the discrepancy of each sample
+is calculated which gives a value for all
+Xi
+. This information is used
+as a measure of sensitivity.
+Discrepancy analysis is very fast and is visually explainable. Considering
+two variables
+X1
+and
+X2
+,
+X1
+is more influential than
+X2
+when the scatterplot of
+X1
+against
+Y
+displays a more discernible
+shape than the scatterplot of
+X2
+against
+Y
+.
+For the method to work properly, the input parameter space need to be
+uniformly covered as the quality of the measure depends on the value of
+the discrepancy. Taking a 2D sub projection, if the distribution of sample
+along
+Xi
+is not uniform, it will have an impact on the discrepancy,
+the value will increase, i.e. the importance of this parameter would be
+inflated.
+References
+1. A. Puy, P.T. Roy and A. Saltelli. 2023. Discrepancy measures for
+sensitivity analysis.
+https://arxiv.org/abs/2206.13470
+2. A. Saltelli, M. Ratto, T. Andres, F. Campolongo, J. Cariboni, D. Gatelli,
+M. Saisana, and S. Tarantola. 2008.
+Global Sensitivity Analysis: The Primer.
+Wiley, West Sussex, U.K.
+https://dx.doi.org/10.1002/9780470725184
+Accessible at:
+http://www.andreasaltelli.eu/file/repository/Primer_Corrected_2022.pdf
+Examples
+>>>
+import
+numpy
+as
+np
+>>>
+from
+SALib.sample
+import
+latin
+>>>
+from
+SALib.analyze
+import
+discrepancy
+>>>
+from
+SALib.test_functions
+import
+Ishigami
+>>>
+problem
+=
+{
+...
+'num_vars'
+:
+3
+,
+...
+'names'
+:
+[
+'x1'
+,
+'x2'
+,
+'x3'
+],
+...
+'bounds'
+:
+[[
+-
+np
+.
+pi
+,
+np
+.
+pi
+]]
+*
+3
+...
+}
+>>>
+X
+=
+latin
+.
+sample
+(
+problem
+,
+1000
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+discrepancy
+.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+print_to_console
+=
+True
+)
+SALib.analyze.discrepancy.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.discrepancy.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.enhanced_hdmr module
+#
+SALib.analyze.enhanced_hdmr.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+max_order
+:
+int
+=
+2
+,
+poly_order
+:
+int
+=
+3
+,
+bootstrap
+:
+int
+=
+20
+,
+subset
+:
+int
+|
+None
+=
+None
+,
+max_iter
+:
+int
+=
+100
+,
+l2_penalty
+:
+float
+=
+0.01
+,
+alpha
+:
+float
+=
+0.95
+,
+extended_base
+:
+bool
+=
+True
+,
+print_to_console
+:
+bool
+=
+False
+,
+return_emulator
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+None
+=
+None
+)
+→
+Dict
+[source]
+#
+Compute global sensitivity indices using the meta-modeling technique
+known as High-Dimensional Model Representation (HDMR).
+SALib.analyze.enhanced_hdmr.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.enhanced_hdmr.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.fast module
+#
+SALib.analyze.fast.
+analyze
+(
+problem
+,
+Y
+,
+M
+=
+4
+,
+num_resamples
+=
+100
+,
+conf_level
+=
+0.95
+,
+print_to_console
+=
+False
+,
+seed
+=
+None
+)
+[source]
+#
+Perform extended Fourier Amplitude Sensitivity Test on model outputs.
+Returns a dictionary with keys ‘S1’ and ‘ST’, where each entry is a list
+containing the indices in the same order as the parameter file. If groups
+are defined, results are reported per group.
+Notes
+Compatible with:
+fast_sampler
+:
+SALib.sample.fast_sampler.sample()
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Examples
+>>>
+X
+=
+fast_sampler
+.
+sample
+(
+problem
+,
+1000
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+fast
+.
+analyze
+(
+problem
+,
+Y
+,
+print_to_console
+=
+False
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+Y
+(
+numpy.array
+) – A NumPy array containing the model outputs
+M
+(
+int
+) – The interference parameter, i.e., the number of harmonics to sum in
+the Fourier series decomposition (default 4)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+seed
+(
+int
+) – Seed to generate a random number
+References
+Cukier, R. I., C. M. Fortuin, K. E. Shuler, A. G. Petschek, and
+J. H. Schaibly (1973).
+Study of the sensitivity of coupled reaction systems to
+uncertainties in rate coefficients.
+J. Chem. Phys., 59(8):3873-3878
+doi:10.1063/1.1680571
+Saltelli, A., S. Tarantola, and K. P.-S. Chan (1999).
+A Quantitative Model-Independent Method for Global Sensitivity Analysis
+of Model Output.
+Technometrics, 41(1):39-56,
+doi:10.1080/00401706.1999.10485594.
+Pujol, G. (2006)
+fast99 - R
+sensitivity
+package
+cran/sensitivity
+Warning
+The confidence intervals (
+S1_conf
+/
+ST_conf
+) are estimated by
+bootstrap resampling of the search-curve output. This is known to be
+statistically unreliable for (e)FAST - see discussion at
+SALib/SALib#649
+- and the CI estimates should
+be treated as indicative only. This feature may be reworked or removed
+in a future release.
+SALib.analyze.fast.
+bootstrap
+(
+Y
+:
+ndarray
+,
+M
+:
+int
+,
+resamples
+:
+int
+,
+conf_level
+:
+float
+)
+[source]
+#
+Compute CIs.
+Infers
+N
+from results of sub-sample
+Y
+and re-estimates omega (ω)
+for the above
+N
+.
+SALib.analyze.fast.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.fast.
+cli_parse
+(
+parser
+)
+[source]
+#
+Add method specific options to CLI parser.
+Parameters
+:
+parser
+(
+argparse object
+)
+Return type
+:
+Updated argparse object
+SALib.analyze.fast.
+compute_orders
+(
+outputs
+:
+ndarray
+,
+N
+:
+int
+,
+M
+:
+int
+,
+omega
+:
+int
+)
+[source]
+#
+SALib.analyze.ff module
+#
+Created on 30 Jun 2015
+@author: will2
+SALib.analyze.ff.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+second_order
+=
+False
+,
+print_to_console
+=
+False
+,
+seed
+=
+None
+)
+[source]
+#
+Perform a fractional factorial analysis
+Returns a dictionary with keys ‘ME’ (main effect) and ‘IE’ (interaction
+effect). The techniques bulks out the number of parameters with dummy
+parameters to the nearest 2**n.  Any results involving dummy parameters
+could indicate a problem with the model runs.
+Notes
+Compatible with:
+ff
+:
+SALib.sample.ff.sample()
+Examples
+>>>
+X
+=
+sample
+(
+problem
+)
+>>>
+Y
+=
+X
+[:,
+0
+]
++
+(
+0.1
+*
+X
+[:,
+1
+])
++
+((
+1.2
+*
+X
+[:,
+2
+])
+*
+(
+0.2
++
+X
+[:,
+0
+]))
+>>>
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+second_order
+=
+True
+,
+print_to_console
+=
+True
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.matrix
+) – The NumPy matrix containing the model inputs
+Y
+(
+numpy.array
+) – The NumPy array containing the model outputs
+second_order
+(
+bool
+,
+default=False
+) – Include interaction effects
+print_to_console
+(
+bool
+,
+default=False
+) – Print results directly to console
+seed
+(
+int
+) – Seed to generate a random number
+Returns
+:
+Si
+– A dictionary of sensitivity indices, including main effects
+ME
+,
+and interaction effects
+IE
+(if
+second_order
+is True)
+Return type
+:
+dict
+References
+Saltelli, A., Ratto, M., Andres, T., Campolongo, F.,
+Cariboni, J., Gatelli, D.,
+Saisana, M., Tarantola, S., 2008.
+Global Sensitivity Analysis: The Primer.
+Wiley, West Sussex, U.K.
+http://doi.org/10.1002/9780470725184
+SALib.analyze.ff.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.ff.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.ff.
+interactions
+(
+problem
+,
+Y
+)
+[source]
+#
+Computes the second order effects
+Computes the second order effects (interactions) between
+all combinations of pairs of input factors
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+Y
+(
+numpy.array
+) – The NumPy array containing the model outputs
+Returns
+:
+ie_names
+(
+list
+) – The names of the interaction pairs
+IE
+(
+list
+) – The sensitivity indices for the pairwise interactions
+SALib.analyze.ff.
+to_df
+(
+self
+)
+[source]
+#
+Conversion method to Pandas DataFrame. To be attached to ResultDict.
+Returns
+:
+main_effect, inter_effect
+– A tuple of DataFrames for main effects and interaction effects.
+The second element (for interactions) will be
+None
+if not available.
+Return type
+:
+tuple
+SALib.analyze.hdmr module
+#
+SALib.analyze.hdmr.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+maxorder
+:
+int
+=
+2
+,
+maxiter
+:
+int
+=
+100
+,
+m
+:
+int
+=
+2
+,
+K
+:
+int
+=
+20
+,
+R
+:
+int
+|
+None
+=
+None
+,
+alpha
+:
+float
+=
+0.95
+,
+lambdax
+:
+float
+=
+0.01
+,
+print_to_console
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+bool
+|
+None
+=
+None
+)
+→
+Dict
+[source]
+#
+Compute global sensitivity indices using the meta-modeling technique
+known as High-Dimensional Model Representation (HDMR).
+HDMR itself is not a sensitivity analysis method but a surrogate modeling
+approach. It constructs a map of relationship between sets of high
+dimensional inputs and output system variables [1]. This I/O relation can
+be constructed using different basis functions (orthonormal polynomials,
+splines, etc.). The model decomposition can be expressed as
+\[\widehat{y} = \sum_{u \subseteq \{1, 2, ..., d \}} f_u\]
+where
+\(u\)
+represents any subset including an empty set.
+HDMR becomes extremely useful when the computational cost of obtaining
+sufficient Monte Carlo samples are prohibitive, as may be the case with
+Sobol’s method. It uses least-square regression to reduce the required
+number of samples and thus the number of function (model) evaluations.
+Another advantage of this method is that it can account for correlation
+among the model input. Unlike other variance-based methods, the main
+effects are the combination of structural (uncorrelated) and
+correlated contributions.
+This method uses as input
+a N x d matrix of N different d-vectors of model inputs (factors/parameters)
+a N x 1 vector of corresponding model outputs
+Notes
+Compatible with:
+all samplers
+Sets an
+emulate
+method allowing re-use of the emulator.
+Examples
+1
+sp
+=
+ProblemSpec
+({
+2
+'names'
+:
+[
+'X1'
+,
+'X2'
+,
+'X3'
+],
+3
+'bounds'
+:
+[[
+-
+np
+.
+pi
+,
+np
+.
+pi
+]]
+*
+3
+,
+4
+# 'groups': ['A', 'B', 'A'],
+5
+'outputs'
+:
+[
+'Y'
+]
+6
+})
+7
+8
+(
+sp
+.
+sample_saltelli
+(
+2048
+)
+9
+.
+evaluate
+(
+Ishigami
+.
+evaluate
+)
+10
+.
+analyze_hdmr
+()
+11
+)
+12
+13
+sp
+.
+emulate
+()
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.matrix
+) – The NumPy matrix containing the model inputs, N rows by d columns
+Y
+(
+numpy.array
+) – The NumPy array containing the model outputs for each row of X
+maxorder
+(
+int
+(
+1-3
+,
+default: 2
+)
+) – Maximum HDMR expansion order
+maxiter
+(
+int
+(
+1-1000
+,
+default: 100
+)
+) – Max iterations backfitting
+m
+(
+int
+(
+2-10
+,
+default: 2
+)
+) – Number of B-spline intervals
+K
+(
+int
+(
+1-100
+,
+default: 20
+)
+) – Number of bootstrap iterations
+R
+(
+int
+(
+100-N/2
+,
+default: N/2
+)
+) – Number of bootstrap samples. Will be set to length of
+Y
+if
+K
+is set to 1.
+alpha
+(
+float
+(
+0.5-1
+)
+) – Confidence interval F-test
+lambdax
+(
+float
+(
+0-10
+,
+default: 0.01
+)
+) – Regularization term
+print_to_console
+(
+bool
+) – Print results directly to console (default: False)
+seed
+(
+{int
+,
+bool
+,
+None}
+) – Seed to generate a random number
+Returns
+:
+Si
+– Sa : Uncorrelated contribution of a term
+Sa_conf : Confidence interval of Sa
+Sb : Correlated contribution of a term
+Sb_conf : Confidence interval of Sb
+S
+Total contribution of a particular term
+Sum of Sa and Sb, representing first/second/third order sensitivity indices
+S_conf : Confidence interval of S
+ST : Total contribution of a particular dimension/parameter
+ST_conf : Confidence interval of ST
+select : Number of selection (F-Test)
+Em
+Emulator result set
+C1: First order coefficient
+C2: Second order coefficient
+C3: Third Order coefficient
+Return type
+:
+ResultDict
+,
+References
+Rabitz, H. and Aliş, Ö.F.,
+“General foundations of high dimensional model representations”,
+Journal of Mathematical Chemistry 25, 197-233 (1999)
+https://doi.org/10.1023/A:1019188517934
+Genyuan Li, H. Rabitz, P.E. Yelvington, O.O. Oluwole, F. Bacon,
+C.E. Kolb, and J. Schoendorf,
+“Global Sensitivity Analysis for Systems with Independent and/or
+Correlated Inputs”,
+Journal of Physical Chemistry A, Vol. 114 (19), pp. 6022 - 6032, 2010,
+https://doi.org/10.1021/jp9096919
+SALib.analyze.hdmr.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.hdmr.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.morris module
+#
+SALib.analyze.morris.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+num_resamples
+:
+int
+=
+100
+,
+conf_level
+:
+float
+=
+0.95
+,
+scaled
+:
+bool
+=
+False
+,
+print_to_console
+:
+bool
+=
+False
+,
+num_levels
+:
+int
+=
+4
+,
+seed
+=
+None
+,
+keep_resamples
+:
+bool
+=
+False
+)
+→
+Dict
+[source]
+#
+Perform Morris Analysis on model outputs.
+Returns a result set with keys
+mu
+,
+mu_star
+,
+sigma
+, and
+mu_star_conf
+, where each entry corresponds to the parameters
+defined in the problem spec or parameter file.
+mu
+metric indicates the mean of the distribution
+mu_star
+metric indicates the mean of the distribution of absolute
+values
+sigma
+is the standard deviation of the distribution
+When
+scaled
+is True, the elementary effects are scaled by the ratio of
+standard deviation of
+X
+and
+Y
+according to [3]. When using this
+option it is important to ensure that
+X
+contains the actual values
+passed into the model, as the elementary effects are divided by the
+step calculated from
+X
+rather than using
+delta
+which is calculated from
+the number of levels used in the sample. This could be the case if you
+perform post-processing on the values before passing them to the model.
+Scaled elementary effects are useful when comparing different model outputs
+with each other when the input and output parameters have different scales.
+The ranking between the ordinary elementary effects and the scaled should be
+the same.
+Notes
+When applied with groups, the
+mu
+metric is less reliable as the effect
+from parameters within a group become averaged out.
+The
+mu_star
+metric avoids this issue as it indicates the mean of the
+absolute values. If the direction of effects is important, Campolongo et
+al., [2] suggest comparing
+mu_star
+with
+mu
+. If
+mu
+is low
+and
+mu_star
+is high, then the effects are of different signs.
+sigma
+is used as an indicator of interactions between parameters, or
+groups of parameters.
+Bootstrapping jointly resamples trajectories across all parameters, so each
+retained row is a coherent bootstrap replicate. Previously, trajectories
+were resampled independently for each parameter. The estimator is unchanged,
+but exact confidence intervals for a fixed seed can differ from earlier
+versions. Setting
+keep_resamples
+does not change the bootstrap draws or
+confidence intervals.
+Compatible with:
+morris
+:
+SALib.sample.morris.sample()
+Examples
+>>>
+X
+=
+morris
+.
+sample
+(
+problem
+,
+1000
+,
+num_levels
+=
+4
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+morris
+.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+conf_level
+=
+0.95
+,
+>>>
+print_to_console
+=
+True
+,
+num_levels
+=
+4
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.array
+) – The NumPy matrix containing the model inputs of dtype=float
+Y
+(
+numpy.array
+) – The NumPy array containing the model outputs of dtype=float
+scaled
+(
+bool
+,
+default=False
+) – If True, the elementary effects are scaled by the ratio of
+standard deviation of X and Y according to [3]
+num_resamples
+(
+int
+) – The number of resamples used to compute the confidence
+intervals (default 100)
+conf_level
+(
+float
+) – The confidence interval level (default 0.95)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+num_levels
+(
+int
+) – The number of grid levels, must be identical to the value
+passed to SALib.sample.morris (default 4)
+seed
+(
+{int
+,
+None
+,
+np.random.Generator}
+) – Seed to generate a random number
+keep_resamples
+(
+bool
+) – Whether to store the bootstrapped
+mu_star
+estimates used to
+compute the confidence intervals (default False). For grouped
+analyses, each retained estimate is aggregated across the group’s
+parameters. The existing grouped
+mu_star_conf
+remains the mean of
+the parameter-level confidence widths, so it is not generally equal
+to the confidence width calculated from the grouped retained estimates.
+Returns
+:
+Si
+(
+dict
+) – A dictionary of sensitivity indices containing the following entries.
+mu
+- the mean elementary effect
+mu_star
+- the absolute of the mean elementary effect
+sigma
+- the standard deviation of the elementary effect
+mu_star_conf
+- the bootstrapped confidence interval
+mu_star_conf_all
+- the bootstrapped
+mu_star
+estimates when
+keep_resamples
+is True
+names
+- the names of the parameters, or of the groups if groups
+are defined
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+sigma
+is only reported for groups with a single member and set to
+NaN
+otherwise.
+References
+Morris, M. (1991).
+Factorial Sampling Plans for Preliminary Computational Experiments.
+Technometrics, 33(2):161-174,
+doi:10.1080/00401706.1991.10484804.
+Campolongo, F., J. Cariboni, and A. Saltelli (2007).
+An effective screening design for sensitivity analysis
+of large models.
+Environmental Modelling & Software, 22(10):1509-1518,
+doi:10.1016/j.envsoft.2006.10.004.
+Sin and Gearney (2009)
+Improving the Morris Method for Sensitivity Analysis
+by Scaling the Elementary Effects.
+19th European Symposium on Computer Aided Process Engineering ESCAPE19:925-930
+Moret et al. (2017)
+Characterization of input uncertainties in strategic
+energy planning models.
+Applied Energy, Volume 202, 15 September 2017, Pages 597-617
+https://doi.org/10.1016/j.apenergy.2017.05.106
+SALib.analyze.morris.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.morris.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.morris.
+to_df
+(
+self
+)
+[source]
+#
+Convert Morris indices to a DataFrame, excluding resample matrices.
+SALib.analyze.pawn module
+#
+SALib.analyze.pawn.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+S
+:
+int
+=
+10
+,
+print_to_console
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+None
+=
+None
+)
+[source]
+#
+Performs PAWN sensitivity analysis.
+The PAWN method [1] is a moment-independent approach to Global Sensitivity
+Analysis (GSA). It is described as producing robust results at relatively
+low sample sizes (see [2]) for the purpose of factor ranking and screening.
+The distribution of model outputs is examined rather than
+their variation as is typical in other common GSA approaches. The PAWN
+method further distinguishes itself from other moment-independent
+approaches by characterizing outputs by their cumulative distribution
+function (CDF) as opposed to their probability distribution function.
+As the CDF for a given random variable is typically normally distributed,
+PAWN can be more appropriately applied when outputs are highly-skewed or
+multi-modal, for which variance-based methods may produce unreliable
+results.
+PAWN characterizes the relationship between inputs and outputs by
+quantifying the variation in the output distributions after conditioning
+an input. A factor is deemed non-influential if distributions coincide at
+all
+S
+conditioning intervals. The Kolmogorov-Smirnov statistic is used
+as a measure of distance between the distributions.
+This implementation reports the PAWN index at the min, mean, median, and
+max across the slides/conditioning intervals as well as the coefficient of
+variation (
+CV
+) and standard deviation (
+stdev
+). The median value is the
+typically reported value. As the
+CV
+is (standard deviation / mean), it
+indicates the level of variability across the slides, with values closer to zero
+indicating lower variation.
+Notes
+Compatible with:
+all samplers
+This implementation ignores all NaNs.
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the mean of their results are reported.
+Examples
+>>>
+X
+=
+latin
+.
+sample
+(
+problem
+,
+1000
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+pawn
+.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+S
+=
+10
+,
+print_to_console
+=
+False
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.array
+) – A NumPy array containing the model inputs
+Y
+(
+numpy.array
+) – A NumPy array containing the model outputs
+S
+(
+int
+) – Number of slides; the conditioning intervals (default 10)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+seed
+(
+int
+) – Seed value to ensure deterministic results
+References
+Pianosi, F., Wagener, T., 2015.
+A simple and efficient method for global sensitivity analysis
+based on cumulative distribution functions.
+Environmental Modelling & Software 67, 1-11.
+https://doi.org/10.1016/j.envsoft.2015.01.004
+Pianosi, F., Wagener, T., 2018.
+Distribution-based sensitivity analysis from a generic input-output sample.
+Environmental Modelling & Software 108, 197-207.
+https://doi.org/10.1016/j.envsoft.2018.07.019
+Baroni, G., Francke, T., 2020.
+An effective strategy for combining variance- and
+distribution-based global sensitivity analysis.
+Environmental Modelling & Software, 134, 104851.
+https://doi.org/10.1016/j.envsoft.2020.104851
+Baroni, G., Francke, T., 2020.
+GSA-cvd
+Combining variance- and distribution-based global sensitivity analysis
+baronig/GSA-cvd
+SALib.analyze.pawn.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.pawn.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.radial_ee module
+#
+SALib.analyze.radial_ee.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+array
+,
+Y
+:
+array
+,
+sample_sets
+:
+int
+,
+num_resamples
+:
+int
+=
+100
+,
+conf_level
+:
+float
+=
+0.95
+,
+print_to_console
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+None
+=
+None
+)
+→
+Dict
+[source]
+#
+Radial Elementary Effects Analysis.
+Calculates
+mu
+,
+mu_star
+,
+sigma
+and
+mu_star_conf
+as with Morris OAT.
+mu
+metric indicates the mean of the distribution
+mu_star
+metric indicates the mean of the distribution of absolute values
+sigma
+is the standard deviation of the distribution
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Following the Morris method,
+sigma
+is only reported for groups with a
+single member and set to
+NaN
+otherwise.
+Notes
+Compatible with:
+SALib.sample.radial.radial_sobol.sample()
+SALib.sample.radial.radial_mc.sample()
+References
+[
+1
+]
+Campolongo, F., Saltelli, A., Cariboni, J., 2011.
+From screening to quantitative sensitivity analysis: A unified approach.
+Computer Physics Communications 182, 978–988.
+https://www.sciencedirect.com/science/article/pii/S0010465510005321
+DOI: 10.1016/j.cpc.2010.12.039
+[
+2
+]
+Campolongo, F., Cariboni, J., Saltelli, A., 2007.
+An effective screening design for sensitivity analysis of large models.
+Environmental Modelling & Software 22, 1509–1518.
+https://doi.org/10.1016/j.envsoft.2006.10.004
+Parameters
+:
+problem
+(
+dict
+) – The SALib problem specification
+X
+(
+np.array
+) – An array containing the model inputs of dtype=float
+Y
+(
+np.array
+) – An array containing the model outputs of dtype=float
+sample_sets
+(
+int
+) – The number of sample sets used to create result set
+Y
+num_resamples
+(
+int
+) – The number of resamples to calculate
+mu_star_conf
+(default 100)
+conf_level
+(
+float
+) – The confidence interval level (default 0.95)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+seed
+(
+int
+) – Seed value to use for np.random.seed
+Returns
+:
+Si
+Return type
+:
+dict
+SALib.analyze.rbd_fast module
+#
+SALib.analyze.rbd_fast.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+M
+=
+10
+,
+num_resamples
+=
+100
+,
+conf_level
+=
+0.95
+,
+print_to_console
+=
+False
+,
+seed
+:
+int
+|
+Generator
+|
+None
+=
+None
+)
+[source]
+#
+Performs the Random Balanced Design - Fourier Amplitude Sensitivity Test
+(RBD-FAST) on model outputs.
+Returns a dictionary with keys ‘S1’, where each entry is a list containing
+the indices in the same order as the parameter file. If groups are defined,
+results are reported per group.
+Notes
+Compatible with:
+all samplers
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Examples
+>>>
+X
+=
+latin
+.
+sample
+(
+problem
+,
+1000
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+rbd_fast
+.
+analyze
+(
+problem
+,
+X
+,
+Y
+,
+print_to_console
+=
+False
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.array
+) – A NumPy array containing the model inputs
+Y
+(
+numpy.array
+) – A NumPy array containing the model outputs
+M
+(
+int
+) – The interference parameter, i.e., the number of harmonics to sum in
+the Fourier series decomposition (default 10)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+seed
+(
+int
+) – Seed to generate a random number
+References
+S. Tarantola, D. Gatelli and T. Mara (2006)
+Random Balance Designs for the Estimation of First Order Global
+Sensitivity Indices,
+Reliability Engineering and System Safety, 91:6, 717-727
+https://doi.org/10.1016/j.ress.2005.06.003
+Elmar Plischke (2010)
+An effective algorithm for computing global sensitivity indices
+(EASI),
+Reliability Engineering & System Safety,
+95:4, 354-360. doi:10.1016/j.ress.2009.11.005
+Jean-Yves Tissot, Clémentine Prieur (2012)
+Bias correction for the estimation of sensitivity indices based
+on random balance designs,
+Reliability Engineering and System Safety, Elsevier, 107, 205-213.
+doi:10.1016/j.ress.2012.06.010
+Jeanne Goffart, Mickael Rabouille & Nathan Mendes (2015)
+Uncertainty and sensitivity analysis applied to hygrothermal
+simulation of a brick building in a hot and humid climate,
+Journal of Building Performance Simulation.
+doi:10.1080/19401493.2015.1112430
+SALib.analyze.rbd_fast.
+bootstrap
+(
+X_d
+,
+Y
+,
+M
+,
+resamples
+,
+conf_level
+,
+rng
+)
+[source]
+#
+SALib.analyze.rbd_fast.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.rbd_fast.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.rbd_fast.
+compute_first_order
+(
+permuted_outputs
+,
+M
+)
+[source]
+#
+SALib.analyze.rbd_fast.
+permute_outputs
+(
+X
+,
+Y
+)
+[source]
+#
+Permute the output according to one of the inputs as in [_2]
+References
+[
+2
+]
+Elmar Plischke (2010) “An effective algorithm for computing global
+sensitivity indices (EASI) Reliability Engineering & System Safety”,
+95:4, 354-360. doi:10.1016/j.ress.2009.11.005
+SALib.analyze.rbd_fast.
+unskew_S1
+(
+S1
+,
+M
+,
+N
+)
+[source]
+#
+Unskew the sensitivity indices
+(Jean-Yves Tissot, Clémentine Prieur (2012) “Bias correction for the
+estimation of sensitivity indices based on random balance designs.”,
+Reliability Engineering and System Safety, Elsevier, 107, 205-213.
+doi:10.1016/j.ress.2012.06.010)
+SALib.analyze.rsa module
+#
+SALib.analyze.rsa.
+analyze
+(
+problem
+:
+Dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+bins
+:
+int
+=
+20
+,
+target
+:
+str
+=
+'Y'
+,
+print_to_console
+:
+bool
+=
+False
+,
+seed
+:
+int
+|
+None
+=
+None
+)
+[source]
+#
+Perform Regional Sensitivity Analysis (RSA), also known as Monte Carlo Filtering.
+In a usual RSA, a desirable region of output space is defined. Outputs which fall
+within this region is categorized as being “behavioral” (
+\(B\)
+), and those
+outside are described as being “non-behavioral” (
+\(\bar{B}\)
+). The input
+factors are also partitioned into behavioral and non-behavioral subsets, such that
+\(f(X_{i}|B) \rightarrow (Y|B)\)
+and
+\(f(X_{i}|\bar{B}) \rightarrow
+(Y|\bar{B})\)
+. The distribution between the two sub-samples are compared for each
+factor. The greater the difference between the two distributions, the more
+important the given factor is in driving model outputs.
+The approach implemented in SALib partitions factor or output space into
+\(b\)
+bins (default: 20) according to their percentile values. Output space is targeted
+for analysis by default (
+target="Y"
+), such that
+\((Y|b_{i})\)
+is
+mapped back to
+\((X_{i}|b_{i})\)
+. In other words, we treat outputs falling
+within a given bin (
+\(b_{i}\)
+) corresponding to their inputs as behavioral, and
+those outside the bin as non-behavioral. This aids in answering the question
+“Which
+\(X_{i}\)
+contributes most toward a given range of outputs?”. Factor
+space can also be assessed (
+target="X"
+), such that
+\(f(X_{i}|b_{i})
+\rightarrow (Y|b_{i})\)
+and
+\(f(X_{i}|b_{\sim i}) \rightarrow
+(Y|b_{\sim i})\)
+. This aids in answering the question “where in factor space are
+outputs most sensitive to?”
+The two-sample Cramér-von Mises (CvM) test is used to compare distributions.
+Results of the analysis indicate sensitivity across factor/output space. As the
+Cramér-von Mises criterion ranges from 0 to
+\(\infty\)
+, a value of zero will
+indicates the two distributions being compared are identical, with larger values
+indicating greater differences.
+Notes
+Compatible with:
+all samplers
+When applied to grouped factors, the analysis is conducted on each factor
+individually, and the average of the group members is reported.
+Confidence intervals are also averaged, which may understate the true
+uncertainty of the group-level estimate.
+Increasing the value of
+bins
+increases the granularity of the analysis
+(across factor space), but necessitates larger sample sizes.
+This analysis will produce NaNs, indicating areas of factor space that did not have
+any samples, or for which the outputs were constant.
+Analysis results are normalized against the maximum value such that 1.0 indicates
+the greatest sensitivity.
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+X
+(
+numpy.array
+) – A NumPy array containing the model inputs
+Y
+(
+numpy.array
+) – A NumPy array containing the model outputs
+bins
+(
+int
+) – The number of bins to use (default: 20)
+target
+(
+str
+) – Assess factor space (“X”) or output space (“Y”)
+(default: “Y”)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+seed
+(
+int
+) – Seed value to ensure deterministic results
+Unused, but defined to maintain compatibility.
+References
+Hornberger, G. M., and R. C. Spear. 1981.
+Approach to the preliminary analysis of environmental systems.
+Journal of Environmental Management 12:1.
+https://www.osti.gov/biblio/6396608-approach-preliminary-analysis-environmental-systems
+Pianosi, F., K. Beven, J. Freer, J. W. Hall, J. Rougier, D. B. Stephenson, and
+T. Wagener. 2016.
+Sensitivity analysis of environmental models:
+A systematic review with practical workflow.
+Environmental Modelling & Software 79:214-232.
+https://dx.doi.org/10.1016/j.envsoft.2016.02.008
+Saltelli, A., M. Ratto, T. Andres, F. Campolongo, J. Cariboni, D. Gatelli,
+M. Saisana, and S. Tarantola. 2008.
+Global Sensitivity Analysis: The Primer.
+Wiley, West Sussex, U.K.
+https://dx.doi.org/10.1002/9780470725184
+Accessible at:
+http://www.andreasaltelli.eu/file/repository/Primer_Corrected_2022.pdf
+SALib.analyze.rsa.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.rsa.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.rsa.
+plot
+(
+self
+,
+factors
+=
+None
+)
+[source]
+#
+Plotting for Regional Sensitivity Analysis.
+Overrides the plot method attached to the SALib problem spec.
+SALib.analyze.rsa.
+rsa
+(
+X
+:
+ndarray
+,
+y
+:
+ndarray
+,
+bins
+:
+int
+=
+10
+,
+target
+=
+'X'
+)
+→
+ndarray
+[source]
+#
+SALib.analyze.rsa.
+to_df
+(
+self
+)
+[source]
+#
+Conversion to Pandas DataFrame specific to Regional Sensitivity Analysis results.
+Overrides the conversion method attached to the SALib problem spec.
+Return type
+:
+Pandas DataFrame
+SALib.analyze.shapley module
+#
+SALib.analyze.shapley.
+analyze
+(
+problem
+:
+dict
+,
+X
+:
+ndarray
+,
+Y
+:
+ndarray
+,
+conf_level
+:
+float
+=
+0.95
+,
+print_to_console
+:
+bool
+=
+False
+)
+→
+ResultDict
+[source]
+#
+Estimate Shapley effects with Goda’s Monte Carlo algorithm.
+Returns Shapley effects in output-variance units (
+shapley
+, summing to
+the overall output variance) alongside normalized shares that sum to one
+(
+shapley_normalized
+), each with a normal-approximation confidence
+interval half-width (
+shapley_conf
+,
+shapley_normalized_conf
+). The
+mean absolute per-trajectory contributions (
+shapley_abs
+, with
+shapley_abs_conf
+) are reported as well.
+Notes
+Compatible with:
+Compatible with
+SALib.sample.shapley.sample()
+.
+The estimator assumes mutually independent inputs. If a
+groups
+entry is present in the problem definition, results are reported per
+group rather than per factor: a group’s Shapley effect is the sum of
+its members’ effects (the bundle property), computed by summing the
+members’ per-trajectory contributions before averaging, so the
+total-variance decomposition is preserved and the group confidence
+intervals account for the covariance between members’ contributions
+within a trajectory. Grouped sampling does not resolve interactions
+between members of the same group.
+Following the
+mu
+/
+mu_star
+convention of the Morris method,
+the signed effects are paired with
+shapley_abs
+, the mean of the
+absolute per-trajectory contributions: a signed effect near zero can
+hide large contributions that cancel across trajectories, which the
+absolute measure makes visible.
+Parameters
+:
+problem
+(
+dict
+) – The problem definition.
+X
+(
+numpy.ndarray
+) – Model inputs generated by
+SALib.sample.shapley.sample()
+.
+Y
+(
+numpy.ndarray
+) – One-dimensional array of model outputs.
+conf_level
+(
+float
+,
+default=0.95
+) – Confidence level used for normal-approximation interval half-widths.
+print_to_console
+(
+bool
+,
+default=False
+) – Print results directly to the console.
+Returns
+:
+Raw and normalized Shapley effect estimates, their confidence
+interval half-widths, the mean absolute contributions, and factor
+names (or group names if groups are defined).
+Return type
+:
+ResultDict
+References
+Goda, T. (2021). A simple algorithm for global sensitivity analysis
+with Shapley effects. Reliability Engineering & System Safety, 213,
+107702.
+https://doi.org/10.1016/j.ress.2021.107702
+SALib.analyze.shapley.
+cli_action
+(
+args
+)
+[source]
+#
+Analyze Shapley trajectories from command-line arguments.
+SALib.analyze.shapley.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.sobol module
+#
+SALib.analyze.sobol.
+Si_list_to_dict
+(
+S_list
+,
+D
+:
+int
+,
+num_resamples
+:
+int
+,
+keep_resamples
+:
+bool
+,
+calc_second_order
+:
+bool
+)
+[source]
+#
+Convert the parallel output into the regular dict format for
+printing/returning
+SALib.analyze.sobol.
+Si_to_pandas_dict
+(
+S_dict
+)
+[source]
+#
+Convert Si information into Pandas DataFrame compatible dict.
+Examples
+>>>
+X
+=
+saltelli
+.
+sample
+(
+problem
+,
+512
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+sobol
+.
+analyze
+(
+problem
+,
+Y
+,
+print_to_console
+=
+True
+)
+>>>
+T_Si
+,
+first_Si
+,
+(
+idx
+,
+second_Si
+)
+=
+sobol
+.
+Si_to_pandas_dict
+(
+Si
+,
+problem
+)
+Parameters
+:
+S_dict
+(
+ResultDict
+) – Sobol sensitivity indices
+See also
+Si_list_to_dict
+Returns
+:
+tuple
+– Total and first order are dicts.
+Second order sensitivities contain a tuple of parameter name
+combinations for use as the DataFrame index and second order
+sensitivities.
+If no second order indices found, then returns tuple of
+(None, None)
+Return type
+:
+of total, first, and second order sensitivities.
+SALib.analyze.sobol.
+analyze
+(
+problem
+,
+Y
+,
+calc_second_order
+=
+True
+,
+num_resamples
+=
+100
+,
+conf_level
+=
+0.95
+,
+print_to_console
+=
+False
+,
+parallel
+=
+False
+,
+n_processors
+=
+None
+,
+keep_resamples
+=
+False
+,
+seed
+=
+None
+)
+[source]
+#
+Perform Sobol Analysis on model outputs.
+Returns a dictionary with keys ‘S1’, ‘S1_conf’, ‘ST’, and ‘ST_conf’, where
+each entry is a list of size D (the number of parameters) containing the
+indices in the same order as the parameter file.  If calc_second_order is
+True, the dictionary also contains keys ‘S2’ and ‘S2_conf’.
+There are several approaches to estimating sensitivity indices.
+The general approach is described in [1]. The implementation offered here
+follows [2] for first and total order indices, whereas estimation of
+second order sensitivities follows [3]. A noteworthy point is the
+improvement to reduce error rates in sensitivity estimation is introduced
+in [4].
+Notes
+Compatible with:
+saltelli
+:
+SALib.sample.saltelli.sample()
+sobol
+:
+SALib.sample.sobol.sample()
+Examples
+>>>
+X
+=
+saltelli
+.
+sample
+(
+problem
+,
+512
+)
+>>>
+Y
+=
+Ishigami
+.
+evaluate
+(
+X
+)
+>>>
+Si
+=
+sobol
+.
+analyze
+(
+problem
+,
+Y
+,
+print_to_console
+=
+True
+)
+Parameters
+:
+problem
+(
+dict
+) – The problem definition
+Y
+(
+numpy.array
+) – A NumPy array containing the model outputs
+calc_second_order
+(
+bool
+) – Calculate second-order sensitivities (default True)
+A warning is issued when
+calc_second_order
+is True and the
+problem has fewer than 3 parameters (or groups), as second-order
+indices carry no information beyond the first- and total-order
+indices in that case.
+num_resamples
+(
+int
+) – The number of resamples (default 100)
+conf_level
+(
+float
+) – The confidence interval level (default 0.95)
+print_to_console
+(
+bool
+) – Print results directly to console (default False)
+parallel
+(
+bool
+) – Perform analysis in parallel if True
+n_processors
+(
+int
+) – Number of parallel processes (only used if parallel is True)
+keep_resamples
+(
+bool
+) – Whether or not to store intermediate resampling results (default False)
+seed
+(
+int
+) – Seed to generate a random number
+References
+Sobol, I. M. (2001).
+Global sensitivity indices for nonlinear
+mathematical models and their Monte Carlo estimates.
+Mathematics and Computers in Simulation, 55(1-3):271-280,
+doi:10.1016/S0378-4754(00)00270-6.
+Saltelli, A., P. Annoni, I. Azzini, F. Campolongo, M. Ratto, and
+S. Tarantola (2010).
+Variance based sensitivity analysis of model output. Design and
+estimator for the total sensitivity index.
+Computer Physics Communications, 181(2):259-270,
+doi:10.1016/j.cpc.2009.09.018.
+Saltelli, A. (2002).
+Making best use of model evaluations to compute sensitivity indices.
+Computer Physics Communications, 145(2):280-297
+doi:10.1016/S0010-4655(02)00280-1.
+Sobol’, I. M., Tarantola, S., Gatelli, D., Kucherenko, S. S., &
+Mauntz, W. (2007).
+Estimating the approximation error when fixing unessential factors in global
+sensitivity analysis.
+Reliability Engineering & System Safety, 92(7), 957-960.
+https://doi.org/10.1016/j.ress.2006.07.001
+SALib.analyze.sobol.
+cli_action
+(
+args
+)
+[source]
+#
+SALib.analyze.sobol.
+cli_parse
+(
+parser
+)
+[source]
+#
+SALib.analyze.sobol.
+create_Si_dict
+(
+D
+:
+int
+,
+num_resamples
+:
+int
+,
+keep_resamples
+:
+bool
+,
+calc_second_order
+:
+bool
+)
+[source]
+#
+initialize empty dict to store sensitivity indices
+SALib.analyze.sobol.
+create_task_list
+(
+D
+,
+calc_second_order
+,
+n_processors
+)
+[source]
+#
+Create list with one entry (key, parameter 1, parameter 2) per sobol
+index (+conf.). This is used to supply parallel tasks to
+multiprocessing.Pool
+SALib.analyze.sobol.
+first_order
+(
+A
+,
+AB
+,
+B
+)
+[source]
+#
+First order estimator following Saltelli et al. 2010 CPC, normalized by
+sample variance
+SALib.analyze.sobol.
+second_order
+(
+A
+,
+ABj
+,
+ABk
+,
+BAj
+,
+B
+)
+[source]
+#
+Second order estimator following Saltelli 2002
+SALib.analyze.sobol.
+separate_output_values
+(
+Y
+,
+D
+,
+N
+,
+calc_second_order
+)
+[source]
+#
+SALib.analyze.sobol.
+sobol_parallel
+(
+Z
+,
+A
+,
+AB
+,
+BA
+,
+B
+,
+r
+,
+tasks
+)
+[source]
+#
+SALib.analyze.sobol.
+to_df
+(
+self
+)
+[source]
+#
+Conversion method to Pandas DataFrame. To be attached to ResultDict.
+Returns
+:
+List
+Return type
+:
+of Pandas DataFrames in order of Total, First, Second
+Examples
+>>>
+Si
+=
+sobol
+.
+analyze
+(
+problem
+,
+Y
+,
+print_to_console
+=
+True
+)
+>>>
+total_Si
+,
+first_Si
+,
+second_Si
+=
+Si
+.
+to_df
+()
+SALib.analyze.sobol.
+total_order
+(
+A
+,
+AB
+,
+B
+)
+[source]
+#
+Total order estimator following Saltelli et al. 2010 CPC, normalized by
+sample variance
+SALib.analyze.sobol_jansen module
+#
+SALib.analyze.sobol_jansen.
+analyze
+(
+problem
+:
+Dict
+,
+Y
+:
+array
+,
+sample_sets
+:
+int
+,
+num_resamples
+:
+int
+=
+1000
+,
+conf_level
+:
+float
+=
+0.95
+,
+seed
+:
+int
+|
+None
+=
+None
+)
+→
+ResultDict
+[source]
+#
+Estimation of Total Sensitivity Index using the Jansen Sensitivity Estimator.
+Notes
+Compatible with:
+SALib.sample.radial.radial_sobol.sample()
+SALib.sample.radial.radial_mc.sample()
+Parameters
+:
+problem
+(
+dict
+) – The SALib problem specification
+Y
+(
+np.array
+) – An array containing the model outputs of dtype=float
+sample_sets
+(
+int
+) – The number of sample sets used to create
+X
+num_resamples
+(
+int
+) – The number of resamples to calculate
+mu_star_conf
+(default 1000)
+conf_level
+(
+float
+) – The confidence interval level (default 0.95)
+seed
+(
+int
+) – Seed value to use for np.random.seed
+Returns
+:
+Si
+Return type
+:
+ResultDict
+Module contents
+#
+On this page
+Show Source

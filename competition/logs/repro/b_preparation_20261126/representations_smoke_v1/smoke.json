@@ -1,0 +1,66 @@
+{
+  "causality_checks": [
+    {
+      "variant": "log_spectrum",
+      "prefix_max_abs_change_after_future_mutation": 0.0,
+      "dimension": 2740
+    },
+    {
+      "variant": "shape_brightness",
+      "prefix_max_abs_change_after_future_mutation": 0.0,
+      "dimension": 2744
+    },
+    {
+      "variant": "shape_grid_experts",
+      "prefix_max_abs_change_after_future_mutation": 0.0,
+      "dimension": 2744
+    },
+    {
+      "variant": "shape_oxygen_clock",
+      "prefix_max_abs_change_after_future_mutation": 0.0,
+      "dimension": 2760
+    },
+    {
+      "variant": "oxygen_clock_only",
+      "prefix_max_abs_change_after_future_mutation": 0.0,
+      "dimension": 16
+    }
+  ],
+  "single_held_out_heat": "6C02059",
+  "training_heats": [
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "horizon_s": 20,
+  "metrics": [
+    {
+      "gas": "CO2",
+      "n": 1515,
+      "mae": 2.590174739549152,
+      "rmse": 3.805304266813277,
+      "r2": 0.61065031637109,
+      "negative_before_map_fraction": 0.008580858085808581,
+      "observed_integral_m3": 9856.9725,
+      "predicted_integral_m3": 10566.56384806271
+    },
+    {
+      "gas": "CO",
+      "n": 1515,
+      "mae": 8.726417134116161,
+      "rmse": 12.375599064098154,
+      "r2": 0.5297354624739159,
+      "negative_before_map_fraction": 0.034323432343234324,
+      "observed_integral_m3": 20239.675,
+      "predicted_integral_m3": 24106.088970446996
+    }
+  ],
+  "extra_input": "current clock and observed cumulative oxygen plus past-only flow averages",
+  "code_sha256": "10bd1753ef4e8660e7a2b02cfd15ca38cc43c11ac6c922db819dcea6e42e2760",
+  "scope": "new representation implementation check, not final validation"
+}

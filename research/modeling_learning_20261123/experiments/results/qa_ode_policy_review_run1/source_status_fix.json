@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "initial_P2": "Merged stale not_yet_reviewed status contradicted18 scoped notes; D01/D02 had no current status.",
+  "resolution": "Current status separated from original retrieval_reading_status; all58 attached notes now reviewed_with_explicit_scope.",
+  "all_original_retrieval_reading_states_preserved_or_explicitly_missing": true,
+  "all_sources_index_sha256": "ab79cec870c1edba958f6fa6add77ec1009f82e9f37bb24457db05c869083bac",
+  "reading_status_counts": {
+    "reviewed_with_explicit_scope": 58,
+    "not_reviewed_retrieval_failed": 10,
+    "not_substantive_access_or_content_insufficient": 3,
+    "archived_not_reviewed": 1
+  }
+}

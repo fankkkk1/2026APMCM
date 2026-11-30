@@ -1,0 +1,15 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "seconds": 33.60147960000177,
+  "raw_coefficient_fits": 240,
+  "independent_GL6_objective_KKT_rows": 240,
+  "selected_outer_gap_fits_refitted": 160,
+  "gap_metric_rows": 240,
+  "inner_searches_replayed": 2,
+  "inner_candidate_fits_replayed": 24,
+  "KKT_max": 0.0009547796280383861,
+  "KKT_median": 5.465072913516302e-06,
+  "continuous_minus_native_peak_max": 0.24992491689070917,
+  "scope": "Raw physics numerical component; objective-change convergence and diagnostic agreement are not exact KKT/global optimality or instantaneous flow truth. Native-grid q_max is not automatically the continuous supremum. Old/new grids and tie protocols differ."
+}

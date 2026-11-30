@@ -1,0 +1,29 @@
+{
+  "gate": "M1 final preparation analysis",
+  "status": "PASS",
+  "reviewer": "independent b_m1_review subagent",
+  "received_at": "2026-11-26T09:46:28.996753+08:00",
+  "report_sha256": "c798f92c7bab1d4966962d5b377f5f881796ad3a2b6e2894f5b785ec061671d7",
+  "notation_sha256": "6c0f2d354c276010598642ee3a4be74b18d389b2a7e87047bad37532be86c5bd",
+  "scope": "Read-only final modeling-analysis review; not P2 or paper/submission acceptance",
+  "render_pages": {
+    "analysis": 8,
+    "notation": 3
+  },
+  "independent_score_recomputations": 288,
+  "independent_inner_selection_checks": 18,
+  "independent_command_exit_code": 0,
+  "checks": [
+    "Full problem coverage and all-four Q2 oxygen relationships",
+    "Explicit m3/s field definition and user-confirmed blind split",
+    "Past-only clock, plateau inverse, common support, train-only calibration",
+    "Physical delay vs Tf, source proxy vs receiver volume, non-identifiability",
+    "Pointwise and integrated errors, adverse CO fusion result retained",
+    "Iteration cap resolved without altering macro results",
+    "Actual equations and tables viewed without missing characters or clipping"
+  ],
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "rework": "none for current preparation-analysis hashes"
+}

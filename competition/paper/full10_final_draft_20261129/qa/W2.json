@@ -1,0 +1,39 @@
+{
+  "gate": "W2",
+  "status": "PASS",
+  "reviewer": "independent revision_evidence_review agent",
+  "scope": "Frozen current manuscript and actual renderedPDF; five-hour task completion and final metadata sealing are separate.",
+  "docx_sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+  "pdf_sha256": "312074043fbf90fe31bff2824cea986de676eaf47112f967331c6151333ea5c0",
+  "pages": 286,
+  "non_appendix_pages": 25,
+  "appendix_a": 26,
+  "appendix_b": 34,
+  "numbered_equations": 19,
+  "native_math_objects": 48,
+  "figures": 22,
+  "scientific_tables": 15,
+  "source_sections": 74,
+  "source_lines": 9400,
+  "evidence": [
+    "Figure2/13occlusionsclosed;actualp7paragraphcomplete,p8Figure4first;p24conclusionscomplete,p25Referencesfirst",
+    "All74sourceDOCXsectionsline-exactandPDFfulltextcomplete",
+    "28TOCdestinations,equationreferences,citationsordercorrect",
+    "38301nativeWordwordsandfloatingcoordinates/all286pagegeometry-links-outlineunchanged",
+    "17MATLABFormstreams-and-sourcefonts exact;5PNGs pixel-exact;30actualfontfilesembedded",
+    "No blankpages/contentoutside;7exportcommands0;languagecompressions preserve technicalmeaning and numbers"
+  ],
+  "finding_priorities": {
+    "P0": 0,
+    "P1": 0
+  },
+  "findings": [],
+  "evidence_sha256": {
+    "qa/Bapmcm26308942_validation.json": "8cfb4d9ec7d44038a5dee3c30c9141f15f916d847045281f71f33557c0abf279",
+    "qa/final_document_identity.json": "096b8ea5a5f24f735752546c5f0cd3102b10543e86592c63d963018091653944",
+    "Bapmcm26308942.embedding.json": "dc27ba18754e8ae2dc69bf466ef7723d5a872634e103bc53a147e54afea744c5",
+    "qa/render_manifest_final.json": "46b79bff2f2f7ae27733068fbe0fd435bb42c7bafabec02c757b293958b5c8be"
+  },
+  "format_report_updated": true,
+  "final_metadata_plan": "Reviewed finalizer writes derived figure records with17Form/5PNG, supersededhistorical fields and N/A unembeddedcandidates; originalP2records preserved."
+}

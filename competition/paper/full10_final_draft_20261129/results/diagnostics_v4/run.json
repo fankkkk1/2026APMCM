@@ -1,0 +1,46 @@
+{
+  "status": "AUTHOR_PASS",
+  "code_sha256": "0c4f5c550122713d246097fa38d7e95e35eb32016c5a3b0c724f5aed5f84b5cf",
+  "replay_manifest_sha256": "d1e87933251c1809eee9480bf0c5807f4da34cfe48e261238894e03e0c1b104e",
+  "tail_omission_rows": 143,
+  "full_rows": 13589,
+  "scoring_only_rows": 13446,
+  "outputs": [
+    {
+      "name": "horizon_metrics.csv",
+      "sha256": "b026ab3eb450c8ab172ac9109de78262167bf95e4c08280399f4f57951904ec2"
+    },
+    {
+      "name": "onset_events.csv",
+      "sha256": "24641a7cc336e9c5bbcac5aec0f9b5557f3ac3852e31a1974323a008809407ed"
+    },
+    {
+      "name": "onset_macro.csv",
+      "sha256": "a95a06e274af3efec2cdc0d0bdeb01a9da51d5d02698fd673c59fcec518414f6"
+    },
+    {
+      "name": "onset_predictions.csv",
+      "sha256": "cd3afbb2b16894522331c5be75c95688e86041fe98dac7d4ffa8da7016ecbcc8"
+    },
+    {
+      "name": "oxygen_settings.csv",
+      "sha256": "f770ad57387672cdb30bbea474d713765b6dbb8311f78e544a4a117d090cdb6c"
+    },
+    {
+      "name": "scoring_macro.csv",
+      "sha256": "32f3d846b23059be47c3dc8d9bddf014030b23b3d1a45f8276f84030a8c82a65"
+    },
+    {
+      "name": "scoring_per_heat.csv",
+      "sha256": "808ad4f71ea088fd80b0ea53ec68918bb9e96ff0d9d498ebebff05380e7b8541"
+    },
+    {
+      "name": "strata_macro.csv",
+      "sha256": "2005221d2c9b815c08e888c6a5e64ec8972673e78164fc06ea553471e1ef9979"
+    },
+    {
+      "name": "strata_per_heat.csv",
+      "sha256": "b1f4fd571ddee017f0bfc5d50689a14be06a46fc399cc493f3c0b48fa5889e23"
+    }
+  ]
+}

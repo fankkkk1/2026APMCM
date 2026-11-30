@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER27_result_q1_minimal_surface",
+  "question_ids": [
+    "q1"
+  ],
+  "figure_kind": "minimal reconstruction",
+  "research_question": "Does the repaired native-grid representation and cap convention survive MATLAB export?",
+  "supported_claim": "Defined by the final manuscript caption and its actual result support",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "Native-grid reconstruction for first heat",
+      "evidence_description": "Native-grid reconstruction for first heat",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs_minimal\\surfaces.mat",
+      "sha256": "dc54be1fb498cbb2ea6f3b5ef90f6458bd5f4b2236317174285434253adeab34",
+      "source_reference": "Competition observations or independently checked saved numerical results",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_input",
+      "inputs": [
+        "s1"
+      ],
+      "script": "competition\\paper\\full10_first_draft_20261127\\src\\prepare_paper_data.py",
+      "script_sha256": "335753dd6271906ebb750ec86e6daf5e1fd0b8ef21290fd8838b1fe8604b0678",
+      "run_record": "competition\\paper\\full10_first_draft_20261127\\figure_inputs_minimal\\preparation.json",
+      "parameters": {
+        "native_grid": true,
+        "cap_frames_and_feature_windows_retained": true
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No test-heat or tail exclusion for primary displays; display decimation is declared"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition\\paper\\full10_first_draft_20261127\\src\\plot_paper_figures.m",
+    "script_sha256": "3fe96407709aedd005974a1715d2ab6996add1faa3bade864f2e08b37d67a992",
+    "inputs": [
+      "competition\\paper\\full10_first_draft_20261127\\figure_inputs_minimal\\surfaces.mat"
+    ],
+    "run_record": null,
+    "target_width_mm": 146,
+    "target_height_mm": 90,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": null,
+      "sha256": null,
+      "width_mm": null,
+      "height_mm": null,
+      "raster_dpi": null
+    },
+    {
+      "format": "png",
+      "path": null,
+      "sha256": null,
+      "width_mm": null,
+      "height_mm": null,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Pending final manuscript caption binding",
+    "uncertainty_definition": "No confidence bands or independent-repeat error bars are introduced",
+    "sample_size_and_replication_unit": "Heat is the transfer unit; per-time curves are correlated observations",
+    "statistical_method": null
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Q1 is a recorded-domain representation with capped-node markers",
+    "Gas values retain problem-defined m3/s units",
+    "H0 is analyzer-readout soft sensing, not independently verified furnace-state recovery"
+  ],
+  "reviews": {
+    "data_consistency": "not_checked",
+    "automated_precheck": "not_checked",
+    "final_size_visual": "not_checked",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "not_checked",
+    "records": []
+  },
+  "unresolved_issues": []
+}

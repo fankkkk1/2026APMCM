@@ -1,0 +1,68 @@
+{
+  "actual_entry_exit_code": 0,
+  "actual_entry_replay_reuse": "The unchanged actual CLI independently exited0 in v1; source hashes rechecked and its result reused after a QA-only analytic horizon correction. No second CLI execution is claimed.",
+  "source_state_and_receiver_process": {
+    "native_heats": [
+      {
+        "heat": "6B03205",
+        "rows": 289,
+        "full24_and_small3_support_equal": true
+      },
+      {
+        "heat": "6B03206",
+        "rows": 291,
+        "full24_and_small3_support_equal": true
+      },
+      {
+        "heat": "6C02057",
+        "rows": 444,
+        "full24_and_small3_support_equal": true
+      },
+      {
+        "heat": "6C02059",
+        "rows": 314,
+        "full24_and_small3_support_equal": true
+      }
+    ],
+    "rows": 1338,
+    "state_columns": 686,
+    "fused_columns": 688,
+    "receiver_process_exact": true,
+    "independent_state_interpolation_max_tolerance": 2e-06
+  },
+  "prefix_and_other_heat_support_invariance": true,
+  "analytic_and_availability_boundaries": true,
+  "independent_fold_loss_and_final_fit_reconstructions": [
+    {
+      "budget": "state686",
+      "selected": {
+        "tau0_s": 30.0,
+        "k_m3": 400.0,
+        "loss": 1.1289623258756016
+      },
+      "rows": 289,
+      "shared_two_gas_clock": true,
+      "held_label_mutation_independent_reconstruction": true
+    },
+    {
+      "budget": "state_process688",
+      "selected": {
+        "tau0_s": 30.0,
+        "k_m3": 400.0,
+        "loss": 1.0983553115001994
+      },
+      "rows": 289,
+      "shared_two_gas_clock": true,
+      "held_label_mutation_independent_reconstruction": true
+    }
+  ],
+  "status": "PASS",
+  "seconds": 50.105943900001876,
+  "timestamp_utc": "2026-11-26T12:01:32.694820+00:00",
+  "source_hashes": {
+    "clock_hgb.py": "efe905dcfd35ec49d101e95f2091815d610ca3943e470df6c6b78d373f6a8b99",
+    "minimal_clock_hgb.py": "f089e4107e1b91cfc238b223624c6b3225659dab0a40cf9449ca39084fb7c006"
+  },
+  "scope": "Smallest real-slice D implementation review; no complete24grid HGB timing pilot or full ten-heat performance/physical-delay acceptance.",
+  "qa_revision_note": "The v1 extended analytic oracle used a200s synthetic axis for a230s delay (q2,tau30,k400), leaving no valid source history and causing max(empty). V2 extends the synthetic axis to400s. The all-NaN response was correct; no author source changed. Partial v1 evidence is preserved."
+}

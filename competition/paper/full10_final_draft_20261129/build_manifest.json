@@ -1,0 +1,169 @@
+{
+  "status": "COMPLETE_LOCAL_FINAL_REVISION",
+  "created_utc": "2026-11-29T06:39:22.904158+00:00",
+  "timing": {
+    "started_utc": "2026-11-29T01:34:36+00:00",
+    "completed_utc": "2026-11-29T06:39:22.904158+00:00",
+    "elapsed_seconds": 18286.904158,
+    "requested_seconds": 18000,
+    "timezone": "Asia/Shanghai",
+    "five_hour_requirement_met": true
+  },
+  "base_unchanged": [
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/Bapmcm26308942.docx",
+      "sha256": "a95bff48da8994d8174bed6167a68adfeea37153d61e59d35543cf656519fd78"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/Bapmcm26308942.pdf",
+      "sha256": "6f1da4c47b60d5673b3e0116120322ae6eb5c1409f448ef544b4efb03840bc01"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/src/paper_content.py",
+      "sha256": "285f1c0aaeb00fd2004f21335a288b1da1c4d7c2f6c711913c4b2f6f9cc5aaa3"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/src/document_builder.py",
+      "sha256": "e3acb6b4676d4acd2e4158f7422043ed234948eb5219e13cee9db7a359b5c2c4"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "competition/paper/full10_final_draft_20261129/Bapmcm26308942.docx",
+      "sha256": "1f41e06f567d5ec90ba847b6f76bce4b7144e175d08ffabe6766770114e08bb4",
+      "bytes": 9593323
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/Bapmcm26308942.pdf",
+      "sha256": "312074043fbf90fe31bff2824cea986de676eaf47112f967331c6151333ea5c0",
+      "bytes": 13281163
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/最终版修改说明.md",
+      "sha256": "b0860bab57d016ce2c4b4dacce7d20ffe2ad14137cef66e0166c2ad6a25f82aa",
+      "bytes": 4548
+    }
+  ],
+  "quality": {
+    "pages": 286,
+    "non_appendix_pages": 25,
+    "appendix_start_page": 26,
+    "numbered_equations": 19,
+    "native_math_count": 48,
+    "scientific_tables": 15,
+    "source_file_count": 74,
+    "minimum_embedded_figure_dpi": 400.13875626317787
+  },
+  "figures": {
+    "embedded": 22,
+    "candidates": 25,
+    "matlab_pdf_forms": 17,
+    "matlab_pngs": 5
+  },
+  "scientific_source_lines": 9400,
+  "gates": {
+    "W1": {
+      "status": "PASS",
+      "path": "qa/W1.json",
+      "sha256": "2c076f97e152c6dd67207534fe4a2dc3864fe65c2450893c23668fcc1c44e2c2"
+    },
+    "P1": {
+      "status": "PASS",
+      "path": "qa/P1.json",
+      "sha256": "211d6d0860feb4c4812d627cdf02f03ec0de439727bdfeafb1206928e7ec784e"
+    },
+    "P2": {
+      "status": "PASS",
+      "path": "qa/P2.json",
+      "sha256": "6dd1c17debccbd0730f8e7da8161f386438932b83a76100dd22d93e39603e2fa"
+    },
+    "W2": {
+      "status": "PASS",
+      "path": "qa/W2.json",
+      "sha256": "b5db6a67a9dca8ea68509527673611c4da237c587174a4ec2277e661e88dc3ae"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\paper_content.py",
+        "--name",
+        "Bapmcm26308942.docx"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\update_word_fields.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\anonymize_docx.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\export_docx_high_quality.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942_word_export.pdf"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\embed_matlab_figures.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942_word_export.pdf",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.pdf",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942_structure.json"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\src\\validate_manuscript.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.pdf"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\office\\validate.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\Bapmcm26308942.docx"
+      ],
+      "returncode": 0
+    }
+  ],
+  "limits": [
+    "Ten repeatedly studied developmental heats; no new independent test heat.",
+    "Source raster components and auxiliary SVG glyph outlines are individually reported; no blanket all-vector or Nature acceptance claim.",
+    "Conservative count includes all non-appendix pages. Official page-count details and current platform requirements require final user reconciliation.",
+    "AI disclosure and signatures are prepared by the user. No upload or submission confirmation performed."
+  ]
+}

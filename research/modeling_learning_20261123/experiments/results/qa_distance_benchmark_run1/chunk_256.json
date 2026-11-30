@@ -1,0 +1,42 @@
+{
+  "method": "chunk_256",
+  "status": "equivalent_on_saved_input",
+  "seconds_all": [
+    0.04969129999517463,
+    0.0475838999991538,
+    0.051371699999435805,
+    0.047759499997482635,
+    0.04887779999990016,
+    0.04668150000361493,
+    0.04094049999548588
+  ],
+  "seconds_min": 0.04094049999548588,
+  "seconds_median": 0.047759499997482635,
+  "timeit_gc": "disabled by timeit; same setup for every method",
+  "traced_peak_increment_bytes": 1987080,
+  "memory_scope": "tracemalloc-tracked allocations for one extra call; not guaranteed total native memory",
+  "worker_memory_info": {
+    "rss": 39362560,
+    "vms": 666554368,
+    "num_page_faults": 264169,
+    "peak_wset": 40951808,
+    "wset": 39362560,
+    "peak_paged_pool": 217168,
+    "paged_pool": 217168,
+    "peak_nonpaged_pool": 21064,
+    "nonpaged_pool": 20936,
+    "pagefile": 666554368,
+    "peak_pagefile": 668045312,
+    "private": 666554368
+  },
+  "worker_memory_scope": "absolute process memory, includes imports, input, warmup and checks",
+  "largest_delta_array_bytes": 737280,
+  "input_sha256": "f2a8f97c3b0b3fe201a53c390b60092e58095aa7a3cb0c2a04da50b9fb8cf04d",
+  "max_abs_distance_difference": 0.0,
+  "indices_equal": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "psutil": "7.2.2"
+  }
+}

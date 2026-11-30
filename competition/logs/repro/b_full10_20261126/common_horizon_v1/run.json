@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "seconds": 106.6211349999976,
+  "warnings": [],
+  "source_run": "causal_coarse_v1",
+  "code_sha256": "1aca5244f1f062e249914a754e9b86f10ce17f1fb23342f1269409d64c3a3a8d",
+  "support": "All models/H use identical receiver targets v>=60s",
+  "interpretation": "Forecast error curve, not independent physical-delay identification",
+  "execution_code_snapshot": "competition/logs/repro/b_full10_20261126/snapshots/full10_execution_v1/refinement_prediction.py",
+  "scope_correction": "Heat-count description only; no fit, prediction or score changed."
+}

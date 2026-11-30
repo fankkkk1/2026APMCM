@@ -1,0 +1,174 @@
+{
+  "status": "STATIC_ENTRYPOINT_AUDIT",
+  "entries": [
+    {
+      "path": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+      "execution_kind": "FIXED_WRITER",
+      "explanation": "main fixes HERE/results and writes CSV/JSON/joblib names; no run/output argument or overwrite rejection.",
+      "functions": [
+        {
+          "name": "prepare",
+          "line": 32
+        },
+        {
+          "name": "source_curve",
+          "line": 43
+        },
+        {
+          "name": "reference",
+          "line": 56
+        },
+        {
+          "name": "fit_trees",
+          "line": 72
+        },
+        {
+          "name": "tree_predict",
+          "line": 84
+        },
+        {
+          "name": "rmse",
+          "line": 88
+        },
+        {
+          "name": "select_reference",
+          "line": 92
+        },
+        {
+          "name": "evaluate",
+          "line": 116
+        },
+        {
+          "name": "score",
+          "line": 146
+        },
+        {
+          "name": "fit_final",
+          "line": 165
+        },
+        {
+          "name": "predict_heat",
+          "line": 174
+        },
+        {
+          "name": "predict_spectrum_only",
+          "line": 181
+        },
+        {
+          "name": "main",
+          "line": 186
+        }
+      ]
+    },
+    {
+      "path": "competition/paper/full10_third_draft_20261128/src/q1_boundary_resolution.py",
+      "sha256": "dd275056da12a21860d160e43e1e18f116dd0b052fd6e21592f7457affcf2ed3",
+      "execution_kind": "FIXED_WRITER",
+      "explanation": "main and natural/injections write fixed results and figure_inputs; no output argument.",
+      "functions": [
+        {
+          "name": "propose",
+          "line": 95
+        },
+        {
+          "name": "natural",
+          "line": 120
+        },
+        {
+          "name": "injections",
+          "line": 166
+        },
+        {
+          "name": "main",
+          "line": 222
+        }
+      ]
+    },
+    {
+      "path": "competition/paper/full10_third_draft_20261128/src/prepare_paper_data.py",
+      "sha256": "ba595f61433b8a56e2b2527ecf442af7d69cb258fe85ba5f949901b7f9bafcf2",
+      "execution_kind": "FIXED_WRITER",
+      "explanation": "default preparation rewrites fixed figure_inputs. The minimal flag changes support, not overwrite protection.",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 23
+        },
+        {
+          "name": "save",
+          "line": 27
+        },
+        {
+          "name": "main",
+          "line": 30
+        }
+      ]
+    },
+    {
+      "path": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+      "sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+      "execution_kind": "CHECK_OR_FIXED_WRITER",
+      "explanation": "--check only reads/hashes; default main rewrites fixed display inputs.",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 22
+        },
+        {
+          "name": "check",
+          "line": 26
+        },
+        {
+          "name": "main",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "path": "competition/research/b_integrated_20261126/src/reproduce_integration.py",
+      "sha256": "d4202083df3cc84ffc0fb5649c92b8b9acbc989451043900f0f3f846388af8bf",
+      "execution_kind": "NAMED_RUN_ENTRY",
+      "explanation": "--name passes new run identifiers to begin-guarded integration and summary routines.",
+      "functions": []
+    },
+    {
+      "path": "competition/src/b/full10/oxygen_replay.py",
+      "sha256": "52954e8dfff4851256dd2be3f910cf3c6958ad377d0707f07666a036dbc1dd31",
+      "execution_kind": "GUARDED_ALL_ENTRY",
+      "explanation": "all first mkdir(exist_ok=False); requires earlier selected parameters. smoke does not emit the complete curves.",
+      "functions": [
+        {
+          "name": "run",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "competition/src/b/audit_inputs.py",
+      "sha256": "5a3c68ed256c37359a05da4d546c58c22d76fe7bcb762bf7c6d2df832756f4b4",
+      "execution_kind": "FIXED_DERIVED_DATA_WRITER",
+      "explanation": "read-only Excel inputs, but fixed derived NPZ/index outputs are rewritten. Do not confuse workbook read-only with all-output safety.",
+      "functions": [
+        {
+          "name": "sha256",
+          "line": 25
+        },
+        {
+          "name": "run_lengths",
+          "line": 29
+        },
+        {
+          "name": "describe",
+          "line": 34
+        },
+        {
+          "name": "main",
+          "line": 43
+        }
+      ]
+    }
+  ],
+  "executed_writers": false,
+  "recommendation": "Use a separate staged project root for fixed writers until explicit output-root/guard support is authorized. Merely inventing --output for these files will not work. Preserve the frozen release and its input/source hashes."
+}

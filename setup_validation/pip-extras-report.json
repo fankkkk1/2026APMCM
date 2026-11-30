@@ -1,0 +1,988 @@
+{
+  "version": "1",
+  "pip_version": "26.3",
+  "install": [
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/10/d9/1d2e123d88c388956c3ffd09de804043f3ec77a84e425e6b620d0c3f080b/salib-1.6.0-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "4bb4f03651543fd883c849e73595bca1e8b5e5e0b6562f6902262ef9bde615df"
+          },
+          "hash": "sha256=4bb4f03651543fd883c849e73595bca1e8b5e5e0b6562f6902262ef9bde615df"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "SALib",
+        "version": "1.6.0",
+        "summary": "Tools for global sensitivity analysis. Contains Sobol', Morris, FAST, DGSM, PAWN, HDMR, Moment Independent and fractional factorial methods",
+        "description": ".. image:: https://raw.githubusercontent.com/SALib/SALib/main/docs/assets/logo.png\n    :width: 232px\n    :align: center\n\n\nSensitivity Analysis Library (SALib)\n====================================\n\nPython implementations of commonly used sensitivity analysis methods.\nUseful in systems modeling to calculate the effects of model inputs or\nexogenous factors on outputs of interest.\n\n**Documentation:** `ReadTheDocs <http://salib.readthedocs.org>`__\n\n**Requirements:** `NumPy <http://www.numpy.org/>`__,\n`SciPy <http://www.scipy.org/>`__,\n`matplotlib <http://matplotlib.org/>`__,\n`pandas <http://https://pandas.pydata.org/>`__,\nPython 3 (from SALib v1.2 onwards SALib does not officially support Python 2)\n\n**Installation:** ``pip install SALib`` or ``pip install .`` or ``conda install SALib``\n\n**Build Status:** |Build Status| **Test Coverage:** |Coverage Status|\n\nIncluded methods\n----------------\n\n* Sobol Sensitivity Analysis (`Sobol 2001 <http://www.sciencedirect.com/science/article/pii/S0378475400002706>`__,\n  `Saltelli 2002 <http://www.sciencedirect.com/science/article/pii/S0010465502002801>`__,\n  `Saltelli et al. 2010 <http://www.sciencedirect.com/science/article/pii/S0010465509003087>`__)\n\n* Method of Morris, including groups and optimal trajectories (`Morris\n  1991 <http://www.tandfonline.com/doi/abs/10.1080/00401706.1991.10484804>`__,\n  `Ruano et al. 2012 <https://doi.org/10.1016/j.envsoft.2012.03.008>`__)\n\n* Radial OAT (`Campolongo et al. 2007 <https://doi.org/10.1016/j.envsoft.2006.10.004>`__,\n  `Campolongo et al. 2011 <https://doi.org/10.1016/j.cpc.2010.12.039>`__)\n\n* extended Fourier Amplitude Sensitivity Test (eFAST) (`Cukier et al. 1973 <http://scitation.aip.org/content/aip/journal/jcp/59/8/10.1063/1.1680571>`__,\n  `Saltelli et al. 1999 <http://amstat.tandfonline.com/doi/abs/10.1080/00401706.1999.10485594>`__, `Pujol (2006) in Iooss et al., (2021) <http://scitation.aip.org/content/aip/journal/jcp/59/8/10.1063/1.1680571>`__)\n\n* Random Balance Designs - Fourier Amplitude Sensitivity Test (RBD-FAST) (`Tarantola et al. 2006 <https://hal.archives-ouvertes.fr/hal-01065897/file/Tarantola06RESS_HAL.pdf>`__,\n  `Plischke 2010 <https://doi.org/10.1016/j.ress.2009.11.005>`__,\n  `Tissot et al. 2012 <https://doi.org/10.1016/j.ress.2012.06.010>`__)\n\n* Delta\n  Moment-Independent Measure (`Borgonovo 2007 <http://www.sciencedirect.com/science/article/pii/S0951832006000883>`__,\n  `Plischke et al. 2013 <http://www.sciencedirect.com/science/article/pii/S0377221712008995>`__)\n\n* Derivative-based Global Sensitivity Measure (DGSM) (`Sobol and\n  Kucherenko 2009 <http://www.sciencedirect.com/science/article/pii/S0378475409000354>`__)\n\n* Shapley Effects (`Goda 2021 <https://doi.org/10.1016/j.ress.2021.107702>`__)\n\n* Fractional Factorial Sensitivity Analysis\n  (`Saltelli et al. 2008 <http://www.wiley.com/WileyCDA/WileyTitle/productCd-0470059974.html>`__)\n\n* High-Dimensional Model Representation (HDMR)\n  (`Rabitz et al. 1999 <https://doi.org/10.1016/S0010-4655(98)00152-0>`__, `Li et al. 2010 <https://doi.org/10.1021/jp9096919>`__)\n\n* PAWN (`Pianosi and Wagener 2018 <https://dx.doi.org/10.1016/j.envsoft.2018.07.019>`__, `Pianosi and Wagener 2015 <https://doi.org/10.1016/j.envsoft.2015.01.004>`__)\n\n* Regional Sensitivity Analysis (based on `Hornberger and Spear, 1981 <https://www.osti.gov/biblio/6396608-approach-preliminary-analysis-environmental-systems>`__, `Saltelli et al. 2008 <https://dx.doi.org/10.1002/9780470725184>`__, `Pianosi et al., 2016 <https://dx.doi.org/10.1016/j.envsoft.2016.02.008>`__)\n\n\n**Contributing:** see `here <CONTRIBUTING.md>`__\n\nQuick Start\n-----------\n\nProcedural approach\n~~~~~~~~~~~~~~~~~~~\n\n.. code:: python\n\n    from SALib.sample import saltelli\n    from SALib.analyze import sobol\n    from SALib.test_functions import Ishigami\n    import numpy as np\n\n    problem = {\n      'num_vars': 3,\n      'names': ['x1', 'x2', 'x3'],\n      'bounds': [[-np.pi, np.pi]]*3\n    }\n\n    # Generate samples\n    param_values = saltelli.sample(problem, 1024)\n\n    # Run model (example)\n    Y = Ishigami.evaluate(param_values)\n\n    # Perform analysis\n    Si = sobol.analyze(problem, Y, print_to_console=True)\n    # Returns a dictionary with keys 'S1', 'S1_conf', 'ST', and 'ST_conf'\n    # (first and total-order indices with bootstrap confidence intervals)\n\nIt's also possible to specify the parameter bounds in a file with 3\ncolumns:\n\n::\n\n    # name lower_bound upper_bound\n    P1 0.0 1.0\n    P2 0.0 5.0\n    ...etc.\n\nThen the ``problem`` dictionary above can be created from the\n``read_param_file`` function:\n\n.. code:: python\n\n    from SALib.util import read_param_file\n    problem = read_param_file('/path/to/file.txt')\n    # ... same as above\n\nLots of other options are included for parameter files, as well as a\ncommand-line interface. See the `advanced\nsection in the documentation <https://salib.readthedocs.io/en/latest/advanced.html>`__.\n\n\nMethod chaining approach\n~~~~~~~~~~~~~~~~~~~~~~~~\n\nChaining calls is supported from SALib v1.4\n\n.. code:: python\n\n    from SALib import ProblemSpec\n    from SALib.test_functions import Ishigami\n\n    import numpy as np\n\n\n    # By convention, we assign to \"sp\" (for \"SALib Problem\")\n    sp = ProblemSpec({\n      'names': ['x1', 'x2', 'x3'],   # Name of each parameter\n      'bounds': [[-np.pi, np.pi]]*3,  # bounds of each parameter\n      'outputs': ['Y']               # name of outputs in expected order\n    })\n\n    (sp.sample_saltelli(1024, calc_second_order=True)\n       .evaluate(Ishigami.evaluate)\n       .analyze_sobol(print_to_console=True))\n\n    print(sp)\n\n    # Samples, model results and analyses can be extracted:\n    print(sp.samples)\n    print(sp.results)\n    print(sp.analysis)\n\n    # Basic plotting functionality is also provided\n    sp.plot()\n\n\nThe above is equivalent to the procedural approach shown previously.\n\nAlso check out the `FAQ <https://github.com/SALib/SALib/tree/main/FAQ.md>`__ and\n`examples <https://github.com/SALib/SALib/tree/main/examples>`__ for a\nfull description of options for each method.\n\n\nHow to cite SALib\n-----------------\n\nIf you would like to use our software, please cite it using the following:\n\n    Iwanaga, T., Usher, W., & Herman, J. (2022).\n    Toward SALib 2.0: Advancing the accessibility and interpretability of global sensitivity analyses.\n    Socio-Environmental Systems Modelling, 4, 18155.\n    doi:10.18174/sesmo.18155\n\n    Herman, J. and Usher, W. (2017) SALib: An open-source Python library for\n    sensitivity analysis. Journal of Open Source Software, 2(9).\n    doi:10.21105/joss.00097\n\n|paper status|\n\nIf you use BibTeX, cite using the following entries::\n\n    @article{Iwanaga2022,\n      title = {Toward {SALib} 2.0: {Advancing} the accessibility and interpretability of global sensitivity analyses},\n      volume = {4},\n      url = {https://sesmo.org/article/view/18155},\n      doi = {10.18174/sesmo.18155},\n      journal = {Socio-Environmental Systems Modelling},\n      author = {Iwanaga, Takuya and Usher, William and Herman, Jonathan},\n      month = may,\n      year = {2022},\n      pages = {18155},\n    }\n\n    @article{Herman2017,\n      doi = {10.21105/joss.00097},\n      url = {https://doi.org/10.21105/joss.00097},\n      year  = {2017},\n      month = {jan},\n      publisher = {The Open Journal},\n      volume = {2},\n      number = {9},\n      author = {Jon Herman and Will Usher},\n      title = {{SALib}: An open-source Python library for Sensitivity Analysis},\n      journal = {The Journal of Open Source Software}\n    }\n\n\nProjects that use SALib\n-----------------------\n\nMany projects now use the Global Sensitivity Analysis features provided by\nSALib. Here is a selection:\n\nSoftware\n~~~~~~~~\n\n* `The City Energy Analyst <https://github.com/architecture-building-systems/CEAforArcGIS>`_\n* `pynoddy <https://github.com/flohorovicic/pynoddy>`_\n* `savvy <https://github.com/houghb/savvy>`_\n* `rhodium <https://github.com/Project-Platypus/Rhodium>`_\n* `pySur <https://github.com/MastenSpace/pysur>`_\n* `EMA workbench <https://github.com/quaquel/EMAworkbench>`_\n* `Brain/Circulation Model Developer <https://github.com/bcmd/BCMD>`_\n* `DAE Tools <http://daetools.com/>`_\n* `agentpy <https://github.com/JoelForamitti/agentpy>`_\n* `uncertainpy <https://github.com/simetenn/uncertainpy>`_\n* `CLIMADA <https://github.com/CLIMADA-project/climada_python>`_\n\nBlogs\n~~~~~\n\n* `Sensitivity Analysis in Python <http://www.perrygeo.com/sensitivity-analysis-in-python.html>`_\n* `Sensitivity Analysis with SALib <http://keyboardscientist.weebly.com/blog/sensitivity-analysis-with-salib>`_\n* `Running Sobol using SALib <https://waterprogramming.wordpress.com/2013/08/05/running-sobol-sensitivity-analysis-using-salib/>`_\n* `Extensions of SALib for more complex sensitivity analyses <https://waterprogramming.wordpress.com/2014/02/11/extensions-of-salib-for-more-complex-sensitivity-analyses/>`_\n\nVideos\n~~~~~~\n\n* `PyData Presentation on SALib <https://youtu.be/gkR_lz5OptU>`_\n\nIf you would like to be added to this list, please submit a pull request,\nor create an issue.\n\nMany thanks for using SALib.\n\n\nHow to contribute\n-----------------\n\nSee `here <CONTRIBUTING.md>`__ for how to contribute to SALib.\n\n\nLicense\n-------\n\nCopyright (C) 2012-2019 Jon Herman, Will Usher, and others. Versions v0.5 and\nlater are released under the `MIT license <LICENSE.md>`__.\n\n.. |Build Status| image:: https://travis-ci.com/SALib/SALib.svg?branch=master\n   :target: https://travis-ci.com/SALib/SALib\n.. |Coverage Status| image:: https://img.shields.io/coveralls/SALib/SALib.svg\n   :target: https://coveralls.io/r/SALib/SALib\n.. |Code Issues| image:: https://www.quantifiedcode.com/api/v1/project/ed62e70f899e4ec8af4ea6b2212d4b30/badge.svg\n   :target: https://www.quantifiedcode.com/app/project/ed62e70f899e4ec8af4ea6b2212d4b30\n.. |paper status| image:: http://joss.theoj.org/papers/431262803744581c1d4b6a95892d3343/status.svg\n   :target: http://joss.theoj.org/papers/431262803744581c1d4b6a95892d3343\n",
+        "description_content_type": "text/x-rst",
+        "author": "Jon Herman, Will Usher, Takuya Iwanaga",
+        "maintainer": "SALib contributors",
+        "license_expression": "MIT",
+        "license_file": [
+          "AUTHORS.rst",
+          "LICENSE.md"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: End Users/Desktop",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.14"
+        ],
+        "requires_dist": [
+          "matplotlib>=3.5",
+          "multiprocess",
+          "numpy>=2.0",
+          "pandas>=2.0",
+          "scipy>=1.9.3",
+          "hatch; extra == 'dev'",
+          "ipython; extra == 'dev'",
+          "myst-parser; extra == 'dev'",
+          "numpydoc; extra == 'dev'",
+          "pathos>=0.3.2; extra == 'dev'",
+          "pre-commit>=4.3.0; extra == 'dev'",
+          "pydata-sphinx-theme>=0.15.2; extra == 'dev'",
+          "pytest; extra == 'dev'",
+          "pytest-cov; extra == 'dev'",
+          "sphinx; extra == 'dev'",
+          "pathos>=0.3.2; extra == 'distributed'",
+          "myst-parser; extra == 'doc'",
+          "numpydoc; extra == 'doc'",
+          "pydata-sphinx-theme>=0.15.2; extra == 'doc'",
+          "sphinx; extra == 'doc'",
+          "pathos>=0.3.2; extra == 'test'",
+          "pytest; extra == 'test'",
+          "pytest-cov; extra == 'test'"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Documentation, https://salib.readthedocs.io",
+          "Source code, https://github.com/SALib/SALib"
+        ],
+        "provides_extra": [
+          "dev",
+          "distributed",
+          "doc",
+          "test"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/9d/06/da70811f95c4a3bada55e7b20c957548a4d9bc21150916f0c024286d67c7/scikit_fuzzy-0.5.0-py2.py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "e456c365146bc5c58d9f593f4127ac783112e2daf89f87b12c6ef3c38e4087dd"
+          },
+          "hash": "sha256=e456c365146bc5c58d9f593f4127ac783112e2daf89f87b12c6ef3c38e4087dd"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "scikit-fuzzy",
+        "version": "0.5.0",
+        "summary": "Fuzzy logic toolkit for SciPy",
+        "description": "scikit-fuzzy\n============\n\n`scikit-fuzzy` is a fuzzy logic toolkit for SciPy.\n\nThe goals of scikit-fuzzy are:\n* To provide the community with a robust toolkit of independently developed and\n  implemented fuzzy logic algorithms\n* To increase the attractiveness of scientific Python as a valid alternative to\n  closed-source options.\n\nPlease cite [![DOI](https://zenodo.org/badge/8872608.svg)](https://zenodo.org/badge/latestdoi/8872608)\nif you find scikit-fuzzy useful.  A formal paper describing this package is in\npreparation.\n\nSource\n------\n\nhttps://github.com/scikit-fuzzy/scikit-fuzzy\n\nDocumentation\n-------------\n\nThe documentation of the library can be found here: https://scikit-fuzzy.github.io/scikit-fuzzy/\n\nOnline Discussion & Mailing List\n--------------------------------\n\nPlease join the discussion in our public chat room on Gitter.im\n[![Gitter](https://badges.gitter.im/JoinChat.svg)](https://gitter.im/scikit-fuzzy/scikit-fuzzy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)\n\nor view/post on the Google Groups mailing list\nhttp://groups.google.com/group/scikit-fuzzy\n\nInstallation\n------------\n\nScikit-Fuzzy depends on\n  \n  * Matplotlib >= 3.1\n  * NumPy >= 1.6\n  * SciPy >= 0.9\n  * NetworkX >= 1.9\n\nand is available on PyPi! The latest stable release can always be obtained\nand installed simply by running\n\n    $ pip install -U scikit-fuzzy\n\nwhich will also work to upgrade existing installations to the latest release.\n\n\nIf you prefer to install from source or develop this package, you can fork and\nclone this repository then install SciKit-Fuzzy by running\n\n\t$ pip install -e .\n\nor develop locally by running\n\n\t$ pip install -e \".[develop]\"\n\nIf you prefer, you can use SciKit-Fuzzy without installing by simply exporting\nthis path to your PYTHONPATH variable.\n\nLicense\n-------\n\nPlease read LICENSE.txt in this directory.\n\nIEEE Rounding for Matlab users\n------------------------------\n\nIt should be noted that Matlab rounds incorrectly. The IEEE standard (which is\nhow this package behaves) requires rounding to the nearest EVEN number if\nexactly between, e.g. 1.5 --> 2; 2.5 --> 2; 3.5 --> 4; 4.5 --> 4, etc. This\nminimizes systematic rounding error. Thus, if re-implementing algorithms from\nMatlab code, slight inconsistencies in rounded results are expected. These are\nnot bugs, and will not be fixed.\n",
+        "description_content_type": "text/markdown",
+        "license_file": [
+          "LICENSE.txt"
+        ],
+        "project_url": [
+          "Download, https://github.com/scikit-fuzzy/scikit-fuzzy",
+          "Homepage, https://pypi.python.org/pypi/scikit-fuzzy"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/f4/75/80e26eac6d870be5efea229827c18f9de28f9be626cbc25980bb54ae83a9/pymcdm-1.4.0-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "2ace9466e796f13cbabd673d9f971f40903fdc677a19f72e3a23ca4ee67433c3"
+          },
+          "hash": "sha256=2ace9466e796f13cbabd673d9f971f40903fdc677a19f72e3a23ca4ee67433c3"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pymcdm",
+        "version": "1.4.0",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Python library for Multi-Criteria Decision-Making",
+        "description": "[![github](https://img.shields.io/badge/github-repo-000.svg?logo=github&labelColor=gray&color=blue)](https://github.com/kotbaton/pymcdm)\n[![Version](https://img.shields.io/pypi/v/pymcdm)](https://pypi.org/project/pymcdm/)\n[![ReadTheDocs](https://img.shields.io/readthedocs/pymcdm)](https://pymcdm.readthedocs.io/en/latest/)\n[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)\n[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.softx.2023.101368-000.svg?color=blue)](https://doi.org/10.1016/j.softx.2023.101368)\n\n**Important:** Development process was moved from [GitLab](https://gitlab.com/shekhand/mcda) to [Github](https://github.com/kotbaton/pymcdm).\n\n# PyMCDM\n\nPython 3 library for solving multi-criteria decision-making (MCDM) problems.\n\nDocumentation is avaliable on [readthedocs](https://pymcdm.readthedocs.io/en/master/).\n\n___\n\n# Installation\n\nYou can download and install `pymcdm` library using pip:\n\n```Bash\npip install pymcdm\n```\n\nYou can run all tests with following command from the root of the project:\n\n```Bash\npython -m unittest -v\n```\n\n___\n\n# Citing pymcdm\n\nIf usage of the pymcdm library lead to a scientific publication, please \nacknowledge this fact by citing \"[_Kizielewicz, B., Shekhovtsov, A., \n& Sałabun, W. (2023). pymcdm—The universal library for solving multi-criteria \ndecision-making problems. SoftwareX, 22, 101368._](https://doi.org/10.1016/j.softx.2023.101368)\"\n\nOr using BibTex:\n```bibtex\n@article{kizielewicz2023pymcdm,\n  title={pymcdm—The universal library for solving multi-criteria decision-making problems},\n  author={Kizielewicz, Bart{\\l}omiej and Shekhovtsov, Andrii and Sa{\\l}abun, Wojciech},\n  journal={SoftwareX},\n  volume={22},\n  pages={101368},\n  year={2023},\n  publisher={Elsevier}\n}\n```\n\nDOI: [https://doi.org/10.1016/j.softx.2023.101368](https://doi.org/10.1016/j.softx.2023.101368)\n\n___\n\n# Available methods\n\nThe library contains:\n\n* MCDA methods:\n\n| Acronym            \t  | Method Name                                                                                          |               Reference                |\n|:----------------------|------------------------------------------------------------------------------------------------------|:--------------------------------------:|\n| TOPSIS             \t  | Technique for the Order of Prioritisation by Similarity to Ideal Solution                            |               [[1]](#c1)               |\n| VIKOR              \t  | VIseKriterijumska Optimizacija I Kompromisno Resenje                                                 |               [[2]](#c2)               |\n| COPRAS             \t  | COmplex PRoportional ASsessment                                                                      |               [[3]](#c3)               |\n| PROMETHEE I & II   \t  | Preference Ranking Organization METHod for Enrichment of Evaluations I & II                          |               [[4]](#c4)               |\n| COMET              \t  | Characteristic Objects Method                                                                        |               [[5]](#c5)               |\n| SPOTIS             \t  | Stable Preference Ordering Towards Ideal Solution                                                    |               [[6]](#c6)               |\n| ARAS               \t  | Additive Ratio ASsessment                                                                            |         [[7]](#c7),[[8]](#c8)          |\n| COCOSO             \t  | COmbined COmpromise SOlution                                                                         |               [[9]](#c9)               |\n| CODAS              \t  | COmbinative Distance-based ASsessment                                                                |              [[10]](#c10)              |\n| EDAS               \t  | Evaluation based on Distance from Average Solution                                                   |       [[11]](#c11),[[12]](#c12)        |\n| MABAC              \t  | Multi-Attributive Border Approximation area Comparison                                               |              [[13]](#c13)              |\n| MAIRCA             \t  | MultiAttributive Ideal-Real Comparative Analysis                                                     | [[14]](#c14),[[15]](#c15),[[16]](#c16) |\n| MARCOS             \t  | Measurement Alternatives and Ranking according to COmpromise Solution                                |       [[17]](#c17),[[18]](#c18)        |\n| OCRA               \t  | Operational Competitiveness Ratings                                                                  |       [[19]](#c19),[[20]](#c20)        |\n| MOORA              \t  | Multi-Objective Optimization Method by Ratio Analysis                                                |       [[21]](#c21),[[22]](#c22)        |\n| RIM                \t  | Reference Ideal Method                                                                               |              [[48]](#c48)              |\n| ERVD               \t  | Election Based on relative Value Distances                                                           |              [[49]](#c49)              |\n| PROBID                | Preference Ranking On the Basis of Ideal-average Distance                                            |              [[50]](#c50)              |\n| WSM                   | Weighted Sum Model                                                                                   |              [[51]](#c51)              |\n| WPM                   | Weighted Product Model                                                                               |              [[52]](#c52)              |\n| WASPAS                | Weighted Aggregated Sum Product ASSessment                                                           |              [[53]](#c53)              |\n| RAM                \t  | Root Assesment Method                                                                                |              [[62]](#c62)              |\n| RAFSI                 | Ranking of Alternatives through Functional mapping of criterion sub-intervals into a Single Interval |              [[69]](#c69)              |\n| LoPM                \t | Limits on Property Method                                                                            |              [[67]](#c67)              |\n| LMAW                  | Logarithmic Methodology of Additive Weights                                                          |              [[70]](#c70)               | \n| AROMAN                | Alternative Ranking Order Method Accounting for Two-Step Normalization)                              |              [[72]](#c72)               | \n\n* MCDA Methods' extensions and variations:\n\n| Acronym       \t|    Reference         \t    |\n|:-----------------|:-------------------------:|\n| Balanced SPOTIS\t|   [[68]](#c68)       \t    |\n\n* Weighting methods:\n\n| Acronym | Method Name                                               |                Reference                 |\n|:--------|:----------------------------------------------------------|:----------------------------------------:|\n| -       | Equal/Mean weights                                        |               [[23]](#c23)               |\n| -       | Entropy weights                                           | [[23]](#c23), [[24]](#c24), [[25]](#c25) |\n| STD     | Standard Deviation weights                                |        [[23]](#c23), [[26]](#c26)        |\n| MEREC   | MEthod based on the Removal Effects of Criteria           |               [[27]](#c27)               |\n| CRITIC  | CRiteria Importance Through Intercriteria Correlation     |        [[28]](#c28), [[29]](#c29)        |\n| CILOS   | Criterion Impact LOS                                      |               [[30]](#c30)               |\n| IDOCRIW | Integrated Determination of Objective CRIteria Weight     |               [[30]](#c30)               |\n| LOPCOW  | LOgarithmic Percentage Change-driven Objective Weighting  |               [[71]](#c71)               |\n| -       | Angular/Angle weights                                     |               [[31]](#c31)               |\n| -       | Gini Coeficient weights                                   |               [[32]](#c32)               |\n| -       | Statistical variance weights                              |               [[33]](#c33)               |\n| AHP     | Analytic Hierarchy Process                                |               [[65]](#c65)               |\n| RANCOM  | RANking COMparison                                        |               [[66]](#c66)               |\n\n* Normalization methods:\n\n| Method Name                          \t |     Reference         \t     |\n|:---------------------------------------|:---------------------------:|\n| Weitendorf’s Linear Normalization    \t |    [[34]](#c34)        \t    |\n| Maximum - Linear Normalization       \t |    [[35]](#c35)        \t    |\n| Sum-Based Linear Normalization       \t |    [[36]](#c36)        \t    |\n| Vector Normalization                 \t | [[36]](#c36),[[37]](#c37) \t |\n| Logarithmic Normalization            \t | [[36]](#c36),[[37]](#c37) \t |\n| Linear Normalization (Max-Min)       \t | [[34]](#c34),[[38]](#c38) \t |\n| Non-linear Normalization (Max-Min)   \t |    [[39]](#c39)        \t    |\n| Enhanced Accuracy Normalization      \t |    [[40]](#c40)        \t    |\n| Lai and Hwang Normalization            |        [[38]](#c38)         |\n| Zavadskas and Turskis Normalization    |        [[38]](#c38)         |\n\n* Correlation coefficients:\n\n| Coefficient name                                   \t |     Reference         \t     |\n|------------------------------------------------------|:---------------------------:|\n| Spearman's rank correlation coefficient            \t | [[41]](#c41),[[42]](#c42) \t |\n| Pearson correlation coefficient                    \t |    [[43]](#c43)       \t     |\n| Weighted Spearman’s rank correlation coefficient   \t |    [[44]](#c44)       \t     |\n| Rank Similarity Coefficient                        \t |    [[45]](#c45)       \t     |\n| Kendall rank correlation coefficient               \t |    [[46]](#c46)       \t     |\n| Goodman and Kruskal's gamma                        \t |    [[47]](#c47)       \t     |\n| Drastic Weighted Similarity (draWS)                  |    [[59]](#c59)       \t     |\n| Weights Similarity Coefficient (WSC)                 |    [[60]](#c60)       \t     |\n| Weights Similarity Coefficient 2 (WSC2)              |    [[60]](#c60)       \t     |\n\n* Distance metrics:\n\n| Metric Name                    \t |  Reference           |\n|-----------------------------------|:--------------------:|\n| Kemeny distance              \t |    [[73]](#73) \t    |\n| Frobenius distance              \t |    [[74]](#74) \t    |\n| draWS distance              \t     |    [[75]](#75) \t    |\n\n* Helpers\n\n| Helpers submodule    | Description                                                                                                      |\n|----------------------|------------------------------------------------------------------------------------------------------------------|\n| `rankdata`           | Create ranking vector from the preference vector. Smaller preference values has higher positions in the ranking. |\n| `rrankdata`          | Alias to the `rankdata` which reverse the sorting order.                                                         |\n| `correlation_matrix` | Create the correlation matrix for given coefficient from several the several rankings.                           |\n| `normalize_matrix`   | Normalize decision matrix column by column using given normalization and criteria types.                         |\n\n* COMET Tools\n\n| Class/Function       | Description                                                                                        |  Reference   |\n|----------------------|----------------------------------------------------------------------------------------------------|:------------:|\n| `MethodExpert`       | Class which allows to evaluate CO in COMET using any MCDA method.                                  | [[56]](#c56) |\n| `ManualExpert`       | Class which allows to evaluate CO in COMET manually by pairwise comparisons.                       | [[57]](#c57) |\n| `FunctionExpert`     | Class which allows to evaluate CO in COMET using any expert function.                              | [[58]](#c58) |\n| `CompromiseExpert`   | Class which allows to evaluate CO in COMET using compromise between several different methods.     | [[63]](#c63) |\n| `TriadSupportExpert` | Class which allows to evaluate CO in COMET manually but with triads support.                       | [[64]](#c64) |\n| `ESPExpert`          | Class which allows to identify MEJ using expert-defined Expected Solution Points.                  | [[61]](#c61) |\n| `triads_consistency` | Function to which evaluates consistency of the MEJ matrix.                                         | [[55]](#c55) |\n| `Submodel`           | Class mostly for internal use in StructuralCOMET class.                                            | [[54]](#c54) |\n| `StructuralCOMET`    | Class which allows to split a decision problem into submodels to be evaluated by the COMET method. | [[54]](#c54) |\n\n___\n# Usage example\n\nHere's a small example of how use this library to solve MCDM problem.\nFor more examples with explanation see [examples](https://gitlab.com/shekhand/mcda/-/blob/master/examples/examples.ipynb).\n\n```python\nimport numpy as np\nfrom pymcdm.methods import TOPSIS\nfrom pymcdm.helpers import rrankdata\n\n# Define decision matrix (3 criteria, 4 alternative)\nalts = np.array([\n    [4, 4, 0.2],\n    [1, 5, 0.5],\n    [3, 2, 0.3],\n    [4, 3, 0.5]\n])\n\n# Define criteria weights (should sum up to 1)\nweights = np.array([0.3, 0.5, 0.2])\n\n# Define criteria types (1 for profit, -1 for cost)\ntypes = np.array([1, -1, 1])\n\n# Create object of the method\n# Note, that default normalization method for TOPSIS is minmax\ntopsis = TOPSIS()\n\n# Determine preferences and ranking for alternatives\npref = topsis(alts, weights, types)\nranking = rrankdata(pref)\n\nfor r, p in zip(ranking, pref):\n    print(r, p)\n```\n\nAnd the output of this example (numbers are rounded):\n\n```bash\n3.0 0.469\n4.0 0.255\n1.0 0.765\n2.0 0.747\n```\n\nIf you want to inspect computation process in details, you can add the following code to the above example:\n\n```python\nresults = topsis(alts, weights, types, verbose=True)\nprint(results)\n```\n\nThis will produce output that contains formatted decision matrix, intermediate results, preference values and ranking.\n\n---\n# References\n\n<a name=\"c1\">[1]</a> Hwang, C. L., & Yoon, K. (1981). Methods for multiple attribute decision making. In Multiple attribute decision making (pp. 58-191). Springer, Berlin, Heidelberg.\n\n<a name=\"c2\">[2]</a> Duckstein, L., & Opricovic, S. (1980). Multiobjective optimization in river basin development. Water resources research, 16(1), 14-20.\n\n<a name=\"c3\">[3]</a> Zavadskas, E. K., Kaklauskas, A., Peldschus, F., & Turskis, Z. (2007). Multi-attribute assessment of road design solutions by using the COPRAS method. The Baltic Journal of Road and Bridge Engineering, 2(4), 195-203.\n\n<a name=\"c4\">[4]</a> Brans, J. P., Vincke, P., & Mareschal, B. (1986). How to select and how to rank projects: The PROMETHEE method. European journal of operational research, 24(2), 228-238.\n\n<a name=\"c5\">[5]</a> Sałabun, W., Karczmarczyk, A., Wątróbski, J., & Jankowski, J. (2018, November). Handling data uncertainty in decision making with COMET. In 2018 IEEE Symposium Series on Computational Intelligence (SSCI) (pp. 1478-1484). IEEE.\n\n<a name=\"c6\">[6]</a> Dezert, J., Tchamova, A., Han, D., & Tacnet, J. M. (2020, July). The spotis rank reversal free method for multi-criteria decision-making support. In 2020 IEEE 23rd International Conference on Information Fusion (FUSION) (pp. 1-8). IEEE.\n\n<a name=\"c7\">[7]</a> Zavadskas, E. K., & Turskis, Z. (2010). A new additive ratio assessment (ARAS) method in multicriteria decision‐making. Technological and economic development of economy, 16(2), 159-172.\n\n<a name=\"c8\">[8]</a> Stanujkic, D., Djordjevic, B., & Karabasevic, D. (2015). Selection of candidates in the process of recruitment and selection of personnel based on the SWARA and ARAS methods. Quaestus, (7), 53.\n\n<a name=\"c9\">[9]</a> Yazdani, M., Zarate, P., Zavadskas, E. K., & Turskis, Z. (2019). A Combined Compromise Solution (CoCoSo) method for multi-criteria decision-making problems. Management Decision.\n\n<a name=\"c10\">[10]</a> Badi, I., Shetwan, A. G., & Abdulshahed, A. M. (2017, September). Supplier selection using COmbinative Distance-based ASsessment (CODAS) method for multi-criteria decision-making. In Proceedings of The 1st International Conference on Management, Engineering and Environment (ICMNEE) (pp. 395-407).\n\n<a name=\"c11\">[11]</a> Keshavarz Ghorabaee, M., Zavadskas, E. K., Olfat, L., & Turskis, Z. (2015). Multi-criteria inventory classification using a new method of evaluation based on distance from average solution (EDAS). Informatica, 26(3), 435-451.\n\n<a name=\"c12\">[12]</a> Yazdani, M., Torkayesh, A. E., Santibanez-Gonzalez, E. D., & Otaghsara, S. K. (2020). Evaluation of renewable energy resources using integrated Shannon Entropy—EDAS model. Sustainable Operations and Computers, 1, 35-42.\n\n<a name=\"c13\">[13]</a> Pamučar, D., & Ćirović, G. (2015). The selection of transport and handling resources in logistics centers using Multi-Attributive Border Approximation area Comparison (MABAC). Expert systems with applications, 42(6), 3016-3028.\n\n<a name=\"c14\">[14]</a> Gigović, L., Pamučar, D., Bajić, Z., & Milićević, M. (2016). The combination of expert judgment and GIS-MAIRCA analysis for the selection of sites for ammunition depots. Sustainability, 8(4), 372.\n\n<a name=\"c15\">[15]</a> Pamucar, D. S., Pejcic Tarle, S., & Parezanovic, T. (2018). New hybrid multi-criteria decision-making DEMATELMAIRCA model: sustainable selection of a location for the development of multimodal logistics centre. Economic research-Ekonomska istraživanja, 31(1), 1641-1665.\n\n<a name=\"c16\">[16]</a> Aksoy, E. (2021). An Analysis on Turkey's Merger and Acquisition Activities: MAIRCA Method. Gümüşhane Üniversitesi Sosyal Bilimler Enstitüsü Elektronik Dergisi, 12(1), 1-11.\n\n<a name=\"c17\">[17]</a> Stević, Ž., Pamučar, D., Puška, A., & Chatterjee, P. (2020). Sustainable supplier selection in healthcare industries using a new MCDM method: Measurement of alternatives and ranking according to COmpromise solution (MARCOS). Computers & Industrial Engineering, 140, 106231.\n\n<a name=\"c18\">[18]</a> Ulutaş, A., Karabasevic, D., Popovic, G., Stanujkic, D., Nguyen, P. T., & Karaköy, Ç. (2020). Development of a novel integrated CCSD-ITARA-MARCOS decision-making approach for stackers selection in a logistics system. Mathematics, 8(10), 1672.\n\n<a name=\"c19\">[19]</a> Parkan, C. (1994). Operational competitiveness ratings of production units. Managerial and Decision Economics, 15(3), 201-221.\n\n<a name=\"c20\">[20]</a> Işık, A. T., & Adalı, E. A. (2016). A new integrated decision making approach based on SWARA and OCRA methods for the hotel selection problem. International Journal of Advanced Operations Management, 8(2), 140-151.\n\n<a name=\"c21\">[21]</a> Brauers, W. K. (2003). Optimization methods for a stakeholder society: a revolution in economic thinking by multi-objective optimization (Vol. 73). Springer Science & Business Media.\n\n<a name=\"c22\">[22]</a> Hussain, S. A. I., & Mandal, U. K. (2016). Entropy based MCDM approach for Selection of material. In National Level Conference on Engineering Problems and Application of Mathematics (pp. 1-6).\n\n<a name=\"c23\">[23]</a> Sałabun, W., Wątróbski, J., & Shekhovtsov, A. (2020). Are mcda methods benchmarkable? a comparative study of topsis, vikor, copras, and promethee ii methods. Symmetry, 12(9), 1549.\n\n<a name=\"c24\">[24]</a> Lotfi, F. H., & Fallahnejad, R. (2010). Imprecise Shannon’s entropy and multi attribute decision making. Entropy, 12(1), 53-62.\n\n<a name=\"c25\">[25]</a> Li, X., Wang, K., Liu, L., Xin, J., Yang, H., & Gao, C. (2011). Application of the entropy weight and TOPSIS method in safety evaluation of coal mines. Procedia engineering, 26, 2085-2091.\n\n<a name=\"c26\">[26]</a> Wang, Y. M., & Luo, Y. (2010). Integration of correlations with standard deviations for determining attribute weights in multiple attribute decision making. Mathematical and Computer Modelling, 51(1-2), 1-12.\n\n<a name=\"c27\">[27]</a> Keshavarz-Ghorabaee, M., Amiri, M., Zavadskas, E. K., Turskis, Z., & Antucheviciene, J. (2021). Determination of Objective Weights Using a New Method Based on the Removal Effects of Criteria (MEREC). Symmetry, 13(4), 525.\n\n<a name=\"c28\">[28]</a> Diakoulaki, D., Mavrotas, G., & Papayannakis, L. (1995). Determining objective weights in multiple criteria problems: The critic method. Computers & Operations Research, 22(7), 763-770.\n\n<a name=\"c29\">[29]</a> Tuş, A., & Adalı, E. A. (2019). The new combination with CRITIC and WASPAS methods for the time and attendance software selection problem. Opsearch, 56(2), 528-538.\n\n<a name=\"c30\">[30]</a> Zavadskas, E. K., & Podvezko, V. (2016). Integrated determination of objective criteria weights in MCDM. International Journal of Information Technology & Decision Making, 15(02), 267-283.\n\n<a name=\"c31\">[31]</a> Shuai, D., Zongzhun, Z., Yongji, W., & Lei, L. (2012, May). A new angular method to determine the objective weights. In 2012 24th Chinese Control and Decision Conference (CCDC) (pp. 3889-3892). IEEE.\n\n<a name=\"c32\">[32]</a> Li, G., & Chi, G. (2009, December). A new determining objective weights method-gini coefficient weight. In 2009 First International Conference on Information Science and Engineering (pp. 3726-3729). IEEE.\n\n<a name=\"c33\">[33]</a> Rao, R. V., & Patel, B. K. (2010). A subjective and objective integrated multiple attribute decision making method for material selection. Materials & Design, 31(10), 4738-4747.\n\n<a name=\"c34\">[34]</a> Brauers, W. K., & Zavadskas, E. K. (2006). The MOORA method and its application to privatization in a transition economy. Control and cybernetics, 35, 445-469.\n\n<a name=\"c35\">[35]</a> Jahan, A., & Edwards, K. L. (2015). A state-of-the-art survey on the influence of normalization techniques in ranking: Improving the materials selection process in engineering design. Materials & Design (1980-2015), 65, 335-342.\n\n<a name=\"c36\">[36]</a> Gardziejczyk, W., & Zabicki, P. (2017). Normalization and variant assessment methods in selection of road alignment variants–case study. Journal of civil engineering and management, 23(4), 510-523.\n\n<a name=\"c37\">[37]</a> Zavadskas, E. K., & Turskis, Z. (2008). A new logarithmic normalization method in games theory. Informatica, 19(2), 303-314.\n\n<a name=\"c38\">[38]</a> Jahan, A., & Edwards, K. L. (2015). A state-of-the-art survey on the influence of normalization techniques in ranking: Improving the materials selection process in engineering design. Materials & Design (1980-2015), 65, 335-342.\n\n<a name=\"c39\">[39]</a> Peldschus, F., Vaigauskas, E., & Zavadskas, E. K. (1983). Technologische entscheidungen bei der berücksichtigung mehrerer Ziehle. Bauplanung Bautechnik, 37(4), 173-175.\n\n<a name=\"c40\">[40]</a> Zeng, Q. L., Li, D. D., & Yang, Y. B. (2013). VIKOR method with enhanced accuracy for multiple criteria decision making in healthcare management. Journal of medical systems, 37(2), 1-9.\n\n<a name=\"c41\">[41]</a> Binet, A., & Henri, V. (1898). La fatigue intellectuelle (Vol. 1). Schleicher frères.\n\n<a name=\"c42\">[42]</a> Spearman, C. (1910). Correlation calculated from faulty data. British Journal of Psychology, 1904‐1920, 3(3), 271-295.\n\n<a name=\"c43\">[43]</a> Pearson, K. (1895). VII. Note on regression and inheritance in the case of two parents. proceedings of the royal society of London, 58(347-352), 240-242.\n\n<a name=\"c44\">[44]</a> Dancelli, L., Manisera, M., & Vezzoli, M. (2013). On two classes of Weighted Rank Correlation measures deriving from the Spearman’s ρ. In Statistical Models for Data Analysis (pp. 107-114). Springer, Heidelberg.\n\n<a name=\"c45\">[45]</a> Sałabun, W., & Urbaniak, K. (2020, June). A new coefficient of rankings similarity in decision-making problems. In International Conference on Computational Science (pp. 632-645). Springer, Cham.\n\n<a name=\"c46\">[46]</a> Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1/2), 81-93.\n\n<a name=\"c47\">[47]</a> Goodman, L. A., & Kruskal, W. H. (1979). Measures of association for cross classifications. Measures of association for cross classifications, 2-34.\n\n<a name=\"c48\">[48]</a> Cables, E., Lamata, M. T., & Verdegay, J. L. (2016). RIM-reference ideal method in multicriteria decision making. Information Sciences, 337, 1-10.\n\n<a name=\"c49\">[49]</a> Shyur, H. J., Yin, L., Shih, H. S., & Cheng, C. B. (2015). A multiple criteria decision making method based on relative value distances. Foundations of Computing and Decision Sciences, 40(4), 299-315.\n\n<a name=\"c50\">[50]</a> Wang, Z., Rangaiah, G. P., & Wang, X. (2021). Preference ranking on the basis of ideal-average distance method for multi-criteria decision-making. Industrial & Engineering Chemistry Research, 60(30), 11216-11230.\n\n<a name=\"c51\">[51]</a> Fishburn, P. C., Murphy, A. H., & Isaacs, H. H. (1968). Sensitivity of decisions to probability estimation errors: A reexamination. Operations Research, 16(2), 254-267.\n\n<a name=\"c52\">[52]</a> Fishburn, P. C., Murphy, A. H., & Isaacs, H. H. (1968). Sensitivity of decisions to probability estimation errors: A reexamination. Operations Research, 16(2), 254-267.\n\n<a name=\"c53\">[53]</a> Zavadskas, E. K., Turskis, Z., Antucheviciene, J., & Zakarevicius, A. (2012). Optimization of weighted aggregated sum product assessment. Elektronika ir elektrotechnika, 122(6), 3-6.\n\n<a name=\"c54\">[54]</a> Shekhovtsov, A., Kołodziejczyk, J., & Sałabun, W. (2020). Fuzzy model identification using monolithic and structured approaches in decision problems with partially incomplete data. Symmetry, 12(9), 1541.\n\n<a name=\"c55\">[55]</a> Sałabun, W., Shekhovtsov, A., & Kizielewicz, B. (2021, June). A new consistency coefficient in the multi-criteria decision analysis domain. In Computational Science–ICCS 2021: 21st International Conference, Krakow, Poland, June 16–18, 2021, Proceedings, Part I (pp. 715-727). Cham: Springer International Publishing.\n\n<a name=\"c56\">[56]</a> Paradowski, B., Bączkiewicz, A., & Watrąbski, J. (2021). Towards proper consumer choices-MCDM based product selection. Procedia Computer Science, 192, 1347-1358.\n\n<a name=\"c57\">[57]</a> Sałabun, W. (2015). The characteristic objects method: A new distance‐based approach to multicriteria decision‐making problems. Journal of Multi‐Criteria Decision Analysis, 22(1-2), 37-50.\n\n<a name=\"c58\">[58]</a> Sałabun, W., & Piegat, A. (2017). Comparative analysis of MCDM methods for the assessment of mortality in patients with acute coronary syndrome. Artificial Intelligence Review, 48, 557-571.\n\n<a name=\"c59\">[59]</a> Sałabun, W., & Shekhovtsov, A. (2023, September). An Innovative Drastic Metric for Ranking Similarity in Decision-Making Problems. In 2023 18th Conference on Computer Science and Intelligence Systems (FedCSIS) (pp. 731-738). IEEE.\n\n<a name=\"c60\">[60]</a> Shekhovtsov, A. (2023). Evaluating the Performance of Subjective Weighting Methods for Multi-Criteria Decision-Making using a novel Weights Similarity Coefficient. Procedia Computer Science, 225, 4785-4794.\n\n<a name=\"c61\">[61]</a> Shekhovtsov, A., Kizielewicz, B., & Sałabun, W. (2023). Advancing individual decision-making: An extension of the characteristic objects method using expected solution point. Information Sciences, 647, 119456.\n\n<a name=\"c62\">[62]</a> Sotoudeh-Anvari, A. (2023). Root Assessment Method (RAM): a novel multi-criteria decision making method and its applications in sustainability challenges. Journal of Cleaner Production, 423, 138695.\n\n<a name=\"c63\">[63]</a> Kizielewicz, B., Shekhovtsov, A., Więckowski, J., Wątróbski, J., & Sałabun, W. (2024). The Compromise-COMET method for identifying an adaptive multi-criteria decision model. IEEE Access.\n\n<a name=\"c64\">[64]</a> Shekhovtsov, A., & Sałabun, W. (2023, September). The New Algorithm for Effective Reducing the Number of Pairwise Comparisons in the Decision Support Methods. In European Conference on Artificial Intelligence (pp. 243-254). Cham: Springer Nature Switzerland.\n\n<a name=\"c65\">[65]</a> Saaty, T. L. (1980). The analytic hierarchy process (AHP). The Journal of the Operational Research Society, 41(11), 1073–1076.\n\n<a name=\"c66\">[66]</a> Więckowski, J., Kizielewicz, B., Shekhovtsov, A., & Sałabun, W. (2023). RANCOM: A novel approach to identifying criteria relevance based on inaccuracy expert judgments. Engineering Applications of Artificial Intelligence, 122, 106114.\n\n<a name=\"c67\">[67]</a> Farag, M. M. (2020). Materials and process selection for engineering design. CRC press.\n\n<a name=\"c68\">[68]</a> Shekhovtsov, A., Dezert, J. and Sałabun, W. (2025). Enhancing Personalized Decision-Making with the Balanced SPOTIS Algorithm. In Proceedings of the 17th International Conference on Agents and Artificial Intelligence - Volume 3: ICAART; ISBN 978-989-758-737-5; ISSN 2184-433X, SciTePress, pages 264-271. DOI: 10.5220/0013119800003890\n\n<a name=\"c69\">[69]</a> Žižović, M., Pamučar, D., Albijanić, M., Chatterjee, P., & Pribićević, I. (2020). Eliminating rank reversal problem using a new multi-attribute model—the RAFSI method. Mathematics, 8(6), 1015.\n\n<a name=\"c70\">[70]</a> Pamučar, D., Žižović, M., Biswas, S., & Božanić, D. (2021). A new logarithm methodology of additive weights (LMAW) for multi-criteria decision-making: Application in logistics. Facta universitatis, series: mechanical engineering, 19(3), 361-380.\n\n<a name=\"c71\">[71]</a> Ecer, F., & Pamucar, D. (2022). A novel LOPCOW‐DOBI multi‐criteria sustainability performance assessment methodology: An application in developing country banking sector. Omega, 112, 102690.\n\n<a name=\"c72\">[72]</a> Bošković, S., Švadlenka, L., Jovčić, S., Dobrodolac, M., Simić, V., & Bacanin, N. (2023). An alternative ranking order method accounting for two-step normalization (AROMAN)—A case study of the electric vehicle selection problem. IEEE access, 11, 39496-39507.\n\n<a name=\"c73\">[73]</a> Kemeny, J. G., & Snell, J. L. (1962). Mathematical models in the social sciences. MIT Press.\n\n<a name=\"c74\">[74]</a> Dezert, J., Shekhovtsov, A., & Sałabun, W. (2024). A new distance between rankings. Heliyon, 10, e28265.\n\n<a name=\"c75\">[75]</a> Sałabun, W., & Shekhovtsov, A. (2023). An innovative drastic metric for ranking similarity in decision-making problems. Proceedings of the 18th Conference on Computer Science and Intelligence Systems, 731–738.\n\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "MCDM",
+          "Multi-Criteria Decision-Making",
+          "Decision Analysis",
+          "Operations Research"
+        ],
+        "author_email": "Andrii Shekhovtsov <andrii-shekhovtsov@zut.edu.pl>, Bartłomiej Kizielewicz <bartlomiej-kizielewicz@zut.edu.pl>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Programming Language :: Python :: 3",
+          "Operating System :: OS Independent"
+        ],
+        "requires_dist": [
+          "numpy",
+          "scipy",
+          "pandas",
+          "matplotlib",
+          "tabulate",
+          "sphinx-autoapi; extra == \"docs\"",
+          "nbsphinx; extra == \"docs\"",
+          "IPython; extra == \"docs\"",
+          "myst_parser; extra == \"docs\"",
+          "sphinx-rtd-theme; extra == \"docs\"",
+          "recommonmark; extra == \"docs\"",
+          "pandoc; extra == \"docs\""
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "Homepage, https://github.com/kotbaton/pymcdm",
+          "Issues, https://github.com/kotbaton/pymcdm/issues",
+          "Documentation, https://pymcdm.readthedocs.io/",
+          "Changelog, https://github.com/kotbaton/pymcdm/blob/master/CHANGELOG.md"
+        ],
+        "provides_extra": [
+          "docs"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/03/c1/0976b235cf29ead553e22f2fb6385a8252b533715e00d0ae52ed7b900582/h5py-3.16.0-cp312-cp312-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "96b422019a1c8975c2d5dadcf61d4ba6f01c31f92bbde6e4649607885fe502d6"
+          },
+          "hash": "sha256=96b422019a1c8975c2d5dadcf61d4ba6f01c31f92bbde6e4649607885fe502d6"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "h5py",
+        "version": "3.16.0",
+        "dynamic": [
+          "license-file",
+          "requires-dist"
+        ],
+        "summary": "Read and write HDF5 files from Python",
+        "description": "The h5py package provides both a high- and low-level interface to the HDF5\nlibrary from Python. The low-level interface is intended to be a complete\nwrapping of the HDF5 API, while the high-level component supports  access to\nHDF5 files, datasets and groups using established Python and NumPy concepts.\n\nA strong emphasis on automatic conversion between Python (Numpy) datatypes and\ndata structures and their HDF5 equivalents vastly simplifies the process of\nreading and writing data from Python.\n\nWheels are provided for several popular platforms, with an included copy of\nthe HDF5 library (usually the latest version when h5py is released).\n\nYou can also `build h5py from source\n<https://docs.h5py.org/en/stable/build.html#source-installation>`_\nwith any HDF5 stable release from version 1.10.4 onwards, although naturally new\nHDF5 versions released after this version of h5py may not work.\nOdd-numbered minor versions of HDF5 (e.g. 1.13) are experimental, and may not\nbe supported.\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "Andrew Collette <andrew.collette@gmail.com>",
+        "maintainer_email": "Thomas Kluyver <thomas@kluyver.me.uk>, Thomas A Caswell <tcaswell@bnl.gov>",
+        "license_expression": "BSD-3-Clause",
+        "license_file": [
+          "LICENSE",
+          "lzf/LICENSE.txt",
+          "licenses/hdf5.txt",
+          "licenses/license.txt",
+          "licenses/pytables.txt",
+          "licenses/python.txt",
+          "licenses/stdint.txt"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Information Technology",
+          "Intended Audience :: Science/Research",
+          "Operating System :: Unix",
+          "Operating System :: POSIX :: Linux",
+          "Operating System :: MacOS :: MacOS X",
+          "Operating System :: Microsoft :: Windows",
+          "Programming Language :: Cython",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: Free Threading :: 1 - Unstable",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Database",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "requires_dist": [
+          "numpy>=1.21.2"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Homepage, https://www.h5py.org/",
+          "Source, https://github.com/h5py/h5py",
+          "Documentation, https://docs.h5py.org/en/stable/",
+          "Release notes, https://docs.h5py.org/en/stable/whatsnew/index.html",
+          "Discussion forum, https://forum.hdfgroup.org/c/hdf5/h5py"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/4a/8e/d20c50365cd7b2e01bd1a0ed996f159e1d40fbc6d1714026f16fe6639449/hdf5storage-0.2.2-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "7f6f9a0bab1c3d9967da6dcbdefa30cf8ec0b3cef86810c6aaad3da5c498aa12"
+          },
+          "hash": "sha256=7f6f9a0bab1c3d9967da6dcbdefa30cf8ec0b3cef86810c6aaad3da5c498aa12"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "hdf5storage",
+        "version": "0.2.2",
+        "summary": "Utilities to read/write Python types to/from HDF5 files, including MATLAB v7.3 MAT files.",
+        "description": "|lint-badge| |codecov-badge| |pre-commit-badge|\n\n.. |pre-commit-badge| image:: https://results.pre-commit.ci/badge/github/jclds139/hdf5storage/main.svg\n   :target: https://results.pre-commit.ci/latest/github/jclds139/hdf5storage/main\n   :alt: pre-commit.ci status\n\n.. |lint-badge| image:: https://github.com/jclds139/hdf5storage/actions/workflows/unit_tests.yml/badge.svg\n   :target: https://github.com/jclds139/hdf5storage/actions/workflows/unit_tests.yml\n   :alt: Unit tests and lint checks\n\n.. |codecov-badge| image:: https://codecov.io/github/jclds139/hdf5storage/graph/badge.svg?token=OWTWBZ0K54\n   :target: https://codecov.io/github/jclds139/hdf5storage\n   :alt: Code coverage\n\n\n\nOverview\n========\n\nThis Python package provides high level utilities to read/write a\nvariety of Python types to/from HDF5 (Heirarchal Data Format) formatted\nfiles. This package also provides support for MATLAB MAT v7.3 formatted\nfiles, which are just HDF5 files with a different extension and some\nextra meta-data.\n\nAll of this is done without pickling data. Pickling is bad for security\nbecause it allows arbitrary code to be executed in the interpreter. One\nwants to be able to read possibly HDF5 and MAT files from untrusted\nsources, so pickling is avoided in this package.\n\nThe package's documetation is found at\nhttps://hdf5storage.readthedocs.io\n\nThe package's source code is found at\nhttps://github.com/jclds139/hdf5storage\n\nThe package is licensed under a 2-clause BSD license\n(https://github.com/jclds139/hdf5storage/blob/master/COPYING.txt).\n\nInstallation\n============\n\nDependencies\n------------\n\nThis package only supports Python >= 3.10. Python < 3.10 support was dropped\nin version 0.2.\n\nThis package requires the python packages to run\n\n* `numpy <https://pypi.org/project/numpy>`_\n* `h5py <https://pypi.org/project/h5py>`_ >= 3.9\n* `poetry <https://python-poetry.org/>`_\n\nNote that support for `h5py`_ 2.1 to 3.8.x\nhas been dropped in version 0.2.\nThis package also has the following optional dependencies\n\n* `scipy <https://pypi.org/project/scipy>`_\n\nInstalling by pip\n-----------------\n\nThis package is on `PyPI <https://pypi.org>`_ at\n`hdf5storage <https://pypi.org/project/hdf5storage>`_. To install hdf5storage\nusing pip, run the command::\n\n    pip install hdf5storage\n\nInstalling from Source\n----------------------\n\nTo install hdf5storage from source,\n`poetry`_ is required.\nDownload this package and then run ::\n\n    pip install .\n\nRunning Tests\n-------------\n\nFor testing, the package `pytest <https://pypi.org/project/pytest>`_\n(>= 8.3) is additionally required. There are some tests that require\nMatlab and `scipy`_ to be installed\nand be in the executable path respectively. In addition, there are some\ntests that require `Julia <http://julialang.org/>`_ with the\n`MAT <https://github.com/simonster/MAT.jl>`_ package. Not having them\nmeans that those tests cannot be run (they will be skipped) but all\nthe other tests will run. To install all testing dependencies, other\nthan `scipy`_, Julia, Matlab run ::\n\n    pip install -r <(poetry export -E tests)\n\nTo run the tests ::\n\n    pytest\n\n\nBuilding Documentation\n----------------------\n\nThe documentation additionally requires the following packages\n\n* `sphinx <https://pypi.org/project/sphinx>`_ >= 8.0\n* `sphinx_rtd_theme <https://pypi.org/project/sphinx-rtd-theme>`_ >= 3.0\n* `sphinx_rtd_dark_mode <https://pypi.org/project/sphinx-rtd-dark-mode>`_ >= 1.3\n\nThe documentation dependencies can be installed by ::\n\n    pip install -r <(poetry export -E docs)\n\nTo build the HTML documentation, run either ::\n\n    sphinx-build doc/source doc/build/html\n\n\nDevelopment\n===========\n\nAll Python code is formatted using `ruff format <https://docs.astral.sh/ruff/formatter/>`_.\nReleases and Pull Requests should pass all unit tests, and ideally pass type\nchecking and have no warnings found by linting.\n\n\nType Checking\n-------------\n\nThis package now has type annotations since version 0.2, which can be checked\nwith a type checker like `mypy <https://pypi.org/project/mypy>`_. To check with\n`mypy`_, run ::\n\n    mypy -p hdf5storage\n\n\nLinting\n-------\n\nThis package has the configuration in ``pyproject.toml`` for linting with\n\n* `ruff <https://pypi.org/project/ruff>`_\n\nTo lint with `ruff`_, run ::\n\n    ruff .\n\n\nPython 2\n========\n\nThis package no longer supports Python 2.6 and 2.7. This package was\ndesigned and written for Python 3, then backported to Python 2.x, and\nthen support dropped. But it can still read files made by version 0.1.x\nof this library with Python 2.x, and this package still tries to write\nfiles compatible with 0.1.x when possible.\n\nHierarchal Data Format 5 (HDF5)\n===============================\n\nHDF5 files (see http://www.hdfgroup.org/HDF5/) are a commonly used file\nformat for exchange of numerical data. It has built in support for a\nlarge variety of number formats (un/signed integers, floating point\nnumbers, strings, etc.) as scalars and arrays, enums and compound types.\nIt also handles differences in data representation on different hardware\nplatforms (endianness, different floating point formats, etc.). As can\nbe imagined from the name, data is represented in an HDF5 file in a\nhierarchal form modelling a Unix filesystem (Datasets are equivalent to\nfiles, Groups are equivalent to directories, and links are supported).\n\nThis package interfaces HDF5 files using the h5py package\n(http://www.h5py.org/) as opposed to the PyTables package\n(http://www.pytables.org/).\n\nMATLAB MAT v7.3 file support\n============================\n\nMATLAB (http://www.mathworks.com/) MAT files version 7.3 and later are\nHDF5 files with a different file extension (``.mat``) and a very\nspecific set of meta-data and storage conventions. This package provides\nread and write support for a limited set of Python and MATLAB types.\n\nSciPy (http://scipy.org/) has functions to read and write the older MAT\nfile formats. This package has functions modeled after the\n``scipy.io.savemat`` and ``scipy.io.loadmat`` functions, that have the\nsame names and similar arguments. The dispatch to the SciPy versions if\nthe MAT file format is not an HDF5 based one.\n\nSupported Types\n===============\n\nThe supported Python and MATLAB types are given in the tables below.\nThe tables assume that one has imported collections and numpy as::\n\n    import collections as cl\n    import numpy as np\n\nThe table gives which Python types can be read and written, the first\nversion of this package to support it, the numpy type it gets\nconverted to for storage (if type information is not written, that\nwill be what it is read back as) the MATLAB class it becomes if\ntargetting a MAT file, and the first version of this package to\nsupport writing it so MATlAB can read it.\n\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| Python                                                 | MATLAB                | Notes             |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| Type               | Version | Converted to            | Class       | Version |                   |\n+====================+=========+=========================+=============+=========+===================+\n| bool               | 0.1     | np.bool\\_ or np.uint8   | logical     | 0.1     | [1]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| None               | 0.1     | ``np.float64([])``      | ``[]``      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| Ellipsis           | 0.2     | ``np.float64([])``      | ``[]``      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| NotImplemented     | 0.2     | ``np.float64([])``      | ``[]``      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| int                | 0.1     | np.int64 or np.bytes\\_  | int64       | 0.1     | [2]_ [3]_         |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| long               | 0.1     | np.int64 or np.bytes\\_  | int64       | 0.1     | [3]_ [4]_         |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| float              | 0.1     | np.float64              | double      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| complex            | 0.1     | np.complex128           | double      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| str                | 0.1     | np.uint32/16            | char        | 0.1     | [5]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| bytes              | 0.1     | np.bytes\\_ or np.uint16 | char        | 0.1     | [6]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| bytearray          | 0.1     | np.bytes\\_ or np.uint16 | char        | 0.1     | [6]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| list               | 0.1     | np.object\\_             | cell        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| tuple              | 0.1     | np.object\\_             | cell        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| set                | 0.1     | np.object\\_             | cell        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| frozenset          | 0.1     | np.object\\_             | cell        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| cl.deque           | 0.1     | np.object\\_             | cell        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| cl.ChainMap        | 0.2     | np.object\\_             | cell        | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| dict               | 0.1     |                         | struct      | 0.1     | [7]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| cl.OrderedDict     | 0.2     |                         | struct      | 0.2     | [7]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| cl.Counter         | 0.2     |                         | struct      | 0.2     | [7]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| slice              | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| range              | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| datetime.timedelta | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| datetime.timezone  | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| datetime.date      | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| datetime.time      | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| datetime.datetime  | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| fractions.Fraction | 0.2     |                         | struct      | 0.2     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.bool\\_          | 0.1     |                         | logical     | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.void            | 0.1     |                         |             |         |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.uint8           | 0.1     |                         | uint8       | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.uint16          | 0.1     |                         | uint16      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.uint32          | 0.1     |                         | uint32      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.uint64          | 0.1     |                         | uint64      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.uint8           | 0.1     |                         | int8        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.int16           | 0.1     |                         | int16       | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.int32           | 0.1     |                         | int32       | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.int64           | 0.1     |                         | int64       | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.float16         | 0.1     |                         |             |         | [8]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.float32         | 0.1     |                         | single      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.float64         | 0.1     |                         | double      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.complex64       | 0.1     |                         | single      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.complex128      | 0.1     |                         | double      | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.str\\_           | 0.1     | np.uint32/16            | char/uint32 | 0.1     | [5]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.bytes\\_         | 0.1     | np.bytes\\_ or np.uint16 | char        | 0.1     | [6]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.object\\_        | 0.1     |                         | cell        | 0.1     |                   |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.ndarray         | 0.1     | *see notes*             | *see notes* | 0.1     | [9]_  [10]_ [11]_ |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.matrix          | 0.1     | *see notes*             | *see notes* | 0.1     | [9]_ [12]_        |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.chararray       | 0.1     | *see notes*             | *see notes* | 0.1     | [9]_              |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.recarray        | 0.1     | structured np.ndarray   | *see notes* | 0.1     | [9]_ [10]_        |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n| np.dtype           | 0.2     | np.bytes\\_ or np.uint16 | char        | 0.2     | [6]_ [13]_        |\n+--------------------+---------+-------------------------+-------------+---------+-------------------+\n\n.. [1] Depends on the selected options. Always ``np.uint8`` when doing\n       MATLAB compatiblity, or if the option is explicitly set.\n.. [2] In Python 2.x with the 0.1.x version of this package, it may be\n       read back as a ``long`` if it can't fit in the size of an\n       ``int``.\n.. [3] Stored as a ``np.int64`` if it is small enough to fit. Otherwise\n       its decimal string representation is stored as an ``np.bytes_``\n       for hdf5storage >= 0.2 (error in earlier versions).\n.. [4] Type found only in Python 2.x. Python 2.x's ``long`` and ``int``\n       are unified into a single ``int`` type in Python 3.x. Read as an\n       ``int`` in Python 3.x.\n.. [5] Depends on the selected options and whether it can be converted\n       to UTF-16 without using doublets. If the option is explicity set\n       (or implicitly when doing MATLAB compatibility) and it can be\n       converted to UTF-16 without losing any characters that can't be\n       represented in UTF-16 or using UTF-16 doublets (MATLAB doesn't\n       support them), then it is written as ``np.uint16`` in UTF-16\n       encoding. Otherwise, it is stored at ``np.uint32`` in UTF-32\n       encoding.\n.. [6] Depends on the selected options. If the option is explicitly set\n       (or implicitly when doing MATLAB compatibility), it will be\n       stored as ``np.uint16`` in UTF-16 encoding unless it has\n       non-ASCII characters in which case a ``NotImplementedError`` is\n       thrown). Otherwise, it is just written as ``np.bytes_``.\n.. [7] Stored either as each key-value as their own Dataset or as two\n       Datasets, one for keys and one for values. The former is used if\n       all keys can be converted to ``str`` and they don't have null\n       characters (``'\\x00'``) or forward slashes (``'/'``) in them.\n       Otherwise, the latter format is used.\n.. [8] ``np.float16`` are not supported for h5py versions before\n       ``2.2``. Version ``2.3`` or higher is required for this package\n       since version ``0.2``.\n.. [9] Container types are only supported if their underlying dtype is\n       supported. Data conversions are done based on its dtype.\n.. [10] Structured ``np.ndarray`` s (have fields in their dtypes) can be\n        written as an HDF5 COMPOUND type or as an HDF5 Group with\n        Datasets holding its fields (either the values directly, or as\n        an HDF5 Reference array to the values for the different elements\n        of the data). Can only be written as an HDF5 COMPOUND type if\n        none of its field are of dtype ``'object'``. Field names cannot\n        have null characters (``'\\x00'``) and, when writing as an HDF5\n        GROUP, forward slashes (``'/'``) in them.\n.. [11] Structured ``np.ndarray`` s with no elements, when written like a\n        structure, will not be read back with the right dtypes for their\n        fields (will all become 'object').\n.. [12] Will be read back as a ``np.ndarray`` if the ``np.matrix`` class\n        is removed.\n.. [13] Stored in their string representation.\n\nThis table gives the MATLAB classes that can be read from a MAT file,\nthe first version of this package that can read them, and the Python\ntype they are read as.\n\n+-----------------+---------+-------------------------------------+\n| MATLAB Class    | Version | Python Type                         |\n+=================+=========+=====================================+\n| logical         | 0.1     | np.bool\\_                           |\n+-----------------+---------+-------------------------------------+\n| single          | 0.1     | np.float32 or np.complex64 [14]_    |\n+-----------------+---------+-------------------------------------+\n| double          | 0.1     | np.float64 or np.complex128 [14]_   |\n+-----------------+---------+-------------------------------------+\n| uint8           | 0.1     | np.uint8                            |\n+-----------------+---------+-------------------------------------+\n| uint16          | 0.1     | np.uint16                           |\n+-----------------+---------+-------------------------------------+\n| uint32          | 0.1     | np.uint32                           |\n+-----------------+---------+-------------------------------------+\n| uint64          | 0.1     | np.uint64                           |\n+-----------------+---------+-------------------------------------+\n| int8            | 0.1     | np.int8                             |\n+-----------------+---------+-------------------------------------+\n| int16           | 0.1     | np.int16                            |\n+-----------------+---------+-------------------------------------+\n| int32           | 0.1     | np.int32                            |\n+-----------------+---------+-------------------------------------+\n| int64           | 0.1     | np.int64                            |\n+-----------------+---------+-------------------------------------+\n| char            | 0.1     | np.str\\_                            |\n+-----------------+---------+-------------------------------------+\n| struct          | 0.1     | structured np.ndarray or dict [15]_ |\n+-----------------+---------+-------------------------------------+\n| cell            | 0.1     | np.object\\_                         |\n+-----------------+---------+-------------------------------------+\n| canonical empty | 0.1     | ``np.float64([])``                  |\n+-----------------+---------+-------------------------------------+\n\n.. [14] Depends on whether there is a complex part or not.\n.. [15] Controlled by an option.\n\n\nFile Incompatibilities\n======================\n\nThe storage of empty ``numpy.ndarray`` (or objects that would be stored like\none) when the ``Options.store_shape_for_empty`` (implicitly set when Matlab\ncompatibility is enabled) is incompatible with the main branch of this package\nbefore 2021-07-11 as well as all 0.1.x versions of this package since they\nhave a bug (Issue #114). The incompatibility is caused by those versions\nstoring the array shape in the Dataset after reversing the dimension order\ninstead of before, meaning that the array is read with its dimensions reversed\nfrom what is expected if read after the bug fix or by Matlab.\n\n\nVersions\n========\n\n0.2. Feature release adding/changing the following, including some API breaking changes.\n     * Issues #50 and #84 and #117 and #126. Python < 3.7 support dropped.\n     * Issue #53 and #126. h5py < 3.3 support dropped.\n     * Issue #114. Fixed bug where the shape was stored in the opposite order as\n       Matlab for empty ndarrays when ``Options.store_shape_for_empty`` is set.\n       This causes a file compatibility change.\n     * Issue #85. Changed to using the PEP 518 method of specifying\n       build dependencies from using the older ``ez_setup.py`` to ensure\n       ``setuptools`` was available for building.\n     * The entire configuration is now put in the ``pyproject.toml`` files\n       (PEP 621) and the ``setup.py`` file has been removed.\n     * Changed all ``IOError`` to ``OSError``.\n     * Added a file object class ``hdf5storage.File`` for\n       opening a file and doing multiple read and/or write calls on the\n       same file.\n     * ``reads``, ``read``, and ``loadmat`` now raise a ``KeyError`` if\n       an object can't be found as opposed to a\n       ``hdf5storage.exceptions.CantReadError``.\n     * Issue #88. Made it so that objects inside the Group specified by\n       ``Options.group_for_references`` cannot be read from or written\n       to directly by the external API.\n     * Issue #64 and PR #87. Added ``structs_as_dicts`` that will cause MATLAB structs\n       to be read as ``dict`` instead of structured ``np.dnarray``.\n     * Issue #60. Platform label in the MAT file header changed to\n       ``hdf5storage VERSION`` from ``CPython VERSION``.\n     * Issue #61. User provided marshallers must inherit from\n       ``Marshallers.TypeMarshaller``. Before, they just had to provide\n       the same interface.\n     * Issue #78. Added the ability to pass object paths as\n       ``pathlib.PurePath`` (and descendants) objects.\n     * Issue #62. The priority ordering between builtin, plugin, and\n       user provided marshallers can be selected. The default is now\n       builtin, plugin, user; as opposed to user, builtin in the 0.1.x\n       branch.\n     * Issue #65. Added the ability to load marshallers from other python\n       packages via plugin using the\n       ``'hdf5storage.marshallers.plugins'`` entry point in their setup.\n       Third party marshallers are not loaded into\n       the default initial ``MarshallerCollection``. Users who want\n       to use them must call ``make_new_default_MarshallerCollection``\n       with the ``load_plugins`` option set to ``True``.\n     * Issue #66. A version Marshaller API has been added to make it\n       easier for developers to write plugin marshallers without having\n       to do extensive checking of the ``hdf5storage`` package version.\n       The Marshaller API version will advance separately from the\n       package version. The initial version is ``'1.0'``.\n     * Fixed bugs in ``savemat`` and ``loadmat`` with appening the file\n       extension to filenames that are ``bytes``.\n     * Issue #27. Added support for paths with null characters, slashes,\n       and leading periods. It is used for the field names of structured\n       numpy ndarrays as well as the keys of ``dict`` like objects when\n       writing their values to individual Datasets.\n     * Issue #89. ``Marshallers.PythonNoneMarshaller`` was renamed to\n       ``Marshallers.PythonNoneEllipsisNotImplementedMarshaller`` and\n       support added for the ``Ellipsis`` and ``NotImplemented`` types.\n     * The ``write`` method of all marshallers now must return the written\n       HDF5 Group or Dataset (or ``None`` if unsuccessful).\n     * Issue #49. Changed marshaller types and their handling code to\n       support marshallers that handle types in modules that may not be\n       available or should not be imported until needed. If the the\n       required modules are not available, an approximate version of\n       the data is read using the ``read_approximate`` method of the\n       marshaller instead of the ``read`` method. The required modules,\n       if available, can either be imported immediately upon the\n       creation of the ``MarshallerCollection`` or they can be imported\n       only when the marshaller is needed for actual use (lazy loading).\n     * Changed the type of the ``types``, ``python_type_strings``, and\n       ``matlab_classes`` attributes of ``TypeMarshaller`` to ``tuple``\n       from ``list``.\n     * Issue #52. Added the usage of a default ``MarshallerCollection``\n       which is used whenever creating a new ``Options`` without\n       a ``MarshallerCollection`` specified. The default can be\n       obtained using ``get_default_MarshallerCollection`` and a new\n       default can be generated using\n       ``make_new_default_MarshallerCollection``. This is useful if\n       one wants to override the default lazy loading behavior.\n     * Issues #42 and #106. read and write functions moved from the ``lowlevel``\n       and ``Marshallers`` modules to the ``utilities`` module and\n       the ``lowlevel`` module renamed to ``exceptions`` since that is\n       all that remains in it. The functions to read/write Datasets and Groups\n       were replaced with a wrapper class ``LowLevelFile`` with methods\n       that are similar.\n     * Issue #106. Marshallers are passed a ``utilities.LowLevelFile`` object\n       as the first argument (``f``) instead of the file handle (``h5py.File``)\n       with the ``Options`` as the keyword argument ``options``.\n     * Ability to write Python 3.x ``int`` and Python 2.x ``long`` that\n       are too large to fit into ``np.int64``. Doing so no longer\n       raises an exception.\n     * Ability to write ``np.bytes_`` with non-ASCII characters in them.\n       Doing so no longer raises an exception.\n     * Issue #24 and #25. Added support for writing ``dict`` like\n       objects with keys that are not all ``str`` without null and ``'/'``\n       characters. Two new options, ``'dict_like_keys_name'`` and\n       ``'dict_like_values_name'`` control how they are stored if the\n       keys are not string like, can't be converted to Python 3.x\n       ``str`` or Python 2.x ``unicode``, or have null or ``'/'``\n       characters.\n     * Issues #38 and #91. Added support for ``cl.OrderedDict`` and\n       ``cl.Counter``. The were added added to\n       ``Marshallers.PythonDictMarshaller`` and the new\n       ``Marshallers.PythonCounterMarshaller`` respectively.\n     * Issue #80. Added a support for ``slice`` and ``range`` with the new\n       marshaller ``Marshallers.PythonSliceRangeMarshaller``.\n     * Issue #92. Added support for ``collections.ChainMap`` with the new\n       marshaller ``Marshallers.PythonChainMap``.\n     * Issue #93. Added support for ``fractions.Fraction`` with the new\n       marshaller ``Marshallers.PythonFractionMarshaller``.\n     * Issue #99. Added support for ``np.dtype`` with the new marshaller\n       ``Marshallers.NumpyDtypeMarshaller``.\n     * Issue #95. Added support for objects in the ``datetime`` module\n       (only ``datetime.tzinfo`` class implemented is\n       ``datetime.timezone``) in the new marshaller\n       ``Marshallers.PythonDatetimeObjsMarshaller``.\n     * Issue #107. Added handling of the eventual removal of the\n       ``numpy.matrix`` class since it is pending deprecation. If the class\n       is not available, objects that were written as one are read back as\n       ``numpy.ndarray``.\n     * Added the utility function ``utilities.convert_dtype_to_str`` to convet\n       ``numpy.dtype`` to ``str`` in a way they can be converted back by\n       passing through ``ast.literal_eval`` and then ``numpy.dtype``.\n     * Issue #40. Made it so that tests use tempfiles instead of\n       using hardcoded filenames in the local directory.\n     * Issue #41. Added tests using the Julia MAT package to check\n       interop with Matlab v7.3 MAT files.\n     * Issue #39. Documentation now uses the napoleon extension in\n       Sphinx >= 1.3 as a replacement for numpydoc package.\n     * Changed documentation theme to ``sphinx_rtd_theme``.\n     * Issue #55. Major performance increases by reducing the overhead\n       involved with reading and writing each Dataset and Group.\n     * Issue #96. Changed unit testing to use\n       `pytest`_ instead of\n       `nose <https://pypi.org/project/nose>`_.\n     * Issue #113. Removed the ``get_attribute``, ``get_attribute_string``,\n       ``get_attribute_string_array``, ``set_attribute``,\n       ``set_attribute_string``, ``set_attribute_string_array``, and\n       ``del_attribute`` functions in the ``utilities`` module.\n     * Issue #115. Added an ``options`` argument to ``loadmat`` to explicitly\n       pass an ``Options`` instance.\n     * The string converters ``convert_to_str``, ``convert_to_numpy_str``, and\n       ``convert_to_numpy_bytes`` in the ``utilities`` module have been changed\n       to raise ``TypeError`` when given types that cannot be converted.\n     * Issue #118. Added type hints and configuration for\n       `mypy`_\n\n0.1.19. Bugfix release.\n        * Issue #122 and #124. Replaced use of deprecated ``numpy.asscalar``\n          functions with the ``numpy.ndarray.item`` method.\n        * Issue #123. Forced the use of English month and day of the week names\n          in the HDF5 header for MATLAB compatibility.\n        * Issue #125. Fixed accidental collection of\n          ``pkg_resources.parse_version`` from setuptools as a Marshaller now\n          that it is a class.\n\n0.1.18. Performance improving release.\n        * Pull Request #111 from Daniel Hrisca. Many repeated calls to the\n          ``__getitem__`` methods of objects were turned into single calls.\n        * Further reducionts in ``__getitem__`` calls in the spirit of PR #111.\n\n0.1.17. Bugfix and deprecation workaround release that fixed the following.\n        * Issue #109. Fixed the fix Issue #102 for 32-bit platforms (previous\n          fix was segfaulting).\n        * Moved to using ``pkg_resources.parse_version`` from ``setuptools``\n          with ``distutils.version`` classes as a fallback instead of just the\n          later to prepare for the removal of ``distutils`` (PEP 632) and\n          prevent warnings on Python versions where it is marked as deprecated.\n        * Issue #110. Changed all uses of the ``tostring`` method on numpy types\n          to using ``tobytes`` if available, with ``tostring`` as the fallback\n          for old versions of numpy where it is not.\n\n0.1.16. Bugfix release that fixed the following bugs.\n        * Issue #81 and #82. ``h5py.File`` will require the mode to be\n          passed explicitly in the future. All calls without passing it were\n          fixed to pass it.\n        * Issue #102. Added support for h5py 3.0 and 3.1.\n        * Issue #73. Fixed bug where a missing variable in ``loadmat`` would\n          cause the function to think that the file is a pre v7.3 format MAT\n          file fall back to ``scipy.io.loadmat`` which won't work since the file\n          is a v7.3 format MAT file.\n        * Fixed formatting issues in the docstrings and the documentation that\n          prevented the documentation from building.\n\n0.1.15. Bugfix release that fixed the following bugs.\n        * Issue #68. Fixed bug where ``str`` and ``numpy.unicode_``\n          strings (but not ndarrays of them) were saved in\n          ``uint32`` format regardless of the value of\n          ``Options.convert_numpy_bytes_to_utf16``.\n        * Issue #70. Updated ``setup.py`` and ``requirements.txt`` to specify\n          the maximum versions of numpy and h5py that can be used for specific\n          python versions (avoid version with dropped support).\n        * Issue #71. Fixed bug where the ``'python_fields'`` attribute wouldn't\n          always be written when doing python metadata for data written in\n          a struct-like fashion. The bug caused the field order to not be\n          preserved when writing and reading.\n        * Fixed an assertion in the tests to handle field re-ordering when\n          no metadata is used for structured dtypes that only worked on\n          older versions of numpy.\n        * Issue #72. Fixed bug where python collections filled with ndarrays\n          that all have the same shape were converted to multi-dimensional\n          object ndarrays instead of a 1D object ndarray of the elements.\n\n0.1.14. Bugfix release that also added a couple features.\n        * Issue #45. Fixed syntax errors in unicode strings for Python\n          3.0 to 3.2.\n        * Issues #44 and #47. Fixed bugs in testing of conversion and\n          storage of string types.\n        * Issue #46. Fixed raising of ``RuntimeWarnings`` in tests due\n          to signalling NaNs.\n        * Added requirements files for building documentation and\n          running tests.\n        * Made it so that Matlab compatability tests are skipped if\n          Matlab is not found, instead of raising errors.\n\n0.1.13. Bugfix release fixing the following bug.\n        * Issue #36. Fixed bugs in writing ``int`` and ``long`` to HDF5\n          and their tests on 32 bit systems.\n\n0.1.12. Bugfix release fixing the following bugs. In addition, copyright years were also updated and notices put in the Matlab files used for testing.\n        * Issue #32. Fixed transposing before reshaping ``np.ndarray``\n          when reading from HDF5 files where python metadata was stored\n          but not Matlab metadata.\n        * Issue #33. Fixed the loss of the number of characters when\n          reading empty numpy string arrays.\n        * Issue #34. Fixed a conversion error when ``np.chararray`` are\n          written with Matlab metadata.\n\n0.1.11. Bugfix release fixing the following.\n        * Issue #30. Fixed ``loadmat`` not opening files in read mode.\n\n0.1.10. Minor feature/performance fix release doing the following.\n        * Issue #29. Added ``writes`` and ``reads`` functions to write\n          and read more than one piece of data at a time and made\n          ``savemat`` and ``loadmat`` use them to increase performance.\n          Previously, the HDF5 file was being opened and closed for\n          each piece of data, which impacted performance, especially\n\t  for large files.\n\n0.1.9. Bugfix and minor feature release doing the following.\n       * Issue #23. Fixed bug where a structured ``np.ndarray`` with\n         a field name of ``'O'`` could never be written as an\n         HDF5 COMPOUND Dataset (falsely thought a field's dtype was\n         object).\n       * Issue #6. Added optional data compression and the storage of\n         data checksums. Controlled by several new options.\n\n0.1.8. Bugfix release fixing the following two bugs.\n       * Issue #21. Fixed bug where the ``'MATLAB_class'`` Attribute is\n         not set when writing ``dict`` types when writing MATLAB\n         metadata.\n       * Issue #22. Fixed bug where null characters (``'\\x00'``) and\n         forward slashes (``'/'``) were allowed in ``dict`` keys and the\n         field names of structured ``np.ndarray`` (except that forward\n         slashes are allowed when the\n         ``structured_numpy_ndarray_as_struct`` is not set as is the\n         case when the ``matlab_compatible`` option is set). These\n         cause problems for the ``h5py`` package and the HDF5 library.\n         ``NotImplementedError`` is now thrown in these cases.\n\n0.1.7. Bugfix release with an added compatibility option and some added test code. Did the following.\n       * Fixed an issue reading variables larger than 2 GB in MATLAB\n         MAT v7.3 files when no explicit variable names to read are\n         given to ``hdf5storage.loadmat``. Fix also reduces memory\n         consumption and processing time a little bit by removing an\n         unneeded memory copy.\n       * ``Options`` now will accept any additional keyword arguments it\n         doesn't support, ignoring them, to be API compatible with future\n         package versions with added options.\n       * Added tests for reading data that has been compressed or had\n         other HDF5 filters applied.\n\n0.1.6. Bugfix release fixing a bug with determining the maximum size of a Python 2.x ``int`` on a 32-bit system.\n\n0.1.5. Bugfix release fixing the following bug.\n       * Fixed bug where an ``int`` could be stored that is too big to\n         fit into an ``int`` when read back in Python 2.x. When it is\n         too big, it is converted to a ``long``.\n       * Fixed a bug where an ``int`` or ``long`` that is too big to\n\t big to fit into an ``np.int64`` raised the wrong exception.\n       * Fixed bug where fields names for structured ``np.ndarray`` with\n         non-ASCII characters (assumed to be UTF-8 encoded in\n         Python 2.x) can't be read or written properly.\n       * Fixed bug where ``np.bytes_`` with non-ASCII characters can\n         were converted incorrectly to UTF-16 when that option is set\n         (set implicitly when doing MATLAB compatibility). Now, it throws\n         a ``NotImplementedError``.\n\n0.1.4. Bugfix release fixing the following bugs. Thanks goes to `mrdomino <https://github.com/mrdomino>`_ for writing the bug fixes.\n       * Fixed bug where ``dtype`` is used as a keyword parameter of\n         ``np.ndarray.astype`` when it is a positional argument.\n       * Fixed error caused by ``h5py.__version__`` being absent on\n         Ubuntu 12.04.\n\n0.1.3. Bugfix release fixing the following bug.\n       * Fixed broken ability to correctly read and write empty\n         structured ``np.ndarray`` (has fields).\n\n0.1.2. Bugfix release fixing the following bugs.\n       * Removed mistaken support for ``np.float16`` for h5py versions\n         before ``2.2`` since that was when support for it was\n         introduced.\n       * Structured ``np.ndarray`` where one or more fields is of the\n         ``'object'`` dtype can now be written without an error when\n         the ``structured_numpy_ndarray_as_struct`` option is not set.\n         They are written as an HDF5 Group, as if the option was set.\n       * Support for the ``'MATLAB_fields'`` Attribute for data types\n         that are structures in MATLAB has been added for when the\n         version of the h5py package being used is ``2.3`` or greater.\n         Support is still missing for earlier versions (this package\n         requires a minimum version of ``2.1``).\n       * The check for non-unicode string keys (``str`` in Python 3 and\n         ``unicode`` in Python 2) in the type ``dict`` is done right\n         before any changes are made to the HDF5 file instead of in the\n         middle so that no changes are applied if an invalid key is\n         present.\n       * HDF5 userblock set with the proper metadata for MATLAB support\n         right at the beginning of when data is being written to an HDF5\n         file instead of at the end, meaning the writing can crash and\n         the file will still be a valid MATLAB file.\n\n0.1.1. Bugfix release fixing the following bugs.\n       * ``str`` is now written like ``numpy.str_`` instead of\n         ``numpy.bytes_``.\n       * Complex numbers where the real or imaginary part are ``nan``\n         but the other part are not are now read correctly as opposed\n         to setting both parts to ``nan``.\n       * Fixed bugs in string conversions on Python 2 resulting from\n         ``str.decode()`` and ``unicode.encode()`` not taking the same\n         keyword arguments as in Python 3.\n       * MATLAB structure arrays can now be read without producing an\n         error on Python 2.\n       * ``numpy.str_`` now written as ``numpy.uint16`` on Python 2 if\n         the ``convert_numpy_str_to_utf16`` option is set and the\n         conversion can be done without using UTF-16 doublets, instead\n         of always writing them as ``numpy.uint32``.\n\n0.1. Initial version.\n\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "hdf5",
+          "matlab"
+        ],
+        "author": "Freja Nordsiek",
+        "author_email": "fnordsie@posteo.net",
+        "maintainer": "Jesse R Codling",
+        "maintainer_email": "codling@umich.edu",
+        "license": "BSD",
+        "license_file": [
+          "COPYING.txt"
+        ],
+        "classifier": [
+          "Programming Language :: Python :: 3 :: Only",
+          "Development Status :: 3 - Alpha",
+          "License :: OSI Approved :: BSD License",
+          "Operating System :: OS Independent",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Information Technology",
+          "Intended Audience :: Science/Research",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Database",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "requires_dist": [
+          "deptry (>=0.23.0) ; extra == \"dev\"",
+          "deptry (>=0.23.0) ; extra == \"tests\"",
+          "h5py (>=3.9)",
+          "mypy (>=1.15,<2.0) ; extra == \"dev\"",
+          "mypy (>=1.15,<2.0) ; extra == \"typechecking\"",
+          "numpy (>=1.26)",
+          "pytest (>=8.3) ; extra == \"dev\"",
+          "pytest (>=8.3) ; extra == \"tests\"",
+          "pytest-cov (>=6.2.0) ; extra == \"dev\"",
+          "pytest-cov (>=6.2.0) ; extra == \"tests\"",
+          "ruff (>=0.9) ; extra == \"dev\"",
+          "ruff (>=0.9) ; extra == \"tests\"",
+          "scipy (>=1.14.0) ; extra == \"dev\"",
+          "scipy (>=1.14.0) ; extra == \"scipy\"",
+          "scipy-stubs ; extra == \"dev\"",
+          "scipy-stubs ; extra == \"typechecking\"",
+          "sphinx (>=8.0) ; extra == \"dev\"",
+          "sphinx (>=8.0) ; extra == \"docs\"",
+          "sphinx_rtd_theme (>=3.0) ; extra == \"dev\"",
+          "sphinx_rtd_theme (>=3.0) ; extra == \"docs\""
+        ],
+        "requires_python": ">=3.10,<4.0",
+        "provides_extra": [
+          "dev",
+          "docs",
+          "scipy",
+          "tests",
+          "typechecking"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/f4/f2/6906e029e47331c0d2c8ed03b0c72826f394e3561352e9c6dcb27f576e0c/netcdf4-1.7.5.1.post1-cp312-cp312-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "e7a3e88fcad3bd795bd38f772309ae922473287de39412877213939c0a2ae8f5"
+          },
+          "hash": "sha256=e7a3e88fcad3bd795bd38f772309ae922473287de39412877213939c0a2ae8f5"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "netCDF4",
+        "version": "1.7.5.1.post1",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Provides an object-oriented python interface to the netCDF version 4 library",
+        "description": "netCDF version 4 has many features not found in earlier versions of the library,\nsuch as hierarchical groups, zlib compression, multiple unlimited dimensions,\nand new data types.  It is implemented on top of HDF5.  This module implements\nmost of the new features, and can read and write netCDF files compatible with\nolder versions of the library.  The API is modelled after Scientific.IO.NetCDF,\nand should be familiar to users of that module.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "numpy",
+          "netcdf",
+          "data",
+          "science",
+          "network",
+          "oceanography",
+          "meteorology",
+          "climate"
+        ],
+        "author_email": "Jeff Whitaker <whitaker.jeffrey@gmail.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 3 - Alpha",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Intended Audience :: Science/Research",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: System :: Archiving :: Compression",
+          "Operating System :: OS Independent"
+        ],
+        "requires_dist": [
+          "cftime",
+          "certifi",
+          "packaging",
+          "numpy>=1.23.2",
+          "mpi4py; extra == \"parallel\""
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "Documentation, https://unidata.github.io/netcdf4-python/",
+          "Repository, https://github.com/Unidata/netcdf4-python"
+        ],
+        "provides_extra": [
+          "parallel"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/ba/12/1e5497183bdbe782dbb91bad1d0d2297dba4d2831b2652657f7517bfc6df/rapidocr_onnxruntime-1.4.4-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "971d7d5f223a7a808662229df1ef69893809d8457d834e6373d3854bc1782cbf"
+          },
+          "hash": "sha256=971d7d5f223a7a808662229df1ef69893809d8457d834e6373d3854bc1782cbf"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "rapidocr-onnxruntime",
+        "version": "1.4.4",
+        "platform": [
+          "Any"
+        ],
+        "summary": "A cross platform OCR Library based on OnnxRuntime.",
+        "description": "### See [Documentation](https://rapidai.github.io/RapidOCRDocs/install_usage/rapidocr/usage/)\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "ocr",
+          "text_detection",
+          "text_recognition",
+          "db",
+          "onnxruntime",
+          "paddleocr",
+          "openvino",
+          "rapidocr"
+        ],
+        "home_page": "https://github.com/RapidAI/RapidOCR",
+        "author": "SWHL",
+        "author_email": "liekkaskono@163.com",
+        "license": "Apache-2.0",
+        "classifier": [
+          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12"
+        ],
+        "requires_dist": [
+          "pyclipper>=1.2.0",
+          "opencv-python>=4.5.1.48",
+          "numpy<3.0.0,>=1.19.5",
+          "six>=1.15.0",
+          "Shapely!=2.0.4,>=1.7.1",
+          "PyYAML",
+          "Pillow",
+          "onnxruntime>=1.7.0",
+          "tqdm"
+        ],
+        "requires_python": ">=3.6,<3.13",
+        "project_url": [
+          "Documentation, https://rapidai.github.io/RapidOCRDocs",
+          "Changelog, https://github.com/RapidAI/RapidOCR/releases"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/7e/32/a7125fb28c4261a627f999d5fb4afff25b523800faed2c30979949d6facd/pydot-4.0.1-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "869c0efadd2708c0be1f916eb669f3d664ca684bc57ffb7ecc08e70d5e93fee6"
+          },
+          "hash": "sha256=869c0efadd2708c0be1f916eb669f3d664ca684bc57ffb7ecc08e70d5e93fee6"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pydot",
+        "version": "4.0.1",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Python interface to Graphviz's Dot",
+        "description": "<!--\nSPDX-FileCopyrightText: 2024 pydot contributors\n\nSPDX-License-Identifier: MIT\n-->\n\n![CI](https://github.com/pydot/pydot/actions/workflows/CI.yml/badge.svg)\n[![Coverage](https://raw.githubusercontent.com/pydot/pydot/python-coverage-comment-action-data/badge.svg)](https://htmlpreview.github.io/?https://github.com/pydot/pydot/blob/python-coverage-comment-action-data/htmlcov/index.html)\n[![PyPI](https://img.shields.io/pypi/v/pydot.svg)](https://pypi.org/project/pydot/)\n[![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-purple.svg)](https://github.com/astral-sh/ruff)\n\n# Pydot\n\n`pydot` is a Python interface to Graphviz and its DOT language. You can use `pydot` to create, read, edit, and visualize graphs.\n\n- It's made in pure Python, with only one dependency – pyparsing – other than Graphviz itself.\n- It's compatible with `networkx`, which can convert its graphs to `pydot`.\n\nTo see what Graphviz is capable of, check the [Graphviz Gallery](https://graphviz.org/gallery/)!\n\n## Dependencies\n\n- Python: The latest version of pydot supports Python 3.9+. It may work with Python 3.6-3.8, but we can't guarantee full support. If you're using one of these older versions, feel free to experiment, but we won't be able to address issues specific to them. Older versions of pydot are also an option.\n- [`pyparsing`][pyparsing]: used only for *loading* DOT files, installed automatically during `pydot` installation.\n- GraphViz: used to render graphs in a variety of formats, including PNG, SVG, PDF, and more.\n  Should be installed separately, using your system's [package manager][pkg], something similar (e.g., [MacPorts][mac]), or from [its source][src].\n\n## Installation\n\n- Latest release, from [PyPI][pypi]:\n\n  ```bash\n  pip install pydot\n  ```\n\n- Current development code, from this repository:\n\n  ```bash\n  pip install git+https://github.com/pydot/pydot.git\n  ```\n\n- Development installation, to modify the code or contribute changes:\n\n  ```bash\n  # Clone the repository\n  git clone https://github.com/pydot/pydot\n  cd pydot\n\n  # (Optional: create a virtual environment)\n  python3 -m venv _venv\n  . ./_venv/bin/activate\n\n  # Make an editable install of pydot from the source tree\n  pip install -e .\n  ```\n\n## Quickstart\n\n### 1. Input\n\nNo matter what you want to do with `pydot`, you'll need some input to start with. Here are the common ways to get some data to work with.\n\n#### Import a graph from an existing DOT file\n\nLet's say you already have a file `example.dot` (based on an [example from Wikipedia][wiki_example]):\n\n```dot\ngraph my_graph {\n    bgcolor=\"yellow\";\n    a [label=\"Foo\"];\n    b [shape=circle];\n    a -- b -- c [color=blue];\n}\n```\n\nYou can read the graph from the file in this way:\n\n```python\nimport pydot\n\ngraphs = pydot.graph_from_dot_file(\"example.dot\")\ngraph = graphs[0]\n```\n\n#### Parse a graph from an existing DOT string\n\nUse this method if you already have a string describing a DOT graph:\n\n```python\nimport pydot\n\ndot_string = \"\"\"graph my_graph {\n    bgcolor=\"yellow\";\n    a [label=\"Foo\"];\n    b [shape=circle];\n    a -- b -- c [color=blue];\n}\"\"\"\n\ngraphs = pydot.graph_from_dot_data(dot_string)\ngraph = graphs[0]\n```\n\n#### Create a graph from scratch using pydot objects\n\nThis is where the cool stuff starts. Use this method if you want to build new graphs with Python code.\n\n```python\nimport pydot\n\ngraph = pydot.Dot(\"my_graph\", graph_type=\"graph\", bgcolor=\"yellow\")\n\n# Add nodes\nmy_node = pydot.Node(\"a\", label=\"Foo\")\ngraph.add_node(my_node)\n# Or, without using an intermediate variable:\ngraph.add_node(pydot.Node(\"b\", shape=\"circle\"))\n\n# Add edges\nmy_edge = pydot.Edge(\"a\", \"b\", color=\"blue\")\ngraph.add_edge(my_edge)\n# Or, without using an intermediate variable:\ngraph.add_edge(pydot.Edge(\"b\", \"c\", color=\"blue\"))\n```\n\nYou can use these basic building blocks in your Python program\nto dynamically generate a graph. For example, start with a\nbasic `pydot.Dot` graph object, then loop through your data\nas you add nodes and edges. Use values from your data as labels to\ndetermine shapes, edges and so on. This allows you to easily create\nvisualizations of thousands of related objects.\n\n#### Convert a NetworkX graph to a pydot graph\n\nNetworkX has conversion methods for pydot graphs:\n\n```python\nimport networkx\nimport pydot\n\n# See NetworkX documentation on how to build a NetworkX graph.\ngraph = networkx.drawing.nx_pydot.to_pydot(my_networkx_graph)\n```\n\n### 2. Edit\n\nYou can now further manipulate your graph using pydot methods:\n\nAdd more nodes and edges:\n\n```python\ngraph.add_edge(pydot.Edge(\"b\", \"d\", style=\"dotted\"))\n```\n\nEdit attributes of graphs, nodes and edges:\n\n```python\ngraph.set_bgcolor(\"lightyellow\")\ngraph.get_node(\"b\")[0].set_shape(\"box\")\n```\n\n### 3. Output\n\nHere are three different output options:\n\n#### Generate an image\n\nIf you just want to save the image to a file, use one of the `write_*` methods:\n```python\ngraph.write_png(\"output.png\")\n```\n\nIf you need to further process the image output, the `create_*` methods will get you a Python `bytes` object:\n```python\noutput_graphviz_svg = graph.create_svg()\n```\n\n#### Retrieve the DOT string\n\nThere are two different DOT strings you can retrieve:\n\n- The \"raw\" pydot DOT: This is generated the fastest and will\n  usually still look quite similar to the DOT you put in. It is\n  generated by pydot itself, without calling Graphviz.\n\n  ```python\n  # As a string:\n  output_raw_dot = graph.to_string()\n  # Or, save it as a DOT-file:\n  graph.write_raw(\"output_raw.dot\")\n  ```\n\n- The Graphviz DOT: You can use it to check how Graphviz lays out\n  the graph before it produces an image. It is generated by\n  Graphviz.\n\n  ```python\n  # As a bytes literal:\n  output_graphviz_dot = graph.create_dot()\n  # Or, save it as a DOT-file:\n  graph.write_dot(\"output_graphviz.dot\")\n  ```\n\n#### Convert to a NetworkX graph\n\nNetworkX has a conversion method for pydot graphs:\n\n```python\nmy_networkx_graph = networkx.drawing.nx_pydot.from_pydot(graph)\n```\n\n### More help\n\nFor more help, see the docstrings of the various pydot objects and\nmethods. For example, `help(pydot)`, `help(pydot.Graph)` and\n`help(pydot.Dot.write)`.\n\nMore [documentation contributions welcome][contrib].\n\n## Troubleshooting\n\n### Enable logging\n\n`pydot` uses Python's standard `logging` module. To see the logs,\nassuming logging has not been configured already:\n\n    >>> import logging\n    >>> logging.basicConfig(level=logging.DEBUG)\n    >>> import pydot\n    DEBUG:pydot:pydot initializing\n    DEBUG:pydot:pydot <version>\n    DEBUG:pydot.core:pydot core module initializing\n    DEBUG:pydot.dot_parser:pydot dot_parser module initializing\n\n**Warning**: When `DEBUG` level logging is enabled, `pydot` may log the\ndata that it processes, such as graph contents or DOT strings. This can\ncause the log to become very large or contain sensitive information.\n\n### Advanced logging configuration\n\n- Check out the [Python logging documentation][log] and the\n  [`logging_tree`][log_tree] visualizer.\n- `pydot` does not add any handlers to its loggers, nor does it setup\n  or modify your root logger. The `pydot` loggers are created with the\n  default level `NOTSET`.\n- `pydot` registers the following loggers:\n  - `pydot`: Parent logger. Emits a few messages during startup.\n  - `pydot.core`: Messages related to pydot objects, Graphviz execution\n                  and anything else not covered by the other loggers.\n  - `pydot.dot_parser`: Messages related to the parsing of DOT strings.\n\n\n## License\n\nDistributed under the [MIT license][MIT].\n\nThe module [`pydot._vendor.tempfile`][tempfile]\nis based on the Python 3.12 standard library module\n[`tempfile.py`][tempfile-src],\nCopyright © 2001-2023 Python Software Foundation. All rights reserved.\nLicensed under the terms of the [Python-2.0][Python-2.0] license.\n\n\n## Contacts\n\nCurrent maintainer(s): \n- Łukasz Łapiński <lukaszlapinski7 (at) gmail (dot) com>\n\nPast maintainers:\n- Sebastian Kalinowski <sebastian (at) kalinowski (dot) eu> (GitHub: @prmtl)\n- Peter Nowee <peter (at) peternowee (dot) com> (GitHub: @peternowee)\n\nOriginal author: Ero Carrera <ero (dot) carrera (at) gmail (dot) com>\n\n\n[wiki_dot]: https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29\n[networkx]: https://github.com/networkx/networkx\n[pydot_gh]: https://github.com/pydot/pydot\n[wiki_example]: https://en.wikipedia.org/w/index.php?title=DOT_(graph_description_language)&oldid=1003001464#Attributes\n[contrib]: https://github.com/pydot/pydot/issues/130\n[pypi]: https://pypi.org/project/pydot/\n[pyparsing]: https://github.com/pyparsing/pyparsing\n[pkg]: https://en.wikipedia.org/wiki/Package_manager\n[mac]: https://www.macports.org\n[src]: https://gitlab.com/graphviz/graphviz\n[log]: https://docs.python.org/3/library/logging.html\n[log_tree]: https://pypi.org/project/logging_tree/\n[MIT]: https://github.com/pydot/pydot/blob/main/LICENSES/MIT.txt\n[Python-2.0]: https://github.com/pydot/pydot/blob/main/LICENSES/Python-2.0.txt\n[tempfile]: https://github.com/pydot/pydot/blob/main/src/pydot/_vendor/tempfile.py\n[tempfile-src]: https://github.com/python/cpython/blob/8edfa0b0b4ae4235bb3262d952c23e7581516d4f/Lib/tempfile.py\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "graphviz",
+          "dot",
+          "graphs",
+          "visualization"
+        ],
+        "author_email": "Ero Carrera <ero.carrera@gmail.com>, Peter Nowee <peter@peternowee.com>, Łukasz <lukaszlapinski7@gmail.com>, \"FeRD (Frank Dana)\" <ferdnyc@gmail.com>",
+        "maintainer_email": "Peter Nowee <peter@peternowee.com>, Łukasz <lukaszlapinski7@gmail.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSES/MIT.txt",
+          "LICENSES/Python-2.0.txt"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Science/Research",
+          "Natural Language :: English",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Topic :: Scientific/Engineering :: Visualization",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "requires_dist": [
+          "pyparsing>=3.1.0",
+          "ruff; extra == \"lint\"",
+          "mypy; extra == \"types\"",
+          "pydot[lint]; extra == \"dev\"",
+          "pydot[types]; extra == \"dev\"",
+          "chardet; extra == \"dev\"",
+          "parameterized; extra == \"dev\"",
+          "pydot[dev]; extra == \"tests\"",
+          "tox; extra == \"tests\"",
+          "pytest; extra == \"tests\"",
+          "pytest-cov; extra == \"tests\"",
+          "pytest-xdist[psutil]; extra == \"tests\"",
+          "zest.releaser[recommended]; extra == \"release\""
+        ],
+        "requires_python": ">=3.8",
+        "project_url": [
+          "Homepage, https://github.com/pydot/pydot",
+          "Changelog, https://github.com/pydot/pydot/blob/main/ChangeLog",
+          "Bug Tracker, https://github.com/pydot/pydot/issues"
+        ],
+        "provides_extra": [
+          "lint",
+          "types",
+          "dev",
+          "tests",
+          "release"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d"
+          },
+          "hash": "sha256=1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "dill",
+        "version": "0.4.1",
+        "platform": [
+          "Linux",
+          "Windows",
+          "Mac"
+        ],
+        "summary": "serialize all of Python",
+        "description": "-----------------------------\ndill: serialize all of Python\n-----------------------------\n\nAbout Dill\n==========\n\n``dill`` extends Python's ``pickle`` module for serializing and de-serializing\nPython objects to the majority of the built-in Python types. Serialization\nis the process of converting an object to a byte stream, and the inverse\nof which is converting a byte stream back to a Python object hierarchy.\n\n``dill`` provides the user the same interface as the ``pickle`` module, and\nalso includes some additional features. In addition to pickling Python\nobjects, ``dill`` provides the ability to save the state of an interpreter\nsession in a single command.  Hence, it would be feasible to save an\ninterpreter session, close the interpreter, ship the pickled file to\nanother computer, open a new interpreter, unpickle the session and\nthus continue from the 'saved' state of the original interpreter\nsession.\n\n``dill`` can be used to store Python objects to a file, but the primary\nusage is to send Python objects across the network as a byte stream.\n``dill`` is quite flexible, and allows arbitrary user defined classes\nand functions to be serialized.  Thus ``dill`` is not intended to be\nsecure against erroneously or maliciously constructed data. It is\nleft to the user to decide whether the data they unpickle is from\na trustworthy source.\n\n``dill`` is part of ``pathos``, a Python framework for heterogeneous computing.\n``dill`` is in active development, so any user feedback, bug reports, comments,\nor suggestions are highly appreciated.  A list of issues is located at\nhttps://github.com/uqfoundation/dill/issues, with a legacy list maintained at\nhttps://uqfoundation.github.io/project/pathos/query.\n\n\nMajor Features\n==============\n\n``dill`` can pickle the following standard types:\n\n    - none, type, bool, int, float, complex, bytes, str,\n    - tuple, list, dict, file, buffer, builtin,\n    - Python classes, namedtuples, dataclasses, metaclasses,\n    - instances of classes,\n    - set, frozenset, array, functions, exceptions\n\n``dill`` can also pickle more 'exotic' standard types:\n\n    - functions with yields, nested functions, lambdas,\n    - cell, method, unboundmethod, module, code, methodwrapper,\n    - methoddescriptor, getsetdescriptor, memberdescriptor, wrapperdescriptor,\n    - dictproxy, slice, notimplemented, ellipsis, quit\n\n``dill`` cannot yet pickle these standard types:\n\n    - frame, generator, traceback\n\n``dill`` also provides the capability to:\n\n    - save and load Python interpreter sessions\n    - save and extract the source code from functions and classes\n    - interactively diagnose pickling errors\n\n\nCurrent Release\n===============\n\nThe latest released version of ``dill`` is available from:\n\n    https://pypi.org/project/dill\n\n``dill`` is distributed under a 3-clause BSD license.\n\n\nDevelopment Version\n===================\n\nYou can get the latest development version with all the shiny new features at:\n\n    https://github.com/uqfoundation\n\nIf you have a new contribution, please submit a pull request.\n\n\nInstallation\n============\n\n``dill`` can be installed with ``pip``::\n\n    $ pip install dill\n\nTo optionally include the ``objgraph`` diagnostic tool in the install::\n\n    $ pip install dill[graph]\n\nTo optionally include the ``gprof2dot`` diagnostic tool in the install::\n\n    $ pip install dill[profile]\n\nFor windows users, to optionally install session history tools::\n\n    $ pip install dill[readline]\n\n\nRequirements\n============\n\n``dill`` requires:\n\n    - ``python`` (or ``pypy``), **>=3.9**\n    - ``setuptools``, **>=42**\n\nOptional requirements:\n\n    - ``objgraph``, **>=1.7.2**\n    - ``gprof2dot``, **>=2022.7.29**\n    - ``pyreadline``, **>=1.7.1** (on windows)\n\n\nBasic Usage\n===========\n\n``dill`` is a drop-in replacement for ``pickle``. Existing code can be\nupdated to allow complete pickling using::\n\n    >>> import dill as pickle\n\nor::\n\n    >>> from dill import dumps, loads\n\n``dumps`` converts the object to a unique byte string, and ``loads`` performs\nthe inverse operation::\n\n    >>> squared = lambda x: x**2\n    >>> loads(dumps(squared))(3)\n    9\n\nThere are a number of options to control serialization which are provided\nas keyword arguments to several ``dill`` functions:\n\n* with *protocol*, the pickle protocol level can be set. This uses the\n  same value as the ``pickle`` module, *DEFAULT_PROTOCOL*.\n* with *byref=True*, ``dill`` to behave a lot more like pickle with\n  certain objects (like modules) pickled by reference as opposed to\n  attempting to pickle the object itself.\n* with *recurse=True*, objects referred to in the global dictionary are\n  recursively traced and pickled, instead of the default behavior of\n  attempting to store the entire global dictionary.\n* with *fmode*, the contents of the file can be pickled along with the file\n  handle, which is useful if the object is being sent over the wire to a\n  remote system which does not have the original file on disk. Options are\n  *HANDLE_FMODE* for just the handle, *CONTENTS_FMODE* for the file content\n  and *FILE_FMODE* for content and handle.\n* with *ignore=False*, objects reconstructed with types defined in the\n  top-level script environment use the existing type in the environment\n  rather than a possibly different reconstructed type.\n\nThe default serialization can also be set globally in *dill.settings*.\nThus, we can modify how ``dill`` handles references to the global dictionary\nlocally or globally::\n\n    >>> import dill.settings\n    >>> dumps(absolute) == dumps(absolute, recurse=True)\n    False\n    >>> dill.settings['recurse'] = True\n    >>> dumps(absolute) == dumps(absolute, recurse=True)\n    True\n\n``dill`` also includes source code inspection, as an alternate to pickling::\n\n    >>> import dill.source\n    >>> print(dill.source.getsource(squared))\n    squared = lambda x:x**2\n\nTo aid in debugging pickling issues, use *dill.detect* which provides\ntools like pickle tracing::\n\n    >>> import dill.detect\n    >>> with dill.detect.trace():\n    >>>     dumps(squared)\n    ┬ F1: <function <lambda> at 0x7fe074f8c280>\n    ├┬ F2: <function _create_function at 0x7fe074c49c10>\n    │└ # F2 [34 B]\n    ├┬ Co: <code object <lambda> at 0x7fe07501eb30, file \"<stdin>\", line 1>\n    │├┬ F2: <function _create_code at 0x7fe074c49ca0>\n    ││└ # F2 [19 B]\n    │└ # Co [87 B]\n    ├┬ D1: <dict object at 0x7fe0750d4680>\n    │└ # D1 [22 B]\n    ├┬ D2: <dict object at 0x7fe074c5a1c0>\n    │└ # D2 [2 B]\n    ├┬ D2: <dict object at 0x7fe074f903c0>\n    │├┬ D2: <dict object at 0x7fe074f8ebc0>\n    ││└ # D2 [2 B]\n    │└ # D2 [23 B]\n    └ # F1 [180 B]\n\nWith trace, we see how ``dill`` stored the lambda (``F1``) by first storing\n``_create_function``, the underlying code object (``Co``) and ``_create_code``\n(which is used to handle code objects), then we handle the reference to\nthe global dict (``D2``) plus other dictionaries (``D1`` and ``D2``) that\nsave the lambda object's state. A ``#`` marks when the object is actually stored.\n\n\nMore Information\n================\n\nProbably the best way to get started is to look at the documentation at\nhttp://dill.rtfd.io. Also see ``dill.tests`` for a set of scripts that\ndemonstrate how ``dill`` can serialize different Python objects. You can\nrun the test suite with ``python -m dill.tests``. The contents of any\npickle file can be examined with ``undill``.  As ``dill`` conforms to\nthe ``pickle`` interface, the examples and documentation found at\nhttp://docs.python.org/library/pickle.html also apply to ``dill``\nif one will ``import dill as pickle``. The source code is also generally\nwell documented, so further questions may be resolved by inspecting the\ncode itself. Please feel free to submit a ticket on github, or ask a\nquestion on stackoverflow (**@Mike McKerns**).\nIf you would like to share how you use ``dill`` in your work, please send\nan email (to **mmckerns at uqfoundation dot org**).\n\n\nCitation\n========\n\nIf you use ``dill`` to do research that leads to publication, we ask that you\nacknowledge use of ``dill`` by citing the following in your publication::\n\n    M.M. McKerns, L. Strand, T. Sullivan, A. Fang, M.A.G. Aivazis,\n    \"Building a framework for predictive science\", Proceedings of\n    the 10th Python in Science Conference, 2011;\n    http://arxiv.org/pdf/1202.1056\n\n    Michael McKerns and Michael Aivazis,\n    \"pathos: a framework for heterogeneous computing\", 2010- ;\n    https://uqfoundation.github.io/project/pathos\n\nPlease see https://uqfoundation.github.io/project/pathos or\nhttp://arxiv.org/pdf/1202.1056 for further information.\n",
+        "home_page": "https://github.com/uqfoundation/dill",
+        "download_url": "https://pypi.org/project/dill/#files",
+        "author": "Mike McKerns",
+        "author_email": "mmckerns@uqfoundation.org",
+        "maintainer": "Mike McKerns",
+        "maintainer_email": "mmckerns@uqfoundation.org",
+        "license": "BSD-3-Clause",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: BSD License",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Software Development"
+        ],
+        "requires_dist": [
+          "objgraph>=1.7.2; extra == \"graph\"",
+          "gprof2dot>=2022.7.29; extra == \"profile\""
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Documentation, http://dill.rtfd.io",
+          "Source Code, https://github.com/uqfoundation/dill",
+          "Bug Tracker, https://github.com/uqfoundation/dill/issues"
+        ],
+        "provides_extra": [
+          "readline",
+          "graph",
+          "profile"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/03/d9/77040d3b43df3f3be32ea289433d660d2727f5ba327bc73be835127d9d60/pywin32-312-cp312-cp312-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "b457f6d628a47e8a7346ce22acb7e1a46a4a78b52e1d17e1af56871bd19a93bc"
+          },
+          "hash": "sha256=b457f6d628a47e8a7346ce22acb7e1a46a4a78b52e1d17e1af56871bd19a93bc"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pywin32",
+        "version": "312",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "license",
+          "license-file",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "Python for Windows Extensions",
+        "description": "# pywin32\n\n[![CI](https://github.com/mhammond/pywin32/workflows/CI/badge.svg)](https://github.com/mhammond/pywin32/actions?query=workflow%3ACI)\n[![PyPI - Version](https://img.shields.io/pypi/v/pywin32.svg)](https://pypi.org/project/pywin32)\n[![PyPI - Python Version](https://img.shields.io/pypi/pyversions/pywin32.svg)](https://pypi.org/project/pywin32)\n[![PyPI - Downloads](https://img.shields.io/pypi/dm/pywin32.svg)](https://pypi.org/project/pywin32)\n[![License - PSF-2.0](https://img.shields.io/badge/license-PSF--2.0-9400d3.svg)](https://spdx.org/licenses/PSF-2.0.html)\n\n-----\n\nThis is the readme for the Python for Win32 (pywin32) extensions, which provides access to many of the Windows APIs from Python, including COM support.\n\nSee [CHANGES.md](https://github.com/mhammond/pywin32/blob/main/CHANGES.md) for recent notable changes.\n\nadodbapi's documentation can be found in: [adodbapi/readme.txt](https://github.com/mhammond/pywin32/blob/main/adodbapi/readme.txt)\n\nisapi's documentation can be found in: [isapi/README.txt](https://github.com/mhammond/pywin32/blob/main/isapi/README.txt)\n\n## Docs\n\nThe docs are a long and sad story, but [there's now an online version](https://mhammond.github.io/pywin32/)\nof the `PyWin32.chm` helpfile (thanks [@ofek](https://github.com/mhammond/pywin32/pull/1774)!).\nLots of that is very old, but some is auto-generated and current. Would love help untangling the docs!\n\nYou can get type hints, signatures and annotations from [`types-pywin32`](https://pypi.org/project/types-pywin32/).\n\n## Support\n\nFeel free to [open issues](https://github.com/mhammond/pywin32/issues) for\nall bugs (or suspected bugs) in pywin32. [pull-requests](https://github.com/mhammond/pywin32/pulls)\nfor all bugs or features are also welcome.\n\nHowever, please **do not open GitHub issues for general support requests**, or for problems or questions using the modules in this package.  \nFor pywin32 support requests, please start a [discussion](https://github.com/mhammond/pywin32/discussions) under the [Q&A category](https://github.com/mhammond/pywin32/discussions/new?category=q-a). All non bug related issues will be converted into a discussion anyhow.  \nThe [python-win32 mailing list](https://mail.python.org/mailman/listinfo/python-win32) is still available for general Python on Windows help requests.\n\nType stubs currently live in [typeshed](<https://github.com/python/typeshed/tree/main/stubs/pywin32>).\nAny issue or request related to static type-checking and IntelliSense should be raised there.\n\n## Binaries\n\n[Binary releases are no longer supported.](https://mhammond.github.io/pywin32_installers.html)\n\nBuild 306 was the last with .exe installers. You really shouldn't use them, but if you really need them,\n[find them here](https://github.com/mhammond/pywin32/releases/tag/b306)\n\n## Installing via PIP\n\nYou should install pywin32 via pip - eg,\n\n```shell\npython -m pip install --upgrade pywin32\n```\n\nThere is a post-install script (see below) which should *not* be run inside virtual environments;\nit should only be run in \"global\" installs.\n\nFor unreleased changes, you can download builds made by [GitHub actions](https://github.com/mhammond/pywin32/actions/) -\nchoose any \"workflow\" from the `main` branch and download its \"artifacts\"\n\n### Installing globally\n\nOutside of a virtual environment you might want to install COM objects, services, etc. You can do\nthis by executing:\n\n```shell\npython -m pywin32_postinstall -install\n```\n\nor (shorter but you don't have control over which python environment is used)\n\n```shell\npywin32_postinstall -install\n```\n\nIf you do this with normal permissions it will be global for your user (a few files will be\ncopied to the root of your Python install and some changes made to HKCU). If you execute this from\nan elevated process, it will be global for the machine (files will be copied to System32, HKLM\nwill be changed, etc)\n\n### Installing for MingGW/msys2\n\nThe folks at <https://github.com/msys2/MINGW-packages/tree/master/mingw-w64-python-pywin32> are graciously keeping an updated set of patches to install pywin32 for MingGW/msys2.\n\nWe'd suggest installing from <https://packages.msys2.org/base/mingw-w64-python-pywin32> `pacman -S mingw-w64-python-pywin32`.\n\nWe're open to seeing these patches be upstreamed in pywin32 if they can be tested automatically on the CI.\n\n### Running as a Windows Service\n\nTo run as a service, you probably want to install pywin32 globally from an elevated\ncommand prompt - see above.\n\nYou also need to ensure Python is installed in a location where the user running\nthe service has access to the installation and is able to load `pywintypesXX.dll` and `pythonXX.dll`.\nIn particular, the `LocalSystem` account typically will not have access to your local `%USER%` directory structure.\n\n## Troubleshooting\n\nIf you encounter any problems when upgrading like the following:\n\n```text\nThe specified procedure could not be found\nEntry-point not found\n```\n\nIt usually means one of 2 things:\n\n* You've upgraded an install where the post-install script was previously run.\nSo you should run it again:\n\n    ```shell\n    python -m pywin32_postinstall -install\n    ```\n\n    or (shorter but you don't have control over which python environment is used)\n\n    ```shell\n    pywin32_postinstall -install\n    ```\n\n    This will make some small attempts to cleanup older conflicting installs.\n\n* There are other pywin32 DLLs installed in your system,\nbut in a different location than the new ones. This sometimes happens in environments that\ncome with pywin32 pre-shipped (eg, anaconda?).\n\n  The possible solutions here are:\n\n  * Run the \"post_install\" script documented above.\n  * Otherwise, find and remove all other copies of `pywintypesXX.dll` and `pythoncomXX.dll`\n  (where `XX` is the Python version - eg, \"39\")\n\n## Building from source\n\nInstall Visual Studio 2019 (later probably works, but options might be different),\nfollow the instructions in [Build environment](/build_env.md#build-environment)\nfor the version you install.\n\nThen follow the [Build](/build_env.md#build) instructions for the build itself (including ARM64 cross-compilation).\n\n## Release process\n\nThe following steps are performed when making a new release - this is mainly\nto form a checklist so @mhammond doesn't forget what to do :)\n\nSince build 307 the release process is based on the artifacts created by Github actions.\n\n* Ensure CHANGES.md has everything worth noting. Update the header to reflect\n  the about-to-be released build and date, commit it.\n\n* Update setup.py with the new build number. Update CHANGES.md to have a new heading\n  section for the next unreleased version. (ie, a new, empty \"Coming in build XXX, as yet unreleased\"\n  section)\n\n* Push these changes to GitHub, wait for the actions to complete, then\n  download the artifacts from that run.\n\n* Upload `.whl` artifacts to pypi - we do this before pushing the tag because they might be\n  rejected for an invalid `README.md`. Done via `py -3.? -m twine upload dist/*XXX*.whl`.\n\n* Create a new git tag for the release.\n\n* Update setup.py with the new build number + \".1\" (eg, 123.1), to ensure\n  future test builds aren't mistaken for the real release.\n\n* Make sure everything is pushed to GitHub, including the tag (ie,\n  `git push --tags`)\n\n* Send mail to python-win32\n\n<details>\n<summary>\n\n### Older Manual Release Process\n\n</summary>\n\nThis is the old process used when a local dev environment was used to create\nthe builds. Build 306 was the last released with this process.\n\n* Ensure CHANGES.md has everything worth noting. Update the header to reflect\n  the about-to-be released build and date, commit it.\n\n* Update setup.py with the new build number.\n\n* Execute `make_all.bat`, wait forever, test the artifacts.\n\n* Upload .whl artifacts to pypi - we do this before pushing the tag because they might be\n  rejected for an invalid `README.md`. Done via `py -3.? -m twine upload dist/*XXX*.whl`.\n\n* Commit setup.py (so the new build number is in the repo), create a new git tag\n\n* Upload the .exe installers to GitHub.\n\n* Update setup.py with the new build number + \".1\" (eg, 123.1), to ensure\n  future test builds aren't mistaken for the real release.\n\n* Make sure everything is pushed to GitHub, including the tag (ie,\n  `git push --tags`)\n\n* Send mail to python-win32\n\n</details>\n\n## Versioning\n\npywin32 uses a simple incremental version numbering scheme. Any increase in the version number may correspond to a breaking interface change. It is recommended that projects using pywin32 pin the dependency to a specific version.\n\n## Licenses\n\npywin32 contains a mix of differently licensed code. The license files in the source tree are the source of truth.[^1]. So are individual Copyright notices at the top of files. You can also find license information through the [License-File Packaging Metadata](https://packaging.python.org/en/latest/specifications/core-metadata/#license-file-multiple-use).\n\n[^1]: <https://github.com/mhammond/pywin32/issues/1127#issuecomment-393364022>\n",
+        "description_content_type": "text/markdown",
+        "author": "Mark Hammond (et al)",
+        "author_email": "mhammond@skippinet.com.au",
+        "license": "PSF",
+        "license_file": [
+          "adodbapi/license.txt",
+          "com/License.txt",
+          "pythonwin/License.txt",
+          "pythonwin/Scintilla/License.txt",
+          "pythonwin/pywin/idle/LICENSE.txt",
+          "win32/License.txt",
+          "com/win32comext/mapi/src/MAPIStubLibrary/LICENSE",
+          "isapi/README.txt"
+        ],
+        "classifier": [
+          "Environment :: Win32 (MS Windows)",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: Python Software Foundation License",
+          "Development Status :: 5 - Production/Stable",
+          "Operating System :: Microsoft :: Windows",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython"
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Homepage, https://github.com/mhammond/pywin32",
+          "Changes, https://github.com/mhammond/pywin32/blob/main/CHANGES.md",
+          "Docs, https://mhammond.github.io/pywin32/",
+          "Bugs, https://github.com/mhammond/pywin32/issues",
+          "Support Requests, https://github.com/mhammond/pywin32/discussions",
+          "Mailing List, https://mail.python.org/mailman/listinfo/python-win32"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/f6/95/243eb08178a440a546735fdc9f8044aa1f283bcd47c8167e6fc6429a7c2f/xlwings-0.37.8-cp312-cp312-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "c5b5f17fa7fa3bc9ce0dbfd9325818b583bb2624d3b5e6369cfb584eb745799d"
+          },
+          "hash": "sha256=c5b5f17fa7fa3bc9ce0dbfd9325818b583bb2624d3b5e6369cfb584eb745799d"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "xlwings",
+        "version": "0.37.8",
+        "dynamic": [
+          "author",
+          "home-page",
+          "license-file",
+          "requires-python"
+        ],
+        "summary": "Make Excel fly: Interact with Excel from Python and vice versa.",
+        "description": "xlwings - Make Excel fly with Python!\n=====================================\n\nxlwings (Open Source)\n---------------------\n\nxlwings is a `BSD-licensed <http://opensource.org/licenses/BSD-3-Clause>`_ Python library that makes it easy to call Python from Excel and vice versa:\n\n* **Scripting**: Automate/interact with Excel from Python using a syntax that is close to VBA.\n* **Macros**: Replace your messy VBA macros with clean and powerful Python code.\n* **UDFs**: Write User Defined Functions (UDFs) in Python (Windows only).\n\n**Numpy arrays** and **Pandas Series/DataFrames** are fully supported. xlwings-powered workbooks are easy to distribute and work\non **Windows** and **macOS**.\n\nxlwings includes all files in the xlwings package except the ``pro`` folder, i.e., the ``xlwings.pro`` subpackage.\n\nxlwings Lite\n------------\n\n`xlwings Lite <https://lite.xlwings.org>`_ is the easiest way to get started with xlwings. Simply install xlwings Lite from Excel's `add-in store <https://appsource.microsoft.com/en-us/product/office/WA200008175>`_ and build something amazing!\n\n* No local Python installation required\n* Works on Windows, macOS, and Excel on the web (incl. the free version of Excel)\n* Custom Functions\n* Access to the Excel object model\n* Python code is stored inside the workbook\n* Free for personal and commercial use\n\nxlwings PRO\n-----------\n\nxlwings PRO offers additional functionality on top of xlwings (Open Source), including:\n\n* xlwings Server: No local Python installation required, supports Excel on the web and Google Sheets in addition to Excel on Windows and macOS. Integrates with VBA, Office Scripts and Office.js and supports custom functions on all platforms. See `GitHub repo <https://github.com/xlwings/xlwings-server>`_ and `xlwings Server docs <https://server.xlwings.org/>`_.\n* xlwings Reports: the flexible, template-based reporting system\n* xlwings Reader: A faster and more feature-rich alternative for ``pandas.read_excel()`` (no Excel installation required)\n* Easy deployment via 1-click installer and embedded code\n* See the `full list of PRO features <https://www.xlwings.org/pricing>`_\n\nxlwings PRO is `source available <https://en.wikipedia.org/wiki/Source-available_software>`_ and dual-licensed under one of the following licenses:\n\n* `PolyForm Noncommercial License 1.0.0 <https://polyformproject.org/licenses/noncommercial/1.0.0>`_ (noncommercial use is free)\n* `xlwings PRO License <https://github.com/xlwings/xlwings/blob/main/LICENSE_PRO.txt>`_ (commercial use requires a `paid plan <https://www.xlwings.org/pricing>`_)\n\n**License Key**\n\nTo use xlwings PRO, you need to install a license key on a Terminal/Command Prompt like so (alternatively, set the env var ``XLWINGS_LICENSE_KEY``::\n\n    xlwings license update -k YOUR_LICENSE_KEY\n\nSee `the docs <https://docs.xlwings.org/en/latest/pro/license_key.html>`_ for more details.\n\n**License key for noncommercial purpose**:\n\n* To use xlwings PRO for free in a noncommercial context, use the following license key: ``noncommercial``.\n\n**License key for commercial purpose**:\n\n* To try xlwings PRO for free in a commercial context, request a trial license key: https://www.xlwings.org/trial\n* To use xlwings PRO in a commercial context beyond the trial, you need to enroll in a paid plan (they include additional services like support and the ability to create one-click installers): https://www.xlwings.org/pricing\n\nxlwings PRO licenses are developer licenses, are verified offline (i.e., no telemetry/license server involved) and allow royalty-free deployments to unlimited internal and external end-users and servers for a hassle-free management. Deployments use deploy keys that don't expire but instead are bound to a specific version of xlwings.\n\nLinks\n-----\n\n* Homepage: https://www.xlwings.org\n* Quickstart: https://docs.xlwings.org/en/stable/quickstart.html\n* Documentation: https://docs.xlwings.org\n* Book (O'Reilly, 2021): https://www.xlwings.org/book\n* Video Course: https://www.youtube.com/playlist?list=PL8T301Ai03xFcE5AFTnfSqnemXAh8cmMR\n* Source Code: https://github.com/xlwings/xlwings\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "xls",
+          "excel",
+          "spreadsheet",
+          "workbook",
+          "vba",
+          "macro"
+        ],
+        "home_page": "https://www.xlwings.org",
+        "author": "Zoomer Analytics LLC",
+        "author_email": "Felix Zumstein <felix.zumstein@zoomeranalytics.com>",
+        "license": "BSD 3-clause",
+        "license_file": [
+          "LICENSE.txt",
+          "LICENSE_PRO.txt"
+        ],
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Topic :: Office/Business :: Financial :: Spreadsheet",
+          "License :: OSI Approved :: BSD License"
+        ],
+        "requires_dist": [
+          "pywin32>=224; platform_system == \"Windows\"",
+          "psutil>=2.0.0; platform_system == \"Darwin\"",
+          "appscript>=1.0.1; platform_system == \"Darwin\"",
+          "Jinja2; extra == \"reports\"",
+          "pdfrw; extra == \"reports\"",
+          "mistune; extra == \"reports\"",
+          "black; extra == \"all\"",
+          "isort; extra == \"all\"",
+          "Jinja2; extra == \"all\"",
+          "pandas; extra == \"all\"",
+          "matplotlib; extra == \"all\"",
+          "plotly; extra == \"all\"",
+          "flask; extra == \"all\"",
+          "requests; extra == \"all\"",
+          "pdfrw; extra == \"all\"",
+          "pytest; extra == \"all\"",
+          "anyio; extra == \"all\"",
+          "mistune; extra == \"all\"",
+          "pytest; extra == \"all\"",
+          "watchgod; extra == \"vba-edit\""
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "Homepage, https://www.xlwings.org",
+          "Documentation, https://docs.xlwings.org",
+          "Funding, https://www.xlwings.org/pricing",
+          "Source, https://github.com/xlwings/xlwings",
+          "Changelog, https://docs.xlwings.org/en/stable/whatsnew.html"
+        ],
+        "provides_extra": [
+          "reports",
+          "all",
+          "vba-edit"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/97/77/dfea08e3b230b82ee22543c30c35d33d42f846a77f96caf7c504dd54fab1/pyclipper-1.4.0-cp312-cp312-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "d1e5498d883b706a4ce636247f0d830c6eb34a25b843a1b78e2c969754ca9037"
+          },
+          "hash": "sha256=d1e5498d883b706a4ce636247f0d830c6eb34a25b843a1b78e2c969754ca9037"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pyclipper",
+        "version": "1.4.0",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "maintainer",
+          "maintainer-email",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "Cython wrapper for the C++ translation of the Angus Johnson's Clipper library (ver. 6.4.2)",
+        "description": "About\n=====\n\n.. image:: https://badge.fury.io/py/pyclipper.svg\n    :target: https://badge.fury.io/py/pyclipper\n.. image:: https://github.com/fonttools/pyclipper/workflows/Build%20+%20Deploy/badge.svg\n    :target: https://github.com/fonttools/pyclipper/actions?query=workflow%3A%22Build+%2B+Deploy%22\n\nPyclipper is a Cython wrapper exposing public functions and classes of\nthe C++ translation of the `Angus Johnson's Clipper library (ver.\n6.4.2) <http://www.angusj.com/delphi/clipper.php>`__.\n\nSource code is available on\n`GitHub <https://github.com/fonttools/pyclipper>`__. The package is published on \n`PyPI <https://pypi.python.org/pypi/pyclipper>`__.\n\n\nAbout Clipper\n-------------\n\n        Clipper - an open source freeware library for clipping and\n        offsetting lines and polygons.\n\n        The Clipper library performs line & polygon clipping -\n        intersection, union, difference & exclusive-or, and line &\n        polygon offsetting. The library is based on Vatti's clipping\n        algorithm.\n\n        \\ `Angus Johnson's Clipper\n        library <http://www.angusj.com/delphi/clipper.php>`__\\ \n\nInstall\n=======\n\nFrom PyPI\n---------\n\n::\n\n        pip install pyclipper\n\n\nFrom source\n-----------\n\nClone the repository:\n\n::\n\n        git clone git@github.com:fonttools/pyclipper.git\n        \n\nInstall:\n\n::\n\n        pip install .\n\nFor development, use an editable install:\n\n::\n\n        pip install -e .\n\nClippers' preprocessor directives\n---------------------------------\nClipper can be compiled with the following preprocessor directives: ``use_int32``, ``use_xyz``, ``use_lines`` and ``use_deprecated``. \nAmong these the ``use_int32`` and ``use_lines`` can be used with Pyclipper.\n\n-  ``use_int32`` - when enabled 32bit ints are used instead of 64bit ints. This improve performance but coordinate values are limited to the range +/- 46340. In Pyclipper this directive is **disabled** by default.\n\n-  ``use_lines`` - enables line clipping. Adds a very minor cost to performance. In Pyclipper this directive is **enabled** by default (since version 0.9.2b0).\n\nIn case you would want to change these settings, clone this repository and change the ``define_macros`` collection (``setup.py``, pyclipper extension definition). Add a set like ``('use_int32', 1)`` to enable the directive, or remove the set to disable it. After that you need to rebuild the package.\n\nHow to use\n==========\n\nThis wrapper library tries to follow naming conventions of the original\nlibrary.\n\n-  ``ClipperLib`` namespace is represented by the ``pyclipper`` module,\n-  classes ``Clipper`` and ``ClipperOffset`` -> \n   ``Pyclipper`` and ``PyclipperOffset``,\n-  when Clipper is overloading functions with different number of\n   parameters or different types (eg. ``Clipper.Execute``, one function\n   fills a list of paths the other PolyTree) that becomes\n   ``Pyclipper.Execute`` and ``Pyclipper.Execute2``.\n\nBasic clipping example (based on `Angus Johnson's Clipper\nlibrary <http://www.angusj.com/delphi/clipper.php>`__):\n\n.. code:: python\n\n    import pyclipper\n\n    subj = (\n        ((180, 200), (260, 200), (260, 150), (180, 150)),\n        ((215, 160), (230, 190), (200, 190))\n    )\n    clip = ((190, 210), (240, 210), (240, 130), (190, 130))\n\n    pc = pyclipper.Pyclipper()\n    pc.AddPath(clip, pyclipper.PT_CLIP, True)\n    pc.AddPaths(subj, pyclipper.PT_SUBJECT, True)\n\n    solution = pc.Execute(pyclipper.CT_INTERSECTION, pyclipper.PFT_EVENODD, pyclipper.PFT_EVENODD) \n    \n    # solution (a list of paths): [[[240, 200], [190, 200], [190, 150], [240, 150]], [[200, 190], [230, 190], [215, 160]]]\n    \n\nBasic offset example:\n\n.. code:: python\n\n    import pyclipper\n\n    subj = ((180, 200), (260, 200), (260, 150), (180, 150))\n\n    pco = pyclipper.PyclipperOffset()\n    pco.AddPath(subj, pyclipper.JT_ROUND, pyclipper.ET_CLOSEDPOLYGON)\n\n    solution = pco.Execute(-7.0)\n    \n    # solution (a list of paths): [[[253, 193], [187, 193], [187, 157], [253, 157]]]\n\nThe Clipper library uses integers instead of floating point values to\npreserve numerical robustness. If you need to scale coordinates of your polygons, this library provides helper functions ``scale_to_clipper()`` and ``scale_from_clipper()`` to achieve that. \n\nMigrating from Pyclipper ``0.9.3b0``\n------------------------------------\n\nIn previous version of Pyclipper (``0.9.3b0``) polygons could be automatically scaled using the ``SCALING_FACTOR`` variable. This was removed in version ``1.0.0`` due to inexact conversions related to floating point operations. This way the library now provides the original numerical robustness of the base library.\n\nThe ``SCALING_FACTOR`` removal **breaks backward compatibility**. \nFor an explanation and help with migration, see https://github.com/fonttools/pyclipper/wiki/Deprecating-SCALING_FACTOR.\n\nAuthors\n=======\n\n-  The Clipper library is written by `Angus\n   Johnson <http://www.angusj.com/delphi/clipper.php>`__,\n-  This wrapper was initially written by `Maxime\n   Chalton <https://sites.google.com/site/maxelsbackyard/home/pyclipper>`__,\n-  Adaptions to make it work with version 5 written by `Lukas\n   Treyer <http://www.lukastreyer.com>`__,\n-  Adaptions to make it work with version 6.2.1 and PyPI package written by `Gregor Ratajc <http://www.gregorratajc.com>`__,\n-  ``SCALING_FACTOR`` removal and additions to documentation by Michael Schwarz (@Feuermurmel),\n-  Bug fix `sympy.Zero` is not a collection by Jamie Bull (@jamiebull1),\n-  Travis CI and Appveyor CI integration for continuous builds of wheel packages by Cosimo Lupo (@anthrotype).\n\nThe package is maintained by Cosimo Lupo (`@anthrotype <https://github.com/anthrotype>`__).\n\nLicense\n=======\n\n-  Pyclipper is available under `MIT\n   license <http://opensource.org/licenses/MIT>`__.\n-  The core Clipper library is available under `Boost Software\n   License <http://www.boost.org/LICENSE_1_0.txt>`__. Freeware for both\n   open source and commercial applications.\n\nChangelog\n=========\n\nFor recent versions, see the `GitHub Releases page <https://github.com/fonttools/pyclipper/releases>`__.\n\n1.1.0\n-------\n\n- Updated embedded Clipper library to version 6.4.2.\n\n1.0.6\n-------\n-  Added support for Python 3.6.\n\n1.0.3\n-------\n-  added Travis CI and Appveyor CI to build wheel packages (thanks to @anthrotype)\n\n1.0.2\n-------\n-  bug fix: `sympy.Zero` recognized as a collection (thanks to @jamiebull1)\n\n1.0.0\n-------\n- **(breaks backwards compatibility)** removes SCALING_FACTOR (thanks to @Feuermurmel)\n\n0.9.3b0\n-------\n-  Applied SCALING_FACTOR to the relevant function parameters and class properties\n-  Refactored tests\n\n0.9.2b1\n-------\n-  bug fix: Fix setting of the PyPolyNode.IsHole property\n\n0.9.2b0\n-------\n-  enable preprocessor directive ``use_lines`` by default,\n-  bug fix: PyPolyNode.Contour that is now one path and not a list of paths as it was previously.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "polygon clipping",
+          "polygon intersection",
+          "polygon union",
+          "polygon offsetting",
+          "polygon boolean",
+          "polygon",
+          "clipping",
+          "clipper",
+          "vatti"
+        ],
+        "home_page": "https://github.com/fonttools/pyclipper",
+        "author": "Angus Johnson, Maxime Chalton, Lukas Treyer, Gregor Ratajc",
+        "author_email": "me@gregorratajc.com",
+        "maintainer": "Cosimo Lupo",
+        "maintainer_email": "cosimo@anthrotype.com",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Cython",
+          "Programming Language :: C++",
+          "Environment :: Other Environment",
+          "Development Status :: 4 - Beta",
+          "Intended Audience :: Developers",
+          "Operating System :: OS Independent",
+          "License :: OSI Approved",
+          "License :: OSI Approved :: MIT License",
+          "Topic :: Multimedia :: Graphics",
+          "Topic :: Scientific/Engineering :: Mathematics",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "requires_python": ">=3.10"
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/a8/3a/ad6e96204d85ea6abf3721393ec2e830e025854b51402cfc081a670b61f5/cftime-1.6.6.1-cp311-abi3-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "e4ed505118cbffec8ca6b59636f283d55df1675a3f092bc2d276f917a04af68a"
+          },
+          "hash": "sha256=e4ed505118cbffec8ca6b59636f283d55df1675a3f092bc2d276f917a04af68a"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "cftime",
+        "version": "1.6.6.1",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Time-handling functionality from netcdf4-python",
+        "description": "# cftime\nTime-handling functionality from netcdf4-python\n\n[![CodeQL](https://github.com/Unidata/cftime/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/Unidata/cftime/actions/workflows/github-code-scanning/codeql)\n[![PyPI package](https://img.shields.io/pypi/v/cftime.svg)](http://python.org/pypi/cftime)\n[![Anaconda-Server Badge](https://anaconda.org/conda-forge/cftime/badges/version.svg)](https://anaconda.org/conda-forge/cftime)\n[![Release Status](https://img.shields.io/github/release/UniData/cftime.svg)](https://github.com/Unidata/cftime/releases)\n[![Commits Status](https://img.shields.io/github/commits-since/UniData/cftime/latest.svg)](https://github.com/UniData/cftime/commits/master)\n[![DOI](https://zenodo.org/badge/73107250.svg)](https://zenodo.org/badge/latestdoi/73107250)\n\n## News\nFor details on the latest updates, see the [Changelog](https://github.com/Unidata/cftime/blob/master/Changelog).\n\n10/15/2026:  Version 1.6.6.1 release. Includes free-threaded wheels.\n\n9/15/2026:  Version 1.6.6 release. Limited API compliant wheels (should work with python 3.15). New cftime calendar \"tai\".\n\n10/13/2025:  Version 1.6.5 release.  Minor bugfixes/optimizations, wheels for python 3.14, no more wheels for 3.8/3.9.\n\n6/7/2024:  Version 1.6.4 release.  Wheels for muslinux and aarch64, numpy 2.0 compatibility. \n\n10/20/2023:  Version 1.6.3 released.  Support for python 3.12, cython 3.0, strptime formats without separators.\n \n9/18/2022:  Version 1.6.2 released.  strptime method added, fix for num2date failure on\nempty integer array, date2num 'longdouble' keyword added. New wheel building workflow.\n\n6/30/2022:  Version 1.6.1 released.  Fixes for numpy 1.23.0, updated CI/CD.\n\n3/4/2022:  Version 1.6.0 released.  Big speed-ups for num2date, date2index bugfix for select != 'exact' when select='exact' works, fix for date2num with masked array inputs.\n\n1/22/2022: Version 1.5.2 released (wheels for Apple M1 available on pypi for python 3.8,3.9 and 3.10). is_leap_year\nfunction added (issue #259).\n\n10/31/2021: Version 1.5.1.1 released (new binary wheels for python 3.10).\n\n10/1/2021:  Version 1.5.1 released. Changed default behavior of ``proleptic_gregorian``\nto has_year_zero=T (since it is allowed in ISO-8601 and CF does not specify the\nyear zero convention for this calendar). Raise warning message when trying\nto create a calendar that is not supported by CF version 1.9 (no years < 1\nallowed for 'standard'/'gregorian' or 'julian'  calendars).\nAdded support for \"common_year\" and \"common_years\" units for \"noleap\" \nand \"365_day\" calendars.\n \n5/20/2021:  Version 1.5.0 released.  Includes support for astronomical year numbering\n(including the year zero) for real-world calendars ('julian', 'gregorian'/'standard',\nand 'proleptic_gregorian') using 'has_year_zero' `cftime.datetime` kwarg.\nAdded a 'change_calendar' `cftime.datetime` method to switch to another \n'real-world' calendar to enable comparison of instances with different calendars.\nSome legacy classes and functions removed (`utime`, `JulianDayFromDate` and\n`DateFromJulianDay`). The functionality of `JulianDayFromDate` and \n`DateFromJulianDay` is now available from the methods `cftime.datetime.toordinal`\nand `cftime.datetime.fromordinal`.\n\n2/2/2021:  Version 1.4.1 released. Restore use of calendar-specific subclasses\nin `cftime.num2date`, `cftime.datetime.__add__`, and `cftime.datetime.__sub__`.\nThe use of this will be removed in a later release.\nAdd 'fromordinal' static method to create a cftime.datetime instance\nfrom a julian day ordinal and calendar (inverse of 'toordinal').\n\n2/1/2021:  Version 1.4.0 released.  License changed to MIT (GPL'ed code replaced).\nRoundtrip accuracy improved for units other than microseconds. Added \ncftime.datetime.toordinal method, returns integer julian day number.\n\n1/17/2021: Version 1.3.1 released.\n\n11/16/2020:  Version 1.3.0 released. **API change**: The `cftime.datetime` constructor now creates \n 'calendar-aware' instances (default is `'standard'` calendar, if `calendar=''` or `None` the instance\n is not calendar aware and some methods, like `dayofwk`, `dayofyr`, `__add__` and `__sub__`, will not work)\n See discussion for issue [#198](https://github.com/Unidata/cftime/issues/198).\n The calendar specific sub-classes are now deprecated, but remain for now\n as stubs that just instantiate the base class and override `__repr__`.\n The default calendar in `cftime.date2num` has been changed from `'standard'` to `None`\n (the calendar associated with first input datetime object is used to define the calendar).\n\n07/20/2020: Version 1.2.1 released.  Fixes a couple of regressions introduced in 1.2.0. See Changelog for details.\n\n7/06/2020:  version 1.2.0 released. New microsecond accurate algorithm for date2num/num2date contributed by [spencerkclark](https://github.com/spencerkclark). Bugs fixed in masked array handling.\n\n5/12/2020:  version 1.1.3 released.  Add isoformat method for compatibility with python datetime (issue #152).\n Make 'standard' default calendar for cftime.datetime so that dayofwk,dayofyr methods don't fail (issue #169).\n\n4/20/2020:  version 1.1.2 released.  Code optimization, fix logic so `only_use_cftime_datetimes=False` works as \n expected (issues [#158](https://github.com/Unidata/cftime/issues/158) and [#165](https://github.com/Unidata/cftime/issues/165)).\n\n3/16/2020:  version 1.1.1 released.  Fix bug in microsecond formatting, ensure identical num2date results if input is an array of times, or a single scalar ([issue #143](https://github.com/Unidata/cftime/issues/143)).\n\n2/12/2020:  version 1.1.0 released.  `cftime.datetime` instances are returned by default from `num2date`\n(instead of returning python datetime instances where possible ([issue #136](https://github.com/Unidata/cftime/issues/136))).  `num2pydate`\nconvenience function added (always returns python datetime instances, [issue #134](https://github.com/Unidata/cftime/issues/134)). Fix for\nfraction seconds in reference date string ([issue #140](https://github.com/Unidata/cftime/issues/140)). Added `daysinmonth` attribute \n([issue #137](https://github.com/Unidata/cftime/issues/137)).\n\n10/25/2019:  version 1.0.4.2 released (fix for [issue #126](https://github.com/Unidata/cftime/issues/126)).\n\n10/21/2019:  version 1.0.4 released.\n\n12/05/2018:  version 1.0.3.4 released (just to fix a problem with the source \ntarball on pypi).\n\n12/05/2018:  version 1.0.3.1 released.  Bugfix release (fixed issue with installation\nwhen cython not installed, regression on 32-bit platforms, workaround for pandas \ncompatibility).\n\n12/01/2018:  version 1.0.3 released. Test coverage with coveralls.io, improved round-tripping accuracy for non-real world calendars (like `360_day`).\n\n10/27/2018:  version 1.0.2 released. Improved accuracy (from approximately 1000 microseconds to 10 microseconds on x86\nplatforms). Refactored calendar calculations now allow for negative reference years. num2date function now more than an\norder of magnitude faster. `months since` units now allowed, but only for `360_day` calendar.\n\n08/15/2018:  version 1.0.1 released.\n\n11/8/2016: `cftime` was split out of the [netcdf4-python](https://github.com/Unidata/netcdf4-python) package.\n\n## Quick Start\n* Clone GitHub repository (`git clone https://github.com/Unidata/cftime.git`), or get source tarball from [PyPI](https://pypi.python.org/pypi/cftime). Links to Windows and OS X precompiled binary packages are also available on [PyPI](https://pypi.python.org/pypi/cftime).\n\n* Make sure [numpy](http://www.numpy.org/) and [Cython](http://cython.org/) are\n  installed and you have [Python](https://www.python.org) 2.7 or newer.\n\n* Run `python setup.py build`, then `python setup.py install` (with `sudo` if necessary).\n\n* To run all the tests, execute `py.test`.\n\n## Documentation\nSee the online [docs](http://unidata.github.io/cftime) for more details.\n",
+        "description_content_type": "text/markdown",
+        "author_email": "Jeff Whitaker <whitaker.jeffrey@gmail.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Operating System :: MacOS :: MacOS X",
+          "Operating System :: Microsoft :: Windows",
+          "Operating System :: POSIX :: Linux",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Topic :: Scientific/Engineering"
+        ],
+        "requires_dist": [
+          "numpy>=1.23.2"
+        ],
+        "requires_python": ">=3.11"
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/71/70/38998b950a97ea279e6bd657575d22d1a2047256caf707d9a10fbce4f065/multiprocess-0.70.19-py312-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "3a56c0e85dd5025161bac5ce138dcac1e49174c7d8e74596537e729fd5c53c28"
+          },
+          "hash": "sha256=3a56c0e85dd5025161bac5ce138dcac1e49174c7d8e74596537e729fd5c53c28"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "multiprocess",
+        "version": "0.70.19",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "download-url",
+          "home-page",
+          "license",
+          "license-file",
+          "maintainer",
+          "maintainer-email",
+          "platform",
+          "project-url",
+          "requires-dist",
+          "requires-python",
+          "summary"
+        ],
+        "platform": [
+          "Linux",
+          "Windows",
+          "Mac"
+        ],
+        "summary": "better multiprocessing and multithreading in Python",
+        "description": "-----------------------------------------------------------------\nmultiprocess: better multiprocessing and multithreading in Python\n-----------------------------------------------------------------\n\nAbout Multiprocess\n==================\n\n``multiprocess`` is a fork of ``multiprocessing``. ``multiprocess`` extends ``multiprocessing`` to provide enhanced serialization, using ``dill``. ``multiprocess`` leverages ``multiprocessing`` to support the spawning of processes using the API of the Python standard library's ``threading`` module. ``multiprocessing`` has been distributed as part of the standard library since Python 2.6.\n\n``multiprocess`` is part of ``pathos``,  a Python framework for heterogeneous computing.\n``multiprocess`` is in active development, so any user feedback, bug reports, comments,\nor suggestions are highly appreciated.  A list of issues is located at https://github.com/uqfoundation/multiprocess/issues, with a legacy list maintained at https://uqfoundation.github.io/project/pathos/query.\n\n\nMajor Features\n==============\n\n``multiprocess`` enables:\n\n    - objects to be transferred between processes using pipes or multi-producer/multi-consumer queues\n    - objects to be shared between processes using a server process or (for simple data) shared memory\n\n``multiprocess`` provides:\n\n    - equivalents of all the synchronization primitives in ``threading``\n    - a ``Pool`` class to facilitate submitting tasks to worker processes\n    - enhanced serialization, using ``dill``\n\n\nCurrent Release\n===============\n\nThe latest released version of ``multiprocess`` is available from:\n\n    https://pypi.org/project/multiprocess\n\n``multiprocess`` is distributed under a 3-clause BSD license, and is a fork of ``multiprocessing``.\n\n\nDevelopment Version\n===================\n\nYou can get the latest development version with all the shiny new features at:\n\n    https://github.com/uqfoundation\n\nIf you have a new contribution, please submit a pull request.\n\n\nInstallation\n============\n\n``multiprocess`` can be installed with ``pip``::\n\n    $ pip install multiprocess\n\nFor Python 2, a C compiler is required to build the included extension module from source. Python 3 and binary installs do not require a C compiler.\n\n\nRequirements\n============\n\n``multiprocess`` requires:\n\n    - ``python`` (or ``pypy``), **>=3.9**\n    - ``setuptools``, **>=42**\n    - ``dill``, **>=0.4.1**\n\n\nBasic Usage\n===========\n\nThe ``multiprocess.Process`` class follows the API of ``threading.Thread``.\nFor example ::\n\n    from multiprocess import Process, Queue\n\n    def f(q):\n        q.put('hello world')\n\n    if __name__ == '__main__':\n        q = Queue()\n        p = Process(target=f, args=[q])\n        p.start()\n        print (q.get())\n        p.join()\n\nSynchronization primitives like locks, semaphores and conditions are\navailable, for example ::\n\n    >>> from multiprocess import Condition\n    >>> c = Condition()\n    >>> print (c)\n    <Condition(<RLock(None, 0)>), 0>\n    >>> c.acquire()\n    True\n    >>> print (c)\n    <Condition(<RLock(MainProcess, 1)>), 0>\n\nOne can also use a manager to create shared objects either in shared\nmemory or in a server process, for example ::\n\n    >>> from multiprocess import Manager\n    >>> manager = Manager()\n    >>> l = manager.list(range(10))\n    >>> l.reverse()\n    >>> print (l)\n    [9, 8, 7, 6, 5, 4, 3, 2, 1, 0]\n    >>> print (repr(l))\n    <Proxy[list] object at 0x00E1B3B0>\n\nTasks can be offloaded to a pool of worker processes in various ways,\nfor example ::\n\n    >>> from multiprocess import Pool\n    >>> def f(x): return x*x\n    ...\n    >>> p = Pool(4)\n    >>> result = p.map_async(f, range(10))\n    >>> print (result.get(timeout=1))\n    [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]\n\nWhen ``dill`` is installed, serialization is extended to most objects,\nfor example ::\n\n    >>> from multiprocess import Pool\n    >>> p = Pool(4)\n    >>> print (p.map(lambda x: (lambda y:y**2)(x) + x, xrange(10)))\n    [0, 2, 6, 12, 20, 30, 42, 56, 72, 90]\n\n\nMore Information\n================\n\nProbably the best way to get started is to look at the documentation at\nhttp://multiprocess.rtfd.io. Also see ``multiprocess.tests`` for scripts that\ndemonstrate how ``multiprocess`` can be used to leverge multiple processes\nto execute Python in parallel. You can run the test suite with\n``python -m multiprocess.tests``. As ``multiprocess`` conforms to the\n``multiprocessing`` interface, the examples and documentation found at\nhttp://docs.python.org/library/multiprocessing.html also apply to\n``multiprocess`` if one will ``import multiprocessing as multiprocess``.\nSee https://github.com/uqfoundation/multiprocess/tree/master/py3.12/examples\nfor a set of examples that demonstrate some basic use cases and benchmarking\nfor running Python code in parallel. Please feel free to submit a ticket on\ngithub, or ask a question on stackoverflow (**@Mike McKerns**). If you would\nlike to share how you use ``multiprocess`` in your work, please send an email\n(to **mmckerns at uqfoundation dot org**).\n\n\nCitation\n========\n\nIf you use ``multiprocess`` to do research that leads to publication, we ask that you\nacknowledge use of ``multiprocess`` by citing the following in your publication::\n\n    M.M. McKerns, L. Strand, T. Sullivan, A. Fang, M.A.G. Aivazis,\n    \"Building a framework for predictive science\", Proceedings of\n    the 10th Python in Science Conference, 2011;\n    http://arxiv.org/pdf/1202.1056\n\n    Michael McKerns and Michael Aivazis,\n    \"pathos: a framework for heterogeneous computing\", 2010- ;\n    https://uqfoundation.github.io/project/pathos\n\nPlease see https://uqfoundation.github.io/project/pathos or\nhttp://arxiv.org/pdf/1202.1056 for further information.\n",
+        "home_page": "https://github.com/uqfoundation/multiprocess",
+        "download_url": "https://pypi.org/project/multiprocess/#files",
+        "author": "Mike McKerns",
+        "author_email": "mmckerns@uqfoundation.org",
+        "maintainer": "Mike McKerns",
+        "maintainer_email": "mmckerns@uqfoundation.org",
+        "license": "BSD-3-Clause",
+        "license_file": [
+          "LICENSE",
+          "COPYING"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Science/Research",
+          "License :: OSI Approved :: BSD License",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Software Development"
+        ],
+        "requires_dist": [
+          "dill>=0.4.1"
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Documentation, http://multiprocess.rtfd.io",
+          "Source Code, https://github.com/uqfoundation/multiprocess",
+          "Bug Tracker, https://github.com/uqfoundation/multiprocess/issues"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.12.4",
+    "os_name": "nt",
+    "platform_machine": "AMD64",
+    "platform_release": "11",
+    "platform_system": "Windows",
+    "platform_version": "10.0.26200",
+    "python_full_version": "3.12.4",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.12",
+    "sys_platform": "win32"
+  }
+}

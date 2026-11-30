@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B10_flow_q1_model",
+  "question_ids": [
+    "Q1"
+  ],
+  "figure_kind": "method flow",
+  "research_question": "What is the native algorithm and validation chain for this subquestion?",
+  "supported_claim": "Method architecture only, no invented numerical result",
+  "panels": [
+    {
+      "panel_id": "whole",
+      "evidence_role": "model and validation chain",
+      "evidence_description": "Five nodes reflect actual current code and validation",
+      "source_ids": [
+        "contract"
+      ],
+      "transformation_ids": [
+        "native_drawing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "contract",
+      "path": "competition/logs/repro/b_full10_20261126/model_contract.md",
+      "sha256": "6caaa0a8c1fa6e20f51793c02c9daa4d0e9413323a6e3560ba30a1cb042bc810"
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "native_drawing",
+      "inputs": [
+        {
+          "path": "competition/logs/repro/b_full10_20261126/model_contract.md",
+          "sha256": "6caaa0a8c1fa6e20f51793c02c9daa4d0e9413323a6e3560ba30a1cb042bc810"
+        }
+      ],
+      "script": "competition/src/b/full10/plot_full10.m",
+      "script_sha256": "0807f9463239cdd2e0cc05975bfa8e94117ce66bf085783675fa80cf9f00c127",
+      "run_record": "competition/logs/repro/b_full10_20261126/matlab_final_v2.log",
+      "run_record_sha256": "8dd7053da0e642f153ee7795d04d6502f3a2a425eaf8445507333ccf0d668482",
+      "parameters": {
+        "phase": "final",
+        "question": 1,
+        "nodes": 5,
+        "direction": "left to right",
+        "width_mm": 160,
+        "height_mm": 55,
+        "backend": "MATLAB annotations"
+      },
+      "random_seed": "Not applicable: deterministic method schematic",
+      "exclusions_and_counts": "No observations aggregated or excluded; five method nodes and four sequencing arrows",
+      "output_path": "competition/figures/b_full10_20261126/flow_q1_model.fig",
+      "output_sha256": "341c1c2ddda1282d23eb9149860b82d9fdbeec0801f5367df7daa1b2ad80a835"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/src/b/full10/plot_full10.m",
+    "script_sha256": "0807f9463239cdd2e0cc05975bfa8e94117ce66bf085783675fa80cf9f00c127",
+    "inputs": [
+      {
+        "path": "competition/logs/repro/b_full10_20261126/model_contract.md",
+        "sha256": "6caaa0a8c1fa6e20f51793c02c9daa4d0e9413323a6e3560ba30a1cb042bc810"
+      }
+    ],
+    "run_record": "competition/logs/repro/b_full10_20261126/matlab_final_v2.log",
+    "target_width_mm": 160,
+    "target_height_mm": 55,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 8,
+    "run_record_sha256": "8dd7053da0e642f153ee7795d04d6502f3a2a425eaf8445507333ccf0d668482"
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.png",
+      "sha256": "8aa21027af9e9f46aa805c43f0b6cfede81db13e0c1963674aaac1c056d5dfcc",
+      "pixels": [
+        1890,
+        650
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.svg",
+      "sha256": "dcf773e9dc04b23126921226738efe94f585c19bb596bbbbee0b03d70c52e8f4"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.pdf",
+      "sha256": "27fe0678cf93e6ac31ea91e79fb1a98c1e94329b2fd97b3f5716102287ab72e9"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.fig",
+      "sha256": "341c1c2ddda1282d23eb9149860b82d9fdbeec0801f5367df7daa1b2ad80a835"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/b_full10_20261126/_qa/flow_q1_model_grayscale.png",
+      "sha256": "f2ae93cd935a5114c7c3e4c1ba4ed15a9791535723d5b4431af778ac5d3fa10b"
+    }
+  ],
+  "caption": {
+    "text": "Subquestion model chain; inputs, calculation, validation and output are shown as native MATLAB annotations.",
+    "uncertainty_definition": "No uncertainty intervals unless explicitly stated; sensitivity sets are not CIs.",
+    "sample_size_and_replication_unit": "Ten complete labeled heats; sampling rows are not heat replications.",
+    "statistical_method": null
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Conceptual method/validation module chain. In gap evaluation held raw values are removed before preprocessing and refitting, as specified in report sections 3.3/4.2; this diagram does not authorize full-data cleaning before scoring hidden blocks."
+  ],
+  "reviews": {
+    "data_consistency": "PASS; numerical validation and report table replay saved under this run QA.",
+    "automated_precheck": "PASS for paired formats, density and SVG native text nodes.",
+    "final_size_visual": "PASS: independent final PDF pages and standalone SVG checks, native FIG text verification.",
+    "schematic_semantics": "PASS: independent node, sequencing-arrow, method and validation-chain review; see bound receipt. Arrows indicate workflow, not physical causation.",
+    "manuscript_embedding": "Method supplement; not counted among the32embedded figures",
+    "records": [
+      {
+        "scope": "Final26-page report and changed axis headroom",
+        "path": "competition/logs/repro/b_full10_20261126/qa/P2_visual_v4.json",
+        "sha256": "181132e45acce3fff882a6bc8e0f0a9ae0e941aeac95e2b6c7a9c35a69d5a725"
+      },
+      {
+        "scope": "Actual SVG visibility, vector content, native FIG editability and outline limitation",
+        "path": "competition/logs/repro/b_full10_20261126/qa/svg_outline_applicability.json",
+        "sha256": "03a17f401a046a165376ecd28cfc792919e691c0e6980bed3686176295309aa6"
+      },
+      {
+        "scope": "Native editable annotations and observed font sizes",
+        "path": "competition/logs/repro/b_full10_20261126/qa/native_fig_text_check.json",
+        "sha256": "e99eff512e6d56ad9ab87822897f82c51813ba83aa3db8aeb49f350d46011101"
+      },
+      {
+        "scope": "Independent subquestion-flow semantic review",
+        "path": "competition/logs/repro/b_full10_20261126/qa/P2_flow_semantics.json",
+        "sha256": "a703a3f6b3f7e26434d52e4269ab7f02c1c73ae9051185bf2727c64d80d3d2a5"
+      }
+    ]
+  },
+  "unresolved_issues": []
+}

@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_second_batch_ABCE_numeric_component_receipt",
+  "gate": "P2_phase2_ABCE_numeric_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T12:44:20.623519+00:00",
+  "scope": "Completed second-batch ABC/E raw numerical, saved-selection, physical-objective and pure-aggregation component; historical prelabel scoring separately audited. Does not accept full D results, figures, final report/paper or overall P2. Author files were read only; reviewer writes are under qa.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "components": {
+    "prediction": {
+      "checks": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_prediction_numeric_v1/checks.json",
+        "sha256": "768c7066864921ef816af255e7e69fe4cf3d5634df60a505789c511c99764cc9"
+      },
+      "bound_input_manifest": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_prediction_numeric_v1/input_hashes.json",
+        "sha256": "4ab3ff732eaf10fc9e8076689d0f76d8b44a88cc093660f882e4c96be76ac809"
+      },
+      "bound_file_count": 46,
+      "independent_script": {
+        "path": "competition/research/b_deep5h_20261126/qa/check_second_predictions.py",
+        "sha256": "e38d876939545a8dc5276a9f937933ffc06ffb18c530e97f44fdda4bc02cfa89"
+      },
+      "actual_exit_code": 0,
+      "actual_seconds": 21.170837999998184
+    },
+    "physics": {
+      "checks": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_physics_numeric_v1/checks.json",
+        "sha256": "f408fe02829bb0acfe43830ca54bfdcececa01ac11fc8e2bb484951fd1b40173"
+      },
+      "bound_input_manifest": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_physics_numeric_v1/input_hashes.json",
+        "sha256": "21a481f85ce664a7b2fdae330d3b2f69439b301447f1713668137c8a04f4781d"
+      },
+      "bound_file_count": 297,
+      "independent_script": {
+        "path": "competition/research/b_deep5h_20261126/qa/check_second_physics.py",
+        "sha256": "cedba9d2f11039ae6fc8a2b3e46c7760d75e190f30cfeb3dda1c1c1ab4c62da8"
+      },
+      "actual_exit_code": 0,
+      "actual_seconds": 33.60147960000177
+    },
+    "signal": {
+      "checks": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_signal_numeric_v1/checks.json",
+        "sha256": "678e0aaee909d33ba129011eb19e572660a6e8a96dc878617581d37213cca7e5"
+      },
+      "bound_input_manifest": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_signal_numeric_v1/input_hashes.json",
+        "sha256": "55ff09b55592cc3ca2c5d82f41bda35f6f28c30a79a800cb19158443413825c4"
+      },
+      "bound_file_count": 191,
+      "independent_script": {
+        "path": "competition/research/b_deep5h_20261126/qa/check_second_signals.py",
+        "sha256": "ffd0acbb05272655bfb7250016d079f59776bb1bdad804c7e3b1ead818b1fb4e"
+      },
+      "actual_exit_code": 0,
+      "actual_seconds": 110.3208156000037
+    },
+    "aggregation_prelabel": {
+      "checks": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_aggregation_prelabel_v2/checks.json",
+        "sha256": "6452965b53eefe45e1ebb95d50ee9055875c7b4de73af8c82fbec2eb9a5fd9f7"
+      },
+      "bound_input_manifest": {
+        "path": "competition/research/b_deep5h_20261126/qa/second_aggregation_prelabel_v2/input_hashes.json",
+        "sha256": "7cbd604813763869b7614c084c9dd3b994447768fb1fbd4811bd9e6d45cbd989"
+      },
+      "bound_file_count": 571,
+      "independent_script": {
+        "path": "competition/research/b_deep5h_20261126/qa/check_second_aggregation.py",
+        "sha256": "aeef4db69e3e91e24f7446ecb04b6e5d8b852220f9d362e285ee491b048ed3cd"
+      },
+      "actual_exit_code": 0,
+      "actual_seconds": 3.3737191000036546
+    }
+  },
+  "combined_bound_file_count": 571,
+  "relevant_current_source_hashes": {
+    "common.py": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d",
+    "q1_stress.py": "6aedd0f0b37f579b9857e6861d3478674aae7145a7094f0d3901c8645f59c4eb",
+    "q2_diagnostics.py": "d37195f906aa22522a6ebaacc7de736eebc9b0e6b015faf207fb345dc2b83141",
+    "q3_nested.py": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5",
+    "q3_ablation.py": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2",
+    "q1_gain.py": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+    "q2_curvature.py": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679",
+    "q3_representation.py": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc",
+    "q1_lowrank.py": "0e006a7fe5cc0bc64af37e23bd6649431c5796993b1c7a9094d66e4e99150bfa",
+    "audit_sample_clock.py": "2b4d06b98ad14da6e028697966e996dc895b02d8ffe9bafcbe29349a4cb8aeaf"
+  },
+  "prior_receipts": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1.json",
+      "sha256": "8433c47785bce5980f568504ce31931073a142a7eae17376902359093b6b51e3"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1.json",
+      "sha256": "251d5b106f4a9571563473c364cc6e7383cce4ba4dccef14af4b0e1579097cf3"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_delta2.json",
+      "sha256": "bd2aa6ad8a12e522b9036990c870afff8f8cbeb722fd548bfec5d3153c97a87c"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1_delta2.json",
+      "sha256": "1ed90fb7d2c92a95c215a1bd15ebe57f030b1025cf9d9b641cfdc87e0bf32e70"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE.json",
+      "sha256": "e416ab4ebcbe5344cbeddf6372dce93cb9d6c4a0faa7dffd02eae77fd4ebdf99"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P1_deltaE.json",
+      "sha256": "2e2cba8f88438dd660be76bb1c9a60e51b194fad7b01217111a76556f81abfe8"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P2_phase1_numeric.json",
+      "sha256": "4262cf2c945b1c8308cf1346dc975e86c72eb988eb13027ed61fbb906df845d5"
+    }
+  ],
+  "accepted_old_delivery_manifest": {
+    "path": "competition/results/b_full10_20261126/delivery_manifest.json",
+    "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee"
+  },
+  "completed_studies": [
+    "gain_compare_v1",
+    "gain_natural_v1",
+    "physical_curvature_v1",
+    "physical_gaps_v1",
+    "representation_v1",
+    "wavelength_jitter_v1",
+    "lowrank_blocks_v1",
+    "sample_clock_v1"
+  ],
+  "counts": {
+    "prediction_rows": 1684904,
+    "per_heat_prediction_metric_rows": 2720,
+    "prediction_macro_rows": 272,
+    "nested_representation_choices": 60,
+    "prediction_fit_ledger_entries": 1428,
+    "jitter_fit_records": 40,
+    "gain_metric_rows": 2720,
+    "gain_reference_windows": 40,
+    "actual_gain_method_case_replays": 24,
+    "natural_sparse_audit_rows": 40,
+    "physical_coefficient_fits": 240,
+    "original_objective_Gauss_KKT_checks": 240,
+    "outer_gap_metric_rows": 240,
+    "selected_outer_gap_fits_refitted": 160,
+    "inner_physical_searches_refitted": 2,
+    "inner_physical_candidate_fits_refitted": 24,
+    "lowrank_metric_rows": 10080,
+    "lowrank_hidden_prediction_score_rows": 7200,
+    "lowrank_choices": 720,
+    "lowrank_windows": 40,
+    "lowrank_macro_rows": 84,
+    "lowrank_actual_refit_cases": 2,
+    "recorded_change_audit_rows": 70,
+    "recorded_hold_runs": 21666,
+    "summary_tables": 19,
+    "summary_rows": 4490,
+    "historical_prelabel_prediction_rows": 14790,
+    "historical_prelabel_candidates": 10,
+    "historical_prelabel_metric_rows": 20
+  },
+  "confirmed": [
+    "All1,684,904 representation/jitter prediction rows have checked heat/gas/time/origin/C/truth/quality masks, finite raw and clipped values and exact max(0,raw) clipping;2,720 per-heat and272 equal-heat macro metric rows independently recomputed. Pooled RMSE is kept separately in QA artifacts.",
+    "Sixty nested representation choices and1,428 fit-ledger entries satisfy saved losses/ties and training-source rules.446,004 representation matching rows and99,112 jitter delta0 matching rows agree with appropriate fixed/old predictors. This does not regenerate every inner fit.",
+    "All40 jitter fit records train at delta0 and concatenate the five test deltas into one prediction call per gas. A real full-budget sklearn refit for held6B03205/contrast6 independently matches both gases and all five deltas.",
+    "Forty original-reference gain windows cover680 perturbation cases and2,720 case/method metric rows. Full injected A and common Aeval=A intersect interior[30:-30] are distinguished; cap changes are excluded; off-injection counts exclude fullA. Masks, patches, recall/error/count metrics are reconstructed and24 representative method-case rule runs actually replayed.",
+    "All40 natural repair rows are reconstructed from sparse repair indices and raw spectra, including caps, counts/fractions, candidate Na/K-band counts and alterationL2. These are algorithm alterations, not observed noise labels or false-positive rates.",
+    "All240 physical coefficient fits reconstruct q/C and metrics. Independent6-pointGauss curvature, original Huber objective and projected gradient agree; nonnegative coefficients/q and monotone fittedC checked. All160 selected outer gap fits and24 inner candidate fits across two inner searches actually refit and match.",
+    "All720 lowrank selections and10,080 metric rows are checked over40windows×18blocks with all candidates preserved.7,200 lowrank fixed/nested hidden-prediction score rows independently recomputed;2,880 linear/PCHIP baseline rows match the already-reviewed first-batch table. Two cases actually refit and outer-hidden-value mutation leaves choice/prediction unchanged.",
+    "Lowrank inner indices/losses/ties follow the saved observed-only protocol, no outer-hidden values enter fit/selection, and final refit restores inner observations. The raw uncentered SVD projection dimension does not imply the complete repaired matrix has that exact rank, exact missing-block recovery or uniquely identifiable clean truth.",
+    "All70 recorded-change rows and21,666 hold runs regenerated directly from observations; change counts, run histograms, same-frame/half-second coincidence and Jaccard checked. Equal recorded readings do not establish hardware refresh, acquisition independence, synchronization or physical delay.",
+    "All19 phase2_summary_v2 tables with4,490 rows independently rebuilt. Equal-heat aggregation, same-support paired oxygen reference, window-then-heat gain means, mean of casewise recovery ratios, physical envelopes and lowrank choice counts agree. D is explicitly pending in this snapshot and has no invented output.",
+    "The historical prelabel CSV retains all10 candidates and its originale56a2c34…hash; all14,790 rows/20scores, clipping and cumulative integrals independently checked. Scoring source contains no estimator fitting/selection. Local QC/freeze records precede replacement-label capture. This is limited one-heat prelabel evidence, separate from new ten-heat developmental results.",
+    "Accepted old delivery manifest remains byte-identical; no authoritative author source/result/report was edited."
+  ],
+  "selected_numeric_boundaries": {
+    "physical_projected_gradient_max": 0.0009547796280383861,
+    "physical_projected_gradient_median": 5.465072913516302e-06,
+    "maximum_continuous_minus_native_grid_peak_m3_s": 0.24992491689070917,
+    "largest_recorded_lowrank_projection_identity_error": 1.4988472685217857e-09,
+    "native_peak_scope": "q_max is the maximum on the saved native0.5s grid, not the exact continuous spline supremum.",
+    "solver_scope": "Objective-change IRLS stopping and projected-gradient agreement do not establish exact KKT/global optimality or physical instantaneous-flow truth.",
+    "old_new_physics_selection": "Old9candidate grid/2%near-optimal smoother preference versus new24candidate grid/per-spacing eta with1e-12ties; comparison does not isolate penalty choice alone.",
+    "gain_ratio_scope": "Summary ratio is a mean of casewise RMSE_recovery/RMSE_unprocessed, not a ratio of aggregate RMSE means.",
+    "historical_prelabel": {
+      "status": "PASS",
+      "candidates": 10,
+      "prediction_rows": 14790,
+      "score_rows": 20,
+      "maximum_metric_absolute_difference": 8.003553375601768e-11,
+      "refit_performed": false,
+      "all_candidates_preserved": true,
+      "prediction_sha256": "e56a2c344442f3f3c401c0a8773849f28a2597f81d9cbe186dd25a0ebd153000",
+      "truth_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+      "old_QA_reviewed_at_utc": "2026-11-26T06:49:23.736072+00:00",
+      "old_manifest_frozen_at": "2026-11-26T15:11:58.895206+08:00",
+      "replacement_capture_at_utc": "2026-11-26T07:48:36.175183+00:00",
+      "provenance_scope": "Consistent local recorded provenance with pre-reveal frozen hash; not an externally notarized timestamp.",
+      "scientific_scope": "Limited one-heat historical prelabel evidence, scored after reveal without refit. No new untouched final test set; newly developed methods use ten heats for development and have no new blind test here."
+    }
+  },
+  "qa_rework_history": [
+    {
+      "directory": "qa/second_aggregation_prelabel_v1",
+      "issue": "Reviewer provenance lookup inspected only top-level lists, while the earlier accepted blind-table hash lives in a nested dictionary.",
+      "resolution": "Recursive read-only provenance lookup used in v2; all19tables had already passed. Author data/results unchanged; partialv1 preserved."
+    }
+  ],
+  "not_reviewed": [
+    "Full clock_hgb_full_v1 D outcomes, final D summary tables or D scientific claims",
+    "Every learned inner fit and full outer model scan independently refitted",
+    "MATLAB figure exports, grayscale/color readability or final manuscript size",
+    "Final report/paper tables, claims and formula rendering",
+    "Untouched future-heat generalization, true-noise recovery, physical flow peaks or hardware synchronization",
+    "Overall P2"
+  ],
+  "next_required": "Combine first/second numerical components with actual D outcomes, final report and actual MATLAB figure/claim review before signing overallP2. Preserve historical one-heat prelabel nuance, macro/pooled distinctions, common-support budgets and physical/recorded-change boundaries."
+}

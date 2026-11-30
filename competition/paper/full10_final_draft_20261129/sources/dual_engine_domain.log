@@ -1,0 +1,144 @@
+{
+  "query": "flame spectrum converter steelmaking flue gas prediction",
+  "cross_validated": [],
+  "openalex_only": [
+    {
+      "title": "An improved flue gas analysis model based on the correction of the converter mouth flame spectrum",
+      "authors": [
+        "Xuezhi Wu",
+        "Huimin Zhao",
+        "Yao Xiao",
+        "Jiahao Zhang",
+        "Kenan Wang",
+        "Yang Han",
+        "Aimin Yang"
+      ],
+      "year": 2026,
+      "citations": 0,
+      "doi": "10.1177/03019233251382772",
+      "abstract": "Converter steelmaking is a key technology in steel production. Precise prediction of the endpoint carbon content is of great significance for improving steel quality, optimising production efficiency, and reducing costs. In response to the limitations of traditional prediction methods, this study proposes a multi-stage endpoint carbon content prediction model for converter steelmaking based on the grey wolf optimisation (GWO) algorithm and bidirectional long short-term memory (BiLSTM) networks. First, a dynamic cumulative quantity modelling method based on function fitting is employed to divide the steelmaking process into three stages according to CO and CO 2 emission volumes. Next, the autoencoder combined with the optuna optimisation algorithm is used to reduce the dimensionality of 2048-dimensional spectral data. Finally, the GWO algorithm is utilised to optimise the parameters of the BiLSTM model. Experimental results demonstrate that compared with back propagation, long short-term memory, BiLSTM and transformer models, the proposed model exhibits relatively lower mean absolute error (MAE), mean absolute percentage error, and root mean square error (RMSE) across all stages of CO and CO 2 emission prediction. Especially in the third stage, the prediction errors are significantly reduced. For CO and CO 2 gas, the MAE decreases to 18.0017 and 1.7307, respectively, and the RMSE decreases to 20.2151 and 2.1321, respectively. The contributions of various features to the prediction results are clarified through the analysis using the Shapley Additive exPlanations method, thereby enhancing the interpretability of the model. This research provides an efficient and reliable method for the precise prediction of the endpoint carbon content in converter steelmaking, which has important practical significance for optimising the steel-making production process.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Ironmaking & Steelmaking Processes Products and Applications",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.1177/03019233251382772"
+    },
+    {
+      "title": "Industrial cyber-physical system driven intelligent prediction model for converter end carbon content in steelmaking plants",
+      "authors": [
+        "Cai-Jun Zhang",
+        "Yan-Chao Sun Liang-Gui Zhang",
+        "Yang Han"
+      ],
+      "year": 2022,
+      "citations": 56,
+      "doi": "10.1016/j.jii.2022.100356",
+      "abstract": null,
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Journal of Industrial Information Integration",
+      "volume": "28",
+      "issue": null,
+      "pages": "100356-100356",
+      "url": "https://doi.org/10.1016/j.jii.2022.100356"
+    },
+    {
+      "title": "Optimal Control Problem of Converter Steelmaking Production Process Based on Operation Optimization Method",
+      "authors": [
+        "Jun Zhang"
+      ],
+      "year": 2015,
+      "citations": 18,
+      "doi": "10.1155/2015/483674",
+      "abstract": "Dynamic operation optimization has been utilized to realize optimal control problem for converter. The optimal control indicator is determined via current state of converter smelting production process, and the set values of operation variable would control converter production. Relationship between various operating variables, current temperature, and carbon content is constructed through operation analysis of a great deal of actual production data; then, the dynamic optimal control indicator is derived from historical excellent smelting data; finally, the dynamic operation optimization model is built by taking the minimum deviation between the current data—molten steel temperature and carbon content—and optimal data which are determined by the optimal control indicator as objective function. DE (differential evolution) with improved strategy is used to solve the proposed model for obtaining the set values of each operating variable, which is beneficial for further control. Simulation of actual production data shows the feasibility and efficiency of the proposed method. That proved that the proposed method solves the optimal control problem of converter steelmaking process as well.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Discrete Dynamics in Nature and Society",
+      "volume": "2015",
+      "issue": null,
+      "pages": "1-13",
+      "url": "https://doi.org/10.1155/2015/483674"
+    },
+    {
+      "title": "A Mechanistic Model Based on Statistics for the Prediction of a Converter’s End-Point Molten Steel Temperature",
+      "authors": [
+        "Fang Gao",
+        "Dazhi Wang",
+        "Yanping Bao",
+        "Xin Liu",
+        "Lidong Xing",
+        "Lihua Zhao"
+      ],
+      "year": 2023,
+      "citations": 13,
+      "doi": "10.3390/pr11082233",
+      "abstract": "With the high efficiency and automation of converter smelting, it is becoming increasingly important to predict and control the endpoint temperature of the converter. Based on the heat balance, a model for predicting the molten pool temperature in a converter was established. Moreover, the statistical method of multiple linear regression was used to calculate the converter heat loss coefficient, greatly improving the prediction accuracy of the mechanistic model. Using the model, the oxidation process for each element in the molten pool, the melting processes of scrap, and the flux were also calculated. The model could better approximate the actual smelting process. Data from a 130 t converter were collected to validate the model. When the error ranges were limited to ±20 and ±15 °C, the model hit rates were 96 and 86.7%, respectively.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Processes",
+      "volume": "11",
+      "issue": "8",
+      "pages": "2233-2233",
+      "url": "https://doi.org/10.3390/pr11082233"
+    },
+    {
+      "title": "基于火焰图像与光谱特征的炼钢终点温度预测",
+      "authors": [
+        "刘帅 Liu Shuai",
+        "周木春 Zhou Muchun"
+      ],
+      "year": 2023,
+      "citations": 5,
+      "doi": "10.3788/lop213049",
+      "abstract": "Accurately controlling the end point temperature of converter steelmaking can considerably enhance the quality of final tapping. Modified colorimetric thermometry was used to determine the temperature of the furnace mouth flame to enhance the molten steel temperature prediction accuracy at the end point; furthermore, the improved competitive adaptive reweighted algorithm was used to extract the characteristic wavelength of the flame spectrum. Finally, the image and spectral features were fused and analyzed. Subsequently, a steelmaking end point temperature prediction model was established. The root mean square error of the proposed model' prediction is 15.8556 K, the accuracy within the prediction error of ±20 K is 87.50%, and the accuracy within the prediction error of ±30 K is 95.00%. Compared with the model established solely using the image feature or spectral feature, the prediction error of the proposed model is the lowest, and the accuracy is the highest. This confirms that the model established in this experiment has a good end point temperature prediction and can successfully meet the field requirements of steelmaking production.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Laser & Optoelectronics Progress",
+      "volume": "60",
+      "issue": "4",
+      "pages": "0430001-0430001",
+      "url": "https://doi.org/10.3788/lop213049"
+    },
+    {
+      "title": "Generation of synthesis gas for fuels and chemicals production",
+      "authors": [
+        "Per Tunå"
+      ],
+      "year": 2013,
+      "citations": 11,
+      "doi": null,
+      "abstract": "Many scientists believe that the oil production will peak in the near future, if the peak has not already occurred. Peak oil theories and uncertain future oil deliveries have stimulated interest in alternative sources of fuel and chemicals. This interest has been enhanced by concerns about energy security and about the climate change caused by emissions of carbon dioxide. The result has been increased interest in substituting fossil fuels with renewable energy sources such as wind, solar and biomass. However, this has proved particularly difficult in the transportation sector. The most likely source of renewable hydrocarbon fuels for transportation is biomass. It comes in many forms, none of which are suitable for direct use in internal combustion engines and gas turbines. Thus the biomass has to be refined to convert its energy into a more usable form. The most versatile conversion of biomass is thermochemical conversion via gasification and downstream synthesis, which allows the production of both fuels and chemicals. In the biomass gasification process, a gasifier converts the solid biomass into a gaseous product known as producer gas. The producer gas contains the desired components carbon monoxide and hydrogen, but it also contains water, carbon dioxide, lower hydrocarbons, tars and impurities that need to be removed from the gas. Reforming the tars and hydrocarbons in producer gas is difficult because of the amount of sulphur present. This thesis investigates the use of reverse-flow reactors to reform the tars and hydrocarbons in biomass generated producer gas.. Reverse-flow reactors operate by periodically reversing the direction of flow to enable high levels of heat recovery. The high heat recovery enables non-catalytic reformers to be operated at efficiencies near that of catalytic reformers. The operation of reverse-flow reactors is investigated experimentally in a tar-cracking reactor using dolomite as bed material and also theoretically using computer models. The investigations show that reverse-flow reactors have great potential, offering a chemically robust alternative to conventional reformers when operating on sulphur-containing biomass-generated producer gas. Furthermore, operation of reverse-flow tar crackers using dolomite as bed material is an efficient and viable solution for tar removal and syngas boosting. The producer gas also contains ammonia in varying amounts depending on the gasifier’s operating parameters and feedstock. Ammonia can be a poison for catalysts and, if the producer gas is burnt, will produce elevated levels of NOX in the flue gas. The selective catalytic oxidation of ammonia in synthesis gas was thus also investigated by experiments on a model synthesis gas. This thesis also covers mass and energy balance calculations to determine the efficiency and economics of synthetic fuels and chemicals plants. Several possible plant configurations were investigated, both stand-alone and integrated. The integration of a pulp and paper mill with a fuel synthesis plant is a very likely scenario as the biomass logistics are already located on-site. Another possible integration scenario involves steel plants, where large quantities of energy-rich gases are handled as off-gases in coke production. Utilisation of this off-gas coupled with biomass gasification was also investigated. In the stand-alone plants, the difference between reverse-flow reformers and conventional non-catalytic reformers was investigated as front-ends to well-head gas upgrading to produce crude oil via the Fischer-Tropsch synthesis. Furthermore a well-to-wheel comparison of synthetic natural gas, methanol, ethanol, dimethyl ether, Fischer-Tropsch diesel and synthetic gasoline was performed. The comparison used woody biomass as feedstock and computed mass and energy balances for complete plants from gasifier to fuel as well as for lignocellulosic ethanol production by fermentation. Efficiency in regard to feedstock to travel distance (Well-to-Wheel) and the cost of transportation was also investigated. Ammonia is one of the most valuable chemicals for modern agriculture. Current production is almost entirely based on fossil fuels. Thus small-scale production of ammonia from renewable feedstocks was also investigated.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Lund University Publications (Lund University)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://lup.lub.lu.se/record/3732069"
+    }
+  ],
+  "anysearch_only": [],
+  "stats": {
+    "openalex_total": 15,
+    "anysearch_total": 0,
+    "cross_validated": 0,
+    "openalex_unique": 7,
+    "anysearch_unique": 0,
+    "filtered_irrelevant": 8,
+    "collapsed_duplicates": 0
+  }
+}

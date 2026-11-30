@@ -1,0 +1,50 @@
+ imagesc - 使用缩放颜色显示图像
+
+    语法
+      imagesc(C)
+      imagesc(x,y,C)
+      imagesc('CData',C)
+      imagesc('XData',x,'YData',y,'CData',C)
+
+      imagesc(___,Name,Value)
+      imagesc(___,clims)
+      imagesc(ax,___)
+
+      im = imagesc(___)
+
+    输入参数
+      C - 图像颜色数据
+        向量或矩阵
+      x - 沿 x 轴放置
+        [1 size(C,2)] (默认值) | 二元素向量 | 标量
+      y - 沿 y 轴放置
+        [1 size(C,1)] (默认值) | 二元素向量 | 标量
+      clims - 颜色范围
+        [cmin cmax] 形式的二元素向量
+      ax - Axes 对象
+        Axes 对象
+
+    名称-值参数
+      AlphaData - 透明度数据
+        1 (默认值) | 标量 | 大小与 CData 相同的数组
+      AlphaDataMapping - AlphaData 值的解释
+        'none' (默认值) | 'scaled' | 'direct'
+
+    输出参数
+      im - Image 对象
+        Image 对象
+
+    示例
+      openExample('graphics/DisplayImageOfMatrixData2Example')
+      openExample('graphics/ControlImagePlacement2Example')
+      openExample('graphics/ControlScalingOfDataValuesIntoColormapExample')
+      openExample('graphics/ModifyImageAfterCreation2Example')
+      openExample('graphics/AddImageToAxesIn3DView2Example')
+
+    另请参阅 colormap, colorbar, clim, imread, imwrite, imshow, image,
+      imfinfo, Image 属性
+
+    已在 R2006a 之前的 MATLAB 中引入
+    imagesc 的文档
+       doc imagesc
+

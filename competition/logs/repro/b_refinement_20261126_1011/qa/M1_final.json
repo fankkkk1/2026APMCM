@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_receipt",
+  "gate": "M1",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T07:05:56.126273+00:00",
+  "scope": "Integrated modeling analysis, terminology, optional analytical explanations, developmental evidence replay, mathematical rendering and three internal-report comparison figures. This is not a completed competition solution or P2/W1/W2 acceptance.",
+  "input_snapshots": [
+    {
+      "path": "题目分析报告.md",
+      "sha256": "0db1d3b286cdccdbb6b9b0f8455c84cdae61cfa4bb3b74d3649d4e4994c17e1b"
+    },
+    {
+      "path": "术语表格.md",
+      "sha256": "bc59cb505a2a1ce12ee91bab2a32bb43e61219dab9a296215bddaf55a2a46572"
+    },
+    {
+      "path": "competition/logs/repro/b_refinement_20261126_1011/模型解释补充.md",
+      "sha256": "7f20f0a1f5e22837ffb745b3e24b8cbc8934c81e661edeb6e4caf13120c11e5d"
+    }
+  ],
+  "rendering": {
+    "version": "v8",
+    "status": "PASS",
+    "artifacts": [
+      {
+        "kind": "analysis",
+        "path": "competition/logs/repro/b_refinement_20261126_1011/analysis_refined_v8.pdf",
+        "sha256": "40171f6f7be2782ab9a2912d63fd96a6e1376929917a89c4a1d5a6e4929557ec",
+        "pages": 12,
+        "compile_returncode": 0,
+        "compiler_warnings": []
+      },
+      {
+        "kind": "notation",
+        "path": "competition/logs/repro/b_refinement_20261126_1011/notation_refined_v8.pdf",
+        "sha256": "79d892e618c7f9b873ccb7b1a9c6187d161e4d0843ea57f679aacd48bd39b587",
+        "pages": 3,
+        "compile_returncode": 0,
+        "compiler_warnings": []
+      },
+      {
+        "kind": "mechanism",
+        "path": "competition/logs/repro/b_refinement_20261126_1011/mechanism_refined_v8.pdf",
+        "sha256": "19b80a8eab70b6baad84b9226cc082c460d7ecf590e0e8126e754f73157d6d7d",
+        "pages": 2,
+        "compile_returncode": 0,
+        "compiler_warnings": []
+      }
+    ],
+    "mathematical_visual_review": "PASS: inherited unchanged v7 mathematics, plus focused v8 layout and figure-page recheck",
+    "no_visible_formula_source_missing_glyphs_or_overlap": true,
+    "empty_continuation_header_closed": true,
+    "orphan_section7_heading_closed": true,
+    "viewed_v7_analysis_pages": [
+      2,
+      3,
+      4,
+      6,
+      9,
+      10,
+      11
+    ],
+    "viewed_v7_notation_pages": [
+      2
+    ],
+    "viewed_v7_explanation_pages": [
+      1,
+      2
+    ],
+    "unchanged_mathematical_pages_previously_viewed_in_v4": true,
+    "QA_raster_directory": "competition/logs/repro/b_refinement_20261126_1011/qa/m1_v7_visual",
+    "viewed_v8_analysis_pages": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "QA_raster_directory_v8": "competition/logs/repro/b_refinement_20261126_1011/qa/m1_v8_visual",
+    "evidence_index_column_wrap": "PASS"
+  },
+  "figures": [
+    {
+      "figure_id": "B_REF_Q1",
+      "record_path": "competition/logs/repro/B_REF_Q1.json",
+      "record_sha256": "5af1473a1b9a79b8d609308b784424cbcc4407ecb510e7005864dff3cb2a6907",
+      "exports": [
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q1.svg",
+          "sha256": "187623c3206d77425e42bbedcb63080492e185cfe0915d7934e91f5a4ab5a3c4",
+          "format": "svg"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q1.png",
+          "sha256": "491eb5f3d03095bca0477c8a332d527c7a691495d04028487c25fcc22b276531",
+          "format": "png"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q1.pdf",
+          "sha256": "40f5cfc2f5ff5b10d366693bb34d63dc5806788fbc282303df439e730aa0bf63",
+          "format": "pdf"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q1.fig",
+          "sha256": "775accec731797175aee5d719b272d8c65b3013095138f5efd13ee7fb5a7f438",
+          "format": "fig"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/_qa/B_REF_Q1_grayscale.png",
+          "sha256": "bb1d7c1a0f4f5a595a716ed5fe87f7b4803841cbe9483a356dd7592009bb4db6",
+          "format": "grayscale_png"
+        }
+      ],
+      "standalone_color_grayscale_visual": "PASS",
+      "internal_analysis_embedding": "PASS",
+      "actual_pdf_page": 3,
+      "formal_English_paper_embedding": "NOT_DONE",
+      "internal_analysis_embedding_version": "v8"
+    },
+    {
+      "figure_id": "B_REF_Q2",
+      "record_path": "competition/logs/repro/B_REF_Q2.json",
+      "record_sha256": "a26b35a5b832d99c22129d18674540a34975638246b59bb3476d35efbf184240",
+      "exports": [
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q2.svg",
+          "sha256": "c0c66049b123f08c7db092f519d929010e8eeed6d14b083728372aa0952d0211",
+          "format": "svg"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q2.png",
+          "sha256": "6c93c24c8bb05b35c0733df5c19821bd56acd6c7912d20ae4b7bc7a754ed6f41",
+          "format": "png"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q2.pdf",
+          "sha256": "08207dfe5857cd483393a7aaa06e3a34957c5cb44296fba02151dfa72f5425ae",
+          "format": "pdf"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q2.fig",
+          "sha256": "d225848c7263f314dba8fd539c122302ca08a8081d978651623d52c9e5525da2",
+          "format": "fig"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/_qa/B_REF_Q2_grayscale.png",
+          "sha256": "d5f7092506610624d1ae10f190693023b4e6d90a3480f13e7ac164cc851e1463",
+          "format": "grayscale_png"
+        }
+      ],
+      "standalone_color_grayscale_visual": "PASS",
+      "internal_analysis_embedding": "PASS",
+      "actual_pdf_page": 6,
+      "formal_English_paper_embedding": "NOT_DONE",
+      "internal_analysis_embedding_version": "v8"
+    },
+    {
+      "figure_id": "B_REF_Q3",
+      "record_path": "competition/logs/repro/B_REF_Q3.json",
+      "record_sha256": "bf02d3fa3bc26b2112537dcf8701ce6f12307df2e7e2189cce2bfbee8dd28724",
+      "exports": [
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q3.svg",
+          "sha256": "5f5904bae80b881551e9b2ff53248257da681e22e3eb72ef669a82630e938888",
+          "format": "svg"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q3.png",
+          "sha256": "ab6bfef1351d7d24b3f6d372d980cb2c7458193aac3e96d1d50c8aa06eed4969",
+          "format": "png"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q3.pdf",
+          "sha256": "b66a4bd0c01dc9a1b25af12d87b5851e7bcc3dad698fafcc54bc1b504c96a8ec",
+          "format": "pdf"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/B_REF_Q3.fig",
+          "sha256": "dd59e6d3ae3bb1fa7a7e8f40cd406b705ff93a26a18871ff2ceb848b19c9c8b8",
+          "format": "fig"
+        },
+        {
+          "path": "competition/figures/b_refinement_20261126/_qa/B_REF_Q3_grayscale.png",
+          "sha256": "ecc2f51600035742c7e87911dda50be7534d61d6fafbca052da5846df847d5de",
+          "format": "grayscale_png"
+        }
+      ],
+      "standalone_color_grayscale_visual": "PASS",
+      "internal_analysis_embedding": "PASS",
+      "actual_pdf_page": 9,
+      "formal_English_paper_embedding": "NOT_DONE",
+      "internal_analysis_embedding_version": "v8"
+    }
+  ],
+  "evidence_replay": {
+    "saved_prediction_score_records": {
+      "causal_coarse_v1": 504,
+      "common_horizon_v1": 864,
+      "featurebank93_v1": 216,
+      "clock_expanded_v2": 72,
+      "fusion_fixed_v1": 576,
+      "total": 2232
+    },
+    "training_only_parameter_choices_recomputed": 72,
+    "onset_predictions_independently_reestimated": 405,
+    "Q1_case_rows_reaggregated": 900,
+    "Q1_per_heat_rows_reaggregated": 240,
+    "saturation_budget_checkpoint_rows": 18,
+    "artificial20_scores_matched_to_original": 4,
+    "artificial20_score_max_difference": 0.0,
+    "all_six_cases_unconverged_at300": true,
+    "natural_cap_truth_error_not_reported": true,
+    "all_final_cap_bounds_satisfied": true,
+    "broad_cap_statistics_independently_recomputed": true,
+    "paired_fixed_OOF_delete_one_ranges_independently_recomputed": true,
+    "runtime_records_recomputed": 1479,
+    "runtime_median_seconds": 0.018256399998790585,
+    "runtime_p95_seconds": 0.03345754999900236,
+    "runtime_maximum_seconds": 0.04473209999923711,
+    "runtime_frames_exceeding_05_seconds": 0,
+    "runtime_is_hard_realtime_evidence": false,
+    "combined_blind_table": {
+      "path": "competition/results/b_refinement_20261126/blind_6B03205_all_candidates.csv",
+      "sha256": "e56a2c344442f3f3c401c0a8773849f28a2597f81d9cbe186dd25a0ebd153000",
+      "candidates": 10,
+      "rows": 14790,
+      "unique_key": [
+        "candidate_id",
+        "Sequence"
+      ],
+      "source_prediction_max_absolute_difference": 7.105427357601002e-15,
+      "original_clock_nonnegative_and_cumulative_checks": "PASS"
+    },
+    "report_payload_hashes_verified": 26,
+    "full_models_refit_during_final_replay": false,
+    "final_replay_commands_exit_code": 0
+  },
+  "analytical_explanations": {
+    "event_definition_identity": "PASS",
+    "conditional_clock_Jacobian": "PASS_with_stated_positive_differentiable_clock_conditions",
+    "filter_phase_and_horizon_counterexample": "PASS",
+    "continuous_and_weighted_discrete_Cauchy_Schwarz": "PASS",
+    "rank1_fully_censored_row_no_finite_upper_bound": "PASS_as_a_synthetic_counterexample_not_a_theorem_about_each_real_heat",
+    "fixed_OOF_influence_not_CI": "PASS"
+  },
+  "resolved_findings": [
+    "Distinguished available raw-counter clock from offline fitted oxygen cumulative curve.",
+    "Limited sequential PCHIP smoothness claim to its specified axis.",
+    "Made censoring lower-bound interpretation conditional on the censoring assumption.",
+    "Separated feature-filter memory from physical transport delay.",
+    "Corrected fixed-feature-bank Tf metadata and all result-row configuration fields.",
+    "Removed empty continuation-table header and kept section7 heading with its table.",
+    "Recorded 20/100/300 nonconvergence and peak drift without claiming natural-cap truth recovery.",
+    "Completed per-figure source/export hashes and internal report visual records."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "out_of_scope_or_not_complete": [
+    "Full formal programming P2 and its complete figure/flowchart/reproduction deliverables.",
+    "Final English competition manuscript, W1/W2 and formal English-paper figure embedding.",
+    "Ten final Q1 three-dimensional surfaces and the complete anomaly-cleaning audit.",
+    "Complete robust nonnegative gas-spline main implementation beyond the declared numerical baselines.",
+    "Independent source-gas, clean-spectrum or true instantaneous oxygen-flow validation.",
+    "Calibrated uncertainty coverage or true accuracy for blind heat 6B03205.",
+    "Official final submission and confirmation."
+  ],
+  "write_scope": "Reviewer wrote only QA receipts and PDF QA rasters; no authoritative research Markdown, model source or research numerical results were changed.",
+  "validity": "This PASS is bound to the listed hashes. Substantive changes invalidate the affected acceptance and require targeted re-review.",
+  "supersedes": {
+    "path": "competition/logs/repro/b_refinement_20261126_1011/qa/M1_final_v7.json",
+    "sha256": "d38d72308b9ed20d54e270fde9f17cd3b3194b6c6964a6bc17bd877418fecb52",
+    "reason": "Only the internal PDF evidence-index path-cell TeX wrapping changed; three Markdown sources and research numerical results unchanged."
+  },
+  "delta_review": {
+    "status": "PASS",
+    "render_version": "v8",
+    "research_numeric_replay_rerun": false,
+    "research_evidence_preserved_from_v7": true,
+    "source_MD_unchanged": true,
+    "only_specified_path_cell_TeX_wrapping_change_verified": true,
+    "actual_visual_pages_checked": [
+      12,
+      3,
+      6,
+      9
+    ]
+  }
+}

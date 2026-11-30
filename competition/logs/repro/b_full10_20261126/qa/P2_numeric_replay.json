@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-26T08:34:52.245162+00:00",
+  "script_sha256": "6ce95986dcd6e1975e73b3073a08217216425e81227cd372daf94a6db392b028",
+  "studies": [
+    {
+      "study": "causal_coarse_v1",
+      "prediction_rows": 187846,
+      "per_heat_scores": 560,
+      "policies": 14,
+      "truth_and_masks_match_raw": true,
+      "all_saved_macro_pooled_and_perheat_agree": true
+    },
+    {
+      "study": "featurebank93_v1",
+      "prediction_rows": 81534,
+      "per_heat_scores": 240,
+      "policies": 6,
+      "truth_and_masks_match_raw": true,
+      "all_saved_macro_pooled_and_perheat_agree": true
+    },
+    {
+      "study": "fusion_fixed_v1",
+      "prediction_rows": 217424,
+      "per_heat_scores": 640,
+      "policies": 16,
+      "truth_and_masks_match_raw": true,
+      "all_saved_macro_pooled_and_perheat_agree": true
+    },
+    {
+      "study": "clock_expanded_v2",
+      "prediction_rows": 21570,
+      "per_heat_scores": 80,
+      "policies": 2,
+      "truth_and_masks_match_raw": true,
+      "all_saved_macro_pooled_and_perheat_agree": true
+    },
+    {
+      "study": "common_horizon_v1",
+      "prediction_rows": 297336,
+      "per_heat_scores": 960,
+      "policies": 24,
+      "truth_and_masks_match_raw": true,
+      "all_saved_macro_pooled_and_perheat_agree": true
+    },
+    {
+      "study": "common_horizon_v2",
+      "prediction_rows": 371670,
+      "per_heat_scores": 1200,
+      "policies": 30,
+      "truth_and_masks_match_raw": true,
+      "all_saved_macro_pooled_and_perheat_agree": true
+    }
+  ],
+  "total_prediction_rows": 1177380,
+  "total_perheat_metric_rows": 3680,
+  "maximum_perheat_metric_difference": 7.105427357601002e-15,
+  "common_v1_inherited_max_difference": 3.552713678800501e-15,
+  "oxygen_objectives": [
+    {
+      "heat": "6B03205",
+      "objective": 0.07408495063691571,
+      "objective_saved": 0.0740849506369166,
+      "coefficient_count": 151
+    },
+    {
+      "heat": "6B03206",
+      "objective": 0.08110267497205692,
+      "objective_saved": 0.08110267497205728,
+      "coefficient_count": 134
+    },
+    {
+      "heat": "6B03270",
+      "objective": 0.10424945594161272,
+      "objective_saved": 0.10424945594161222,
+      "coefficient_count": 74
+    },
+    {
+      "heat": "6B03271",
+      "objective": 0.14701884318168523,
+      "objective_saved": 0.14701884318168612,
+      "coefficient_count": 39
+    },
+    {
+      "heat": "6C02057",
+      "objective": 0.37512937620181114,
+      "objective_saved": 0.3751293762018143,
+      "coefficient_count": 81
+    },
+    {
+      "heat": "6C02058",
+      "objective": 0.14071909245074687,
+      "objective_saved": 0.1407190924507464,
+      "coefficient_count": 71
+    },
+    {
+      "heat": "6C02059",
+      "objective": 0.08604355898608805,
+      "objective_saved": 0.08604355898608759,
+      "coefficient_count": 159
+    },
+    {
+      "heat": "6C02060",
+      "objective": 0.0778595521804316,
+      "objective_saved": 0.07785955218043158,
+      "coefficient_count": 141
+    },
+    {
+      "heat": "6C02107",
+      "objective": 0.07932965971438864,
+      "objective_saved": 0.07932965971438864,
+      "coefficient_count": 149
+    },
+    {
+      "heat": "6C02108",
+      "objective": 0.07958098641055444,
+      "objective_saved": 0.07958098641055408,
+      "coefficient_count": 149
+    }
+  ],
+  "gas_positive_piece_quadrature": [
+    {
+      "heat": "6B03205",
+      "gas": "CO2",
+      "independent_volume_m3": 9350.409035282793
+    },
+    {
+      "heat": "6B03205",
+      "gas": "CO",
+      "independent_volume_m3": 24869.172989543422
+    },
+    {
+      "heat": "6B03206",
+      "gas": "CO2",
+      "independent_volume_m3": 9633.836505607567
+    },
+    {
+      "heat": "6B03206",
+      "gas": "CO",
+      "independent_volume_m3": 16980.562594602903
+    },
+    {
+      "heat": "6B03270",
+      "gas": "CO2",
+      "independent_volume_m3": 10032.736237602492
+    },
+    {
+      "heat": "6B03270",
+      "gas": "CO",
+      "independent_volume_m3": 23386.42665948415
+    },
+    {
+      "heat": "6B03271",
+      "gas": "CO2",
+      "independent_volume_m3": 10539.061583841298
+    },
+    {
+      "heat": "6B03271",
+      "gas": "CO",
+      "independent_volume_m3": 18606.556353982985
+    },
+    {
+      "heat": "6C02057",
+      "gas": "CO2",
+      "independent_volume_m3": 4843.071623458986
+    },
+    {
+      "heat": "6C02057",
+      "gas": "CO",
+      "independent_volume_m3": 11029.745287027661
+    },
+    {
+      "heat": "6C02058",
+      "gas": "CO2",
+      "independent_volume_m3": 8385.102697905957
+    },
+    {
+      "heat": "6C02058",
+      "gas": "CO",
+      "independent_volume_m3": 20442.862593246486
+    },
+    {
+      "heat": "6C02059",
+      "gas": "CO2",
+      "independent_volume_m3": 9858.410117046416
+    },
+    {
+      "heat": "6C02059",
+      "gas": "CO",
+      "independent_volume_m3": 20240.032132183253
+    },
+    {
+      "heat": "6C02060",
+      "gas": "CO2",
+      "independent_volume_m3": 9034.548203972276
+    },
+    {
+      "heat": "6C02060",
+      "gas": "CO",
+      "independent_volume_m3": 21374.058094630884
+    },
+    {
+      "heat": "6C02107",
+      "gas": "CO2",
+      "independent_volume_m3": 10989.264583776308
+    },
+    {
+      "heat": "6C02107",
+      "gas": "CO",
+      "independent_volume_m3": 21411.122747783433
+    },
+    {
+      "heat": "6C02108",
+      "gas": "CO2",
+      "independent_volume_m3": 10353.295596503187
+    },
+    {
+      "heat": "6C02108",
+      "gas": "CO",
+      "independent_volume_m3": 19304.10917578917
+    }
+  ],
+  "onset_predictions_reestimated": 450,
+  "onset_max_prediction_difference": 1.9184653865522705e-13,
+  "outer_choices_verified": 120,
+  "clock_choices_verified": 10,
+  "fusion_budget_rows_verified": 160,
+  "prelabel_hashes_unchanged": true,
+  "not_checked": "Does not independently refit every learned model; saved prediction/metric, model-contract and output-integrity replay only. Report tables/formula prose and final visual acceptance are separate."
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_standalone_figure_component_round1",
+  "status": "MINOR_FIX_REQUIRED",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:08:09.053126+00:00",
+  "scope": "Thirteen existing MATLAB data figures plus overallflow; no pending clock figure or manuscript embedding accepted.",
+  "bound_input_manifest": {
+    "path": "competition/research/b_deep5h_20261126/qa/figure_component_v1/input_hashes.json",
+    "sha256": "04d2266b5ddc5145c5bbb9d4b4e46edff1f4d130e1176b192b56e2c0731baeb0"
+  },
+  "native_object_dump": {
+    "path": "competition/research/b_deep5h_20261126/qa/figure_component_v1/native_objects.json",
+    "sha256": "9b73179a06594877338d48bb74667f19ecee2dd130f55cce63e0c5dcf30a1564"
+  },
+  "metadata": {
+    "path": "competition/research/b_deep5h_20261126/qa/figure_component_v1/file_metadata.json",
+    "sha256": "1075664b2be9af38a5386101ad357c487ca24c2c5e8c5fdbb39abb460fd97c97"
+  },
+  "native_data_checks": {
+    "path": "competition/research/b_deep5h_20261126/qa/figure_component_v1/value_checks.json",
+    "sha256": "ada6c167754f141d54c9890abdcdf6d5f66fb5aa100eeecfb92ab9e02847ca28"
+  },
+  "independent_scripts": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/inspect_figure_objects.m",
+      "sha256": "2b5a2eb3b8fea7520dd476b37c42c9adac3065dc15e6165940333ff97e2a857b"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/check_figure_files.py",
+      "sha256": "705aaf97a74e3452a693ec7a55e278ef0390b4db451a1ad0ad04eb86735d3486"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/check_figure_values.py",
+      "sha256": "f7e5253b34836b4218bf9159b8a14b88453a80297faffdb00503b0708304a771"
+    }
+  ],
+  "figures": 14,
+  "native_data_objects_matched": 146,
+  "all_raw_peak_profiles_regenerated": 20,
+  "actual_visual_inspection": {
+    "color_exports": 14,
+    "grayscale_exports": 14,
+    "native_pdf150dpi_previews": 14,
+    "method": "Each existingPNG/grayscalePNG viewed individually; each160mm-targetPDF rasterized withPyMuPDF at150dpi and viewed. This is standalone final-width review, not final manuscript embedding."
+  },
+  "figure_reviews": [
+    {
+      "figure_id": "flow_overall_model",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 130.175,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Three parallel offlineQ1/Q2and causal-prefixQ3branches. Fifteen directed native annotation arrows visually checked; no Q1centeredrepair-to-Q3online path.14textnodes and zero unused axes confirmed.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "process_q1_gain_stress",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 100.18888888888888,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Original-recorded-reference perturbation stress; mean of casewise ratios, commonAeval, no clean-noise/false-positive interpretation. Both heatmaps numerical labels checked.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "process_q2_regularization",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 90.3111111111111,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Nine-setting min/max envelope is deterministic parameter sensitivity; frozen reference is a model curve, not measured flow or confidence interval.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "process_q3_representation_controls",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 110.06666666666666,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Optical denominatorbase93; fusion denominatoroxygen; each gas/same receiver support; selected and fixed developmental controls distinguished.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "process_q3_residual_change",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 110.06666666666666,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Paired same-target per-heat changes and0reference; mixed/unfavorable heats retained; no claim all heats improve.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "raw_q1_coherent_change",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "MINOR_FIX_REQUIRED",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 90.3111111111111,
+      "actual_pdf_font_sizes_pt": [
+        6.0,
+        7.5
+      ],
+      "scientific_scope": "Recorded flare reference/local median and UV/NIR context; not clean truth or identified physical/instrument cause. Panelb north-west legend touches the NIR rise near0s and needs one local relocation.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "raw_q2_tail_events",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 145.34444444444443,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Both gas drops and counter/brightness context retained; brightness responses differ. No common failure cause inferred. A7counter spike reaches auto-axis upper limit but numerical value is retained and visible.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "raw_q3_band_boundaries",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 90.3111111111111,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Heat-normalized median profiles and exact numerical bin boundaries; not a calibrated wavelength correction or hardware identification.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "result_q1_gap_scale",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 95.25,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Ten heat-level means and all per-heat observations for held recorded blocks; shapes distinguish linear/PCHIP; not clean latent truth.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "result_q1_lowrank_blocks",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 135.11388888888888,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Ten heat means and all observations; identical blocks, relativeL2and absoluteRMSE retained. Nested projection does not dominate uniformly; r is projection dimension.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "result_q2_curvature_limits",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 100.18888888888888,
+      "actual_pdf_font_sizes_pt": [
+        6.0,
+        7.5
+      ],
+      "scientific_scope": "All24candidate settings for each displayed heat; eta dimensionless; native0.5sgrid peak, not exact continuous supremum or true instantaneous flow.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "result_q3_axis_jitter",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 90.3111111111111,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Trainingdelta0and hypothetical test-axis shifts; relative nominal macroRMSE; axis spans disclose percentage-size effects, not physical calibration.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "result_q3_cross_domain",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 80.08055555555555,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Each transfer ratio uses its own domain oxygen baseline;4-to6versus6-to4budgets differ; no hardware causal conclusion.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    },
+    {
+      "figure_id": "result_q3_information_blocks",
+      "data_consistency": "PASS",
+      "standalone_color": "PASS",
+      "standalone_grayscale": "PASS",
+      "final_width_pdf150_review": "PASS",
+      "actual_pdf_width_mm": 160.1611111111111,
+      "actual_pdf_height_mm": 105.12777777777778,
+      "actual_pdf_font_sizes_pt": [
+        7.5
+      ],
+      "scientific_scope": "Each gas normalized to its own same-support oxygen macroRMSE; circle/square redundancy; dimensionality is not predictive information.",
+      "manuscript_embedding": "NOT_REVIEWED",
+      "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "MINOR",
+      "figure": "raw_q1_coherent_change",
+      "panel": "b",
+      "issue": "North-west legend right edge overlaps/touches the NIR rising trace near0s in the final-widthPDF.",
+      "requested_fix": "Relocate only this legend to a verified clear position, then re-export this figure inMATLAB and recheck color/grayscale/PDF."
+    }
+  ],
+  "metadata_notes": [
+    "ActualPDFwidth160.161mm is160mmexportpoint rounding. MainPDFtext is7.5pt and exponent spans6pt; verified readable, not claimed uniformly8pt.",
+    "Heatmaps contain embedded raster image cells while text remains searchable; PDF/SVG containers are not described as universally all-vector.",
+    "Native savedFIGreopening may recompute automatic limits/ticks; source data matched and actual exportedPNG/PDF inspected.",
+    "An initial QAmetadata assertion assumed exact<0.1mmwidth and>=7.8ptfont; these were reviewer assumptions rather than competition requirements. Actual dimensions/fonts inspected and recorded; no author output changed."
+  ],
+  "pending": [
+    "Single local legend fix/recheck",
+    "Clock figure after fullD",
+    "Per-figure final caption/source/claim records",
+    "Final report embedding and overallP2"
+  ]
+}

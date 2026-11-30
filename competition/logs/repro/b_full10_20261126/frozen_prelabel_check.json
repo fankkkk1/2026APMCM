@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "refit_performed": false,
+  "feature_selection_performed": false,
+  "scope": "One newly revealed heat; predictions were saved before replacement label access. All candidates scored, no winner selected for unbiased claim.",
+  "prediction_source": "competition\\results\\b_refinement_20261126\\blind_6B03205_all_candidates.csv",
+  "prediction_sha256": "e56a2c344442f3f3c401c0a8773849f28a2597f81d9cbe186dd25a0ebd153000",
+  "truth_source": "competition\\data\\derived\\B_2026_updated_20261126\\heat_6B03205.npz",
+  "truth_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+  "script_sha256": "115d7742a344afeaca0da51b0d5fd8d7db976bcc77a0b336f32b04591a96b2a6"
+}

@@ -1,0 +1,56 @@
+{
+  "record_type": "synthetic_learning_checks",
+  "not_competition_evidence": true,
+  "run_at_utc": "2026-11-23T11:55:24.840697+00:00",
+  "python": "3.12.16 (main, Nov 11 2026, 00:20:04) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "source_sha256": "9769d18a7cd2308b70904782871bc1a87e88176b38ac19603dbd3d51c2c11726",
+  "checks": {
+    "array_contracts": {
+      "synthetic": true,
+      "broadcast_comparison": true,
+      "guarded_comparison": false,
+      "reference_shape": [
+        3
+      ],
+      "wrong_shape": [
+        3,
+        1
+      ],
+      "near_zero_default": true,
+      "near_zero_explicit": false,
+      "lesson": "Check shape and finiteness before problem-scaled numerical tolerances."
+    },
+    "merge_contracts": {
+      "synthetic": true,
+      "rows_before": 2,
+      "rows_after_unchecked": 3,
+      "duplicate_caught": true,
+      "matched_null_key_rows": 1,
+      "lesson": "Specify merge cardinality; review missing keys and unmatched rows explicitly."
+    },
+    "python_matlab_input": {
+      "synthetic": true,
+      "columns": [
+        "time_s",
+        "response_m"
+      ],
+      "shape": [
+        4,
+        2
+      ],
+      "rows_order": "time_s ascending",
+      "mean": 2.5,
+      "population_std": 1.118033988749895,
+      "sample_std": 1.2909944487358056,
+      "input_sha256": "362c15a0868601b4654b6d2c8e29777f6b723411df3a8ea2d3795b0f6c7bfc6e",
+      "lesson": "Exchange named columns and specify the standard-deviation denominator."
+    }
+  },
+  "elapsed_seconds": 0.02070359999925131
+}

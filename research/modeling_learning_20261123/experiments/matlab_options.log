@@ -1,0 +1,24 @@
+26.2.0.3386108 (R2026b)
+  linprog 选项:
+
+   当前 Algorithm ('dual-simplex-highs')使用的选项:
+   (其他可用算法: 'interior-point', 'interior-point-legacy')
+
+   设置属性:
+    没有属性。
+
+   默认属性:
+              Algorithm: 'dual-simplex-highs'
+    ConstraintTolerance: 1.0000e-07
+                Display: 'final'
+          MaxIterations: 2.1475e+09
+                MaxTime: Inf秒
+    OptimalityTolerance: 1.0000e-07
+
+interior-point
+   1.0000e-06
+
+   1.0000e-06
+
+   1.0000e-10
+

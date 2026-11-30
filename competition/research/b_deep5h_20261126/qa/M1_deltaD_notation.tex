@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\begin{document}
+\begin{center}\textbf{Clock responder contract: selected notation QA}\end{center}
+\noindent Current-input causal envelope and exact display from the contract:
+\[
+C^a(t)=\max_{s\le t}C(s),\qquad k=0:\ u=v-\tau_0.
+\]
+\[
+u(v)=(C^a)^{-1}\{C^a(v-\tau_0)-k\}.
+\]
+\noindent First-hit plateau semantics and available optical brackets apply. Missing history
+remains missing. Source interpolation uses frames available at receipt decision $v$.
+For constant positive oxygen flow $q$, the conditional algebra gives
+\[
+u=v-\tau_0-k/q.
+\]
+\noindent For each input budget separately, choose one clock shared across both gases.
+With inner training group $A$ and validation heat $h$, the normalized loss is
+\[
+\sigma_{A,j}=\max\{\operatorname{SD}_{\mathrm{ddof}=1}(y_{A,j}),0.01\},
+\quad
+L_h(\tau_0,k)=\frac12\sum_{j=1}^2\frac{1}{n_h}
+\sum_{i\in h}\frac{|\max(0,\widehat y_{ij})-y_{ij}|}{\sigma_{A,j}}.
+\]
+\noindent Average $L_h$ equally over the nine training heats' out-of-fold predictions.
+Tie tolerance is $10^{-12}$; smaller $\tau_0$, then smaller $k$ wins.
+\[
+\mathcal N_{5\%}=\{(\tau_0,k):L(\tau_0,k)\le1.05\min_{a,b}L(a,b)\}.
+\]
+\noindent Fixed design: 24 candidates, 10,785 common receiving keys; instantaneous
+source state has 686 columns, or 688 after adding receiver $C/1000$ and $q_{10}/10$.
+This is a conditional prediction-alignment study, not physical-delay identification.
+No new filter-simulation experiment is authorized by this contract.
+\end{document}

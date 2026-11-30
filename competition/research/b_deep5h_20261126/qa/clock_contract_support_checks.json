@@ -1,0 +1,146 @@
+{
+  "scope": "Frozen helper/input/support contract check only; no HGB fitting or new D implementation.",
+  "status": "PASS",
+  "candidate_count": 24,
+  "receiving_rows": 10785,
+  "labels_and_receipt_keys_equal_prior": true,
+  "state_columns": 686,
+  "source_plus_receiver_process_columns": 688,
+  "per_heat": [
+    {
+      "heat": "6B03205",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6B03206",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6B03270",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6B03271",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6C02057",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6C02058",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6C02059",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6C02060",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6C02107",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    },
+    {
+      "heat": "6C02108",
+      "counter_drop_rows": [],
+      "state_columns": 686,
+      "state_dtype": "float32"
+    }
+  ],
+  "support": [
+    {
+      "heat": "6B03205",
+      "n_receipts": 1168,
+      "first_receipt_s": 155.5,
+      "last_receipt_s": 739.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03206",
+      "n_receipts": 1002,
+      "first_receipt_s": 154.5,
+      "last_receipt_s": 655.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03270",
+      "n_receipts": 1102,
+      "first_receipt_s": 155.5,
+      "last_receipt_s": 706.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6B03271",
+      "n_receipts": 1110,
+      "first_receipt_s": 155.0,
+      "last_receipt_s": 709.5,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02057",
+      "n_receipts": 619,
+      "first_receipt_s": 78.0,
+      "last_receipt_s": 387.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02058",
+      "n_receipts": 1077,
+      "first_receipt_s": 133.0,
+      "last_receipt_s": 671.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02059",
+      "n_receipts": 1269,
+      "first_receipt_s": 143.0,
+      "last_receipt_s": 777.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02060",
+      "n_receipts": 1086,
+      "first_receipt_s": 143.5,
+      "last_receipt_s": 686.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02107",
+      "n_receipts": 1169,
+      "first_receipt_s": 145.0,
+      "last_receipt_s": 729.0,
+      "same_for_all_candidates": true
+    },
+    {
+      "heat": "6C02108",
+      "n_receipts": 1183,
+      "first_receipt_s": 139.0,
+      "last_receipt_s": 730.0,
+      "same_for_all_candidates": true
+    }
+  ],
+  "frozen_helper_sha256": "30b4a42052a515d5cf5bee499b66e5f3b7395004177efc1bb9e7e1beed4397d5",
+  "frozen_clock_sha256": "2ebecf9db45950a68433699ec0468c885928fd0944c6e124e885df0e0c05249e",
+  "old_predictions_sha256": "e4ced4393f6513288690f3f80125ec6d788be9a2120fcb410ac776d6e5a07851"
+}

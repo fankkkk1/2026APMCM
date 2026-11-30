@@ -1,0 +1,116 @@
+{
+  "review_type": "final_bounded_learning_material_review",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-11-24T12:35:36.320583+00:00",
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "scope": "Targeted semantic/evidence QA of learning synthesis and case-policy integration. Not full reading certification, prize verification, external citation checking or reproduction of original papers.",
+  "reading_ledger": {
+    "papers": 16,
+    "selected_page_locations": 117,
+    "main_recorded_source_rasters": 10,
+    "total_physical_pages": 657,
+    "selected_locations_not_full_pages": true,
+    "generator_ledger_and_notes_match": true,
+    "source_hash_bindings_match_existing_inventory": true
+  },
+  "independent_positive_samples": [
+    {
+      "id": "2022_A",
+      "physical_pages": [
+        5,
+        9,
+        10,
+        32,
+        33
+      ],
+      "finding": "ROI/digit normalization/template comparison precede time-indexed thermocouple table; useful data-flow structure."
+    },
+    {
+      "id": "2022_D",
+      "physical_pages": [
+        7,
+        8,
+        24,
+        26,
+        27
+      ],
+      "finding": "Material/boundary setup and separate mesh/time-step checks support the positive numerical-practice lesson; manufacturing limitations remain conditional."
+    },
+    {
+      "id": "2025_B",
+      "physical_pages": [
+        8,
+        18,
+        19,
+        31,
+        32,
+        33
+      ],
+      "finding": "Unified wavelength/unit input, integrated optical metrics and material/process/maintenance cost decomposition support the engineering-tradeoff lesson."
+    }
+  ],
+  "manual_evidence_findings": {
+    "2023_B_appendix": "Supplied23-page version ends at References and lacks the code appendices referred to in prose; no attribution of deletion or author fault.",
+    "2025_A_trajectory": "ZIP supplies no standalone original trajectory/project data. Paper describes such inputs; the learning counterexample does not reproduce or reject its numeric results.",
+    "2025_C_threshold": "Abstract states11.1%; physical13 body states10.5%, and independently viewed figure5.3 on that page labels11.1%. Correct version not inferred.",
+    "2024_A_UCIQE": "Independently viewed physical20 displays0.012L+0.021C+0.087S; physical29 code uses0.4680sigma_c+0.2745con_l+0.2576mu_s. Same metric name does not resolve definition/version mismatch.",
+    "2024_A_code": "Physical30 has identical original/enhanced directory strings; uint8 risk remains conditional on actual inputs and executed version. No assertion that all paper charts are wrong.",
+    "2025_D_QUBO": "Note correctly credits physical18 acknowledgment of approximation/auxiliary variables; exact same-bit counterexample is not a proof that every reformulation fails.",
+    "2024_D_interval": "Original Confidence Interval label preserved, with optimizer dispersion, meanCI and futurePI distinguished.",
+    "policy_scope": "Changes are conditional case guidance, preserve existing policy prefixes, do not authorize installation or replace MATLAB/AI-record/current-official-rule arrangements."
+  },
+  "prior_reviews_reused": {
+    "inventory_review_sha256": "7259b40fe589d2d85b0eae1c15123e460f77a788623696ca0e5f1f76221ad232",
+    "learning_review_sha256": "a31cf05b055fa28d8dfa5d68e34aa947813d3800734f5b3f526b0bfd09fb0c8b",
+    "eight_checks_not_rerun": true,
+    "full_archive_not_reindexed": true
+  },
+  "source_limitations_remain_acknowledged": [
+    "2024_D lacks declared77–101 appendix pages; cause unknown",
+    "No separate original data/code/engineering packages in suppliedZIP; embedded-file absence already inventoried",
+    "Fragment findings do not establish whole-paper invalidity or actual execution history"
+  ],
+  "QA_extra_source_renders": [
+    {
+      "path": "qa\\final_source_views\\2024_A_p020.png",
+      "sha256": "223d6471cec806bf3b57ea2d467a9e8da900bc0710df75e545cb43da06208043",
+      "purpose": "Additional bounded source-page reading, outside main10-page record"
+    },
+    {
+      "path": "qa\\final_source_views\\2025_C_p013.png",
+      "sha256": "14fd6a03cd513f40ad33ba402435cb83603ff4e736dd4454a122c19d01bb551a",
+      "purpose": "Additional bounded source-page reading, outside main10-page record"
+    }
+  ],
+  "original_policy_prefix_preserved": {
+    "AGENTS.md": true,
+    "README.md": true,
+    "competition/写作规定.md": true,
+    "competition/建模规定.md": true,
+    "competition/代码与复现规定.md": true,
+    "competition/绘图规定.md": true
+  },
+  "authority_files_modified_by_QA": [],
+  "installation_or_original_paper_execution": false,
+  "short_report": {
+    "path": "qa/最终独立复核.md",
+    "sha256": "be34d07a106ddb80d51a1a5efd7800a88da3c903bbe47222568dd2f8b377ea9d"
+  },
+  "sha256": {
+    "学习报告.md": "0c5b8ade621b63a320aaaf8fff301267d4717468e397b4f96f06f29f6ade8114",
+    "逐篇学习笔记.md": "38c1326c70a0cd6e2d7d2571ee51d9e45cca4d07275860882a545a3f5c3ff457",
+    "阅读范围.json": "ca4d97fd66797d43ea3bec110f33abd430ff50a95e4cafebe21a641ae09a233a",
+    "curate_notes.py": "22501ab201bd514fff10915537d8003b87c9d9736eeb2e5d3b3f49ec3fcce3b8",
+    "archive_manifest.json": "99c60569930f34293f6cddb8b47419082956b862431e3dc9a438e32cac3340ec",
+    "learning_checks.py": "14f4ec8dc3fd1d9450dd8e4dfb8dd1d5868e06e5050464c94c5cc4d724ce732f",
+    "qa/inventory_review.json": "7259b40fe589d2d85b0eae1c15123e460f77a788623696ca0e5f1f76221ad232",
+    "qa/learning_review.json": "a31cf05b055fa28d8dfa5d68e34aa947813d3800734f5b3f526b0bfd09fb0c8b",
+    "competition/建模规定.md": "92d962a619c5667029d216e884342cf7fe7fe663c64e5184bbf1229f264daea2",
+    "competition/代码与复现规定.md": "fea080aef9c4ce54ecd5ccccae90b1d70b4dd85ee8f82a75af1b88fd4edf735c",
+    "competition/写作规定.md": "b68ee3616f9a5f4c29daff3d10040ccb3e3c40a9baf9ad44f0513c6893f197f5",
+    "competition/往届论文借鉴.md": "424a59584062e81ef802c47d6b4b18255d32c692358df0737c05ea8f37cf9786"
+  },
+  "QA_script_sha256": "673ab394995613e65cba70cd1ccc032baa4897047fb28f5dfabdc56aa67e0806"
+}

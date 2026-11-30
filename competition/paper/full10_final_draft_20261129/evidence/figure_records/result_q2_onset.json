@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_FINAL_20261129_result_q2_onset",
+  "question_ids": [
+    "q2"
+  ],
+  "figure_kind": "result",
+  "research_question": "Does inverse-flow receiver timing outperform both mean and median constants, and how does A5 determine support?",
+  "supported_claim": "Receiver CO2 threshold timing. (a) Measured first-10-s oxygen rates and the all-ten descriptive fit; the shaded early-flow interval contains no observed heat. A5 is the only high-flow heat. (b) Held-heat MAE for inverse flow and two constant baselines, including source-mean and source-median constants. A5 removal repeats fitting and evaluation on nine heats; Table 15 gives threshold sensitivity. Crossing time combines reaction development and downstream response.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "Measured early-flow coverage with one high-flow heat",
+      "evidence_description": "Measured early-flow coverage with one high-flow heat",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "Held-heat MAE of three complete timing rules on all ten and refitted ordinary nine heats",
+      "evidence_description": "Held-heat errors before and after complete A5 removal and refitting",
+      "source_ids": [
+        "s1",
+        "s2",
+        "final_native_fig"
+      ],
+      "transformation_ids": [
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/full10_fourth_draft_20261128/figure_inputs/onset_events.csv",
+      "sha256": "983d1e172ef3381c63dc90c796db2359803e52f6f2559f417ba2e3583e950e9f",
+      "source_reference": "Frozen V4 actual ten-heat evidence; numerical fit unchanged",
+      "variables_and_units": {
+        "time": "s",
+        "oxygen_counter": "m3",
+        "flow_RMSE": "m3/s",
+        "window_volume_RMSE": "m3",
+        "support": "explicit per panel"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition/paper/full10_fourth_draft_20261128/results/diagnostics_v4/onset_macro.csv",
+      "sha256": "a95a06e274af3efec2cdc0d0bdeb01a9da51d5d02698fd673c59fcec518414f6",
+      "source_reference": "Frozen V4 actual ten-heat evidence; numerical fit unchanged",
+      "variables_and_units": {
+        "time": "s",
+        "oxygen_counter": "m3",
+        "flow_RMSE": "m3/s",
+        "window_volume_RMSE": "m3",
+        "support": "explicit per panel"
+      }
+    },
+    {
+      "source_id": "final_native_fig",
+      "path": "competition/figures/full10_sixth_paper_20261128/result_q2_onset.fig",
+      "sha256": "35280dd71c6cfa65f6917a6673978b2923eab1bba2e37ee601f634a2269d9d71",
+      "source_reference": "Accepted native MATLAB figure, numerical plotting arrays unchanged",
+      "variables_and_units": {}
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "final_matlab_label_export",
+      "inputs": [
+        "final_native_fig"
+      ],
+      "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+      "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+      "parameters": {
+        "numerical_refit": false,
+        "physical_width_cm": 14.6
+      },
+      "exclusions_and_counts": "No numerical observations or plotted arrays added/removed"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+    "script_sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+    "inputs": [
+      {
+        "path": "competition/paper/full10_fourth_draft_20261128/figure_inputs/onset_events.csv",
+        "sha256": "983d1e172ef3381c63dc90c796db2359803e52f6f2559f417ba2e3583e950e9f"
+      },
+      {
+        "path": "competition/paper/full10_fourth_draft_20261128/results/diagnostics_v4/onset_macro.csv",
+        "sha256": "a95a06e274af3efec2cdc0d0bdeb01a9da51d5d02698fd673c59fcec518414f6"
+      }
+    ],
+    "run_record": "competition/paper/full10_final_draft_20261129/logs/matlab_final_labels_frozen.log",
+    "target_width_mm": 146,
+    "target_height_mm": 84.01066802133604,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.8,
+    "run_record_sha256": "1ed5939afbe82c0c9e0da0624e4b54a98b712cd9d275f76a54502fcc7d53f5c6",
+    "continuation_log": {
+      "path": "competition/paper/iterations_v5_v6_20261128/matlab_resume.log",
+      "sha256": "e0f293e74b8cc2eb1441108b3be47c4d05dbde88ba0ca6920c9b366d258bbbf6"
+    },
+    "actual_action": "Accepted MATLAB exports copied byte-for-byte"
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_onset.png",
+      "sha256": "57c305688916dfccae52302734a5cf8947736c9f0d6598217496e109987c2bf1",
+      "width_mm": 146.05029210058422,
+      "height_mm": 84.01066802133604,
+      "raster_dpi": [
+        399.9992,
+        399.9992
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_onset.svg",
+      "sha256": "0aaff976db7e9a71a08fa2d155617d3cd58928fccbcd160e308b50a5a9936c9a",
+      "width_mm": 146.05029210058422,
+      "height_mm": 84.01066802133604,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_onset.pdf",
+      "sha256": "16b4891c9aa15fd2e262110e5f9e85ce46065c1afe3ae4b44c5289bf562d23b8",
+      "width_mm": 146.05029210058422,
+      "height_mm": 84.01066802133604,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_final_paper_20261129/result_q2_onset.fig",
+      "sha256": "35280dd71c6cfa65f6917a6673978b2923eab1bba2e37ee601f634a2269d9d71",
+      "width_mm": 146.05029210058422,
+      "height_mm": 84.01066802133604,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Receiver CO2 threshold timing. (a) Measured first-10-s oxygen rates and the all-ten descriptive fit; the shaded early-flow interval contains no observed heat. A5 is the only high-flow heat. (b) Held-heat MAE for inverse flow and two constant baselines, including source-mean and source-median constants. A5 removal repeats fitting and evaluation on nine heats; Table 15 gives threshold sensitivity. Crossing time combines reaction development and downstream response.",
+    "uncertainty_definition": "No confidence interval; near-optima are discrete objective diagnostics.",
+    "sample_size_and_replication_unit": "Ten heats; paired interventions/windows do not add independent heats.",
+    "statistical_method": "Frozen paired comparisons and native-coordinate visualization as stated in caption and MATLAB source."
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Developmental reuse of ten heats; no independent external test or invented confidence interval.",
+    "Recorded-domain spectra do not infer uncapped peak heights.",
+    "Clock and lead diagnostics retain their explicitly different companion-model identities."
+  ],
+  "reviews": {
+    "data_consistency": "PENDING_INDEPENDENT_P2",
+    "automated_precheck": "PENDING_FINAL_AUDIT",
+    "final_size_visual": "PENDING_ACTUAL_MANUSCRIPT",
+    "manuscript_embedding": "PENDING_FINAL_EXPORT",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final P2/W2 and actual manuscript embedding review pending.",
+    "Auxiliary SVG glyph outlines and source raster components require individual disposition; final PDF mix is reported separately."
+  ],
+  "upstream_preparation": {
+    "path": "competition/paper/full10_third_draft_20261128/figure_inputs/v3_preparation.json",
+    "sha256": "81cf31bf3525e65aa20d7523e2a42189125dc56ec037f77bce270bdafeeec4dc",
+    "script": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+    "script_sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+    "upstream_saved_preparation": "competition/paper/full10_third_draft_20261128/figure_inputs/preparation.json",
+    "role": "Plot-ready arrays and their bound original/result sources. The drawing itself does not fit a model."
+  },
+  "manuscript_embedding": {
+    "status": "PENDING_FINAL_EXPORT"
+  },
+  "format_limitations": {
+    "raw_generic_audit": "competition/paper/full10_third_draft_20261128/qa/figure_audit.json",
+    "disposition": "competition/paper/full10_third_draft_20261128/qa/figure_audit_disposition.json",
+    "note": "Some auxiliary SVG labels are vector outlines, and some dense surfaces contain raster content; native editable FIG and all plotting inputs remain available. Individual figure PDFs are auxiliary; manuscript embeds verified MATLAB PNG pixels."
+  },
+  "reviewed_base_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/figure_records/result_q2_onset.json",
+    "sha256": "6896a58dc653e9b645ed98d02866576095676b373d6a6d1cda075db0c158310a"
+  },
+  "record_version": "delivery_review_metadata",
+  "inheritance_v4": {
+    "record": "competition/paper/full10_third_draft_20261128/evidence/final_figure_records/result_q2_onset.json",
+    "sha256": "987e4c8c34ed008f5664c12a573e76844f1558d387ce13bf59a1567de6e20954",
+    "image_unchanged": true,
+    "scientific_acceptance": "Inherited byte-identical MATLAB image; caption reviewed in current manuscript."
+  },
+  "auxiliary_format_limitations": {
+    "disposition": "qa/final_figure_format_disposition.json",
+    "note": "Verified MATLAB PNG pixels are embedded. Some SVG glyphs are outlines; auxiliary single-figure PDFs may have font warnings. Native FIG/source/input retained."
+  },
+  "parent_record": {
+    "path": "competition/paper/full10_fourth_draft_20261128/evidence/final_figure_records/result_q2_onset.json",
+    "sha256": "828eade95edbe7fa1d7953e3e9e4bd101483b3ef973bb97cbc3498299fa2b4ea"
+  },
+  "processing_note": "Fresh MATLAB drawing from frozen CSVs",
+  "inherited_transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "script": "competition/paper/full10_third_draft_20261128/executed_sources/v3_full/plot_figures_v3.m",
+      "script_sha256": "b8ba897efddb482d16abdf10236e5487af742285860bd518dca3435116921d1d",
+      "run_record": "competition/paper/full10_third_draft_20261128/logs/matlab_v3_full.log",
+      "run_record_sha256": "c4a60112e8fa6b8eacb24c9dfaf55d8832b8fe79e16a3c3fd09a8e37d092aaf9",
+      "random_seed": null,
+      "parameters": {
+        "panels": [
+          "Measured early-flow coverage with one high-flow heat",
+          "Held-heat errors before and after complete A5 removal and refitting"
+        ],
+        "model_refit": false
+      },
+      "exclusions_and_counts": "All ten heats retained in primary comparisons; only the explicitly labeled A1/A5 example panels select two heats. No statistical interval added.",
+      "output_path": "competition/figures/full10_third_paper_20261128/result_q2_onset.png",
+      "output_sha256": "78bb199a0251c9089e7b1adb05181027d1532f46e590ad284b4a9a03641456f3"
+    }
+  ],
+  "accepted_pre_export_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/figure_records/result_q2_onset.json",
+    "sha256": "0fd5e9900b75754385a5aded847df8fef7cf0c6af1ca667051ce2bceae3be794"
+  },
+  "inherited_accepted_record": {
+    "path": "competition/paper/full10_sixth_draft_20261128/evidence/final_figure_records/result_q2_onset.json",
+    "sha256": "4199eadcd680adb696f4bc1426199f34669bafa2750ba9c7d6a4d1d098bb5af3"
+  },
+  "parent_transformations": [
+    {
+      "step_id": "MATLAB_plot",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "script": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "script_sha256": "5f7cd4ba5419ec12a6660318eefbc027a137b2867bc763b702bea121bd2ee093",
+      "run_record": "competition/paper/iterations_v5_v6_20261128/matlab_full.log",
+      "parameters": {
+        "generation": 6,
+        "width_cm": 14.6,
+        "refitting": false
+      },
+      "exclusions_and_counts": "No numerical observations excluded or added; original primary predictions are fixed.",
+      "output_path": "competition/figures/full10_sixth_paper_20261128/result_q2_onset.png",
+      "output_sha256": "57c305688916dfccae52302734a5cf8947736c9f0d6598217496e109987c2bf1"
+    }
+  ]
+}

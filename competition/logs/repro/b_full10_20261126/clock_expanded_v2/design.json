@@ -1,0 +1,110 @@
+{
+  "candidates": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      50.0
+    ],
+    [
+      0.0,
+      100.0
+    ],
+    [
+      0.0,
+      150.0
+    ],
+    [
+      0.0,
+      250.0
+    ],
+    [
+      0.0,
+      400.0
+    ],
+    [
+      10.0,
+      0.0
+    ],
+    [
+      10.0,
+      50.0
+    ],
+    [
+      10.0,
+      100.0
+    ],
+    [
+      10.0,
+      150.0
+    ],
+    [
+      10.0,
+      250.0
+    ],
+    [
+      10.0,
+      400.0
+    ],
+    [
+      20.0,
+      0.0
+    ],
+    [
+      20.0,
+      50.0
+    ],
+    [
+      20.0,
+      100.0
+    ],
+    [
+      20.0,
+      150.0
+    ],
+    [
+      20.0,
+      250.0
+    ],
+    [
+      20.0,
+      400.0
+    ],
+    [
+      30.0,
+      0.0
+    ],
+    [
+      30.0,
+      50.0
+    ],
+    [
+      30.0,
+      100.0
+    ],
+    [
+      30.0,
+      150.0
+    ],
+    [
+      30.0,
+      250.0
+    ],
+    [
+      30.0,
+      400.0
+    ]
+  ],
+  "PLS_components": 8,
+  "PLS_numeric": {
+    "max_iter": 2000,
+    "tol": 1e-06
+  },
+  "loss": "Inner equal-heat mean absolute error scaled by inner-training gas SD",
+  "support": "All 24 candidates have observed source history >=10s; no first-frame clamping",
+  "families": "Same instantaneous PLS forward calibration as previous run; grid/support changed",
+  "code_sha256": "2ebecf9db45950a68433699ec0468c885928fd0944c6e124e885df0e0c05249e",
+  "helper_sha256": "cf656f260f230ce96f1d4406b1aa70bb7efb641b9ae0c16c8f19b260c4591109"
+}

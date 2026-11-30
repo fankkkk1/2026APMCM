@@ -1,0 +1,6 @@
+{在不同结构体之间进行了下标赋值。
+
+出错 plot_final_figures (第 57 行)
+    records(end+1)=struct('id',id,'numerical_arrays_unchanged',true,'width_mm',146,'height_mm',f.Position(4)*10); %#ok<AGROW>
+    ^^^^^^^^^^^^^^
+} 

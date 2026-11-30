@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER27_result_q2_onset",
+  "question_ids": [
+    "q2"
+  ],
+  "figure_kind": "event prediction",
+  "research_question": "Does fixed-origin inverse-flow progress improve onset prediction?",
+  "supported_claim": "Fixed-origin onset analysis: all-ten descriptive onset scale and genuine leave-one-heat-out timing errors. Early oxygen flow uses only the first 10 s. The model predicts the CO₂=1 m³/s crossing from the first recorded frame. The all-ten curve and held-heat error estimates serve different purposes.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "All-ten descriptive event scale",
+      "evidence_description": "All-ten descriptive event scale",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "Held-heat timing errors",
+      "evidence_description": "Held-heat timing errors",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "paper_input"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\onset_events.csv",
+      "sha256": "983d1e172ef3381c63dc90c796db2359803e52f6f2559f417ba2e3583e950e9f",
+      "source_reference": "Competition observations or independently checked saved numerical results",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded scale"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\onset_predictions.csv",
+      "sha256": "e75d145ba99f9209fc7089ce8c576ee03cdea652ece896259eaa5f8806bd608b",
+      "source_reference": "Competition observations or independently checked saved numerical results",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_input",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "script": "competition/paper/full10_first_draft_20261127/executed_sources/onset_v4/plot_paper_figures.m",
+      "script_sha256": "17bbb3200636c9f60c09885385cfc2685abb0766de9ebf0201b3fcfe7b12a8f8",
+      "run_record": "competition/paper/full10_first_draft_20261127/logs/matlab_onset_v4.log",
+      "operation": "Plot-ready data selection, coordinate/display transforms and ratios exactly as implemented in the actual MATLAB drawing source. No model is refitted in drawing.",
+      "parameters": {
+        "panels": [
+          "All-ten descriptive event scale",
+          "Held-heat timing errors"
+        ]
+      },
+      "random_seed": null,
+      "output_path": "competition/figures/full10_paper_20261127/result_q2_onset.png",
+      "output_sha256": "74984bdeda6462e74a3f0f9be95340071f6c2f036cd8f66392b6a5c735a92439"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/paper/full10_first_draft_20261127/src/plot_paper_figures.m",
+    "script_sha256": "228b0e3bfef6de9300b7ff9836a905ec1440f9927e8ce4552f9870db2a0fdbc1",
+    "inputs": [
+      "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\onset_events.csv",
+      "competition\\paper\\full10_first_draft_20261127\\figure_inputs\\onset_predictions.csv"
+    ],
+    "run_record": "competition/paper/full10_first_draft_20261127/logs/matlab_onset_v4.log",
+    "target_width_mm": 146,
+    "target_height_mm": 86,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5,
+    "actual_executed_script": "competition/paper/full10_first_draft_20261127/executed_sources/onset_v4/plot_paper_figures.m",
+    "actual_executed_script_sha256": "17bbb3200636c9f60c09885385cfc2685abb0766de9ebf0201b3fcfe7b12a8f8",
+    "run_record_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": "onset",
+    "revision_scope": "Later changes isolate onset/flow rerenders and relocate the onset legend; other numerical drawing branches preserve the original executed operations."
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/full10_paper_20261127/result_q2_onset.png",
+      "sha256": "74984bdeda6462e74a3f0f9be95340071f6c2f036cd8f66392b6a5c735a92439",
+      "width_mm": 146.05029210058422,
+      "height_mm": 86.0215053763441,
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/full10_paper_20261127/result_q2_onset.svg",
+      "sha256": "5aa1c58ca960a24e18306b9bd9c7c1a9b0b289f3230b99f5d613173d0ec71c09",
+      "width_mm": 146.05029210058422,
+      "height_mm": 86.0215053763441,
+      "raster_dpi": null
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/full10_paper_20261127/result_q2_onset.pdf",
+      "sha256": "04068f3887c24ff89e4678383d6f7d39e5c245c13a75c6dec1f0fa3867a12a38",
+      "width_mm": 146.05029210058422,
+      "height_mm": 86.0215053763441,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/full10_paper_20261127/result_q2_onset.fig",
+      "sha256": "f420f05947ccb4489b860e57facc7d6ac63b90e1f63e6888e3821533d090daa7",
+      "width_mm": 146.05029210058422,
+      "height_mm": 86.0215053763441,
+      "raster_dpi": null
+    }
+  ],
+  "caption": {
+    "text": "Fixed-origin onset analysis: all-ten descriptive onset scale and genuine leave-one-heat-out timing errors. Early oxygen flow uses only the first 10 s. The model predicts the CO₂=1 m³/s crossing from the first recorded frame. The all-ten curve and held-heat error estimates serve different purposes.",
+    "uncertainty_definition": "No confidence bands or independent-repeat error bars are introduced",
+    "sample_size_and_replication_unit": "Heat is the transfer unit; per-time curves are correlated observations",
+    "statistical_method": "The quantities, aggregation and validation scope are specified by this caption and its bound numerical results; no confidence interval is added in drawing."
+  },
+  "manuscript_claims": [
+    {
+      "manuscript": "competition/paper/full10_first_draft_20261127/Bapmcm26308942.docx",
+      "figure_number": 10,
+      "actual_pdf_pages": [
+        16
+      ],
+      "claim": "Fixed-origin onset analysis: all-ten descriptive onset scale and genuine leave-one-heat-out timing errors. Early oxygen flow uses only the first 10 s. The model predicts the CO₂=1 m³/s crossing from the first recorded frame. The all-ten curve and held-heat error estimates serve different purposes."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 is a recorded-domain representation with capped-node markers",
+    "Gas values retain problem-defined m3/s units",
+    "H0 is analyzer-readout soft sensing, not independently verified furnace-state recovery",
+    "Auxiliary vector-PDF font warnings and any160→146mm placement are explicitly assessed in the bound warning-disposition record; final manuscript embeds unchanged MATLAB PNG pixels."
+  ],
+  "reviews": {
+    "data_consistency": "PASS",
+    "automated_precheck": "PASS_WITH_DOCUMENTED_AUXILIARY_WARNINGS",
+    "final_size_visual": "PASS_FINAL_146MM",
+    "schematic_semantics": "not_applicable_numerical_figure",
+    "manuscript_embedding": "PASS_FINAL_PAGE_REVIEW",
+    "records": [
+      {
+        "checked_at_utc": "2026-11-27T03:26:40.952886+00:00",
+        "method": "Official PNG/PDF format checker plus independent MATLAB native-data checks; visual status is not inferred from those checks.",
+        "evidence": "competition/paper/full10_first_draft_20261127/qa/p2_full_figures_v1/native_data_checks.json",
+        "format_check": "competition/paper/full10_first_draft_20261127/qa/figure_format_checks.json"
+      },
+      {
+        "checked_at_utc": "2026-11-27T03:44:53.126375+00:00",
+        "method": "Official PNG/PDF format checker plus independent MATLAB native-data checks; visual status is not inferred from those checks.",
+        "evidence": "competition/paper/full10_first_draft_20261127/qa/p2_full_figures_v1/native_data_checks.json",
+        "format_check": "competition/paper/full10_first_draft_20261127/qa/figure_format_checks.json",
+        "warning_dispositions": "competition/paper/full10_first_draft_20261127/qa/figure_warning_dispositions.json"
+      },
+      {
+        "checked_at_utc": "2026-11-27T04:17:58.410931+00:00",
+        "method": "Official PNG/PDF format checker plus independent MATLAB native-data checks; visual status is not inferred from those checks.",
+        "evidence": "competition/paper/full10_first_draft_20261127/qa/p2_full_figures_v1/native_data_checks.json",
+        "format_check": "competition/paper/full10_first_draft_20261127/qa/figure_format_checks.json",
+        "warning_dispositions": "competition/paper/full10_first_draft_20261127/qa/figure_warning_dispositions.json"
+      },
+      {
+        "checked_at_utc": "2026-11-27T04:17:58.680989+00:00",
+        "method": "Actual page-image inspection plus independent146mm/150dpi candidate previews and bound native-data checks. Not inferred from an automated precheck.",
+        "evidence": "competition/paper/full10_first_draft_20261127/qa/author_visual_review.json",
+        "final_pdf_sha256": "de509f25015c7695febd0c8c1e0068fc7491bca6b5b5d135448a09495e50e216",
+        "auxiliary_warning_dispositions": [
+          {
+            "id": "result_q2_onset",
+            "format": "pdf",
+            "original_warning": "PDF 中以下字体可能未嵌入: /ArialMT. 导致他人电脑打开变成替代字体。",
+            "disposition": "Auxiliary standalone MATLAB vector PDF may depend on Arial/symbol fonts. The actual manuscript embeds the unchanged MATLAB PNG, not this auxiliary PDF; final manuscript text fonts are embedded and all22figure pixel arrays are restored exactly at>=300dpi. Editable vector sources remain available with this limitation.",
+            "scope": "Auxiliary asset warning; manuscript-specific checks still required"
+          }
+        ]
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "manuscript_embedding": {
+    "width_mm": 146,
+    "native_export_width_mm": 146.05029210058422,
+    "manuscript": "competition/paper/full10_first_draft_20261127/Bapmcm26308942.docx",
+    "pdf": "competition/paper/full10_first_draft_20261127/Bapmcm26308942.pdf",
+    "pdf_sha256": "de509f25015c7695febd0c8c1e0068fc7491bca6b5b5d135448a09495e50e216",
+    "actual_pdf_pages": [
+      16
+    ],
+    "source_png_sha256": "74984bdeda6462e74a3f0f9be95340071f6c2f036cd8f66392b6a5c735a92439",
+    "lossless_pixel_report": "competition/paper/full10_first_draft_20261127/Bapmcm26308942.fidelity.json",
+    "resizing": "Uniform Word placement; original MATLAB pixel arrays preserved exactly in final PDF"
+  },
+  "upstream_preparation": {
+    "path": "competition/paper/full10_first_draft_20261127/figure_inputs/preparation.json",
+    "sha256": "eae3e40ff9dfa16e8301e938606bb16685d01d784952ea63504ba280830d56c8",
+    "input_source_list": "sources in the bound preparation record",
+    "script": "competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py",
+    "script_sha256": "ba595f61433b8a56e2b2527ecf442af7d69cb258fe85ba5f949901b7f9bafcf2",
+    "role": "The current sources are plot-ready outputs. This upstream record binds the actual raw/result inputs used to prepare them; it is not claimed that the preparation script reads its own outputs."
+  }
+}

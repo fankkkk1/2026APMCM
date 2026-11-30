@@ -1,0 +1,42 @@
+completed 0 0 elapsed_s 46.98
+completed 0 60 elapsed_s 94.76
+completed 10 60 elapsed_s 141.92
+completed 20 60 elapsed_s 189.94
+completed 30 60 elapsed_s 237.19
+completed 40 60 elapsed_s 284.44
+completed 50 60 elapsed_s 332.42
+completed 60 60 elapsed_s 379.48
+ H  start       model gas     rmse       r2  volume_error
+ 0      0 optical_mix  CO 5.776658 0.898363      0.090967
+ 0      0 optical_mix CO2 2.004278 0.854411      0.062651
+ 0      0 process_mix  CO 6.053364 0.885191      0.090597
+ 0      0 process_mix CO2 2.194761 0.831181      0.078613
+ 0     60 optical_mix  CO 6.006451 0.863020      0.090805
+ 0     60 optical_mix CO2 2.058911 0.718002      0.060388
+ 0     60 process_mix  CO 6.303832 0.846572      0.090807
+ 0     60 process_mix CO2 2.261043 0.666956      0.078557
+10     60 optical_mix  CO 6.158388 0.850603      0.088817
+10     60 optical_mix CO2 2.145613 0.687289      0.061582
+10     60 process_mix  CO 6.614422 0.821848      0.090096
+10     60 process_mix CO2 2.399127 0.616124      0.081151
+20     60 optical_mix  CO 6.416735 0.828959      0.086235
+20     60 optical_mix CO2 2.296790 0.638212      0.064171
+20     60 process_mix  CO 6.860296 0.800632      0.089851
+20     60 process_mix CO2 2.500426 0.579534      0.082558
+30     60 optical_mix  CO 6.772107 0.799746      0.086054
+30     60 optical_mix CO2 2.366258 0.616649      0.065536
+30     60 process_mix  CO 7.035377 0.782923      0.089792
+30     60 process_mix CO2 2.552923 0.560312      0.082557
+40     60 optical_mix  CO 7.077119 0.773103      0.084924
+40     60 optical_mix CO2 2.419619 0.596247      0.066232
+40     60 process_mix  CO 7.243671 0.761297      0.090008
+40     60 process_mix CO2 2.610119 0.538523      0.082116
+50     60 optical_mix  CO 7.233147 0.757191      0.083613
+50     60 optical_mix CO2 2.460533 0.574574      0.067641
+50     60 process_mix  CO 7.384331 0.745085      0.089444
+50     60 process_mix CO2 2.663173 0.511691      0.080758
+60     60 optical_mix  CO 7.574599 0.732014      0.086601
+60     60 optical_mix CO2 2.566911 0.527260      0.070283
+60     60 process_mix  CO 7.470059 0.733938      0.090063
+60     60 process_mix CO2 2.714541 0.480840      0.079246
+{"status": "AUTHOR_PASS", "output": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_final_draft_20261129\\runs\\full_replay_final", "elapsed_s": 379.66868509999995}

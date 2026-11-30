@@ -1,0 +1,36 @@
+[
+  {
+    "source": "题目分析报告.md",
+    "source_sha256": "cccab202f5d6f8b0e7ac4b462a64c096537428647254043a9181e77dd55c1351",
+    "derived": "logs/B_integrated_solution_integrated_v2.md",
+    "derived_sha256": "1113ba561bdb3570936833a2e1e9543bd8ab0d044c4494c8bfea0b26ae7a424f",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\logs\\B_integrated_solution_integrated_v2.md",
+      "--standalone",
+      "--pdf-engine=E:\\texlive\\2023\\bin\\windows\\xelatex.exe",
+      "-H",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\logs\\typeset_header.tex",
+      "-V",
+      "mainfont=Calibri",
+      "-V",
+      "CJKmainfont=Microsoft YaHei",
+      "-V",
+      "geometry:margin=15mm",
+      "-V",
+      "papersize=a4",
+      "-V",
+      "fontsize=11pt",
+      "-o",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\results\\reports\\B_integrated_solution_integrated_v2.pdf"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "figures": 0,
+    "short_tables": 5,
+    "output": "results/reports/B_integrated_solution_integrated_v2.pdf",
+    "output_sha256": "18218521be17f4c9f6ab396328ba58aaccceb32beee9c901d469d33aedac1915",
+    "pages": 5
+  }
+]

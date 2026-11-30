@@ -1,0 +1,212 @@
+[
+  {
+    "heat": "6B03205",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 1.7517913864121102,
+    "block_rmse_m3": [
+      1.0351347968948421,
+      1.242457596469894,
+      2.6032315353763344,
+      2.1263416169073697
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 2,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 1.738302904335,
+    "flow_min_m3_s": 0.7155515829765805,
+    "flow_max_m3_s": 6.680746238868535,
+    "flow_mean_m3_s": 4.587328378533288,
+    "full_fit_irls_iterations": 2,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6B03206",
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "mean_block_rmse_m3": 2.366624850263646,
+    "block_rmse_m3": [
+      0.7001820569799091,
+      1.700903836563594,
+      5.069936001242139,
+      1.995477506268941
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 4,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 1.90899154133163,
+    "flow_min_m3_s": 1.5493211411726637,
+    "flow_max_m3_s": 8.659499132998798,
+    "flow_mean_m3_s": 5.067092975590814,
+    "full_fit_irls_iterations": 4,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6B03270",
+    "spacing_s": 10,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 2.0911552420853767,
+    "block_rmse_m3": [
+      0.6471154667156788,
+      1.2056570119228054,
+      1.9076613835527354,
+      4.604187106150287
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 3,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 2.1518066362667843,
+    "flow_min_m3_s": 1.9237445975822518,
+    "flow_max_m3_s": 6.8060766810246776,
+    "flow_mean_m3_s": 4.716708416780091,
+    "full_fit_irls_iterations": 3,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6B03271",
+    "spacing_s": 20,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 1.9637745116874068,
+    "block_rmse_m3": [
+      0.9297227557090718,
+      2.5758852287070857,
+      2.0274719989796157,
+      2.3220180633538545
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 5,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 2.56912784199284,
+    "flow_min_m3_s": 2.3221829093910347,
+    "flow_max_m3_s": 6.624489344867903,
+    "flow_mean_m3_s": 4.828097075703113,
+    "full_fit_irls_iterations": 5,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6C02057",
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "mean_block_rmse_m3": 3.8046508112910162,
+    "block_rmse_m3": [
+      2.030558681561678,
+      5.272526333933402,
+      4.9492830964239625,
+      2.9662351332450223
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 8,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 4.379451088277101,
+    "flow_min_m3_s": 0.09594719930409808,
+    "flow_max_m3_s": 19.265149486359135,
+    "flow_mean_m3_s": 9.137448297805081,
+    "full_fit_irls_iterations": 8,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6C02058",
+    "spacing_s": 10,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 2.6422710333098545,
+    "block_rmse_m3": [
+      0.9220823459217107,
+      2.9742996512634745,
+      1.9691331690291416,
+      4.703568967025091
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 8,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 2.535217471901287,
+    "flow_min_m3_s": 2.179008912157262,
+    "flow_max_m3_s": 9.643470215023891,
+    "flow_mean_m3_s": 4.975307530652333,
+    "full_fit_irls_iterations": 8,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6C02059",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 1.6793861389234406,
+    "block_rmse_m3": [
+      0.8120579169612047,
+      1.9867050809943247,
+      1.803675374930914,
+      2.1151061828073194
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 8,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 1.9242437426853387,
+    "flow_min_m3_s": 1.3959217960981012,
+    "flow_max_m3_s": 7.954958492418928,
+    "flow_mean_m3_s": 4.634730050379278,
+    "full_fit_irls_iterations": 8,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6C02060",
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "mean_block_rmse_m3": 1.7161588047414347,
+    "block_rmse_m3": [
+      1.2983687081020916,
+      2.333981313947366,
+      1.8209906283392776,
+      1.4112945685770033
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 3,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 1.8587829915358927,
+    "flow_min_m3_s": 0.0,
+    "flow_max_m3_s": 8.064948310299748,
+    "flow_mean_m3_s": 4.821451467483334,
+    "full_fit_irls_iterations": 3,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6C02107",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 2.034346931920509,
+    "block_rmse_m3": [
+      0.6022656969130024,
+      2.743044485293264,
+      2.3675947756458693,
+      2.4244827698299014
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 2,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 1.8180972524251853,
+    "flow_min_m3_s": 0.4939834303926798,
+    "flow_max_m3_s": 7.000073879782334,
+    "flow_mean_m3_s": 4.6715057723790165,
+    "full_fit_irls_iterations": 2,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  },
+  {
+    "heat": "6C02108",
+    "spacing_s": 5,
+    "penalty": 0.1,
+    "mean_block_rmse_m3": 1.7697257725914641,
+    "block_rmse_m3": [
+      0.7065924430992705,
+      2.03388012093381,
+      2.6183477373687403,
+      1.7200827889640362
+    ],
+    "irls_cap_count": 0,
+    "max_irls_iterations": 2,
+    "status": "selected_offline_reconstruction",
+    "full_fit_rmse_m3": 1.825624822559481,
+    "flow_min_m3_s": 1.4121358110777884,
+    "flow_max_m3_s": 7.499482838586842,
+    "flow_mean_m3_s": 4.778858396990222,
+    "full_fit_irls_iterations": 2,
+    "limitations": "Counter interpolation error and numerical consistency, not measured true-flow accuracy"
+  }
+]

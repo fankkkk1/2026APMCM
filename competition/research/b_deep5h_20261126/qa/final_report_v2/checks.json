@@ -1,0 +1,702 @@
+{
+  "status": "PASS_NUMERIC_AND_EMBEDDING_MECHANICAL",
+  "overall_P2_status": "NOT_SIGNED",
+  "created_utc": "2026-11-26T13:52:35.179276+00:00",
+  "tables": [
+    {
+      "table_index": 0,
+      "header": [
+        "网格组",
+        "范围/nm",
+        "相邻间隔范围/nm",
+        "平均间隔/nm"
+      ],
+      "rows": 2,
+      "cells": 8,
+      "status": "PASS"
+    },
+    {
+      "table_index": 1,
+      "header": [
+        "附件",
+        "65535节点",
+        "广带帧数",
+        "广带贡献/%",
+        "K候选带节点"
+      ],
+      "rows": 10,
+      "cells": 50,
+      "status": "PASS"
+    },
+    {
+      "table_index": 2,
+      "header": [
+        "协议",
+        "接收目标",
+        "全数据帧数",
+        "屏蔽情景帧数"
+      ],
+      "rows": 3,
+      "cells": 12,
+      "status": "PASS"
+    },
+    {
+      "table_index": 3,
+      "header": [
+        "规则",
+        "1帧×0.25",
+        "1帧×4",
+        "5帧×4",
+        "自然修补点",
+        "Na/K带修补"
+      ],
+      "rows": 4,
+      "cells": 24,
+      "status": "PASS"
+    },
+    {
+      "table_index": 4,
+      "header": [
+        "缺口",
+        "线性 L2/RMSE",
+        "PCHIP L2/RMSE",
+        "内选SVD L2/RMSE"
+      ],
+      "rows": 6,
+      "cells": 24,
+      "status": "PASS"
+    },
+    {
+      "table_index": 5,
+      "header": [
+        "炉次",
+        "迭代预算",
+        "最大推断强度",
+        "相对65535",
+        "达到停止阈值"
+      ],
+      "rows": 6,
+      "cells": 30,
+      "status": "PASS"
+    },
+    {
+      "table_index": 6,
+      "header": [
+        "炉次",
+        "C拟合RMSE范围/m³",
+        "原生网格q峰范围/(m³/s)"
+      ],
+      "rows": 10,
+      "cells": 30,
+      "status": "PASS"
+    },
+    {
+      "table_index": 7,
+      "header": [
+        "累计量重建方案",
+        "spacing/s",
+        "等炉缺口RMSE/m³",
+        "最差炉均值/m³"
+      ],
+      "rows": 6,
+      "cells": 24,
+      "status": "PASS"
+    },
+    {
+      "table_index": 8,
+      "header": [
+        "炉次",
+        "转折/s",
+        "累计氧跳步/m³",
+        "亮度后/前中位",
+        "尾段行数"
+      ],
+      "rows": 2,
+      "cells": 10,
+      "status": "PASS"
+    },
+    {
+      "table_index": 9,
+      "header": [
+        "同一全数据训练模型的评分目标",
+        "行数",
+        "CO₂/CO RMSE"
+      ],
+      "rows": 2,
+      "cells": 6,
+      "status": "PASS"
+    },
+    {
+      "table_index": 10,
+      "header": [
+        "预测起点/s",
+        "固定时间MAE/s",
+        "k/q早期MAE/s",
+        "τ+k/q早期MAE/s"
+      ],
+      "rows": 3,
+      "cells": 12,
+      "status": "PASS"
+    },
+    {
+      "table_index": 11,
+      "header": [
+        "相同接收目标上的响应器/输入",
+        "CO₂/CO RMSE",
+        "CO₂/CO R²"
+      ],
+      "rows": 5,
+      "cells": 15,
+      "status": "PASS"
+    },
+    {
+      "table_index": 12,
+      "header": [
+        "留出炉",
+        "HGB τ₀/s",
+        "HGB k/m³",
+        "HGB近优数",
+        "PLS τ₀/s",
+        "PLS k/m³"
+      ],
+      "rows": 10,
+      "cells": 60,
+      "status": "PASS"
+    },
+    {
+      "table_index": 13,
+      "header": [
+        "完整H=0输入",
+        "CO₂/CO RMSE",
+        "CO₂/CO R²",
+        "CO₂/CO体积相对误差"
+      ],
+      "rows": 7,
+      "cells": 28,
+      "status": "PASS"
+    },
+    {
+      "table_index": 14,
+      "header": [
+        "支持",
+        "输入",
+        "CO₂/CO RMSE",
+        "CO₂/CO体积相对误差"
+      ],
+      "rows": 6,
+      "cells": 24,
+      "status": "PASS"
+    },
+    {
+      "table_index": 15,
+      "header": [
+        "共同H=0方案",
+        "CO₂/CO RMSE",
+        "CO₂/CO R²",
+        "CO₂/CO体积相对误差"
+      ],
+      "rows": 3,
+      "cells": 12,
+      "status": "PASS"
+    },
+    {
+      "table_index": 16,
+      "header": [
+        "共同H=0候选",
+        "CO₂/CO RMSE",
+        "CO₂/CO体积相对误差"
+      ],
+      "rows": 9,
+      "cells": 27,
+      "status": "PASS"
+    },
+    {
+      "table_index": 17,
+      "header": [
+        "迁移方向",
+        "输入",
+        "CO₂/CO RMSE",
+        "CO₂/CO R²"
+      ],
+      "rows": 6,
+      "cells": 24,
+      "status": "PASS"
+    },
+    {
+      "table_index": 18,
+      "header": [
+        "组合策略",
+        "模型数×轮数",
+        "CO₂/CO RMSE"
+      ],
+      "rows": 4,
+      "cells": 12,
+      "status": "PASS"
+    },
+    {
+      "table_index": 19,
+      "header": [
+        "本轮共同H=0支持域组合",
+        "CO₂/CO RMSE"
+      ],
+      "rows": 2,
+      "cells": 4,
+      "status": "PASS"
+    },
+    {
+      "table_index": 20,
+      "header": [
+        "标签揭示前保存的固定候选",
+        "CO₂/CO RMSE",
+        "CO₂/CO R²",
+        "CO₂/CO体积相对误差"
+      ],
+      "rows": 3,
+      "cells": 12,
+      "status": "PASS"
+    },
+    {
+      "table_index": 21,
+      "status": "MANUAL_SEMANTIC_REVIEW",
+      "rows": 4,
+      "scope": "Recommendations, no empirical result cells"
+    }
+  ],
+  "table_count": 22,
+  "numeric_tables_checked": 21,
+  "oxygen_vs_time_wins": {
+    "CO2": 9,
+    "CO": 8
+  },
+  "independent_raw_early_flow": [
+    {
+      "heat": "6B03205",
+      "q_early": 2.427766233766236
+    },
+    {
+      "heat": "6B03206",
+      "q_early": 2.4350389610389627
+    },
+    {
+      "heat": "6B03270",
+      "q_early": 2.4755064935064945
+    },
+    {
+      "heat": "6B03271",
+      "q_early": 2.512415584415586
+    },
+    {
+      "heat": "6C02057",
+      "q_early": 7.197896103896109
+    },
+    {
+      "heat": "6C02058",
+      "q_early": 2.154883116883118
+    },
+    {
+      "heat": "6C02059",
+      "q_early": 2.169818181818183
+    },
+    {
+      "heat": "6C02060",
+      "q_early": 1.9991948051948065
+    },
+    {
+      "heat": "6C02107",
+      "q_early": 2.372441558441559
+    },
+    {
+      "heat": "6C02108",
+      "q_early": 2.1730129870129886
+    }
+  ],
+  "clock_start_range_s": [
+    78.0,
+    155.5
+  ],
+  "embedded_figures": [
+    {
+      "figure_id": "flow_overall_model",
+      "page": 1,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "raw_q1_coherent_change",
+      "page": 3,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "process_q1_gain_stress",
+      "page": 4,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "result_q1_lowrank_blocks",
+      "page": 5,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "result_q2_curvature_limits",
+      "page": 6,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "raw_q2_tail_events",
+      "page": 7,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "result_q2_clock_profiles",
+      "page": 9,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "result_q3_information_blocks",
+      "page": 10,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "process_q3_residual_change",
+      "page": 11,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "process_q3_representation_controls",
+      "page": 12,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "raw_q3_band_boundaries",
+      "page": 12,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "result_q3_axis_jitter",
+      "page": 13,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    },
+    {
+      "figure_id": "result_q3_cross_domain",
+      "page": 13,
+      "width_mm": 160.00038664076064,
+      "pixel_identity": true
+    }
+  ],
+  "page_comparison": [
+    {
+      "page": 1,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 2,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 3,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 4,
+      "pixel_identical_to_viewed_v1": false
+    },
+    {
+      "page": 5,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 6,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 7,
+      "pixel_identical_to_viewed_v1": false
+    },
+    {
+      "page": 8,
+      "pixel_identical_to_viewed_v1": false
+    },
+    {
+      "page": 9,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 10,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 11,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 12,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 13,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 14,
+      "pixel_identical_to_viewed_v1": true
+    },
+    {
+      "page": 15,
+      "pixel_identical_to_viewed_v1": true
+    }
+  ],
+  "bound": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\五小时深化研究报告.md",
+      "sha256": "635b054b89b74da62d22c384641c6e72885f6154b74748187fb6d2ee32048f54"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\measurement_domain_v1\\wavelength_and_cap_audit.csv",
+      "sha256": "657d3779313b8e6408b65abaf76adfce8409532c869fba78111a032f4f9d09e4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_macro.csv",
+      "sha256": "a029351ac9fda72bb945f69c9291efcb6d5feb1b6f39be2f0a33491743b6cfb4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\natural_gain_totals.csv",
+      "sha256": "f1f918e4427661dc5eef1abc1e1c7a5e73ecbc29efe180bbe57a9c58f4a368e6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_macro_metrics.csv",
+      "sha256": "d465c503e362051ca075dbad4a44023b02aac92cfe610caccf22c687ac596712"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\saturation_iteration_budget_inherited.csv",
+      "sha256": "f8eb584613974cc2b84ea844ea1adf21266de569a387940f702091ff29818050"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\physical_curvature_heat_envelope.csv",
+      "sha256": "32ef0421af8d2185c56022577105842fe8e7746dad461133053b4a4045627834"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\physical_gaps_macro.csv",
+      "sha256": "e5b436b883f869d73da958d1f280765a955484689714dd061eb9f595d1384ee4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\events_v1\\tail_events.csv",
+      "sha256": "ae229c1d7c1791b05098bbb8e40a2fbc21647c0b96be2bcbac754872dfbbdf96"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\early_flow_origin_sensitivity.csv",
+      "sha256": "b394c429597b1c6d7b21160bad1c28a776335e655fec5af453e6b634ec2ed603"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_macro_metrics.csv",
+      "sha256": "8132b23bcc6c15e187863ec76b65617697c42847f43db12bed4a222a18ef3cc9"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_parent_pls_macro.csv",
+      "sha256": "a66c772acdc24f075c43ef520f23ddcd275acfbed36db3e329e836d05e4330b0"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_responder_comparison.csv",
+      "sha256": "7add8fa29ccc6cfaaa01e5cd8989026f67db3da0c6af0fc3802ccd7c4edbb869"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\time_baseline_v1\\macro_metrics.csv",
+      "sha256": "3161a398e9f76d9bd4208e1767ee24d502217b7e39305e013e92ccc9fbf64698"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\residual_v1\\macro_metrics.csv",
+      "sha256": "eb606f55934d1e928dd40f9fb874a47b980643981edf8997f1b46eb2247a3add"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\domains_v1\\macro_metrics.csv",
+      "sha256": "b2428eba251d0879c9f942fc84c4b2e6b29fa9ad41bcb2787fd419b2a6128265"
+    },
+    {
+      "path": "competition\\logs\\repro\\b_full10_20261126\\fusion_fixed_v1\\macro_metrics.csv",
+      "sha256": "de0cdc65fac0507dd049724f77fc01e1bcfa5e23118a9de04465daaa9b3c86dd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\gating_v1\\macro_metrics.csv",
+      "sha256": "f16018352054b379c71dd991792939a0e77ad0151e18cef2f9402fa481f7b5ec"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\prelabel_all_scores_inherited.csv",
+      "sha256": "2eafdd73ca6eb592e32b14ac8512b509ced2a8187c8ed858d28150d4f45d4a2a"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\time_baseline_v1\\per_heat_metrics.csv",
+      "sha256": "cda772f1938b4cb93e89a0ea2a46fe8022fca311cedc61fb64ed1d4e4fb12541"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\support.json",
+      "sha256": "cda07ac8f73ed038cca42a62faa28d973c2740eeafec58687e3957244a709f32"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\replayed_onset_events.csv",
+      "sha256": "983d1e172ef3381c63dc90c796db2359803e52f6f2559f417ba2e3583e950e9f"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\五小时深化研究报告_data_bindings.json",
+      "sha256": "2b544b8e9b26d63af2b9292db8c03790e1640ceae2af118e94557bf01e6874b0"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\run.json",
+      "sha256": "ccf68b400f792699588ab9c1477702a0fe1b1a752b1ed62ba184a7f6ae2b5774"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\机理与评价口径澄清.md",
+      "sha256": "5b9956f55bdf1597d9d505c8100fe3c54d7c80404370c800908efae13647df6c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\time_baseline_v1\\run.json",
+      "sha256": "49c07d96a1f20c3bb425697ebf9a5e7b12973444f7d6c39304a47b9a0da8f947"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\时间基线补充合同.md",
+      "sha256": "cb5c7fade6471986bce0d8cfdfbc69cf89f294cad5808cdf5d5ca48561fdf1c4"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\flow_overall_model.png",
+      "sha256": "7538776eb330e89b7d6de682cfa2546b1aae611e3ba67397999fa45eae05ba40"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\sample_clock_v1\\recorded_change_audit.csv",
+      "sha256": "9b093175a05f9260fa64c77138c6d9efed2367690743be1440736dda66efaff3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\raw_q1_coherent_change.png",
+      "sha256": "e7b33a64c34f67b0cd33e75cf468d788aae8b531fd2d118743a311b7dbd11774"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q1_gain_stress.png",
+      "sha256": "92f6eb25ee077df562e92c2c7cd28c02f03cbc9b9238a0798a7a81f84a330de7"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q1_lowrank_blocks.png",
+      "sha256": "107862485a1c3e0d08c1304442e738ee3d56dd4dd0605b8fde31352180ca3ac6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_curvature_limits.png",
+      "sha256": "d11317f7b979bd9137a03f3f73b1713420d97dd50d436917db883b07a2949a94"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\raw_q2_tail_events.png",
+      "sha256": "65582b215a0b75ec6829a87363718fe186c1bfcd7c68a4b293483f78290afa12"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\onset_descriptive_progress_scale.csv",
+      "sha256": "b06e4b87fa664985f9df38f7213edca906d4f18136d5b9effbab25fd72d1fbc2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\inherited_context_v1\\inherited_local_trend_choice_changes.csv",
+      "sha256": "637b61e658c987debcc35a7a9140e0e156c91c65c637403339f18b4da845759d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q2_clock_profiles.png",
+      "sha256": "4e9de8daccb27cb60e8066e0e6030043c93f69950686afbd81bfdee0e1156a10"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_information_blocks.png",
+      "sha256": "bc791562c0101e5fb1d23c1ad57581936cfd05a039daa8f61225c233f1baf448"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q3_residual_change.png",
+      "sha256": "3877c6c9f53ba982f8f36453ccd7701e7e817345e3b53f1f2d430cd5e8a77680"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q3_representation_controls.png",
+      "sha256": "a77f6754fb90fadf076802a537492328bb55f0bbfb9788ebb5e25a2e4756a5fd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\raw_q3_band_boundaries.png",
+      "sha256": "c346725a8dd8f80028424363067c2a9d7a27b6ad005801d2ba238f88c5a5e180"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_axis_jitter.png",
+      "sha256": "86d8743ba0df5b6f5f7231f4710abba9bed07d69f7e5b3fe0d3c1e274d112490"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_cross_domain.png",
+      "sha256": "71165f26598aca62b3ba451bd1d75a2768a33eec293c6b7e37391b425feae514"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\render_final_v2.json",
+      "sha256": "a88c7c648a2a945a930c009013b1a32c0cbf1b1f8f2a371a04e58271c9235ef0"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\reports\\B_deep_research_report_final_v2.pdf",
+      "sha256": "41a6aadd4e4f76a9843b76e57568ac4f5de85f346ac914edb3ecd85c4ae65bd6"
+    }
+  ],
+  "visual_acceptance": "Separate actual rendered-page viewing required"
+}

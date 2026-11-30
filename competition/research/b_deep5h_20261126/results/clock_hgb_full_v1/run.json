@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "seconds": 4028.1212282999986,
+  "source_sha256": "198012fb8bd8609215f820bea3645619ae2e82913e7b639f3a0c428f1b1b47cb",
+  "clock_source_sha256": "efe905dcfd35ec49d101e95f2091815d610ca3943e470df6c6b78d373f6a8b99",
+  "inputs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\choices.json",
+      "sha256": "36dc1058345cf21f7a60a1e82626afbcad010af5c79ceea67a8462033bbcd4ed"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\design.json",
+      "sha256": "28fd206a28db5a4dceff33cb03a028da53f681b185b8d5861a66d52f4af0c863"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\fit_ledger.json",
+      "sha256": "36dc1058345cf21f7a60a1e82626afbcad010af5c79ceea67a8462033bbcd4ed"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\run.json",
+      "sha256": "8f424c503a83e49fccb567468e124714becdb56fe7aed49c7b9b547ca11f92a6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\support.json",
+      "sha256": "cda07ac8f73ed038cca42a62faa28d973c2740eeafec58687e3957244a709f32"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\timing.json",
+      "sha256": "a1d100045c29983e71e1bd86ac7b1030bb64f3c7e19f3833b7f11027040985ad"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_pilot_v1\\predictions.csv",
+      "sha256": "a43ddb88d3fbaac5fdd4a0472fd8d97cf5fc0d61d09c90faf0e7d861dd15e66b"
+    }
+  ],
+  "budgets": [
+    "state686"
+  ],
+  "outer_heats": [
+    "6B03205",
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02059",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "reused_first_fold": true,
+  "note": "Pilot is the first official fold and counted once; fixed zero clock is a control, not a tuned physical delay"
+}

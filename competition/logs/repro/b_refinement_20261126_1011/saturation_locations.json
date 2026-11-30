@@ -1,0 +1,774 @@
+{
+  "code_sha256": "fa9b3e4088b35be3937af09a18b254a02df5d1b829c97ea16a66b173c5a83ccb",
+  "scope": "Raw descriptive cap locations, not a physical calibration",
+  "records": [
+    {
+      "heat": "6B03206",
+      "total": 13,
+      "fixed_bands": {
+        "K_candidate": 13,
+        "Na_candidate": 0,
+        "short_continuum": 0,
+        "long_continuum": 0
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 0,
+      "capped_points_in_broad_frames": 0,
+      "capped_point_share_in_broad_frames": 0.0,
+      "maximum_capped_channels_in_frame": 13,
+      "maximum_frame_time_s": 605.5,
+      "top_channels": [
+        {
+          "wavelength_nm": 767.279,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 766.949,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 766.619,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 766.288,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 765.958,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 769.92,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 769.59,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 769.26,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 768.93,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 768.6,
+          "count": 1
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 764.966,
+          "hi_nm": 764.966,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 765.628,
+          "hi_nm": 767.279,
+          "channels": 6,
+          "counts": 6
+        },
+        {
+          "lo_nm": 768.27,
+          "hi_nm": 769.92,
+          "channels": 6,
+          "counts": 6
+        }
+      ]
+    },
+    {
+      "heat": "6B03271",
+      "total": 10,
+      "fixed_bands": {
+        "K_candidate": 10,
+        "Na_candidate": 0,
+        "short_continuum": 0,
+        "long_continuum": 0
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 0,
+      "capped_points_in_broad_frames": 0,
+      "capped_point_share_in_broad_frames": 0.0,
+      "maximum_capped_channels_in_frame": 10,
+      "maximum_frame_time_s": 695.5,
+      "top_channels": [
+        {
+          "wavelength_nm": 768.93,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 768.6,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 766.619,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 766.288,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 765.958,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 765.628,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 766.949,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 769.92,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 769.59,
+          "count": 1
+        },
+        {
+          "wavelength_nm": 769.26,
+          "count": 1
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 765.628,
+          "hi_nm": 766.949,
+          "channels": 5,
+          "counts": 5
+        },
+        {
+          "lo_nm": 768.6,
+          "hi_nm": 769.92,
+          "channels": 5,
+          "counts": 5
+        }
+      ]
+    },
+    {
+      "heat": "6C02057",
+      "total": 4168,
+      "fixed_bands": {
+        "K_candidate": 245,
+        "Na_candidate": 36,
+        "short_continuum": 0,
+        "long_continuum": 858
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 6,
+      "capped_points_in_broad_frames": 3769,
+      "capped_point_share_in_broad_frames": 0.9042706333973128,
+      "maximum_capped_channels_in_frame": 988,
+      "maximum_frame_time_s": 306.5,
+      "top_channels": [
+        {
+          "wavelength_nm": 769.693,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 766.741,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 766.413,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 770.021,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 767.07,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 769.365,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 767.398,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 766.085,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 769.037,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 767.726,
+          "count": 10
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 581.122,
+          "hi_nm": 884.308,
+          "channels": 915,
+          "counts": 4095
+        },
+        {
+          "lo_nm": 886.79,
+          "hi_nm": 887.1,
+          "channels": 2,
+          "counts": 2
+        },
+        {
+          "lo_nm": 887.72,
+          "hi_nm": 887.72,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 889.269,
+          "hi_nm": 891.745,
+          "channels": 9,
+          "counts": 9
+        },
+        {
+          "lo_nm": 894.218,
+          "hi_nm": 900.077,
+          "channels": 20,
+          "counts": 20
+        },
+        {
+          "lo_nm": 900.693,
+          "hi_nm": 904.997,
+          "channels": 15,
+          "counts": 15
+        },
+        {
+          "lo_nm": 905.611,
+          "hi_nm": 906.225,
+          "channels": 3,
+          "counts": 3
+        },
+        {
+          "lo_nm": 908.065,
+          "hi_nm": 914.186,
+          "channels": 21,
+          "counts": 21
+        },
+        {
+          "lo_nm": 916.629,
+          "hi_nm": 916.629,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 919.982,
+          "hi_nm": 919.982,
+          "channels": 1,
+          "counts": 1
+        }
+      ]
+    },
+    {
+      "heat": "6C02058",
+      "total": 5805,
+      "fixed_bands": {
+        "K_candidate": 736,
+        "Na_candidate": 10,
+        "short_continuum": 0,
+        "long_continuum": 1364
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 11,
+      "capped_points_in_broad_frames": 5126,
+      "capped_point_share_in_broad_frames": 0.8830318690783807,
+      "maximum_capped_channels_in_frame": 650,
+      "maximum_frame_time_s": 331.5,
+      "top_channels": [
+        {
+          "wavelength_nm": 769.365,
+          "count": 40
+        },
+        {
+          "wavelength_nm": 767.07,
+          "count": 40
+        },
+        {
+          "wavelength_nm": 769.693,
+          "count": 40
+        },
+        {
+          "wavelength_nm": 770.021,
+          "count": 39
+        },
+        {
+          "wavelength_nm": 767.398,
+          "count": 39
+        },
+        {
+          "wavelength_nm": 766.741,
+          "count": 39
+        },
+        {
+          "wavelength_nm": 766.413,
+          "count": 39
+        },
+        {
+          "wavelength_nm": 766.085,
+          "count": 38
+        },
+        {
+          "wavelength_nm": 770.348,
+          "count": 35
+        },
+        {
+          "wavelength_nm": 767.726,
+          "count": 34
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 588.137,
+          "hi_nm": 591.288,
+          "channels": 10,
+          "counts": 10
+        },
+        {
+          "lo_nm": 629.204,
+          "hi_nm": 629.895,
+          "channels": 3,
+          "counts": 3
+        },
+        {
+          "lo_nm": 631.277,
+          "hi_nm": 631.623,
+          "channels": 2,
+          "counts": 2
+        },
+        {
+          "lo_nm": 634.73,
+          "hi_nm": 637.144,
+          "channels": 8,
+          "counts": 8
+        },
+        {
+          "lo_nm": 637.833,
+          "hi_nm": 860.88,
+          "channels": 677,
+          "counts": 5772
+        },
+        {
+          "lo_nm": 861.508,
+          "hi_nm": 862.137,
+          "channels": 3,
+          "counts": 3
+        },
+        {
+          "lo_nm": 863.079,
+          "hi_nm": 864.961,
+          "channels": 7,
+          "counts": 7
+        }
+      ]
+    },
+    {
+      "heat": "6C02059",
+      "total": 100,
+      "fixed_bands": {
+        "K_candidate": 98,
+        "Na_candidate": 0,
+        "short_continuum": 0,
+        "long_continuum": 0
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 0,
+      "capped_points_in_broad_frames": 0,
+      "capped_point_share_in_broad_frames": 0.0,
+      "maximum_capped_channels_in_frame": 27,
+      "maximum_frame_time_s": 535.0,
+      "top_channels": [
+        {
+          "wavelength_nm": 769.693,
+          "count": 7
+        },
+        {
+          "wavelength_nm": 767.07,
+          "count": 7
+        },
+        {
+          "wavelength_nm": 766.741,
+          "count": 7
+        },
+        {
+          "wavelength_nm": 766.413,
+          "count": 7
+        },
+        {
+          "wavelength_nm": 770.021,
+          "count": 6
+        },
+        {
+          "wavelength_nm": 769.365,
+          "count": 6
+        },
+        {
+          "wavelength_nm": 767.398,
+          "count": 6
+        },
+        {
+          "wavelength_nm": 766.085,
+          "count": 6
+        },
+        {
+          "wavelength_nm": 770.348,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 769.037,
+          "count": 4
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 764.115,
+          "hi_nm": 772.641,
+          "channels": 27,
+          "counts": 100
+        }
+      ]
+    },
+    {
+      "heat": "6C02060",
+      "total": 326,
+      "fixed_bands": {
+        "K_candidate": 108,
+        "Na_candidate": 0,
+        "short_continuum": 0,
+        "long_continuum": 0
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 0,
+      "capped_points_in_broad_frames": 0,
+      "capped_point_share_in_broad_frames": 0.0,
+      "maximum_capped_channels_in_frame": 150,
+      "maximum_frame_time_s": 393.0,
+      "top_channels": [
+        {
+          "wavelength_nm": 767.07,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 767.398,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 767.726,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 770.021,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 768.054,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 768.382,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 768.71,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 769.037,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 769.365,
+          "count": 5
+        },
+        {
+          "wavelength_nm": 770.676,
+          "count": 5
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 713.661,
+          "hi_nm": 713.661,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 715.002,
+          "hi_nm": 715.002,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 719.354,
+          "hi_nm": 719.354,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 721.027,
+          "hi_nm": 722.364,
+          "channels": 5,
+          "counts": 7
+        },
+        {
+          "lo_nm": 723.032,
+          "hi_nm": 725.035,
+          "channels": 7,
+          "counts": 11
+        },
+        {
+          "lo_nm": 726.037,
+          "hi_nm": 728.038,
+          "channels": 7,
+          "counts": 10
+        },
+        {
+          "lo_nm": 730.038,
+          "hi_nm": 760.498,
+          "channels": 93,
+          "counts": 169
+        },
+        {
+          "lo_nm": 761.485,
+          "hi_nm": 772.641,
+          "channels": 35,
+          "counts": 126
+        }
+      ]
+    },
+    {
+      "heat": "6C02107",
+      "total": 2110,
+      "fixed_bands": {
+        "K_candidate": 268,
+        "Na_candidate": 25,
+        "short_continuum": 0,
+        "long_continuum": 279
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 4,
+      "capped_points_in_broad_frames": 1781,
+      "capped_point_share_in_broad_frames": 0.8440758293838863,
+      "maximum_capped_channels_in_frame": 686,
+      "maximum_frame_time_s": 548.5,
+      "top_channels": [
+        {
+          "wavelength_nm": 766.741,
+          "count": 15
+        },
+        {
+          "wavelength_nm": 766.413,
+          "count": 14
+        },
+        {
+          "wavelength_nm": 767.07,
+          "count": 14
+        },
+        {
+          "wavelength_nm": 769.365,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 766.085,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 767.398,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 769.693,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 770.021,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 770.348,
+          "count": 12
+        },
+        {
+          "wavelength_nm": 767.726,
+          "count": 11
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 588.487,
+          "hi_nm": 590.938,
+          "channels": 8,
+          "counts": 25
+        },
+        {
+          "lo_nm": 628.512,
+          "hi_nm": 631.968,
+          "channels": 11,
+          "counts": 11
+        },
+        {
+          "lo_nm": 634.384,
+          "hi_nm": 849.22,
+          "channels": 650,
+          "counts": 2056
+        },
+        {
+          "lo_nm": 850.168,
+          "hi_nm": 852.693,
+          "channels": 9,
+          "counts": 9
+        },
+        {
+          "lo_nm": 854.901,
+          "hi_nm": 855.531,
+          "channels": 3,
+          "counts": 3
+        },
+        {
+          "lo_nm": 856.791,
+          "hi_nm": 857.42,
+          "channels": 3,
+          "counts": 3
+        },
+        {
+          "lo_nm": 858.365,
+          "hi_nm": 858.679,
+          "channels": 2,
+          "counts": 2
+        },
+        {
+          "lo_nm": 863.079,
+          "hi_nm": 863.079,
+          "channels": 1,
+          "counts": 1
+        }
+      ]
+    },
+    {
+      "heat": "6C02108",
+      "total": 2273,
+      "fixed_bands": {
+        "K_candidate": 185,
+        "Na_candidate": 15,
+        "short_continuum": 0,
+        "long_continuum": 359
+      },
+      "broad_frame_definition": "At least 10 percent of the 2047 channels are capped; descriptive only",
+      "broad_frames": 4,
+      "capped_points_in_broad_frames": 2091,
+      "capped_point_share_in_broad_frames": 0.9199296084469863,
+      "maximum_capped_channels_in_frame": 706,
+      "maximum_frame_time_s": 343.0,
+      "top_channels": [
+        {
+          "wavelength_nm": 766.085,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 766.413,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 766.741,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 767.07,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 769.693,
+          "count": 11
+        },
+        {
+          "wavelength_nm": 767.398,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 770.021,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 769.365,
+          "count": 10
+        },
+        {
+          "wavelength_nm": 767.726,
+          "count": 8
+        },
+        {
+          "wavelength_nm": 769.037,
+          "count": 8
+        }
+      ],
+      "contiguous_active_intervals": [
+        {
+          "lo_nm": 588.137,
+          "hi_nm": 591.638,
+          "channels": 11,
+          "counts": 15
+        },
+        {
+          "lo_nm": 610.131,
+          "hi_nm": 610.479,
+          "channels": 2,
+          "counts": 2
+        },
+        {
+          "lo_nm": 611.174,
+          "hi_nm": 611.174,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 612.217,
+          "hi_nm": 612.217,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 612.913,
+          "hi_nm": 612.913,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 613.608,
+          "hi_nm": 845.107,
+          "channels": 697,
+          "counts": 2249
+        },
+        {
+          "lo_nm": 847.322,
+          "hi_nm": 847.639,
+          "channels": 2,
+          "counts": 2
+        },
+        {
+          "lo_nm": 848.587,
+          "hi_nm": 848.587,
+          "channels": 1,
+          "counts": 1
+        },
+        {
+          "lo_nm": 850.483,
+          "hi_nm": 850.483,
+          "channels": 1,
+          "counts": 1
+        }
+      ]
+    }
+  ]
+}

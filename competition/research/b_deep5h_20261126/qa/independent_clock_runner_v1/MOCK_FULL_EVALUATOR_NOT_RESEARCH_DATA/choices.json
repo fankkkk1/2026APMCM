@@ -1,0 +1,212 @@
+[
+  {
+    "held": "6B03205",
+    "budget": "state686",
+    "source_heats": [
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6B03206",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6B03270",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6B03271",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6C02057",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6C02058",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02059",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6C02059",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02060",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6C02060",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02107",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6C02107",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02108"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  },
+  {
+    "held": "6C02108",
+    "budget": "state686",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6B03270",
+      "6B03271",
+      "6C02057",
+      "6C02058",
+      "6C02059",
+      "6C02060",
+      "6C02107"
+    ],
+    "selected": {
+      "tau0_s": 0.0,
+      "k_m3": 0.0,
+      "loss": 0.0
+    },
+    "scope": "MOCK ORCHESTRATION ONLY"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "artifacts": 462,
+  "inputs": 11,
+  "heats": 10,
+  "labeled_rows": 13589,
+  "primary_oof_rows": 40767,
+  "PDF_pages": [
+    26,
+    3
+  ],
+  "figure_acceptance": "PASS_WITH_DOCUMENTED_SVG_TEXT_OUTLINES; upstream strict FAIL retained for9SVGtext-node limitations; nativeFIG source editability and actual visibility independently verified.",
+  "note": "This validates hashes, saved-result semantics and rendered artifacts. It does not silently claim all regressors were refitted by this check."
+}

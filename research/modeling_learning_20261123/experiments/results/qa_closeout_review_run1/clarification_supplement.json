@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "scope": "Only revised section7 clarification, section2/source mean-condition statement, saved run identities and existing QA history; no experiment rerun.",
+  "findings": {
+    "first_numeric_PASS_is_not_original_proof_acceptance": true,
+    "original_mean_condition_P1_and_fix_explicit": true,
+    "second_run_and_independent_repeat_saved_PASS": true,
+    "both_bound_to_current_source": true,
+    "run2_and_QA_differ_only_in_executed_at_utc": true,
+    "first_output_retained_with_distinct_source_hash": true,
+    "exit_zero_statements_supported_by_existing_execution_QA_history": true,
+    "current_integrity_binding_uses_run2": true
+  },
+  "qa_real_complete_invoked": false,
+  "duration_certification": false,
+  "sha256": {
+    "revised_document": "2bdc2c474f3889db5a6c64f530502ca1fa0472c4b99e9a29441e320cbee82fc2",
+    "current_source": "06e249a9541fde1406f229e198d3564d99a45ca778175ff1482219c15d9e6d21",
+    "first_result": "217644c2cb38ed2b7892b022833ab8dcac1778063f98b0345171a2a084d975b3",
+    "second_result": "41526e3d001dfcb216a2e88865fb98b3f6dc5e225c952b43774a3480c5506dcf",
+    "independent_second_result": "c972b37ac6caf826f279366d1b836e638deaf17589baee772652847b01316977",
+    "QA_history": "1d186aad865a33f115b47c3cf0ea95b1983ada27863394d9f067b125700d8abe"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "seconds": 4.017275999998674,
+  "source_sha256": "198012fb8bd8609215f820bea3645619ae2e82913e7b639f3a0c428f1b1b47cb",
+  "clock_source_sha256": "efe905dcfd35ec49d101e95f2091815d610ca3943e470df6c6b78d373f6a8b99",
+  "inputs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\independent_clock_runner_v1\\MOCK_PILOT_NOT_RESEARCH_DATA\\choices.json",
+      "sha256": "b8f33e526bbf60510136fcd78a34f529e3d475e258706c8a3a8bc7bfed848598"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\independent_clock_runner_v1\\MOCK_PILOT_NOT_RESEARCH_DATA\\design.json",
+      "sha256": "12074620f5fc3b8a3aa6ad7b3d6aa5d079d035ef9044314f9bbac127aaddf3a0"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\independent_clock_runner_v1\\MOCK_PILOT_NOT_RESEARCH_DATA\\run.json",
+      "sha256": "ab025c3d2f3c14df6bfa3a0c7bba9eeffaf60058bdc287ba7e67223118be6bff"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\independent_clock_runner_v1\\MOCK_PILOT_NOT_RESEARCH_DATA\\support.json",
+      "sha256": "437aea9cd4a94d3f87b7da05812d2f67ab116e92bc0dea7259fafe609b2e9675"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\independent_clock_runner_v1\\MOCK_PILOT_NOT_RESEARCH_DATA\\timing.json",
+      "sha256": "a9221bb95570c21f6ee77897fa613908cc544026bec45cd393a108c432c13f37"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\independent_clock_runner_v1\\MOCK_PILOT_NOT_RESEARCH_DATA\\predictions.csv",
+      "sha256": "ceff6e1359ce1ee25cf43007948d66013c66343814ada5c6aaed72c308c9c651"
+    }
+  ],
+  "budgets": [
+    "state686"
+  ],
+  "outer_heats": [
+    "6B03205",
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02059",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "reused_first_fold": true,
+  "note": "Pilot is the first official fold and counted once; fixed zero clock is a control, not a tuned physical delay"
+}

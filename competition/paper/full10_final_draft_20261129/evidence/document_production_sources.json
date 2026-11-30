@@ -1,0 +1,53 @@
+{
+  "scope": "Manuscript construction and placement code; numerical/plotting scientific code is fully listed in Appendix B.",
+  "files": [
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/paper_content.py",
+      "sha256": "86cdc9bbef075845b5f394b3a1226e6846edd8743e9ea44694d954731a8694a8"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/document_builder.py",
+      "sha256": "c3ceccfced9092de185aeb94032ee29de223aa3870e743b9cebba57cf2d47333"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/build_final_equations.py",
+      "sha256": "458abe57b5a7016c7e13f9cdbb3ec863cfb4f883ba408a678c17ba4af2559c95"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/embed_matlab_figures.py",
+      "sha256": "a6d8d964368552091f1801621c98f289adb30aea24bc7c5e86a1c0007e96bfc2"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/export_iteration.py",
+      "sha256": "edf5f5b922971a0e84997699226ec159023666d55db9b37db7245a0f0aed3229"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/validate_manuscript.py",
+      "sha256": "1e0c51cd6208eba8ea6f4bcf1cf23e404535ca91a7b4f3e29620c273c8ebe273"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/audit_final_document.py",
+      "sha256": "aecbd2be7013df187da0336965aea8577a4242a73d68fe4f03796938167795ce"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/finalize_final_draft.py",
+      "sha256": "3d2cdd4789b01d36c5d10da7cb8537ddbb7d2cfaa0b8e7a1029f9751adea14c2"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/update_word_fields.py",
+      "sha256": "573ca0c038c5e2932e8efe74f760280d354aa40167f5873f71f128290addd7b3"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/anonymize_docx.py",
+      "sha256": "b78f8fdad2c6dd051e1b84f95e84a2f179e00eadc4ae9a2801272a6558c47857"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/export_docx_high_quality.py",
+      "sha256": "68ddfb060f07cce803bf932945960396f5bf6539e430737821272434596ccb4f"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/render_final_proof.py",
+      "sha256": "9bb5dbd36a2868e8ee8286a2b0d115f77460cab1ff2e4bc5872012d6b948d68a"
+    }
+  ]
+}

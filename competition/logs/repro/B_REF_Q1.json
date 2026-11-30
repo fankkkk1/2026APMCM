@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_REF_Q1",
+  "question_ids": [
+    "Q1"
+  ],
+  "figure_kind": "developmental result comparison",
+  "research_question": "Do local interpolation and a bounded log-rank8 reconstruction differ on the same hidden blocks?",
+  "supported_claim": "Linear interpolation is a strong conservative baseline; differences depend on axis and metric.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "comparison",
+      "evidence_description": "Time-block relative L2 errors for each of ten heats.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "fixed_table_selection"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "different_missing_axis_validation",
+      "evidence_description": "Wavelength-block relative L2 errors for the same heats.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "fixed_table_selection"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/per_heat_metrics.csv",
+      "sha256": "5ac53ead53f68133cbb4da3d8a7b98a288e204fd9a5c82e391f06029bc85bf37",
+      "source_reference": "Saved real-data developmental experiment",
+      "variables_and_units": {
+        "heat": "Categorical heat identifier",
+        "relative_l2": "Dimensionless within-heat case-average error",
+        "axis": "Time or wavelength missing-axis category"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition/logs/repro/b_refinement_20261126_1011/spectral_blocks_v2/fit_diagnostics.json",
+      "sha256": "42c0603e120e3ad73b334657af143ebb49eb8bac3f6f2a0056ba1f9d0ee29e1c",
+      "source_reference": "Saved real-data developmental experiment",
+      "variables_and_units": {
+        "iterations": "Integer iteration count",
+        "converged": "Boolean numerical stopping flag",
+        "failure": "Null or failure category"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "fixed_table_selection",
+      "inputs": [
+        "spectral_blocks_v2/per_heat_metrics.csv",
+        "spectral_blocks_v2/fit_diagnostics.json"
+      ],
+      "script": "competition/src/b/refinement_figure_inputs.py",
+      "script_sha256": "0c27b2d1707663d592a53b396f19462b238680ac08cd674ea0b6a21524190ad0",
+      "run_record": "competition/logs/repro/b_refinement_20261126_1011/figure_input_preparation.json",
+      "parameters": {
+        "aggregation": "Existing per-heat or macro values, no new statistical intervals"
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "Filters and exact expected row counts asserted in source",
+      "output_path": [
+        "competition/results/b_refinement_20261126/Q1_blocks.csv"
+      ],
+      "output_sha256": [
+        "794a05330cf6838881d26bbeb8c1601201f97056abaf6823f8372e81422352af"
+      ]
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "26.2.0.3386108 (R2026b)",
+    "script": "competition/src/b/plot_refinement_evidence.m",
+    "script_sha256": "bfa63d466ab0d940d56345ba25308555ab47faf67d4d18cdc0cc7e1fc95ddb6f",
+    "inputs": [
+      "competition/results/b_refinement_20261126/Q1_blocks.csv"
+    ],
+    "run_record": "competition/logs/repro/b_refinement_20261126_1011/matlab_figures_v3.log",
+    "target_width_mm": 180,
+    "target_height_mm": 90,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 8,
+    "base_minimum_font_size_pt": 8,
+    "vector_canvas_note": "MATLAB outer bounds quantized to integer PDF points; actual dimensions saved per export",
+    "input_variables_and_units": {
+      "attachment": "Categorical attachment identifier, not continuous time",
+      "relative_l2": "Dimensionless within-heat case-average reconstruction error",
+      "iterations": "Integer algorithm iterations; not independent replicates"
+    }
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q1.svg",
+      "sha256": "187623c3206d77425e42bbedcb63080492e185cfe0915d7934e91f5a4ab5a3c4",
+      "width_mm": 180.26944444444445,
+      "height_mm": 90.3111111111111,
+      "raster_dpi": null
+    },
+    {
+      "format": "png",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q1.png",
+      "sha256": "491eb5f3d03095bca0477c8a332d527c7a691495d04028487c25fcc22b276531",
+      "width_mm": 180,
+      "height_mm": 90,
+      "raster_dpi": 300,
+      "width_px": 2126,
+      "height_px": 1063,
+      "dpi_metadata": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q1.pdf",
+      "sha256": "40f5cfc2f5ff5b10d366693bb34d63dc5806788fbc282303df439e730aa0bf63",
+      "width_mm": 180.26944444444445,
+      "height_mm": 90.3111111111111,
+      "raster_dpi": null
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q1.fig",
+      "sha256": "775accec731797175aee5d719b272d8c65b3013095138f5efd13ee7fb5a7f438",
+      "width_mm": 180,
+      "height_mm": 90,
+      "raster_dpi": null
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/b_refinement_20261126/_qa/B_REF_Q1_grayscale.png",
+      "sha256": "bb1d7c1a0f4f5a595a716ed5fe87f7b4803841cbe9483a356dd7592009bb4db6",
+      "raster_dpi": 300
+    }
+  ],
+  "caption": {
+    "text": "Paired block-reconstruction errors. Each point is the within-heat average over the original protocol cases, and all observed hidden values are scored, including recorded caps. Small horizontal offsets separate the three methods within each attachment; there is no implied continuity across heats. No error bars are shown. Log-rank8 is the explicitly defined 20-iteration prototype; 91 of all 150 original-plus-external fits did not reach its tolerance. True values above saturation are unknown.",
+    "uncertainty_definition": "None; no confidence or prediction intervals drawn",
+    "sample_size_and_replication_unit": "Ten heats for Q1; nine labeled heats for Q2/Q3. Sampling rows are not independent heats.",
+    "statistical_method": "Descriptive fixed-protocol developmental comparison"
+  },
+  "manuscript_claims": [
+    {
+      "location": "题目分析报告.md corresponding question",
+      "claim": "Linear interpolation is a strong conservative baseline; differences depend on axis and metric."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Reconstruction of recorded observations is not recovery of a noise-free spectrum.",
+    "Relative L2 and RMSE need not rank methods identically."
+  ],
+  "reviews": {
+    "data_consistency": "passed_native_FIG_to_CSV_replay",
+    "automated_precheck": "passed_bounded_MATLAB_precheck",
+    "final_size_visual": "passed_at_180mm_in_internal_analysis",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "not_done_final_English_competition_paper",
+    "records": [
+      {
+        "check": "native_figure_values",
+        "status": "PASS",
+        "evidence": "competition/logs/repro/b_refinement_20261126_1011/native_figure_audit.json",
+        "aggregate_series": 19,
+        "aggregate_points": 141,
+        "aggregate_maximum_absolute_difference": 7.771561172376096e-16
+      },
+      {
+        "check": "standalone_color_and_grayscale",
+        "status": "PASS",
+        "reviewer": "Independent b_m1_review agent",
+        "evidence": "competition/logs/repro/b_refinement_20261126_1011/qa/figure_visual_receipt.json"
+      },
+      {
+        "check": "internal_report_180mm_embedding",
+        "status": "PASS",
+        "pdf": "competition/logs/repro/b_refinement_20261126_1011/analysis_refined_v8.pdf",
+        "pdf_sha256": "40171f6f7be2782ab9a2912d63fd96a6e1376929917a89c4a1d5a6e4929557ec",
+        "actual_pdf_page": 3,
+        "method": "AI primary and independent reviewer visual inspection; not final English-paper acceptance"
+      }
+    ],
+    "internal_analysis_embedding": "passed_v8"
+  },
+  "unresolved_issues": [
+    "Final English competition-paper embedding and complete requested competition figure set remain unfinished."
+  ]
+}

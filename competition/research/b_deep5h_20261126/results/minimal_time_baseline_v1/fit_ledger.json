@@ -1,0 +1,394 @@
+[
+  {
+    "protocol": "full_H0",
+    "model": "oxygen",
+    "outer_held": "6B03205",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen",
+    "outer_held": "6B03206",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen",
+    "outer_held": "6C02057",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen",
+    "outer_held": "6C02059",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "elapsed_time",
+    "outer_held": "6B03205",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "elapsed_time",
+    "outer_held": "6B03206",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "elapsed_time",
+    "outer_held": "6C02057",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "elapsed_time",
+    "outer_held": "6C02059",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6B03205",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6B03206",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6C02057",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "full_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6C02059",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_rows": 1083,
+    "test_rows": 361,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen",
+    "outer_held": "6B03205",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen",
+    "outer_held": "6B03206",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen",
+    "outer_held": "6C02057",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen",
+    "outer_held": "6C02059",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "C/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "elapsed_time",
+    "outer_held": "6B03205",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "elapsed_time",
+    "outer_held": "6B03206",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "elapsed_time",
+    "outer_held": "6C02057",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "elapsed_time",
+    "outer_held": "6C02059",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 1,
+    "input_order": [
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6B03205",
+    "source_heats": [
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6B03206",
+    "source_heats": [
+      "6B03205",
+      "6C02057",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6C02057",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02059"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  },
+  {
+    "protocol": "common_H0",
+    "model": "oxygen_elapsed_time",
+    "outer_held": "6C02059",
+    "source_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057"
+    ],
+    "training_rows": 723,
+    "test_rows": 241,
+    "features": 2,
+    "input_order": [
+      "C/1000",
+      "t/1000"
+    ]
+  }
+]

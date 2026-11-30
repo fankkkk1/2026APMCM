@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-17T23:07:10.315999+08:00",
+  "installed_skills": [
+    "scientific-critical-thinking",
+    "scientific-brainstorming",
+    "matlab-solve-optimization",
+    "matlab-use-symbolic-math",
+    "matlab-read-documentation"
+  ],
+  "upstream_files_verified": 48,
+  "python_cli_help_checks_passed": 3,
+  "matlab_smoke_checks_passed": 4,
+  "existing_skills_verified": 6,
+  "environment_checks_passed": 14,
+  "imported_modules": 88,
+  "matlab_backend": "Existing MATLAB -batch; no MATLAB MCP server installed or tested",
+  "new_packages_or_services_installed": false
+}

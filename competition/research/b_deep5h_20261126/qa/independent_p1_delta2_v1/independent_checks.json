@@ -1,0 +1,431 @@
+{
+  "actual_entry_exit_code": 0,
+  "gain_independent_window_oracle": [
+    {
+      "heat": "6B03205",
+      "method": "M1_gain_T9",
+      "repairs": 124,
+      "oracle_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "method": "M2_gain_T5_W7",
+      "repairs": 15,
+      "oracle_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "method": "M3_gain_T31_W7",
+      "repairs": 1,
+      "oracle_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "method": "M1_gain_T9",
+      "repairs": 95,
+      "oracle_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "method": "M2_gain_T5_W7",
+      "repairs": 10,
+      "oracle_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "method": "M3_gain_T31_W7",
+      "repairs": 2,
+      "oracle_exact": true
+    }
+  ],
+  "actual_sparse_gain_replays": [
+    {
+      "heat": "6B03205",
+      "case": "L1_M0p25",
+      "A": 64,
+      "Aeval": 33,
+      "methods": 4
+    },
+    {
+      "heat": "6B03205",
+      "case": "coherent_W2047",
+      "A": 2047,
+      "Aeval": 2047,
+      "methods": 4
+    },
+    {
+      "heat": "6C02057",
+      "case": "L1_M0p25",
+      "A": 64,
+      "Aeval": 41,
+      "methods": 4
+    },
+    {
+      "heat": "6C02057",
+      "case": "coherent_W2047",
+      "A": 2047,
+      "Aeval": 2047,
+      "methods": 4
+    }
+  ],
+  "gain_cap_context_controls": true,
+  "physical_original_objective_audits": [
+    {
+      "heat": "6B03205",
+      "spacing": 2.5,
+      "eta": 1e-05,
+      "objective_recomputed": 0.05966781282591986,
+      "roughness_recomputed": 486.17010503647435,
+      "projected_gradient_max": 1.2952388727532904e-13,
+      "iterations": 2
+    },
+    {
+      "heat": "6B03205",
+      "spacing": 5.0,
+      "eta": 0.0001,
+      "objective_recomputed": 0.06925526877753922,
+      "roughness_recomputed": 89.73164153861379,
+      "projected_gradient_max": 2.681057741267534e-12,
+      "iterations": 2
+    },
+    {
+      "heat": "6B03205",
+      "spacing": 20.0,
+      "eta": 0.01,
+      "objective_recomputed": 0.09569605578569501,
+      "roughness_recomputed": 0.025869037959068857,
+      "projected_gradient_max": 4.635792211259496e-13,
+      "iterations": 2
+    },
+    {
+      "heat": "6C02057",
+      "spacing": 2.5,
+      "eta": 1e-05,
+      "objective_recomputed": 0.2811519490553262,
+      "roughness_recomputed": 10137.847832054234,
+      "projected_gradient_max": 2.2975109664169404e-05,
+      "iterations": 9
+    },
+    {
+      "heat": "6C02057",
+      "spacing": 5.0,
+      "eta": 0.0001,
+      "objective_recomputed": 0.46000278530451605,
+      "roughness_recomputed": 1166.4723505279546,
+      "projected_gradient_max": 0.00012742330520726722,
+      "iterations": 7
+    },
+    {
+      "heat": "6C02057",
+      "spacing": 20.0,
+      "eta": 0.01,
+      "objective_recomputed": 1.0338163074218016,
+      "roughness_recomputed": 14.514627225878165,
+      "projected_gradient_max": 0.0003404159301413198,
+      "iterations": 8
+    }
+  ],
+  "physical_nested_outer_hidden_invariance": true,
+  "old_nested_parameter_choices_reaggregated": 40,
+  "old_baseline_actual_replays": [
+    {
+      "heat": "6B03205",
+      "fraction": 0.4,
+      "rmse_recomputed": 2.2998392579360254,
+      "saved_rmse": 2.2998392579360254
+    },
+    {
+      "heat": "6C02057",
+      "fraction": 0.4,
+      "rmse_recomputed": 20.897918543066773,
+      "saved_rmse": 20.897918543066773
+    }
+  ],
+  "representation_prefix_and_invariant_cases": [
+    {
+      "heat": "6B03205",
+      "variant": "base93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "edge93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "quad93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "uv93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "base93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "edge93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "quad93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "uv93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "base93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "edge93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "quad93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "uv93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "base93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "edge93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "quad93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "uv93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "base93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "edge93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "quad93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6B03205",
+      "variant": "uv93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "base93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "edge93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "quad93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "uv93",
+      "delta": -1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "base93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "edge93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "quad93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "uv93",
+      "delta": -0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "base93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "edge93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "quad93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "uv93",
+      "delta": 0.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "base93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "edge93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "quad93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "uv93",
+      "delta": 0.5,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "base93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "edge93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "quad93",
+      "delta": 1.0,
+      "prefix_exact": true
+    },
+    {
+      "heat": "6C02057",
+      "variant": "uv93",
+      "delta": 1.0,
+      "prefix_exact": true
+    }
+  ],
+  "representation_dimensions": {
+    "base93": 93,
+    "edge93": 93,
+    "quad93": 93,
+    "uv93": 93,
+    "contrast6": 6,
+    "contrast_brightness_quality11": 11,
+    "oxygen": 1,
+    "base95": 95,
+    "edge95": 95,
+    "quad95": 95,
+    "uv95": 95,
+    "C_contrast7": 7,
+    "C_brightness5": 5,
+    "C_contrast_brightness_quality12": 12
+  },
+  "representation_nested_isolation": {
+    "outer_conditions": 8,
+    "candidate_groups": 2,
+    "outer_label_and_future_input_invariance": true,
+    "inner_folds_exact_complements": true
+  },
+  "jitter_wrapper": {
+    "prediction_rows": 28800,
+    "fit_calls": 16,
+    "nominal_zero_delta_replays": 32,
+    "test_deltas": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "no_delta_refit": true
+  },
+  "status": "PASS",
+  "source_hashes": {
+    "q1_gain.py": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+    "q2_curvature.py": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679",
+    "q3_representation.py": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc",
+    "minimal_delta2.py": "4322d67e7a8cde147aa3c7c46834011f4e3f793334299fca892767f404786b04"
+  },
+  "seconds": 95.50655310000002,
+  "timestamp_utc": "2026-11-26T11:21:49.596136+00:00",
+  "scope": "ABC smallest-real-slice implementation review; no all-heat/full-budget rerun, performance conclusion, final figure or deferred D implementation."
+}

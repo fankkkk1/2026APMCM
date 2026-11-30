@@ -1,0 +1,298 @@
+{
+  "status": "PASS_INDEPENDENT_MINIMAL",
+  "reviewed_at_utc": "2026-11-27T01:33:53.633965+00:00",
+  "seconds": 15.258803800000123,
+  "command": [
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+    "minimal",
+    "--output",
+    "minimal_qc_v1"
+  ],
+  "actual_exit_code": 0,
+  "source_sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435",
+  "rows": 1444,
+  "heats": 4,
+  "prediction_rows": 14440,
+  "independent_single_gas_fits": 104,
+  "max_iter": 20,
+  "independent_raw_feature_matrices": "Allfourbanks exactlyfloat32equal",
+  "independent_outer_inner_replays": [
+    {
+      "held": "6B03205",
+      "selected": "C_brightness5",
+      "maximum_fixed_prediction_difference": 0.0,
+      "trials": [
+        [
+          "C_brightness5",
+          1.019710062471455,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          1.032908432406594,
+          6
+        ]
+      ]
+    },
+    {
+      "held": "6B03206",
+      "selected": "fusion_brightness6",
+      "maximum_fixed_prediction_difference": 0.0,
+      "trials": [
+        [
+          "C_brightness5",
+          1.0356307184506415,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          1.0297065134165122,
+          6
+        ]
+      ]
+    },
+    {
+      "held": "6C02057",
+      "selected": "C_brightness5",
+      "maximum_fixed_prediction_difference": 0.0,
+      "trials": [
+        [
+          "C_brightness5",
+          1.073152292690628,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          1.0810952299248124,
+          6
+        ]
+      ]
+    },
+    {
+      "held": "6C02059",
+      "selected": "C_brightness5",
+      "maximum_fixed_prediction_difference": 0.0,
+      "trials": [
+        [
+          "C_brightness5",
+          1.0347323858077646,
+          5
+        ],
+        [
+          "fusion_brightness6",
+          1.0350748709828035,
+          6
+        ]
+      ]
+    }
+  ],
+  "additional_held_label_mutation": "6C02059",
+  "causal_prefix_checks": [
+    {
+      "heat": "6B03205",
+      "last_time_s": 0.0,
+      "difference": 0
+    },
+    {
+      "heat": "6B03205",
+      "last_time_s": 0.5,
+      "difference": 0
+    },
+    {
+      "heat": "6B03205",
+      "last_time_s": 9.5,
+      "difference": 0
+    },
+    {
+      "heat": "6B03205",
+      "last_time_s": 10.0,
+      "difference": 0
+    },
+    {
+      "heat": "6B03205",
+      "last_time_s": 50.0,
+      "difference": 0
+    },
+    {
+      "heat": "6B03206",
+      "last_time_s": 0.0,
+      "difference": 0
+    },
+    {
+      "heat": "6B03206",
+      "last_time_s": 0.5,
+      "difference": 0
+    },
+    {
+      "heat": "6B03206",
+      "last_time_s": 9.5,
+      "difference": 0
+    },
+    {
+      "heat": "6B03206",
+      "last_time_s": 10.0,
+      "difference": 0
+    },
+    {
+      "heat": "6B03206",
+      "last_time_s": 50.0,
+      "difference": 0
+    },
+    {
+      "heat": "6C02057",
+      "last_time_s": 0.0,
+      "difference": 0
+    },
+    {
+      "heat": "6C02057",
+      "last_time_s": 0.5,
+      "difference": 0
+    },
+    {
+      "heat": "6C02057",
+      "last_time_s": 9.5,
+      "difference": 0
+    },
+    {
+      "heat": "6C02057",
+      "last_time_s": 10.0,
+      "difference": 0
+    },
+    {
+      "heat": "6C02057",
+      "last_time_s": 50.0,
+      "difference": 0
+    },
+    {
+      "heat": "6C02059",
+      "last_time_s": 0.0,
+      "difference": 0
+    },
+    {
+      "heat": "6C02059",
+      "last_time_s": 0.5,
+      "difference": 0
+    },
+    {
+      "heat": "6C02059",
+      "last_time_s": 9.5,
+      "difference": 0
+    },
+    {
+      "heat": "6C02059",
+      "last_time_s": 10.0,
+      "difference": 0
+    },
+    {
+      "heat": "6C02059",
+      "last_time_s": 50.0,
+      "difference": 0
+    }
+  ],
+  "synthetic_QA_only_tie_probes": [
+    {
+      "J5_minus_J6": 0.0,
+      "selected": "C_brightness5"
+    },
+    {
+      "J5_minus_J6": 5e-13,
+      "selected": "C_brightness5"
+    },
+    {
+      "J5_minus_J6": 2e-12,
+      "selected": "fusion_brightness6"
+    }
+  ],
+  "synthetic_QA_only_clipping_and_zero_denominator_probes": "PASS",
+  "per_heat_metric_rows": 80,
+  "macro_metric_rows": 20,
+  "old_frozen_artifacts_checked_before_and_after": 2827,
+  "full_mode_executed": false,
+  "full_mode_static_scope": "Sameouter/select/fitfunctionsfixed150budget;sourceonlycommondomainsv>=60;alltenCVthenfit;oldfullH0replayassertionsandfinalmodelserializationcheckedread-only",
+  "inputs": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\M1.json",
+      "sha256": "6e53606e6125428413014d1b4de520353c433f15cc29736f1cc162bef1ab3a6b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\题目分析报告.md",
+      "sha256": "51175f58e328dab84f6968872a20c89ab2f6f2aecfda9628972746e9de14683f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\术语表格.md",
+      "sha256": "a67a80c08d361a92126dece67ecbb5c111d4147bc577974471e1d24e1850415e"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+      "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\research_manifest.json",
+      "sha256": "6c4ee77f24b06db4e4cb5ac1a356721fa2854d6c8f2a3eee632d72e0f8f1277b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\checks.json",
+      "sha256": "9f0cc72add6863c7c7fbbaf76ddef4cbf902bb03a3a8567038340e8b0c581c8b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\choices.json",
+      "sha256": "b83c38b15a54ceedaae266169763a3952467ec165b8f95e5473afe4788930cac"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\predictions.csv",
+      "sha256": "59e052dacd728053f22fe70d36d7ad28cbdb3a78c12b7ada35e495b03187ef40"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_v1\\predictions.csv",
+      "sha256": "59e052dacd728053f22fe70d36d7ad28cbdb3a78c12b7ada35e495b03187ef40"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\per_heat_metrics.csv",
+      "sha256": "45b3a5cdcbd2a89df857f9881a337cb4989354997d2e9ae61b2be8f6467a91dd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_v1\\per_heat_metrics.csv",
+      "sha256": "45b3a5cdcbd2a89df857f9881a337cb4989354997d2e9ae61b2be8f6467a91dd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\macro_metrics.csv",
+      "sha256": "3cf85fe04dfabdb1316171b85be2c82445449ed2d6dfb10daedfe1f864a89fcc"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_v1\\macro_metrics.csv",
+      "sha256": "3cf85fe04dfabdb1316171b85be2c82445449ed2d6dfb10daedfe1f864a89fcc"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_v1\\choices.json",
+      "sha256": "b83c38b15a54ceedaae266169763a3952467ec165b8f95e5473afe4788930cac"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026_updated_20261126\\heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    }
+  ]
+}

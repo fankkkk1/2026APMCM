@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-11-26T10:16:39.373410+00:00",
+  "parameters": {
+    "mode": "injection",
+    "seed": 2026112617
+  },
+  "seed": 2026112617,
+  "sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\capture_sources.py",
+      "sha256": "f35d441ea9d674db27fa3916dea7c9cce676e1352c5a10449d8cff69c46eaa20"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\minimal.py",
+      "sha256": "f7bd96ada7e543801ea1ffbdb97b7129c1c68c73acb42359a18ea33777314f50"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\q1_stress.py",
+      "sha256": "6aedd0f0b37f579b9857e6861d3478674aae7145a7094f0d3901c8645f59c4eb"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\q2_diagnostics.py",
+      "sha256": "d37195f906aa22522a6ebaacc7de736eebc9b0e6b015faf207fb345dc2b83141"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\q3_nested.py",
+      "sha256": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\run_studies.py",
+      "sha256": "4a1bee5516643850365b4c4410cef9dc2d261411ae1f96c2c7475286efa17797"
+    }
+  ],
+  "scope": "New developmental study; frozen parent delivery unchanged"
+}

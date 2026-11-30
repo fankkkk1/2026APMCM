@@ -1,0 +1,124 @@
+{
+  "actual_entry_exit": 0,
+  "cache_fresh_recomputation": {
+    "heats": 10,
+    "rows": 13589,
+    "arrays": [
+      "C",
+      "attachment",
+      "g",
+      "keep",
+      "proc16",
+      "t",
+      "x93",
+      "y"
+    ],
+    "exact": true
+  },
+  "cache_source_corruption_rejected": true,
+  "raw_feature_prefix_comparisons": 80,
+  "horizon_pairing": {
+    "horizons_s": [
+      0,
+      20,
+      60
+    ],
+    "common_receiver_rows": 12389,
+    "exact": true
+  },
+  "q1_real_patch_roundtrips": 12,
+  "q1_mask_overlap_and_hidden_axes": {
+    "baseline_overlap_present": true,
+    "hidden_axis_methods": 4,
+    "natural_caps_retained": true
+  },
+  "oxygen_independent_quadrature": [
+    {
+      "heat": "6B03205",
+      "status": 3,
+      "iterations": 4,
+      "quadrature_difference_m3": 0.0
+    },
+    {
+      "heat": "6C02057",
+      "status": 1,
+      "iterations": 9,
+      "quadrature_difference_m3": 1.1368683772161603e-13
+    }
+  ],
+  "nested_real_outer_evaluations": {
+    "four_heats": [
+      "6B03205",
+      "6B03206",
+      "6C02057",
+      "6C02059"
+    ],
+    "H_s": [
+      0,
+      20,
+      60
+    ],
+    "outer_cases": 12,
+    "ledger_exact_complement": true
+  },
+  "held_mutation_checks": {
+    "outer_labels_and_future_features": true,
+    "prediction_prefix_until_s": 100,
+    "selection_details_exact": true,
+    "inner_validation_label_fit_invariance": true,
+    "expert_weights_recomputed_independently": true,
+    "all_unsupported_exact_fallback": true
+  },
+  "tie_rules": true,
+  "ablation_fixed": {
+    "prediction_rows": 80640,
+    "per_heat_metric_rows": 768,
+    "macro_rows": 192,
+    "independent_reaggregation": true,
+    "model_budget": {
+      "max_iter": 20,
+      "max_leaf_nodes": 3,
+      "min_samples_leaf": 20
+    }
+  },
+  "ablation_nested": {
+    "prediction_rows": 4320,
+    "per_heat_metric_rows": 48,
+    "macro_rows": 12,
+    "independent_reaggregation": true,
+    "model_budget": {
+      "max_iter": 20,
+      "max_leaf_nodes": 3,
+      "min_samples_leaf": 20
+    }
+  },
+  "ablation_domains": {
+    "prediction_rows": 21600,
+    "per_heat_metric_rows": 240,
+    "macro_rows": 120,
+    "independent_reaggregation": true,
+    "model_budget": {
+      "max_iter": 20,
+      "max_leaf_nodes": 3,
+      "min_samples_leaf": 20
+    }
+  },
+  "alternative_solver_guards": {
+    "max_iteration_rejected": true,
+    "negative_flow_rejected": true,
+    "scope": "synthetic solver-return fault injection on real heat axes; not a scientific fit"
+  },
+  "status": "PASS",
+  "source_hashes": {
+    "common.py": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d",
+    "q1_stress.py": "6aedd0f0b37f579b9857e6861d3478674aae7145a7094f0d3901c8645f59c4eb",
+    "q2_diagnostics.py": "d37195f906aa22522a6ebaacc7de736eebc9b0e6b015faf207fb345dc2b83141",
+    "q3_nested.py": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5",
+    "minimal.py": "f7bd96ada7e543801ea1ffbdb97b7129c1c68c73acb42359a18ea33777314f50",
+    "q3_ablation.py": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2"
+  },
+  "seconds": 59.740831099996285,
+  "timestamp_utc": "2026-11-26T10:11:24.388719+00:00",
+  "not_claimed": "No full-budget replay, scientific figure, physical identification, empirical improvement, or untouched-test result.",
+  "qa_revision_note": "The v1 QA run stopped on an overly strict oracle using scalar float32 percentile arithmetic versus vector float64 percentiles. V2 makes the independently recomputed percentile input explicitly float64; author code was not changed for this oracle correction. Failed v1 files are preserved."
+}

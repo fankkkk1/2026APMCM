@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\begin{document}
+\begin{center}\textbf{E contract: selected algebra and notation QA}\end{center}
+\noindent Missing-axis orientation and dimensions:
+\[
+Z_O\in\mathbb R^{m\times n},\quad Z_O=U\Sigma V^\top,\quad
+U_r\in\mathbb R^{m\times r},\quad V_r\in\mathbb R^{n\times r},\quad
+W\in\mathbb R^{d\times m}.
+\]
+\noindent $W$ linearly interpolates only retained rows at their actual coordinates.
+The pre-clipping hidden prediction obeys
+\[
+\widehat Z_H=(WU_r\Sigma_r)V_r^\top
+=(WZ_O)(V_rV_r^\top).
+\]
+\noindent This is an implementation identity, not physical validation. Retaining original
+observed rows does not make the full reconstructed matrix rank $r$:
+\[
+\operatorname{rank}\begin{pmatrix}Z_O\\\widehat Z_H\end{pmatrix}
+\ge\operatorname{rank}(Z_O).
+\]
+\noindent If $\operatorname{rank}(Z_O)>r$, exact rank-$\le r$ completion is infeasible.
+For compatible nonzero loadings, changing hidden factors can give distinct
+completions with identical observed rows. Linear-factor interpolation adds an assumption.
+
+\medskip
+\noindent With outer hidden block $H$ and current inner block $J_j$,
+\[
+O_j=\{0,\ldots,N-1\}\setminus(H\cup J_j),\qquad
+\ell_j(r)=\frac{\|\widehat Z_{J_j}^{(-H,-J_j,r)}-Z_{J_j}\|_F}{\|Z_{J_j}\|_F}.
+\]
+\[
+r_*\in\arg\min_{r\in\{2,4,8,16\}}\frac{\ell_1(r)+\ell_2(r)}2.
+\]
+\noindent Ties within $10^{-12}$ choose smaller $r$. Final outer prediction uses all
+rows except $H$, restoring the inner validation blocks. For each fit, its hidden
+values do not enter SVD or interpolation inputs. Inner held targets enter only
+their declared validation loss; outer $H$ never enters rank selection.
+
+\medskip
+\noindent Relative-$L_2$ zero denominators and empty uncapped scoring sets are missing,
+not zero loss. Two valid predeclared inner losses are required. Clipping is only
+to the recorded $[0,65535]$ range and does not estimate a natural capped peak.
+\end{document}

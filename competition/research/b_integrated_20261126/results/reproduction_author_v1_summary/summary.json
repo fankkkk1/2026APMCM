@@ -1,0 +1,29 @@
+{
+  "status": "PASS_AUTHOR_SUMMARY",
+  "final_input": "C_brightness5",
+  "outer_input_counts": {
+    "fusion_brightness6": 7,
+    "C_brightness5": 3
+  },
+  "scope": "Complete H0, equal-heat scoring; all data are developmental",
+  "inputs": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\reproduction_author_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    }
+  ],
+  "inherited_files_checked": 2827,
+  "source_sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62"
+}

@@ -1,0 +1,1621 @@
+{
+  "created_at": "2026-11-26T00:05:11.841196+00:00",
+  "reader": "Microsoft Excel COM, read-only, links disabled, macros disabled",
+  "array_order": "time rows; wavelength columns ascending; gas order CO2, CO",
+  "time_origin": "first recorded sample = 0 s; absolute start not provided",
+  "units_policy": "m3/s follows explicit problem definition; concentration label ambiguity retained; intensity follows problem W/cm2, calibration not independently verified",
+  "scope": "input audit only; no outlier deletions, interpolation, or model fits",
+  "heats": [
+    {
+      "attachment": 1,
+      "heat": "6B03205",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 1. Heat No. 6B03205.xlsb",
+      "source_sha256": "fdaee38eb1aa48b4525a61b15d06fbb33c18457fd7364e32febff4652e0b3fd6",
+      "sheet": "6B03205",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1480,
+        2051
+      ],
+      "data_shape": [
+        1479,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 739.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1479.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 340.535,
+      "wavelength_last_nm": 1027.963,
+      "wavelength_step_quantiles_nm": [
+        0.2849999999998545,
+        0.33850000000001046,
+        0.37700000000000955
+      ],
+      "spectral": {
+        "count": 3027513,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          237.0,
+          432.0,
+          504.0,
+          768.0,
+          2504.0,
+          5817.0,
+          12734.0,
+          17315.0,
+          62398.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1479,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          2.17,
+          18.49,
+          88.42900000000002,
+          690.93,
+          1582.91,
+          2467.725,
+          3198.6529999999993,
+          3358.71,
+          3393.5
+        ]
+      },
+      "oxygen_first_m3": 2.17,
+      "oxygen_last_m3": 3393.5,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1478,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 779,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.720000000000027,
+          4.801500000000145,
+          9.490000000000009,
+          9.610000000000127
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1479,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 1479,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "unique": 1,
+          "first_nonzero_index": null,
+          "last_nonzero_index": null,
+          "same_as_previous_fraction": 1.0,
+          "constant_run_samples_q50_q95_max": [
+            1479.0,
+            1479.0,
+            1479.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1479,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 1479,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "unique": 1,
+          "first_nonzero_index": null,
+          "last_nonzero_index": null,
+          "same_as_previous_fraction": 1.0,
+          "constant_run_samples_q50_q95_max": [
+            1479.0,
+            1479.0,
+            1479.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        436.0,
+        436.0,
+        436.0,
+        2.17,
+        0.0,
+        0.0
+      ],
+      "last_data_row": [
+        1479.0,
+        407.0,
+        407.0,
+        407.0,
+        3393.5,
+        0.0,
+        0.0
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6B03205.npz",
+      "derived_sha256": "e1ad7eea031fc88c94677f34da748ff9337c96b264e7058f46bed7d41c24c49e"
+    },
+    {
+      "attachment": 2,
+      "heat": "6B03206",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 2. Heat No. 6B03206.xlsb",
+      "source_sha256": "6a0558bcf4d02316e805fd566d441a21ff14f8c151d09dffc5a786608cf84c46",
+      "sheet": "6B03206",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "YQXH",
+      "used_range": [
+        1312,
+        2051
+      ],
+      "data_shape": [
+        1311,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 655.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1311.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 340.535,
+      "wavelength_last_nm": 1027.963,
+      "wavelength_step_quantiles_nm": [
+        0.2849999999998545,
+        0.33850000000001046,
+        0.37700000000000955
+      ],
+      "spectral": {
+        "count": 2683617,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          233.0,
+          429.0,
+          508.0,
+          1254.0,
+          4917.0,
+          11222.0,
+          21780.0,
+          28307.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1311,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          2.07,
+          18.03,
+          79.47,
+          597.79,
+          1453.56,
+          2342.515,
+          3160.6,
+          3292.2090000000003,
+          3321.13
+        ]
+      },
+      "oxygen_first_m3": 2.07,
+      "oxygen_last_m3": 3321.13,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1310,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 633,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.3299999999999983,
+          4.75,
+          4.839999999999965,
+          9.539099999999985,
+          9.710000000000036
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1311,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 0,
+          "quantiles": [
+            0.02,
+            0.06,
+            0.14,
+            13.31,
+            14.56,
+            19.21,
+            24.055,
+            24.31,
+            24.39
+          ],
+          "unique": 367,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1310,
+          "same_as_previous_fraction": 0.6458015267175573,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            18.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1311,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 92,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            2.3049999999999997,
+            33.39,
+            44.82,
+            50.06,
+            52.41,
+            52.87
+          ],
+          "unique": 412,
+          "first_nonzero_index": 92,
+          "last_nonzero_index": 1310,
+          "same_as_previous_fraction": 0.6473282442748092,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            92.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        436.0,
+        436.0,
+        436.0,
+        2.07,
+        0.02,
+        0.0
+      ],
+      "last_data_row": [
+        1311.0,
+        377.0,
+        377.0,
+        377.0,
+        3321.13,
+        13.6,
+        43.27
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "derived_sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "attachment": 3,
+      "heat": "6B03270",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 3. Heat No. 6B03270.xlsb",
+      "source_sha256": "f8e48e3dfa90b6b4031746781913e85cfe07c7ad5c69c049f027163a141b9a54",
+      "sheet": "6B03270",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1414,
+        2051
+      ],
+      "data_shape": [
+        1413,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 706.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1413.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 340.535,
+      "wavelength_last_nm": 1027.963,
+      "wavelength_step_quantiles_nm": [
+        0.2849999999998545,
+        0.33850000000001046,
+        0.37700000000000955
+      ],
+      "spectral": {
+        "count": 2892411,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          197.0,
+          423.0,
+          497.0,
+          1153.0,
+          4364.0,
+          8678.0,
+          15758.0,
+          24445.0,
+          61485.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1413,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          2.23,
+          19.023200000000003,
+          85.63600000000002,
+          652.1,
+          1503.28,
+          2347.73,
+          3124.9419999999996,
+          3295.4919999999993,
+          3331.19
+        ]
+      },
+      "oxygen_first_m3": 2.23,
+      "oxygen_last_m3": 3331.19,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1412,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 725,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.720000000000027,
+          4.859999999999877,
+          9.558899999999948,
+          9.700000000000273
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1413,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 77,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            9.37,
+            15.3,
+            18.71,
+            22.98,
+            23.3676,
+            23.52
+          ],
+          "unique": 398,
+          "first_nonzero_index": 77,
+          "last_nonzero_index": 1412,
+          "same_as_previous_fraction": 0.6650141643059491,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            77.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1413,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 95,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            6.72,
+            45.18,
+            52.26,
+            61.46,
+            63.56,
+            63.79
+          ],
+          "unique": 464,
+          "first_nonzero_index": 95,
+          "last_nonzero_index": 1412,
+          "same_as_previous_fraction": 0.6536827195467422,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            95.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        427.0,
+        427.0,
+        427.0,
+        2.23,
+        0.0,
+        0.0
+      ],
+      "last_data_row": [
+        1413.0,
+        472.0,
+        472.0,
+        472.0,
+        3331.19,
+        9.39,
+        49.91
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "derived_sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "attachment": 4,
+      "heat": "6B03271",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 4. Heat No. 6B03271.xlsb",
+      "source_sha256": "ecf62c1c46a0ef94a6151d86f66e7c44b2a6005337c7d84735debcffed7a619a",
+      "sheet": "6B03271",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1421,
+        2051
+      ],
+      "data_shape": [
+        1420,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 709.5,
+      "first_sequence": 1.0,
+      "last_sequence": 1420.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 340.535,
+      "wavelength_last_nm": 1027.963,
+      "wavelength_step_quantiles_nm": [
+        0.2849999999998545,
+        0.33850000000001046,
+        0.37700000000000955
+      ],
+      "spectral": {
+        "count": 2906740,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          246.0,
+          454.0,
+          531.0,
+          1139.0,
+          4705.0,
+          9268.0,
+          17586.0,
+          23999.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1420,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          2.28,
+          19.6017,
+          88.56050000000002,
+          659.41,
+          1520.5900000000001,
+          2427.51,
+          3232.016,
+          3399.560299999999,
+          3427.18
+        ]
+      },
+      "oxygen_first_m3": 2.28,
+      "oxygen_last_m3": 3427.18,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1419,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 714,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.730000000000018,
+          4.850000000000023,
+          9.549999999999727,
+          9.610000000000127
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1420,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 43,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.09,
+            13.06,
+            14.0,
+            19.3,
+            23.93,
+            24.41,
+            24.55
+          ],
+          "unique": 392,
+          "first_nonzero_index": 43,
+          "last_nonzero_index": 1419,
+          "same_as_previous_fraction": 0.653276955602537,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            43.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1420,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 101,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            2.32,
+            35.73,
+            44.71,
+            46.7425,
+            48.05,
+            48.27
+          ],
+          "unique": 443,
+          "first_nonzero_index": 101,
+          "last_nonzero_index": 1419,
+          "same_as_previous_fraction": 0.6300211416490487,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            101.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        461.0,
+        461.0,
+        461.0,
+        2.28,
+        0.0,
+        0.0
+      ],
+      "last_data_row": [
+        1420.0,
+        402.0,
+        402.0,
+        402.0,
+        3427.18,
+        16.02,
+        31.87
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "derived_sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "attachment": 5,
+      "heat": "6C02057",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 5. Heat No. 6C02057.xlsb",
+      "source_sha256": "f8b4e18a408a61bf1fed4303f9554ae1d4aec0a643da076cc1ddffe89a1a5d59",
+      "sheet": "6C02057",
+      "sequence_header_original": "序列Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        776,
+        2051
+      ],
+      "data_shape": [
+        775,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 387.0,
+      "first_sequence": 1.0,
+      "last_sequence": 775.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 339.39,
+      "wavelength_last_nm": 1023.303,
+      "wavelength_step_quantiles_nm": [
+        0.28499999999996817,
+        0.3369999999999891,
+        0.37400000000002365
+      ],
+      "spectral": {
+        "count": 1586425,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          104.0,
+          508.0,
+          649.0,
+          1731.0,
+          7724.0,
+          17896.0,
+          33091.0,
+          50833.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 775,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          3.03,
+          29.1794,
+          125.5,
+          742.34,
+          1789.88,
+          2658.19,
+          3332.73,
+          3505.388,
+          3539.63
+        ]
+      },
+      "oxygen_first_m3": 3.03,
+      "oxygen_last_m3": 3539.63,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 774,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 242,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.680000000000007,
+          4.7999999999999545,
+          13.08549999999999,
+          20.24689999999995,
+          54.909999999999854
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 775,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 0,
+          "quantiles": [
+            0.09,
+            0.1274,
+            0.52,
+            11.754999999999999,
+            12.44,
+            13.44,
+            19.34,
+            19.712600000000002,
+            19.74
+          ],
+          "unique": 283,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 774,
+          "same_as_previous_fraction": 0.4728682170542636,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            4.0,
+            8.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 775,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 32,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.33,
+            11.98,
+            37.02,
+            41.18,
+            43.36,
+            43.7526,
+            43.78
+          ],
+          "unique": 365,
+          "first_nonzero_index": 32,
+          "last_nonzero_index": 774,
+          "same_as_previous_fraction": 0.4483204134366925,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            4.0,
+            32.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        215.0,
+        215.0,
+        215.0,
+        3.03,
+        0.09,
+        0.0
+      ],
+      "last_data_row": [
+        775.0,
+        273.0,
+        273.0,
+        273.0,
+        3539.63,
+        0.63,
+        0.32
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "derived_sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "attachment": 6,
+      "heat": "6C02058",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 6. Heat No. 6C02058.xlsb",
+      "source_sha256": "06da7f31ab390489a3efecd0b9047c4851ebfee12a09e86a284ba59fb178940e",
+      "sheet": "6C02058",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1344,
+        2051
+      ],
+      "data_shape": [
+        1343,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 671.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1343.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 339.39,
+      "wavelength_last_nm": 1023.303,
+      "wavelength_step_quantiles_nm": [
+        0.28499999999996817,
+        0.3369999999999891,
+        0.37400000000002365
+      ],
+      "spectral": {
+        "count": 2749121,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          93.0,
+          538.0,
+          653.0,
+          879.0,
+          3112.0,
+          9367.0,
+          28467.0,
+          53818.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1343,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          1.3,
+          16.0,
+          78.60600000000002,
+          741.51,
+          1630.72,
+          2514.44,
+          3179.16,
+          3305.6,
+          3340.44
+        ]
+      },
+      "oxygen_first_m3": 1.3,
+      "oxygen_last_m3": 3340.44,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1342,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 661,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.2650000000000006,
+          4.740000000000009,
+          4.829999999999927,
+          9.559999999999945,
+          23.549999999999955
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1343,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 0,
+          "quantiles": [
+            0.15,
+            0.17,
+            0.22,
+            10.56,
+            12.49,
+            14.975000000000001,
+            20.569,
+            20.81,
+            20.87
+          ],
+          "unique": 384,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1342,
+          "same_as_previous_fraction": 0.650521609538003,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            18.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1343,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 95,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            10.47,
+            40.18,
+            44.545,
+            48.31,
+            49.62,
+            49.83
+          ],
+          "unique": 421,
+          "first_nonzero_index": 95,
+          "last_nonzero_index": 1342,
+          "same_as_previous_fraction": 0.639344262295082,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            95.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        249.0,
+        249.0,
+        249.0,
+        1.3,
+        0.23,
+        0.0
+      ],
+      "last_data_row": [
+        1343.0,
+        244.0,
+        244.0,
+        244.0,
+        3340.44,
+        14.06,
+        32.73
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "derived_sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "attachment": 7,
+      "heat": "6C02059",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 7. Heat No. 6C02059.xlsb",
+      "source_sha256": "c86b2a668c62e3089249e4e1b9ffd284351919c2a244c11ef86ed89ed5febba5",
+      "sheet": "6C02059",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1556,
+        2051
+      ],
+      "data_shape": [
+        1555,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 777.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1555.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 339.39,
+      "wavelength_last_nm": 1023.303,
+      "wavelength_step_quantiles_nm": [
+        0.28499999999996817,
+        0.3369999999999891,
+        0.37400000000002365
+      ],
+      "spectral": {
+        "count": 3183085,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          122.0,
+          538.0,
+          673.0,
+          1634.0,
+          6569.0,
+          16528.0,
+          29416.0,
+          38498.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1555,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 2,
+        "quantiles": [
+          0.0,
+          16.997200000000003,
+          90.38,
+          861.04,
+          1826.32,
+          2788.24,
+          3489.96,
+          3581.3626000000004,
+          3601.39
+        ]
+      },
+      "oxygen_first_m3": 0.0,
+      "oxygen_last_m3": 3601.39,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1554,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 796,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.730000000000018,
+          4.809999999999945,
+          9.529999999999852,
+          30.2199999999998
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1555,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 0,
+          "quantiles": [
+            0.05,
+            0.07,
+            0.22,
+            10.6,
+            14.39,
+            15.69,
+            21.967999999999996,
+            22.55,
+            22.69
+          ],
+          "unique": 388,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1554,
+          "same_as_previous_fraction": 0.6731016731016731,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            18.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1555,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 111,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            4.18,
+            37.8,
+            40.6,
+            46.163999999999994,
+            46.96,
+            47.15
+          ],
+          "unique": 406,
+          "first_nonzero_index": 111,
+          "last_nonzero_index": 1554,
+          "same_as_previous_fraction": 0.6853281853281853,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            111.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        276.0,
+        276.0,
+        276.0,
+        0.0,
+        0.06,
+        0.0
+      ],
+      "last_data_row": [
+        1555.0,
+        269.0,
+        269.0,
+        269.0,
+        3601.39,
+        0.3,
+        0.36
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "derived_sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "attachment": 8,
+      "heat": "6C02060",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 8. Heat No. 6C02060.xlsb",
+      "source_sha256": "f135704ec92aa9418ae3d8c03b7c31ef4af27976b35fabf8430c5a8cdbfd0072",
+      "sheet": "6C02060",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1374,
+        2051
+      ],
+      "data_shape": [
+        1373,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 686.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1373.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 339.39,
+      "wavelength_last_nm": 1023.303,
+      "wavelength_step_quantiles_nm": [
+        0.28499999999996817,
+        0.3369999999999891,
+        0.37400000000002365
+      ],
+      "spectral": {
+        "count": 2810531,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          115.0,
+          545.0,
+          678.0,
+          1715.0,
+          6938.0,
+          16809.0,
+          30494.0,
+          42641.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1373,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 2,
+        "quantiles": [
+          0.0,
+          13.82,
+          80.3,
+          739.72,
+          1619.06,
+          2470.11,
+          3128.0,
+          3269.368,
+          3306.63
+        ]
+      },
+      "oxygen_first_m3": 0.0,
+      "oxygen_last_m3": 3306.63,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1372,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 689,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.720000000000027,
+          4.809999999999945,
+          9.490000000000009,
+          9.63000000000011
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1373,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 26,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.09,
+            12.09,
+            14.07,
+            14.57,
+            20.15,
+            20.43,
+            20.5
+          ],
+          "unique": 353,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1372,
+          "same_as_previous_fraction": 0.6501457725947521,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            23.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1373,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 84,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            14.32,
+            41.09,
+            44.4,
+            46.38,
+            48.61,
+            48.68
+          ],
+          "unique": 394,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1372,
+          "same_as_previous_fraction": 0.64067055393586,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            60.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        224.0,
+        224.0,
+        224.0,
+        0.0,
+        0.01,
+        0.01
+      ],
+      "last_data_row": [
+        1373.0,
+        237.0,
+        237.0,
+        237.0,
+        3306.63,
+        12.95,
+        31.61
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "derived_sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "attachment": 9,
+      "heat": "6C02107",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 9. Heat No. 6C02107.xlsb",
+      "source_sha256": "30e817ac542c4ca852730c9c39ea72eea39199c7750acdb24fd5d8e9305cfb56",
+      "sheet": "6C02107",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1460,
+        2051
+      ],
+      "data_shape": [
+        1459,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 729.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1459.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 339.39,
+      "wavelength_last_nm": 1023.303,
+      "wavelength_step_quantiles_nm": [
+        0.28499999999996817,
+        0.3369999999999891,
+        0.37400000000002365
+      ],
+      "spectral": {
+        "count": 2986573,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          149.0,
+          574.0,
+          707.0,
+          1634.0,
+          7015.0,
+          15862.0,
+          29098.0,
+          41072.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1459,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          1.13,
+          18.13,
+          85.43,
+          755.31,
+          1649.49,
+          2543.48,
+          3245.03,
+          3373.1186000000002,
+          3406.13
+        ]
+      },
+      "oxygen_first_m3": 1.13,
+      "oxygen_last_m3": 3406.13,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1458,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 755,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.720000000000027,
+          4.839999999999691,
+          9.514300000000118,
+          9.679999999999836
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1459,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 0,
+          "quantiles": [
+            0.06,
+            0.07,
+            0.29,
+            13.53,
+            16.72,
+            17.93,
+            20.73,
+            20.91,
+            20.95
+          ],
+          "unique": 360,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1458,
+          "same_as_previous_fraction": 0.6975308641975309,
+          "constant_run_samples_q50_q95_max": [
+            3.0,
+            6.0,
+            17.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1459,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 30,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.01,
+            12.43,
+            36.3,
+            41.94,
+            49.583,
+            50.7826,
+            50.94
+          ],
+          "unique": 404,
+          "first_nonzero_index": 30,
+          "last_nonzero_index": 1458,
+          "same_as_previous_fraction": 0.6872427983539094,
+          "constant_run_samples_q50_q95_max": [
+            2.0,
+            5.0,
+            57.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        292.0,
+        292.0,
+        292.0,
+        1.13,
+        0.07,
+        0.0
+      ],
+      "last_data_row": [
+        1459.0,
+        267.0,
+        267.0,
+        267.0,
+        3406.13,
+        16.13,
+        30.56
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "derived_sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "attachment": 10,
+      "heat": "6C02108",
+      "source": "competition\\data\\raw\\B_2026\\Data\\Attachment 10. Heat No. 6C02108.xlsb",
+      "source_sha256": "06d915ba1c186da76b60a110bddf51b9a52944f623ad9e55eef02bc40cd4d90e",
+      "sheet": "6C02108",
+      "sequence_header_original": "Sequence",
+      "oxygen_header_original": "Cumulative oxygen consumption",
+      "used_range": [
+        1462,
+        2051
+      ],
+      "data_shape": [
+        1461,
+        2051
+      ],
+      "sample_interval_s": 0.5,
+      "recorded_span_s": 730.0,
+      "first_sequence": 1.0,
+      "last_sequence": 1461.0,
+      "wavelength_count": 2047,
+      "wavelength_first_nm": 339.39,
+      "wavelength_last_nm": 1023.303,
+      "wavelength_step_quantiles_nm": [
+        0.28499999999996817,
+        0.3369999999999891,
+        0.37400000000002365
+      ],
+      "spectral": {
+        "count": 2990667,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          183.0,
+          583.0,
+          721.0,
+          1905.0,
+          7783.0,
+          17482.0,
+          30322.0,
+          39757.0,
+          65535.0
+        ]
+      },
+      "first_three_spectral_columns_equal": true,
+      "fully_duplicate_spectral_rows": 0,
+      "oxygen": {
+        "count": 1461,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 0,
+        "quantiles": [
+          1.41,
+          16.496,
+          85.29,
+          860.78,
+          1756.44,
+          2646.31,
+          3327.79,
+          3460.3640000000005,
+          3489.32
+        ]
+      },
+      "oxygen_first_m3": 1.41,
+      "oxygen_last_m3": 3489.32,
+      "oxygen_decrease_count": 0,
+      "oxygen_step": {
+        "count": 1460,
+        "nonfinite": 0,
+        "negative": 0,
+        "zero": 741,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.720000000000255,
+          4.820000000000164,
+          9.494100000000007,
+          9.659999999999854
+        ]
+      },
+      "gas": [
+        {
+          "name": "co2",
+          "count": 1461,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 0,
+          "quantiles": [
+            0.03,
+            0.03,
+            0.12,
+            12.34,
+            14.77,
+            18.25,
+            20.3,
+            20.66,
+            20.67
+          ],
+          "unique": 358,
+          "first_nonzero_index": 0,
+          "last_nonzero_index": 1460,
+          "same_as_previous_fraction": 0.7034246575342465,
+          "constant_run_samples_q50_q95_max": [
+            3.0,
+            5.0,
+            23.0
+          ]
+        },
+        {
+          "name": "co",
+          "count": 1461,
+          "nonfinite": 0,
+          "negative": 0,
+          "zero": 98,
+          "quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            8.9,
+            31.76,
+            39.34,
+            46.4,
+            46.92,
+            47.05
+          ],
+          "unique": 400,
+          "first_nonzero_index": 98,
+          "last_nonzero_index": 1460,
+          "same_as_previous_fraction": 0.6972602739726027,
+          "constant_run_samples_q50_q95_max": [
+            3.0,
+            5.0,
+            98.0
+          ]
+        }
+      ],
+      "first_data_row": [
+        1.0,
+        278.0,
+        278.0,
+        278.0,
+        1.41,
+        0.03,
+        0.0
+      ],
+      "last_data_row": [
+        1461.0,
+        310.0,
+        310.0,
+        310.0,
+        3489.32,
+        13.79,
+        32.52
+      ],
+      "derived": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "derived_sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    }
+  ],
+  "elapsed_seconds": 28.08439610000005
+}

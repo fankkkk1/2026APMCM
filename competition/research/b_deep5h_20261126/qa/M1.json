@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_research_addendum_receipt",
+  "gate": "M1",
+  "round": 2,
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T09:56:16.467958+00:00",
+  "scope": "Local-only read-only model-contract re-review of five-hour research addendum. Only QA receipts and ancillary selected-notation QA files were written. No network, download, model fitting, research-source changes, old-delivery changes, or new full-paper quota.",
+  "input_snapshots": [
+    {
+      "path": "competition/research/b_deep5h_20261126/题目分析报告.md",
+      "sha256": "54c250d8b7317b40fd6ad4e6eb3fd7680597a1b1196c5abcdc9e46036bee2e30"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/术语表格.md",
+      "sha256": "89065d6e1beed4744b01db2ca39ff0b54025a7567c2567fb7641d5d516b8aeac"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/problem_B_text.txt",
+      "sha256": "fb91ca082578d25f3c5f540c1c3bca790984ad934ba8c80fe09cd1a1b33f2880"
+    }
+  ],
+  "prior_receipt": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_round1.json",
+    "sha256": "5fd0c3610c37fb696ec7fa5043a23e35e1a1d47ae876b94ecd72539464af855a",
+    "status": "FAIL",
+    "severity_counts": {
+      "P0": 0,
+      "P1": 2,
+      "P2": 3
+    }
+  },
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "resolved": [
+    {
+      "id": "DEEP-M1-P1-01",
+      "evidence": "Section 4.3 now fixes four-dimensional z, source-only +/-100 m3 support with >=10 rows, median support summaries, training-only IQR scales with 0.05 floor, quarter-sum squared standardized distance, stable exponential normalization, finite/infinite bandwidth behavior and all-unsupported pooled fallback. Every inner fold refits pooled model, experts, scales, and source statistics excluding inner-held and outer-held heats. Beta/bandwidth selection is per gas by equal-heat RMSE, 1e-12 tie then smaller beta/larger bandwidth; raw predictions mix before nonnegative projection."
+    },
+    {
+      "id": "DEEP-M1-P1-02",
+      "evidence": "Section 2 now defines rounded multiplicative injection on 100<=I<=16000 (maximum 64000), common positions across multipliers, multi-frame eligibility, capped coherent changes with new-cap counts, final repair masks D/Dprime versus raw threshold candidates T/Tprime, baseline-relative repair recall and added noninjected repairs, reference RMSE/relative-L2 denominators and zero-denominator missingness, plus reference/injected/processed arrays and masks. Original observations remain a perturbation reference, not clean truth."
+    },
+    {
+      "id": "DEEP-M1-P2-01",
+      "evidence": "Section 3.1 explicitly requires nonzero delta in m3, two feasible distinct shifts, common sufficient-history targets, covered domains and translation-closed F class. It distinguishes the ideal strictly-increasing C proof from actual causal-envelope lookup and optical source-response identification. kprime=k+delta and Fprime(z)=F(z+delta) have the correct sign."
+    },
+    {
+      "id": "DEEP-M1-P2-02",
+      "evidence": "Section 4.2 gives explicit S, inner-held j, residual-target l ledger: residual baseline trains on S minus {j,l}; after alpha selection, rebuild residual cross-fits on S and refit baseline/correction on S. It states raw-baseline residual construction, final projection and per-gas macro-RMSE/tie rule."
+    },
+    {
+      "id": "DEEP-M1-P2-03",
+      "evidence": "Section 4.1 and the final terminology row now use grid/prefix-defined domains, state 4 B to 6 C and reverse, and do not infer hardware identity from wavelength grids alone."
+    }
+  ],
+  "mathematical_QA": {
+    "checks_path": "competition/research/b_deep5h_20261126/qa/M1_notation_checks.json",
+    "checks_sha256": "cbb96aa038e3ad9ab1cb70f1c7b5fe40bbea3a06c521cb4329973c440ceebece",
+    "script_path": "competition/research/b_deep5h_20261126/qa/check_m1_notation.py",
+    "script_sha256": "e0d1d3e6bce06c9719188222cf3c39f010be41049678910693ad7f13aa142b84",
+    "translation_comparisons": 242,
+    "max_translation_difference": 0.0,
+    "max_inverse_roundtrip_difference": 5.684341886080802e-14,
+    "visual_acceptance": "Selected one-page notation audit actually inspected; not a full report render."
+  },
+  "next_gate": {
+    "gate": "P1",
+    "required": "Smallest real slice plus boundary and prefix invariance tests before high-cost fitting. Record exact outer/inner/source lists; mutate held labels and future inputs; check residual ledger isolation, nonnegative weights summing to one, unsupported and beta=0 fallbacks, injection masks and denominators, near-cap/coherent cases, and output keys/shapes/units/finite values."
+  },
+  "not_reviewed": [
+    "New research implementation or fitted numeric outcomes",
+    "New literature content or live sources; no network in this review",
+    "New scientific figures or full report layout",
+    "Independent future generalization or physical delay identification"
+  ],
+  "acceptance_boundary": "PASS authorizes the contract to enter minimal P1 implementation review. It does not certify implementation, empirical improvement, a completed five-hour run, a final paper, or readiness to bypass P1."
+}

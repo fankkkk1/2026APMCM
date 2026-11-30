@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B10_result_q3_oof_6C02107",
+  "question_ids": [
+    "Q3"
+  ],
+  "figure_kind": "result",
+  "research_question": "What are genuinely held-out predictions on 6C02107",
+  "supported_claim": "Descriptive evidence with conditions in final report",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "CO2 validation",
+      "evidence_description": "Rawtruth and three input budgets",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "prepare"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "CO validation",
+      "evidence_description": "Rawtruth and three input budgets",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "prepare"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/results/b_full10_20261126/figure_inputs/q3_primary_oof.csv",
+      "sha256": "609d4e17023b335f456d8fc395cdff7573c3c0fe01b66caa0f6927929db86f2b",
+      "source_reference": "Current full-ten-heat study or gas-independent inherited experiment",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "prepare",
+      "script": "competition/src/b/full10/prepare_figures.py",
+      "script_sha256": "1fe9a30af2bbf0103a51ee5cc04d191f02c5de6d8e080984637a5a9fd9135f58",
+      "parameters": {
+        "current_heat_count": 10,
+        "no_final_test_claim": true
+      },
+      "run_record": "competition/logs/repro/b_full10_20261126/figure_inputs.json"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition/src/b/full10/plot_full10.m",
+    "script_sha256": "0807f9463239cdd2e0cc05975bfa8e94117ce66bf085783675fa80cf9f00c127",
+    "inputs": [
+      "competition/results/b_full10_20261126/figure_inputs/q3_primary_oof.csv"
+    ],
+    "run_record": "competition/logs/repro/b_full10_20261126/matlab_final_v2.log",
+    "target_width_mm": 160,
+    "target_height_mm": 90,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/b_full10_20261126/result_q3_oof_6C02107.png",
+      "sha256": "88372ad9a6b906f1570956b6927aab44d7cb4bb6c198b36045af8d19fb7c6b16",
+      "pixels": [
+        1890,
+        1063
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/b_full10_20261126/result_q3_oof_6C02107.svg",
+      "sha256": "4a93bc5440c5784ad4545c408b21e8fec058c96e2d4a5823cd0d69edc20fab8d"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/b_full10_20261126/result_q3_oof_6C02107.pdf",
+      "sha256": "1c62ed444d23f2006f272b12721635f6eb695b38b4832c61a48a1d5e212e8376"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/b_full10_20261126/result_q3_oof_6C02107.fig",
+      "sha256": "4a3f9cf2880aa9f04431e38f19e63b4f53a51a04cac352d8697aee78348b7ea5"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/b_full10_20261126/_qa/result_q3_oof_6C02107_grayscale.png",
+      "sha256": "b2d14cd49d7c9d09dbaac240dd097ea15f026c51db5a2a1ab486b5a506ebf9de"
+    }
+  ],
+  "caption": {
+    "text": "图A18：6C02107真实气体与累计氧、54维光谱、70维融合的整炉留出预测。",
+    "uncertainty_definition": "No uncertainty intervals unless explicitly stated; sensitivity sets are not CIs.",
+    "sample_size_and_replication_unit": "Ten complete labeled heats; sampling rows are not heat replications.",
+    "statistical_method": null
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Q1 input fields identical to preceding checked data",
+    "Gas units follow problem statement m3/s",
+    "Time alignment does not identify a unique pure transport delay"
+  ],
+  "reviews": {
+    "data_consistency": "PASS; numerical validation and report table replay saved under this run QA.",
+    "automated_precheck": "PASS for paired formats, density and SVG native text nodes.",
+    "final_size_visual": "PASS: independent final PDF pages and standalone SVG checks, native FIG text verification.",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "Present in final26-page technical report",
+    "records": [
+      {
+        "scope": "Final26-page report and changed axis headroom",
+        "path": "competition/logs/repro/b_full10_20261126/qa/P2_visual_v4.json",
+        "sha256": "181132e45acce3fff882a6bc8e0f0a9ae0e941aeac95e2b6c7a9c35a69d5a725"
+      },
+      {
+        "scope": "Actual SVG visibility, vector content, native FIG editability and outline limitation",
+        "path": "competition/logs/repro/b_full10_20261126/qa/svg_outline_applicability.json",
+        "sha256": "03a17f401a046a165376ecd28cfc792919e691c0e6980bed3686176295309aa6"
+      }
+    ]
+  },
+  "unresolved_issues": []
+}

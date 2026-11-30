@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-28T03:30:19.310659+00:00",
+  "entries": [
+    {
+      "doi": "10.1177/03019233241273473",
+      "file": "competition\\research\\b_v3_full_review_20261128_3h\\sources\\10.1177_03019233241273473_crossref.json",
+      "sha256": "70d297e02a3d65f16f93b6829313590d2d79c9fd97b5558bb50f6a4275d16a1d",
+      "publisher_deposited_abstract_available": true,
+      "reading_scope": "Publisher-deposited abstract and full bibliographic metadata read; publisher full text not obtained."
+    },
+    {
+      "doi": "10.1177/03019233251382772",
+      "file": "competition\\research\\b_v3_full_review_20261128_3h\\sources\\10.1177_03019233251382772_crossref.json",
+      "sha256": "599ec097c8eaca42ef11aae65f9a7ad049e9597d472a4f26c6542be71795551d",
+      "publisher_deposited_abstract_available": true,
+      "reading_scope": "Publisher-deposited abstract and bibliographic metadata read; full experimental split and causality details not verified."
+    },
+    {
+      "doi": "10.1038/s41598-023-41751-9",
+      "file": "competition\\research\\b_v3_full_review_20261128_3h\\sources\\10.1038_s41598-023-41751-9_crossref.json",
+      "sha256": "c9790d1fd57326161f0ded3e00015716d0e41a2f809357d320c01dc8f9f7e39a",
+      "publisher_deposited_abstract_available": true,
+      "reading_scope": "Primary PDF extracted text read on actual pages 1–14: acquisition, preprocessing, model description, results, discussion, conclusions and references. Equations/embedded graphics with imperfect extraction are not treated as independently mathematically verified. No current comparison uses its reported scores.",
+      "relevant_protocol_fact": "The collection section describes one furnace heat, and the validation section shuffles 978 records into row subsets. This differs from the current paper's whole-heat validation; its high R2 cannot be adopted as a comparable target score."
+    },
+    {
+      "doi": "10.3390/app16063059",
+      "file": "competition\\research\\b_v3_full_review_20261128_3h\\sources\\10.3390_app16063059_crossref.json",
+      "sha256": "df7681276de014158cc2922959398e60b919496a89302c99bbe5f29ba790b8ab",
+      "publisher_deposited_abstract_available": true,
+      "reading_scope": "Metadata/abstract plus cached publisher XML inspected for acquisition, target construction, selected methods, discussion and tables; full-text availability does not imply every result was independently verified."
+    }
+  ],
+  "limits": "No cross-study score ranking, shared-data identity, instrument identity, or accusation of leakage is inferred from titles/abstracts.",
+  "last_readback_utc": "2026-11-28T03:56:05.834081+00:00"
+}

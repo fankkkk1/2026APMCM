@@ -1,0 +1,260 @@
+{
+  "status": "PASS",
+  "seconds": 1.8090566000028048,
+  "synthetic_rank2_linear_factor_error": 5.329070518200751e-15,
+  "hidden_value_mutation_invariant": true,
+  "inner_prediction_mutation_invariant": true,
+  "real_cases": [
+    {
+      "axis": "time",
+      "size": 1,
+      "location": 68,
+      "selection": {
+        "selected_rank": 2,
+        "loss_by_rank": {
+          "2": 0.07374743369323417,
+          "4": 0.0738212888574051,
+          "8": 0.07390399158756607,
+          "16": 0.07414842393615398
+        },
+        "inner_losses_by_rank": {
+          "2": [
+            0.08401038912150909,
+            0.06348447826495925
+          ],
+          "4": [
+            0.0839049094914422,
+            0.06373766822336802
+          ],
+          "8": [
+            0.08387648868332741,
+            0.06393149449180473
+          ],
+          "16": [
+            0.08398550416853268,
+            0.06431134370377527
+          ]
+        },
+        "inner_indices": [
+          [
+            34
+          ],
+          [
+            102
+          ]
+        ]
+      },
+      "identity": {
+        "2": {
+          "max_projection_identity_error": 4.092726157978177e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "4": {
+          "max_projection_identity_error": 4.433786671143025e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "8": {
+          "max_projection_identity_error": 4.547473508864641e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "16": {
+          "max_projection_identity_error": 4.661160346586257e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        }
+      }
+    },
+    {
+      "axis": "wavelength",
+      "size": 9,
+      "location": 767,
+      "selection": {
+        "selected_rank": 4,
+        "loss_by_rank": {
+          "2": 0.05585469121558889,
+          "4": 0.03768333847998616,
+          "8": 0.038073573406858616,
+          "16": 0.03875511607346914
+        },
+        "inner_losses_by_rank": {
+          "2": [
+            0.0819657890941856,
+            0.029743593336992176
+          ],
+          "4": [
+            0.052849148955304154,
+            0.022517528004668164
+          ],
+          "8": [
+            0.053486144469626705,
+            0.022661002344090533
+          ],
+          "16": [
+            0.05434181137497604,
+            0.023168420771962236
+          ]
+        },
+        "inner_indices": [
+          [
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515
+          ],
+          [
+            1530,
+            1531,
+            1532,
+            1533,
+            1534,
+            1535,
+            1536,
+            1537,
+            1538
+          ]
+        ]
+      },
+      "identity": {
+        "2": {
+          "max_projection_identity_error": 8.185452315956354e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "4": {
+          "max_projection_identity_error": 8.185452315956354e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "8": {
+          "max_projection_identity_error": 1.000444171950221e-11,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "16": {
+          "max_projection_identity_error": 1.000444171950221e-11,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        }
+      }
+    },
+    {
+      "axis": "wavelength",
+      "size": 25,
+      "location": 900,
+      "selection": {
+        "selected_rank": 4,
+        "loss_by_rank": {
+          "2": 0.05806428263459397,
+          "4": 0.03958867858349365,
+          "8": 0.04000602050999117,
+          "16": 0.040582149350210095
+        },
+        "inner_losses_by_rank": {
+          "2": [
+            0.08485344923733948,
+            0.03127511603184847
+          ],
+          "4": [
+            0.05608202845997738,
+            0.023095328707009918
+          ],
+          "8": [
+            0.05677033408895047,
+            0.023241706931031874
+          ],
+          "16": [
+            0.05753220202063019,
+            0.023632096679789993
+          ]
+        },
+        "inner_indices": [
+          [
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523
+          ],
+          [
+            1522,
+            1523,
+            1524,
+            1525,
+            1526,
+            1527,
+            1528,
+            1529,
+            1530,
+            1531,
+            1532,
+            1533,
+            1534,
+            1535,
+            1536,
+            1537,
+            1538,
+            1539,
+            1540,
+            1541,
+            1542,
+            1543,
+            1544,
+            1545,
+            1546
+          ]
+        ]
+      },
+      "identity": {
+        "2": {
+          "max_projection_identity_error": 3.637978807091713e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "4": {
+          "max_projection_identity_error": 3.637978807091713e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "8": {
+          "max_projection_identity_error": 4.547473508864641e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        },
+        "16": {
+          "max_projection_identity_error": 5.4569682106375694e-12,
+          "below_zero_before_clip": 0,
+          "above_adc_before_clip": 0
+        }
+      }
+    }
+  ],
+  "source_sha256": "0e006a7fe5cc0bc64af37e23bd6649431c5796993b1c7a9094d66e4e99150bfa"
+}

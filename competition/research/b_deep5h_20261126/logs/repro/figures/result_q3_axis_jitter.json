@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "result_q3_axis_jitter",
+  "question_ids": [
+    "q3"
+  ],
+  "figure_kind": "result",
+  "research_question": "How do fixed models respond to a hypothetical held-heat wavelength-axis shift?",
+  "supported_claim": "This is test-axis sensitivity, not a calibrated wavelength correction",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "CO2",
+      "evidence_description": "CO2",
+      "source_ids": [
+        "input_1"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "CO",
+      "evidence_description": "CO",
+      "source_ids": [
+        "input_1"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "input_1",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+      "bytes": 16910,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "study",
+          "model",
+          "horizon_s",
+          "delta_nm",
+          "evaluation",
+          "gas",
+          "rmse",
+          "mae",
+          "r2",
+          "worst_rmse",
+          "volume_error",
+          "heats",
+          "n",
+          "rmse_nominal",
+          "volume_error_nominal",
+          "relative_rmse_change"
+        ],
+        "units": {
+          "study": "Categorical identifier; not a numerical covariate by itself",
+          "model": "Categorical identifier; not a numerical covariate by itself",
+          "horizon_s": "s",
+          "delta_nm": "nm",
+          "evaluation": "Categorical identifier; not a numerical covariate by itself",
+          "gas": "Categorical identifier; not a numerical covariate by itself",
+          "rmse": "m3/s, problem-defined gas units",
+          "mae": "m3/s, problem-defined gas units",
+          "r2": "Dimensionless under the saved formula/scaling",
+          "worst_rmse": "m3/s, problem-defined gas units",
+          "volume_error": "Dimensionless under the saved formula/scaling",
+          "heats": "Count",
+          "n": "Count",
+          "rmse_nominal": "m3/s, problem-defined gas units",
+          "volume_error_nominal": "Dimensionless under the saved formula/scaling",
+          "relative_rmse_change": "Dimensionless under the saved formula/scaling"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_data_preparation",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase2_figures.py",
+      "script_sha256": "6a86958efd24d02dc2d32b4c08d43a93cf55ad39a0f77f402dd008a64075a23f",
+      "inputs": [
+        "phase2_jitter.csv"
+      ],
+      "parameters": {
+        "summary": "phase2_summary_v3"
+      },
+      "random_seed": 2026112617,
+      "run_record": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+      "exclusions_and_counts": "Training delta=0,held delta=-1,-.5,0,.5,1nm; ten-heat macro RMSE / corresponding nominal RMSE"
+    },
+    {
+      "step_id": "MATLAB_plot",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+      "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+      "inputs": [
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv"
+      ],
+      "parameters": {
+        "width_mm": 160,
+        "height_mm": 90,
+        "dpi": 300
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No additional exclusion beyond the retained plotting code"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+    "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+    "inputs": [
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv",
+        "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+        "bytes": 16910
+      }
+    ],
+    "run_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_phase2_final_controls.log",
+      "sha256": "ee00ac449fbedb91da634f85987f7d603babcb564e63f762c5b838570300144e",
+      "bytes": 49
+    },
+    "target_width_mm": 160,
+    "target_height_mm": 90,
+    "font_names": [
+      "Arial"
+    ],
+    "planned_font_size_pt": 8,
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_axis_jitter.svg",
+      "sha256": "b1f22164c1543495894902d270a7516e06b19453555c64c857bdc4b52429a3b2",
+      "bytes": 26220
+    },
+    {
+      "format": "png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_axis_jitter.png",
+      "sha256": "86d8743ba0df5b6f5f7231f4710abba9bed07d69f7e5b3fe0d3c1e274d112490",
+      "bytes": 249118,
+      "pixels": [
+        1890,
+        1063
+      ],
+      "actual_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "target_width_mm": 160,
+      "target_height_mm": 90
+    },
+    {
+      "format": "pdf",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_axis_jitter.pdf",
+      "sha256": "b57e040a4a2fe363484aa4358bb6dac3a93271b72f008424df8c62ba0d280d43",
+      "bytes": 15551,
+      "width_mm": 160.1611111111111,
+      "height_mm": 90.3111111111111,
+      "actual_font_sizes_pt": [
+        7.5
+      ]
+    },
+    {
+      "format": "fig",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\result_q3_axis_jitter.fig",
+      "sha256": "948b366a391be8a5ad9aebff93ff3f76f08d8010a221f247432e9cef53d56731",
+      "bytes": 19044
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\_qa\\result_q3_axis_jitter_grayscale.png",
+      "sha256": "664d2ee736d3cf321c40d62fc732717cc6ea1484a5334763c9b72a857421daca",
+      "bytes": 106206
+    }
+  ],
+  "caption": {
+    "text": "图12：训练波长保持δ=0，外层目标炉的整套波长轴在特征构造前加−1/−0.5/0/0.5/1 nm；不按测试误差挑校正量。纵轴放大为相对各自名义模型的RMSE比，变化不是绝对误差或置信范围。",
+    "uncertainty_definition": "No inferential interval claimed; sensitivity/points retain their descriptive definitions",
+    "sample_size_and_replication_unit": "Ten outer heats, five hypothetical held-axis shifts per fixed model; training at nominal shift; not a calibration or confidence interval",
+    "statistical_method": "Defined by saved inputs and MATLAB source; no significance annotation"
+  },
+  "manuscript_claims": [
+    {
+      "path": "五小时深化研究报告.md",
+      "figure_number": 12,
+      "claim": "This is test-axis sensitivity, not a calibrated wavelength correction"
+    }
+  ],
+  "conditions_and_limitations": [
+    "This is test-axis sensitivity, not a calibrated wavelength correction",
+    "Research addendum only; a later competition manuscript must recheck its own embedding and captions."
+  ],
+  "reviews": {
+    "data_consistency": "PASS_COMPONENT",
+    "automated_precheck": "PASS_EXPORT_CHECKS; separate from scientific/visual acceptance",
+    "automated_precheck_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\export_warning_resolution.json",
+      "sha256": "44d7b760db8d53293b64557d9dc0a609ef53e014c9cc0fea1987a6e5289ee2bf",
+      "bytes": 10705
+    },
+    "final_size_visual": "PASS_COMPONENT",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "PASS_RESEARCH_REPORT",
+    "caption_claim_alignment": "PASS_RESEARCH_REPORT",
+    "records": [
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_figures_standalone.json",
+          "sha256": "748e2e46f4d22816d34f87762e2fef7055ee524875a44a6dd554be96ed3d480d",
+          "bytes": 14791
+        },
+        "review": {
+          "figure_id": "result_q3_axis_jitter",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 90.3111111111111,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Trainingdelta0and hypothetical test-axis shifts; relative nominal macroRMSE; axis spans disclose percentage-size effects, not physical calibration.",
+          "manuscript_embedding": "NOT_REVIEWED",
+          "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+        }
+      },
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+          "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2",
+          "bytes": 19200
+        },
+        "review": {
+          "figure_id": "result_q3_axis_jitter",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 90.3111111111111,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Trainingdelta0and hypothetical test-axis shifts; relative nominal macroRMSE; axis spans disclose percentage-size effects, not physical calibration.",
+          "manuscript_embedding": "PASS_RESEARCH_REPORT",
+          "final_caption_claim_alignment": "PASS_RESEARCH_REPORT",
+          "research_report_page": 13,
+          "actual_embedded_width_mm": 160.00038664076064,
+          "embedding_review": "Actual exported PNG pixels equal PDF image; viewed final-size rendered page, readable and unclipped; caption agrees with statistical scope."
+        }
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation_contract": {
+    "path": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+    "sha256": "493b4f106ac2707d3d1c928251e1f4652f3ad9e94bec5b7b979e11450eada313",
+    "bytes": 10645
+  },
+  "upstream_original_sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_by_heat.csv",
+      "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_by_heat.csv",
+      "sha256": "fed67a7f0b4c220bceb7ed1b8644876ae3c97b75f6185d1ba1ff98501d4c9133",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_lowrank.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_representations.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_profiles.csv",
+      "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_alignment_paired.csv",
+      "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\metrics.csv",
+      "sha256": "48dd578934f570491cfb56e4e92a3a737fa7e9af71ee1f856d2c5219646b900c",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_curvature.csv"
+    }
+  ],
+  "scope_exclusions": [
+    "Future submission-manuscript embedding is outside the research addendum acceptance"
+  ]
+}

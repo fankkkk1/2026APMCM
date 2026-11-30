@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/revision_evidence_review",
+  "scope": "Lossless compact appendix and final desktop-delivery candidates; no model rerun.",
+  "artifacts": [
+    {
+      "name": "Bapmcm26308942.docx",
+      "bytes": 9590748,
+      "sha256": "31d930f79fd6a7cd6f29592e18405134e561a7f644c7d9670dcdc32f7118a79f"
+    },
+    {
+      "name": "Bapmcm26308942.pdf",
+      "bytes": 15473500,
+      "sha256": "b828f0af370364072132a24d335d89da0adfe410795c336b39b4888106f1deb0"
+    },
+    {
+      "name": "Bapmcm26308942fj.zip",
+      "bytes": 68377539,
+      "sha256": "f49e0d2b05074bdc3e43c552bb02c87527304d66fd957ed03005ce966882541d"
+    }
+  ],
+  "source_reconstruction": {
+    "unique_full_files": 73,
+    "printed_lines": 9213,
+    "logical_paths": 74,
+    "logical_lines": 9400,
+    "alias": "B.2.63 -> B.2.67, exact187 lines",
+    "actual_pdf_strict_full_text_match": true
+  },
+  "checks": [
+    "Original pre-B2 prose and scientific table cells unchanged",
+    "48 mathematical objects and22 figure media preserved",
+    "175 continuous page headers;25 non-appendix pages; A26/B1 34/B2 35",
+    "102 valid bookmarks and28 contents links",
+    "424906 nonblank Consolas glyphs within page; font8.04pt and minimum9.596pt baseline",
+    "17 exact MATLAB Forms/font files and five pixel-exact PNGs; final xrefs correct",
+    "First34 pages outside figure boxes exactly match native Word pixels at144dpi",
+    "175 page-render hashes match frozen PDF",
+    "ZIP CRC and217 member hashes valid;74 original source file bytes retained",
+    "Support changes only companion PDF hash and built-in manifest"
+  ],
+  "actual_final_pages_visually_reviewed": [
+    34,
+    35,
+    36,
+    96,
+    120,
+    159,
+    165,
+    175
+  ],
+  "render_manifest_sha256": "9cb2fe716c298822be42baf42a686f98a551e431a8e787894c6b2f6e35e23380",
+  "unresolved_issues": []
+}

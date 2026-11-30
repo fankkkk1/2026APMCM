@@ -1,0 +1,52 @@
+ exportgraphics - 导出图窗或图
+
+    语法
+      exportgraphics(obj,filename)
+      exportgraphics(obj,filename,Name,Value)
+
+    输入参数
+      obj - 图形对象
+        坐标区 | 图窗 | 独立可视化 | 分块图布局 | ...
+      filename - 文件名
+        字符向量 | 字符串标量
+
+    名称-值参数
+      ContentType - 内容的类型
+        "auto" (默认值) | "vector" | "image"
+      Resolution - 分辨率 (DPI)
+        150 (默认值) | 整数
+      BackgroundColor - 背景色
+        "current" (默认值) | "none" | RGB 三元组 | "r" | "g" | "b" | ...
+      Append - 将内容追加到现有文件
+        false (默认值) | true
+      Colorspace - 颜色空间
+        "rgb" (默认值) | "gray" | "cmyk"
+      Width - 保存的图形的宽度
+        "auto" (默认值) | 正数
+      Height - 保存的图形的高度
+        "auto" (默认值) | 正数
+      Padding - 保存的图形周围的填充
+        "tight" (默认值) | "figure" | 正数
+      Units - 宽度、高度和填充的单位
+        "auto" (默认值) | "pixels" | "inches" | "centimeters" | "points"
+      PreserveAspectRatio - 保留原始纵横比
+        "auto" (默认值) | "on" | "off"
+
+    示例
+      openExample('graphics/ExportgraphicsAxesAsImageExample')
+      openExample('graphics/ExportgraphicsResolutionExample')
+      web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/exportgraphics.html#mw_908f4c6c-20be-45b4-95ff-625e338eaefa')
+      openExample('graphics/ExportgraphicsFigureExample')
+      openExample('graphics/ExportgraphicsPDFVectorExample')
+      openExample('graphics/ExportgraphicsMultipagePDFExample')
+      openExample('graphics/ExportgraphicsAnimatedGifExample')
+      openExample('graphics/ExportgraphicsTiledlayoutExample')
+      openExample('graphics/ExportgraphicsHeatmapExample')
+      web('E:\Program Files\MATLAB\R2026b\help/matlab/ref/exportgraphics.html#mw_97582b88-df53-4499-96ea-10cf93338e79')
+
+    另请参阅 copygraphics, exportapp
+
+    已在 R2020a 中的 MATLAB 中引入
+    exportgraphics 的文档
+       doc exportgraphics
+

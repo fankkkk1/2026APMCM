@@ -1,0 +1,138 @@
+{
+  "query": "A fast and elitist multiobjective genetic algorithm NSGA-II",
+  "cross_validated": [
+    {
+      "title": "A fast and elitist multiobjective genetic algorithm: NSGA-II",
+      "authors": [
+        "Kalyanmoy Deb",
+        "Amrit Pratap",
+        "S. Agarwal",
+        "T. Meyarivan"
+      ],
+      "year": 2002,
+      "citations": 55815,
+      "doi": "10.1109/4235.996017",
+      "abstract": "Multi-objective evolutionary algorithms (MOEAs) that use non-dominated sorting and sharing have been criticized mainly for: (1) their O(MN/sup 3/) computational complexity (where M is the number of objectives and N is the population size); (2) their non-elitism approach; and (3) the need to specify a sharing parameter. In this paper, we suggest a non-dominated sorting-based MOEA, called NSGA-II (Non-dominated Sorting Genetic Algorithm II), which alleviates all of the above three difficulties. Specifically, a fast non-dominated sorting approach with O(MN/sup 2/) computational complexity is presented. Also, a selection operator is presented that creates a mating pool by combining the parent and offspring populations and selecting the best N solutions (with respect to fitness and spread). Simulation results on difficult test problems show that NSGA-II is able, for most problems, to find a much better spread of solutions and better convergence near the true Pareto-optimal front compared to the Pareto-archived evolution strategy and the strength-Pareto evolutionary algorithm - two other elitist MOEAs that pay special attention to creating a diverse Pareto-optimal front. Moreover, we modify the definition of dominance in order to solve constrained multi-objective problems efficiently. Simulation results of the constrained NSGA-II on a number of test problems, including a five-objective, seven-constraint nonlinear problem, are compared with another constrained multi-objective optimizer, and the much better performance of NSGA-II is observed.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "IEEE Transactions on Evolutionary Computation",
+      "volume": "6",
+      "issue": "2",
+      "pages": "182-197",
+      "url": "https://doi.org/10.1109/4235.996017"
+    }
+  ],
+  "openalex_only": [
+    {
+      "title": "Multiobjective Optimal Design of Heat Exchanger Networks Using New Adaptations of the Elitist Nondominated Sorting Genetic Algorithm, NSGA-II",
+      "authors": [
+        "Aaditya Agarwal",
+        "Santosh K. Gupta"
+      ],
+      "year": 2007,
+      "citations": 34,
+      "doi": "10.1021/ie070805g",
+      "abstract": "A new approach for generating optimal heat exchanger networks (HENs) is described that does not use any heuristics. This approach involves generating the number of intermediate temperatures in each of the hot and cold streams and their values, randomly, using the binary coded NSGA-II-sJG. The substreams so generated are then matched randomly. This procedure results in a variable number of decision variables in each solution (chromosome). Dummy decision variables are introduced so as to make the length of each chromosome the same. A new crossover strategy, crossA, as well as a few other adaptations, are described that enable faster convergence to the optimal solution(s). Three single-objective problems involving the minimization of the annualized cost are solved and the results compared with those reported in the literature. Thereafter, a few problems with two- and three-objective functions are solved. In these, the objective functions are selected from among the annualized cost, the amount of (hot + cold) utilities required (these are important due the environmental issues associated with them), the energy recovery, and the total number of units. To the best of our knowledge, such multiobjective optimization of HENs has not been reported in the open literature yet. A decision maker can choose any of the solutions from among the set of several nondominated (equally good) Pareto-optimal solutions generated. These are more meaningful than those obtained using single objective functions. Though the algorithm developed is specific to HENs, it can easily be applied to other similar optimization problems.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Industrial & Engineering Chemistry Research",
+      "volume": "47",
+      "issue": "10",
+      "pages": "3489-3501",
+      "url": "https://doi.org/10.1021/ie070805g"
+    },
+    {
+      "title": "Comparison of NSGA-II and SPEA2 on the Multiobjective Environmental/Economic Dispatch Problem",
+      "authors": [
+        "Robert T. F. Ah King",
+        "Kalyanmoy Deb",
+        "H.C.S. Rughooputh"
+      ],
+      "year": 2010,
+      "citations": 41,
+      "doi": null,
+      "abstract": "Two of the state of the art multiobjective evolutionary algorithms have been used to solve the environmental/economic dispatch problem. The Fast and Elitist Nondominated Sorting Genetic Algorithm (NSGA-II) and the Strength Pareto Evolutionary Algorithm 2 (SPEA2) have been compared for the IEEE 30-bus system using normalized values of the objectives by generational distance as convergence metric, spread as diversity metric and actual computational times. A further investigation was carried using tools for statistical comparison of multiobjective optimizers. Results are presented for two cases: lossless system and system with transmission losses.   Keywords:  Power Systems, Environmental/Economic Dispatch, Nondominated Sorting Genetic Algorithm, Strength Pareto Evolutionary Algorithm.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "University of Mauritius Research Journal",
+      "volume": "16",
+      "issue": "1",
+      "pages": "485-511",
+      "url": "https://www.ajol.info/index.php/umrj/article/view/131124"
+    },
+    {
+      "title": "Pareto Optimization of Power System Reconstruction Using NSGA-II Algorithm",
+      "authors": [
+        "Hongtao Wang",
+        "Chengming He",
+        "Yutian Liu"
+      ],
+      "year": 2010,
+      "citations": 16,
+      "doi": "10.1109/appeec.2010.5448326",
+      "abstract": "After blackout, power system reconstruction is a multiobjective optimization problem, especially for parallel restoration through power system partitioning. It includes optimal system partitioning strategy, units optimal starting-up sequence, time requirements for system reconstruction. A constrained multiobjective optimization model is proposed for power system reconstruction. Fast and elitist non-dominated sorting genetic algorithm (NSGA-II) is applied in order to avoid artificially balanced solutions. Priority-based genetic encoding and decoding are designed for NSGA-II. With non-dominated sorting and crowding distance calculation the means of dummy fitness are used to find Pareto optimal solutions. An elitist checking strategy is adopted to check Pareto optimal solutions. Simulation results on IEEE 30-bus system show that the proposed algorithms are able to find better spread of solutions, better convergence near the Pareto-optimal front and lower computational complexity compared to other power system reconstruction methods based on genetic algorithms. The effectiveness of the proposed algorithms is further validated by the numerical results on the power system of Shandong province, China.",
+      "sources": [
+        "openalex"
+      ],
+      "cross_validated": false,
+      "venue": "Asia-Pacific Power and Energy Engineering Conference (APPEEC)",
+      "volume": "31",
+      "issue": null,
+      "pages": "1-5",
+      "url": "https://doi.org/10.1109/appeec.2010.5448326"
+    }
+  ],
+  "anysearch_only": [
+    {
+      "title": "A Fast and Elitist Multiobjective Genetic Algorithm: NSGA-II",
+      "authors": [],
+      "year": null,
+      "citations": 0,
+      "doi": "10.5281/zenodo.6487416",
+      "abstract": null,
+      "sources": [
+        "anysearch"
+      ],
+      "cross_validated": false,
+      "venue": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.5281/zenodo.6487416"
+    }
+  ],
+  "stats": {
+    "openalex_total": 15,
+    "anysearch_total": 10,
+    "cross_validated": 1,
+    "openalex_unique": 13,
+    "anysearch_unique": 7,
+    "filtered_irrelevant": 3,
+    "collapsed_duplicates": 0
+  },
+  "engine_health": {
+    "openalex": {
+      "api_key_configured": true,
+      "credential_source": "windows_dpapi",
+      "attempts": 1,
+      "http_status": 200,
+      "status": "PASS",
+      "parsed_records": 15
+    },
+    "anysearch": {
+      "status": "PASS",
+      "route": "academic.paper",
+      "parsed_records": 10,
+      "note": "Candidate metadata only. Verify authors/year/venue on DOI or publisher pages before citation."
+    }
+  },
+  "dual_engine_available": true,
+  "checked_at": "2026-11-17T22:06:12.713262+08:00"
+}

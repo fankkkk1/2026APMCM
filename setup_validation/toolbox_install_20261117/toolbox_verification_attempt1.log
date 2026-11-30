@@ -1,0 +1,11 @@
+{"timestamp":"2026-11-17T22:42:52+08:00","version":"26.2.0.3386108 (R2026b)","release":"2026b","matlabroot":"E:\\Program Files\\MATLAB\\R2026b","products":[{"Name":"MATLAB","Version":"26.2","Release":"(R2026b)","Date":"22-May-2026"},{"Name":"MATLAB Copilot","Version":"26.2","Release":"(R2026b)","Date":"22-May-2026"}],"tests":[{"product":"Optimization Toolbox","feature":"Optimization_Toolbox","license_test":true,"function_path":"","passed":false,"details":{},"error_identifier":"ToolboxVerification:ProductMissing","error_message":"Product missing from ver."},{"product":"Statistics and Machine Learning Toolbox","feature":"Statistics_Toolbox","license_test":true,"function_path":"","passed":false,"details":{},"error_identifier":"ToolboxVerification:ProductMissing","error_message":"Product missing from ver."},{"product":"Global Optimization Toolbox","feature":"GADS_Toolbox","license_test":true,"function_path":"","passed":false,"details":{},"error_identifier":"ToolboxVerification:ProductMissing","error_message":"Product missing from ver."},{"product":"Symbolic Math Toolbox","feature":"Symbolic_Toolbox","license_test":true,"function_path":"","passed":false,"details":{},"error_identifier":"ToolboxVerification:ProductMissing","error_message":"Product missing from ver."}],"all_passed":false}
+{错误使用 assert
+One or more toolbox checks failed. See the JSON report.
+
+出错 verify_matlab_toolboxes (第 96 行)
+assert(report.all_passed, 'ToolboxVerification:Failed', ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 100 行)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

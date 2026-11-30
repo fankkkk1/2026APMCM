@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-28T02:00:50.623014+00:00",
+  "sources_unchanged": true,
+  "raw_rows": 13589,
+  "data_heats": 10,
+  "q3": {
+    "prediction_metric_groups": 100,
+    "max_error": 1.7763568394002505e-15
+  },
+  "oxygen": {
+    "saved_oxygen_curves": 10,
+    "max_projected_gradient": 0.0002810730631714019
+  },
+  "gas": {
+    "gas_curves": 20,
+    "max_integral_difference_m3": 4.729372449219227e-11
+  },
+  "status": "PASS_WITH_STATED_SCOPE"
+}

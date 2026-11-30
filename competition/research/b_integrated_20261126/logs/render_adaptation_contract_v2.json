@@ -1,0 +1,41 @@
+{
+  "original": "competition\\src\\b\\full10\\render_report.py",
+  "original_sha256": "979b3915894eabecee201e16d79a7d2eb54b2ada63390d383b55a418a17a8d8b",
+  "driver": "competition\\research\\b_integrated_20261126\\logs\\render_driver_contract_v2.py",
+  "driver_sha256": "25910e96b744c92fea031ebd54facc874a2e900f76d69bdbd82e05d55d7c767a",
+  "replacements": [
+    {
+      "old": "from refinement_common import ROOT,LOG,save,digest",
+      "new": "from common import ROOT as PARENT_ROOT,STAGE,save,digest\nROOT=STAGE\nLOG=STAGE/'logs'",
+      "count": 1
+    },
+    {
+      "old": "PANDOC=ROOT/",
+      "new": "PANDOC=PARENT_ROOT/",
+      "count": 1
+    },
+    {
+      "old": "OUT=ROOT/'competition/results/b_full10_20261126'",
+      "new": "OUT=STAGE/'results/reports'",
+      "count": 1
+    },
+    {
+      "old": "[('题目分析报告.md','B_full10_detailed_solution'),('术语表格.md','B_full10_notation')]",
+      "new": "[('题目分析报告.md', 'B_integrated_solution')]",
+      "count": 1
+    },
+    {
+      "old": "if name=='题目分析报告.md':",
+      "new": "if True:",
+      "count": 1
+    },
+    {
+      "old": "'fontsize=10pt'",
+      "new": "'fontsize=11pt'",
+      "count": 1
+    }
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\logs\\render_driver_contract_v2.py\", line 45, in <module>\n    p=argparse.ArgumentParser();p.add_argument('--version',default='v1');a=p.parse_args();render(a.version)\n                                                                                          ^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\logs\\render_driver_contract_v2.py\", line 42, in render\n    if r.returncode!=0 or 'Missing character' in r.stderr:raise RuntimeError(rec)\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: {'source': '题目分析报告.md', 'source_sha256': '6b5475d5f8e8db7264adc053633f9e6b504bb9a1c957670fdc511eb382c1ac14', 'derived': 'logs/B_integrated_solution_contract_v2.md', 'derived_sha256': '233387adb223e3725c0b8e74640db3cca22ba878a4079af269abe8430b9b57ab', 'command': ['C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\.venv\\\\Lib\\\\site-packages\\\\pypandoc\\\\files\\\\pandoc.exe', 'C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\competition\\\\research\\\\b_integrated_20261126\\\\logs\\\\B_integrated_solution_contract_v2.md', '--standalone', '--pdf-engine=E:\\\\texlive\\\\2023\\\\bin\\\\windows\\\\xelatex.exe', '-H', 'C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\competition\\\\research\\\\b_integrated_20261126\\\\logs\\\\typeset_header.tex', '-V', 'mainfont=Calibri', '-V', 'CJKmainfont=Microsoft YaHei', '-V', 'geometry:margin=15mm', '-V', 'papersize=a4', '-V', 'fontsize=11pt', '-o', 'C:\\\\Users\\\\DELL\\\\Documents\\\\ChatGPT\\\\2026APMCM\\\\competition\\\\research\\\\b_integrated_20261126\\\\results\\\\reports\\\\B_integrated_solution_contract_v2.pdf'], 'returncode': 43, 'stdout': '', 'stderr': 'Error producing PDF.\\n! Missing $ inserted.\\n<inserted text> \\n                $\\nl.140 \\\\min\\n\\n', 'figures': 0, 'short_tables': 1}\n"
+}

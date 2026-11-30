@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_targeted_P1_receipt",
+  "gate": "P1",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T07:58:56.468899+00:00",
+  "scope": "Twelve versioned full10adaptation modules, new gas audit/repair helper and oxygen-replay input contract, eight author smoke logs and independent minimal checks. This authorizes predeclared full10runs; no completeoutput/performance/P2 acceptance.",
+  "input_snapshots": [
+    {
+      "path": "competition/logs/repro/b_full10_20261126/code_adaptation.json",
+      "sha256": "609603687207eb53c8608ad5994d1b7ff7237f9dc76bb8230d094f952f50b1b4"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/prototype_config.json",
+      "sha256": "7df63b332e62604dd64c97383b9b41b156accd8c7a368989cd918c5baaebeeff"
+    },
+    {
+      "path": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/M1_delta.json",
+      "sha256": "0aae3b3297fcb917e1a37e6b3c5bf075ffac818c2ca629267241e2b8104627d7"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P1_independent_checks.json",
+      "sha256": "d992c92b9666c6c8c6571454066380240ca0ee354f220c7e521a20a53e04e852"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/gas_quality_audit.json",
+      "sha256": "0ff484a00d5445af026ece6a9ccdebd9b0f1abe6344bbce460b6eefa68171810"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/gas_quality_sensitivity.csv",
+      "sha256": "377d502f941d712ad1815b1c7d2a258e5b09eb136ab9723edc8001b3ac4fba65"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/gas_candidate_blocks.csv",
+      "sha256": "4b107456f960348bbd7da713afbd49391824ae38bdc10a7c1c6e34fe710da92c"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/gas_repair_audit.csv",
+      "sha256": "34bf4aa8c17d2a66d855737ebb938c2464599063178e1a7f247013db36267856"
+    },
+    {
+      "path": "competition/src/b/full10/feasibility.py",
+      "sha256": "ffb7e816d08222a227d6639ab894bc8b3b5a9b4d5e2eb7b8487587017912c541"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_prediction.py",
+      "sha256": "1aca5244f1f062e249914a754e9b86f10ce17f1fb23342f1269409d64c3a3a8d"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_fusion.py",
+      "sha256": "54444579b6e0bd29b9b70395e37af97509f117a43f7f409eaba55a4923d007b0"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_gas.py",
+      "sha256": "234310c6e869ee2b1a1ef8003c68cd7a8638a7d58ddeb1a2681deabd02b8f8f3"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_counter.py",
+      "sha256": "1fac46115dc957e472069e5c5b4e70b57125e05d3f994ee115a0b2bcc4d7ac7c"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_dynamics.py",
+      "sha256": "b6b4bad60935ead39e5c34f1646b8c89a99fb8ae91ab711cb35ea8e434ebd9c7"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_clock.py",
+      "sha256": "2ebecf9db45950a68433699ec0468c885928fd0944c6e124e885df0e0c05249e"
+    },
+    {
+      "path": "competition/src/b/full10/transport_clock_study.py",
+      "sha256": "cf656f260f230ce96f1d4406b1aa70bb7efb641b9ae0c16c8f19b260c4591109"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_spectra.py",
+      "sha256": "aa674c607a1a4d79af7b75993fade5f41d16b72a9adffc8a8c3f6fa09ba95311"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_saturation_budget.py",
+      "sha256": "d035e2e3a725b60e55e186d18cf260b6948f087ab4260a32917593bf44849ad7"
+    },
+    {
+      "path": "competition/src/b/full10/gas_quality.py",
+      "sha256": "48c2acca7f3732044ebe007335eedf359d150b40f1400d27f9c3497925a963d0"
+    },
+    {
+      "path": "competition/src/b/full10/audit_gas_quality.py",
+      "sha256": "515017b30136b3e4f15277c4effe1fca9c9fc5c753569a2033b59ad452a9e7cf"
+    },
+    {
+      "path": "competition/src/b/full10/oxygen_replay.py",
+      "sha256": "52954e8dfff4851256dd2be3f910cf3c6958ad377d0707f07666a036dbc1dd31"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_oxygen_replay.log",
+      "sha256": "486cc4bc070f541bc23542296cb30a33cf823eb24dd7f2f2f94cb420de05c420"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_clock.log",
+      "sha256": "18145b8906145e1b5162c4fedc7c12f0240e9aa59df296f0f3dc21c36954641d"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_counter.log",
+      "sha256": "9c33a1cb58f0dff1f5eefcccc05fb63f2a54b37502f7cd33bdb65067b4df4657"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_dynamics.log",
+      "sha256": "c72411d94cd4a89c2e8a59b3a81161c61e308b3694dfd72a39fa0d6974dc654d"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_featurebank.log",
+      "sha256": "8ba4904f168ff7c64b0011877ae892fd6ad5987e476fabb30841ed45a210115a"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_fusion.log",
+      "sha256": "5defb5c24652799cf9a6690eb9ccdd0a5dc4f0c83a1247f16b5df01c1c709658"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_gas.log",
+      "sha256": "369128582c670bf4aef6dbec57adf4266b85a4dab80f1953cebe2916f998109c"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/P1_refinement_prediction.log",
+      "sha256": "b4f1d0fa7ae81a54c047130afba42358333165f51902e296b17807c395231458"
+    }
+  ],
+  "checks": {
+    "static_adaptation": "All12adaptations independently reconstructed by applying recorded replacements to originalsha-verified text; exact equality and AST parse; generatorhash matches.",
+    "import_paths": "All12modules imported from full10; ROOT/newinputdirectory/newLOG resolve correctly; configblind_heat=None.",
+    "author_minimal_commands": "Author reports all8exit0; independent reviewer read8PASSlogs without traceback: gas/counter/dynamics/oxygen_replay/prediction/featurebank/clock/fusion.",
+    "input_feature_and_grouping": {
+      "status": "PASS",
+      "checked_at_utc": "2026-11-26T07:58:01.956804+00:00",
+      "module_imports_local": 12,
+      "fold_support_checks": 60,
+      "identical_common_targets": 12389,
+      "rawtarget_mapping": true,
+      "newheat_future_prefix_checks": {
+        "optical93": 93,
+        "fusion93_process16": 109,
+        "fusion93_process2": 95,
+        "process2": 2
+      },
+      "gas_audit_rows_recomputed": 180,
+      "primary_candidate_points": 4,
+      "primary_repaired_points": 0,
+      "heldgap_cleaning_noninterference_checks": 80,
+      "max_repairs_in_kept_gap_inputs": 0,
+      "actual_cleaned_newheat_three_model_fit_noninterference": true,
+      "synthetic_boundary_fixtures": "1/2/5point returningimpulses repaired; endpoint/6point/persistentstep/over3sbracket retained",
+      "scope": "Implementation checks only; no claim to actual measurement-error truth,10heat accuracy or physicaldelay."
+    },
+    "oxygen_replay": "New6B03205replay uses unchanged selectedspacing5/penalty.1; logreports maxCdifference4.547473508864641e-13m3/maxqdifference8.881784197001252e-16m3/s. This is numerical agreement, not bytezero.",
+    "gas_main_audit": "Independently recomputed180parameter-sensitivity countrows. Main6/.05 has2candidateblocks/4points and0repairs; rawgas is preserved and candidateblock locations/reasons persisted.",
+    "gas_holdouts": "80heat/gas/gappartitions are cleaned only after withholding. Changes in hiddenrawgas have0effect on retainedcleaninputs. One newheat actual linear/PCHIP/GCV fittedhiddenpredictions independently compared under changedhiddentruth and identical.",
+    "gas_boundaries": "Independent synthetic1/2/5pointreturningpulses repaired; endpointpulses/6pointpulse/persistentstep/>3sgapbracket preserved. These are implementation fixtures, not realityaccuracy."
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": [
+      {
+        "id": "P1F10-P2-01",
+        "location": "full10/refinement_prediction.py run scope and transport_clock_study.py design text",
+        "finding": "Some inherited descriptive metadata still says nine heats, while actual loops/config include ten.",
+        "followup": "Update metadata wording in versioned adaptation before using outputs in the detailedreport; refresh affected source/run hashes and retain oldlogs if changed."
+      },
+      {
+        "id": "P1F10-P2-02",
+        "location": "full10metricaggregation and finaloutputs",
+        "finding": "Existing source aggregation emits equalheat macro scores; genuinely pooled-row metrics promised in the contract are not yet a completed output.",
+        "followup": "Compute pooledMAE/RMSE/R2 directly from savedOOF, separately for eachstudy/model/budget/H/evaluation and with explicit volumeaggregation. Verify they differ in definition from macro and bind their sourcehash in P2."
+      }
+    ]
+  },
+  "scale_up_conditions": [
+    "Run all changed gas-dependent analyses with the current tenlabelindex; never combine oldnineheat macro values with currenttenheat figures.",
+    "Preserve selectedQ1/oxygen inheritance ledger and inputfieldhashes; completeall10oxygenreplay remains pending.",
+    "Capture actual warnings/convergence/counts in all fullrunlogs; anynewfailure is reviewed rather than relabeledPASS.",
+    "Q3inputfeatures remain rawprefixcausal and targetsrawgas; no offlinegas/Q1cleanedfeatures.",
+    "Fulloutputs/tenheatOOF/evidencecoverage/MATLABfigures/detailedreport require P2 before delivery."
+  ]
+}

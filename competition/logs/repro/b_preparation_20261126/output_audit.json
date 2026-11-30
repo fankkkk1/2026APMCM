@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "run": "filtering_development_v1",
+      "oof_rows": 143160,
+      "per_heat_gas_metrics_recomputed": 216,
+      "oof_sha256": "aadcfc3f82d587e679972a56f923c4fbac3dfe9caf6f0fb723684c67a13d515a",
+      "status": "PASS"
+    },
+    {
+      "run": "nested_filter_selection_v1",
+      "oof_rows": 23860,
+      "per_heat_gas_metrics_recomputed": 36,
+      "oof_sha256": "892f5ba2f18149e6c03bd3fa9e615964db3a9e0627b2ce1cf0e2d67c5f376f2b",
+      "status": "PASS"
+    },
+    {
+      "run": "clock_development_v1",
+      "oof_rows": 21526,
+      "per_heat_gas_metrics_recomputed": 36,
+      "oof_sha256": "ec85c18b4ad42126e44a7788da05d4c8a8cedbe6e0aea89f5349be45695fb1f5",
+      "status": "PASS"
+    }
+  ],
+  "train_only_filter_selections_checked": 18,
+  "input_npz_hashes_checked": 10,
+  "blind_labels_scored": false,
+  "metric_tolerance": "absolute 1e-10; relative 1e-12 for CSV round trips",
+  "scope": "Independent raw-array/CSV score and clock recheck, not independent refit or physical validation",
+  "code_sha256": "980c0983afef33cdcd1fa4eec5f1da4618bda92e7a25836a4d99d69a83672934"
+}

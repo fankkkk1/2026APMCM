@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER_flow_overall_model",
+  "question_ids": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "figure_kind": "method schematic",
+  "research_question": "Which data and validation paths connect the three questions?",
+  "supported_claim": "Descriptive paper display; interpretation and limits in caption",
+  "panels": [
+    {
+      "panel_id": "whole",
+      "evidence_role": "data and validation architecture",
+      "evidence_description": "Offline and online branches remain separated",
+      "source_ids": [
+        "s1"
+      ],
+      "transformation_ids": [
+        "paper_display"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/paper/first_draft_20261126/evidence_outline.md",
+      "sha256": "e6682736b7912963763d2ee6ce351be9c068cf06fb1f532761f43876d2199066",
+      "source_reference": "Original study data or frozen experimental outputs",
+      "variables_and_units": {
+        "time": "s",
+        "wavelength": "nm",
+        "flow": "m3/s",
+        "volume": "m3",
+        "intensity": "recorded instrument scale"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "paper_display",
+      "script": "competition/src/b/paper_figure_data.py",
+      "script_sha256": "1a62df589f20555d07abaaa9853ce7704a3a39259e2825f100beffd2bb54309e",
+      "parameters": {
+        "Q1_display_strides": [
+          5,
+          8
+        ],
+        "Q2_all_original_times": true,
+        "blind_candidates": "three full-training row-weighted H0"
+      },
+      "run_record": "competition/paper/first_draft_20261126/figure_data_run.json"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": null,
+    "script": "competition/src/b/plot_first_paper.m",
+    "script_sha256": "1862403ada1eaa3a643ddd1e846e1e50efda897952874c2a863f2ba93d73e007",
+    "inputs": [
+      "competition/paper/first_draft_20261126/evidence_outline.md"
+    ],
+    "run_record": "competition/paper/first_draft_20261126/matlab_figures_v3.log",
+    "target_width_mm": 160,
+    "target_height_mm": 92,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 7
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/first_draft_20261126/flow_overall_model.png",
+      "sha256": "416ab69e3459b69e2923c00e0b903c2617ecc9725e8c4d2ae9e797a346baffdd",
+      "pixels": [
+        1890,
+        1087
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/first_draft_20261126/flow_overall_model.svg",
+      "sha256": "e90f31e1d327a30200d087a170d27be3f82bfb8a3b26e50ca397913c73daa9a9"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/first_draft_20261126/flow_overall_model.pdf",
+      "sha256": "fcd8521ff37b8f4c32f179a9ce210fdc15d43bb902b06ffedd8770b17f6d6fe9"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/first_draft_20261126/flow_overall_model.fig",
+      "sha256": "1028f62557be6550e12806eddff1d0425e2ac1cf77a8580a0dedfcc06d069e33"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/first_draft_20261126/_qa/flow_overall_model_grayscale.png",
+      "sha256": "85b2105b30247e69d9082e272727cd6de21b316eb30e0ecdb60c49e1b819e1d6"
+    }
+  ],
+  "caption": {
+    "text": "Overall analysis framework. Offline reconstruction and causal prediction are distinct branches. All validation groups correspond to complete heats. The unlabeled heat contributes spectra and oxygen, but no gas-accuracy score.",
+    "uncertainty_definition": "None; no calibrated intervals",
+    "sample_size_and_replication_unit": "Ten heat-specific surfaces, nine labeled heats or one blind heat as applicable",
+    "statistical_method": null
+  },
+  "manuscript_claims": [
+    {
+      "figure_number": 1,
+      "manuscript": "manuscript_v1.docx",
+      "embedded_width_cm": 16
+    }
+  ],
+  "conditions_and_limitations": [
+    "Q1 clean-signal and cap peak truth unavailable",
+    "Q2 time axis is the receiving sensor clock",
+    "Blind model spread is not a prediction interval"
+  ],
+  "reviews": {
+    "data_consistency": "PASS for saved data selection; Q1 cleaning independently checked in qa/P1_figure_data.json",
+    "automated_precheck": "PASS at MATLAB export; dense-surface vector-output performance warning recorded separately",
+    "final_size_visual": "PENDING",
+    "schematic_semantics": "not_checked",
+    "manuscript_embedding": "PENDING",
+    "records": []
+  },
+  "unresolved_issues": [
+    "Final embedded-page visual acceptance pending"
+  ]
+}

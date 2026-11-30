@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_EDA001",
+  "question_ids": [
+    "q1",
+    "q2",
+    "q3"
+  ],
+  "figure_kind": "exploratory raw-data inspection",
+  "research_question": "How do recorded oxygen and gas trajectories and update patterns vary across heats?",
+  "supported_claim": "Raw recorded trajectories differ across heats; heat 6C02057 has a shorter stated-time record and larger oxygen increments per sample; repeated oxygen updates should not be interpreted as smooth instantaneous flow without reconstruction.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "compare oxygen recording spans and growth rates",
+      "evidence_description": "Ten raw cumulative oxygen trajectories"
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "inspect stepwise recorded updates",
+      "evidence_description": "Empirical CDF of raw recorded oxygen increments; one short-record heat versus pooled other heats"
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "inspect CO2 trajectory variation",
+      "evidence_description": "Nine labeled raw CO2 curves; blind zero placeholders excluded"
+    },
+    {
+      "panel_id": "d",
+      "evidence_role": "inspect CO trajectory variation",
+      "evidence_description": "Nine labeled raw CO curves; blind zero placeholders excluded"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "raw_overview",
+      "path": "competition\\data\\derived\\B_2026\\signals_overview.csv",
+      "sha256": "f0dc18666b3fbf27ad436bd1e4c9693fb4006ed4ebc0dc52be8b6bdedf9abcc3",
+      "source_reference": "Official ten XLSB files; provenance data_audit.json; blind source user confirmation",
+      "variables_and_units": {
+        "time_s": "s",
+        "oxygen_m3": "m3",
+        "co2_m3_s": "m3/s",
+        "co_m3_s": "m3/s"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "input_conversion",
+      "script": "competition/src/b/audit_inputs.py",
+      "run_record": "competition/logs/repro/b_preparation_20261126/data_audit.json",
+      "parameters": {
+        "dt_s": 0.5
+      },
+      "exclusions_and_counts": "Only blind heat gas placeholders omitted from panels c,d; all ten oxygen curves retained; increments are successive recorded differences, not claimed instantaneous flow"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b 26.2.0.3386108",
+    "script": "competition\\src\\b\\plot_input_overview.m",
+    "script_sha256": "be06ef2ac869bf70b5002a16da3ba010042462ccf1da7b26490753d42b232a60",
+    "inputs": [
+      "competition\\data\\derived\\B_2026\\signals_overview.csv"
+    ],
+    "run_record": "competition/logs/repro/b_preparation_20261126/figure_runs.json",
+    "target_width_mm": 180,
+    "target_height_mm": 140,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 8
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition\\figures\\b_preparation\\B_EDA001_input_overview.png",
+      "sha256": "3edf33a17ad63bfc2bcb626a8da696dcde8237b838e2d251dcb3b6ee9b1ea130",
+      "bytes": 532583,
+      "width_mm": 180.00169333672,
+      "height_mm": 140.03894674456015,
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixel_dimensions": [
+        2126,
+        1654
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition\\figures\\b_preparation\\B_EDA001_input_overview.svg",
+      "sha256": "9c9ddd406251a29b4da0ec7f328ac816dcd378c385926569aff83fad3bb3adaa",
+      "bytes": 1068189,
+      "svg_dimensions": {
+        "width": "180.269mm",
+        "height": "140.053mm",
+        "viewBox": "0 0 511 397"
+      },
+      "text_node_count": 76
+    },
+    {
+      "format": "pdf",
+      "path": "competition\\figures\\b_preparation\\B_EDA001_input_overview.pdf",
+      "sha256": "813f2fe6f588bdd406cfac578948137c9f2fae6ce55a6520970319843111af1d",
+      "bytes": 320111,
+      "width_mm": 180.26944444444445,
+      "height_mm": 140.05277777777778,
+      "pages": 1
+    },
+    {
+      "format": "fig",
+      "path": "competition\\figures\\b_preparation\\B_EDA001_input_overview.fig",
+      "sha256": "69f5e658febfb3a7c8610d394c41e8444c358401bebb4dd2ab59f746745a59f8",
+      "bytes": 404093
+    }
+  ],
+  "caption": {
+    "text": "B_EDA001. Recorded input trajectories before cleaning. (a) All ten cumulative oxygen series. (b) Empirical distributions of successive recorded oxygen increments; other heats are pooled by sample count. (c,d) Nine labeled gas-flow series, using the explicit m3/s definition in the problem. The user-confirmed blind heat gas placeholders are omitted. Colors distinguish wavelength-grid groups and the short-record heat; no fitted delay or uncertainty interval is shown.",
+    "uncertainty_definition": "None; descriptive recorded trajectories only",
+    "sample_size_and_replication_unit": "Ten recorded heats; nine with gas labels; repeated rows are not independent experimental repeats",
+    "statistical_method": "Raw trajectories and empirical CDF; no inferential claim"
+  },
+  "manuscript_claims": [],
+  "conditions_and_limitations": [
+    "Exploratory inspection, not manuscript result figure",
+    "No independent repeats or confidence intervals inferred from rows",
+    "Empirical CDF in panel b pools samples of other heats and is not an equal-heat average",
+    "Blind heat has no observed gas values"
+  ],
+  "reviews": {
+    "data_consistency": "checked against complete source CSV and audit",
+    "automated_precheck": "PNG/SVG checker PASS; PDF checker emitted Type0-font warning; inspected DescendantFonts and extracted embedded TrueType bytes, confirming false positive",
+    "final_size_visual": "180x140 mm PNG and grayscale viewed; labels and units readable; no cropped data",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "not_applicable; exploratory preparation figure",
+    "records": [
+      {
+        "time": "2026-11-26T00:29:36.387721+00:00",
+        "method": "Model inspected exported PNG and grayscale at nominal physical-size layout; parsed PNG/PDF dimensions",
+        "findings": "No clipping or text collision; within-group curve identities intentionally not encoded; per-heat quantitative comparisons use tables"
+      },
+      {
+        "method": "pypdf DescendantFonts FontDescriptor traversal plus PyMuPDF extract_font",
+        "font_embedding": [
+          {
+            "resource": "/F11",
+            "base_font": "/ArialMT",
+            "subtype": "/Type0",
+            "embedded_streams": [
+              {
+                "stream": "/FontFile2",
+                "embedded_bytes": 16888,
+                "sha256": "2d51d71ba7eb9f8297c76412c1f97219be7de236af980e1c857ffeb95cf8b483"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "unresolved_issues": [
+    "Not embedded in manuscript; no manuscript-layout acceptance claimed"
+  ]
+}

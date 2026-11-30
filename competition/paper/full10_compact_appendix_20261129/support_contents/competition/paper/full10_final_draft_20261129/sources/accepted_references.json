@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "type": "provided_problem",
+    "text": "APMCM Organizing Committee. 2026 APMCM Problem B: Dual-modal Temporal Information Fusion Modeling for Converter Steelmaking Process. Problem statement and Attachments 1–10, 2026.",
+    "source": "Supplied contest package"
+  },
+  {
+    "id": 2,
+    "type": "journal",
+    "text": "Zhao, B., Zhao, J., Wu, W., Zhang, F., and Yao, T. Research on prediction model of converter temperature and carbon content based on spectral feature extraction. Scientific Reports, 2023, 13: 14409. doi:10.1038/s41598-023-41751-9.",
+    "doi": "10.1038/s41598-023-41751-9",
+    "source": "competition/research/b_nature_figure_review_20261127/sources/scirep_2023_converter_spectra.pdf"
+  },
+  {
+    "id": 3,
+    "type": "journal",
+    "text": "An, J., Tan, Y., Zhao, Y., Wu, X., Han, Y., and Yang, A. A Physics-Aware and Interpretable Framework for Predicting Cumulative Decarburization in Basic Oxygen Furnace (BOF) Steelmaking. Applied Sciences, 2026, 16(6): 3059. doi:10.3390/app16063059.",
+    "doi": "10.3390/app16063059",
+    "source": "competition/research/b_nature_figure_review_20261127/sources/bof_2026_applsci.xml"
+  },
+  {
+    "id": 4,
+    "type": "official_web",
+    "text": "National Institute of Standards and Technology. Strong Lines of Potassium (K) and Strong Lines of Sodium (Na). Handbook of Basic Atomic Spectroscopic Data. https://physics.nist.gov/PhysRefData/Handbook/Tables/potassiumtable2.htm ; https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2.htm (accessed November 27, 2026).",
+    "source": [
+      "nist_potassium.html",
+      "nist_sodium.html"
+    ]
+  },
+  {
+    "id": 5,
+    "type": "official_web",
+    "text": "SciPy Developers. PchipInterpolator. SciPy API Reference. https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html (accessed November 27, 2026).",
+    "source": "scipy_pchip.html"
+  },
+  {
+    "id": 6,
+    "type": "official_web",
+    "text": "SciPy Developers. least_squares: robust loss functions. SciPy API Reference. https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html (accessed November 27, 2026).",
+    "source": "scipy_robust.html"
+  },
+  {
+    "id": 7,
+    "type": "official_web",
+    "text": "SciPy Developers. make_smoothing_spline. SciPy API Reference. https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.make_smoothing_spline.html (accessed November 27, 2026).",
+    "source": "scipy_smooth.html"
+  },
+  {
+    "id": 8,
+    "type": "official_web",
+    "text": "scikit-learn Developers. PLSRegression. scikit-learn API Reference. https://scikit-learn.org/stable/modules/generated/sklearn.cross_decomposition.PLSRegression.html (accessed November 27, 2026).",
+    "source": "sklearn_pls.html"
+  },
+  {
+    "id": 9,
+    "type": "official_web",
+    "text": "scikit-learn Developers. HistGradientBoostingRegressor. scikit-learn API Reference. https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html (accessed November 27, 2026).",
+    "source": "sklearn_hgb.html"
+  },
+  {
+    "id": 10,
+    "type": "journal",
+    "text": "Varma, S., and Simon, R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics, 2006, 7: 91. doi:10.1186/1471-2105-7-91.",
+    "source": "10.1186_1471-2105-7-91_publisher.html",
+    "doi": "10.1186/1471-2105-7-91"
+  }
+]

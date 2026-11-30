@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "not_competition_evidence": true,
+  "calibration": {
+    "short": {
+      "all_24_candidates_and_121_profiles_checked": true,
+      "maximum_complex_step_jacobian_error": 1.1102230246251565e-16,
+      "maximum_unit_conversion_jacobian_error": 5.329070518200751e-15,
+      "maximum_profile_RSS_difference_from_edge_enumeration": 2.0175527915000657e-13,
+      "best_RSS": 0.015023758471209838,
+      "RSS_gradient_at_best": [
+        2.1337098754514727e-15,
+        -1.5675741954490618e-12,
+        4.3842592091003496e-05
+      ],
+      "near_fit_range": [
+        0.024393081801098834,
+        2.7869621125238506
+      ],
+      "near_fit_profiles": 64
+    },
+    "long": {
+      "all_24_candidates_and_121_profiles_checked": true,
+      "maximum_complex_step_jacobian_error": 2.220446049250313e-16,
+      "maximum_unit_conversion_jacobian_error": 2.1316282072803006e-14,
+      "maximum_profile_RSS_difference_from_edge_enumeration": 6.035172361862351e-13,
+      "best_RSS": 0.01346672765436218,
+      "RSS_gradient_at_best": [
+        7.713773196582618e-15,
+        1.2103353414991136e-09,
+        4.707345624410664e-14
+      ],
+      "near_fit_range": [
+        0.9574752497222832,
+        1.0297047214911494
+      ],
+      "near_fit_profiles": 4
+    }
+  },
+  "paired_noise_and_initial_values": true,
+  "failed_status_guards_before_x": true,
+  "estimand": {
+    "exact_marginal_OR": "583/414",
+    "lognormal_mean_quadrature": 1.6487212707001289,
+    "FPP3_second_order_example": 1.5,
+    "independent_simple_regression_CI": [
+      1.861421174742934,
+      2.2203121257740825
+    ],
+    "independent_simple_regression_PI": [
+      1.041756526611806,
+      3.0399767739052104
+    ]
+  },
+  "confirmation_comparison_rows": 36,
+  "performance_table_rows": 5,
+  "profile_total_calls": 220013,
+  "profile_total_time": 0.13863250000000002,
+  "previous_P2_fixes": {
+    "AHP_scope": "confirmed",
+    "figure_record_metadata_and_evidence": "confirmed"
+  },
+  "P0": [],
+  "P1": [],
+  "P2": [],
+  "duration_certification": false,
+  "sha256": {
+    "校准窗口与外推学习.md": "8f1da8f571bec0e1118c2a4c33fab15b225ffe7a5f3bbe514cb046c6eede653d",
+    "统计目标与论文用语.md": "192f897cc7a7a30355e079c164c4e1ba4a7c322fa0e5782b10b3f31ae43c170d",
+    "覆盖率独立确认结果.md": "b816754a7621700d03653e59a7b728429ff7c330437094f8c3ce8aba12cd0004",
+    "性能分析学习.md": "bde24229d253076e003a705a3b907bb455746c9ca1042dcd4e88bc204da28c0a",
+    "评价与降维方法学习.md": "964942aa516eed779e968ddd8e18214371ec724e1658968826356d7eede6d6b5",
+    "experiments/calibration_window_study.py": "ed4b7bda3d191c6cf3dfa2303bb3b290b0066f5c21bbe45d6fcbeba0372e1213",
+    "experiments/estimand_language_checks.py": "1a9d574f86111490750b996a6b52fc42573288e09583c38ce11092d6797cf8a9",
+    "experiments/results/calibration_window_run1/results.json": "9989f3776e2774695a9d6147c411040c9f0209b68abc7d945625b68ca5e53f3c",
+    "experiments/results/estimand_language_run1/results.json": "3f139cf1e8e3099348a704957cd95370b3cd5d283214915c1b0b2be125bb9b48",
+    "experiments/results/cluster_confirmation_comparison.csv": "985f73dbc6a83dbdfc1a19f48637a8fc7a2ab3ac9960aa16e0d2d28bf5a434fd",
+    "figures/coverage_v2/L001.figure_record.json": "6c971348d0fa9a3c3f69d67457f16518151f942538dff543a5afd9567dd429f7"
+  }
+}

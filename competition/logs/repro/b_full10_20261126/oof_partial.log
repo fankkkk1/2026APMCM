@@ -1,0 +1,41 @@
+[
+  {
+    "study": "causal_coarse_v1",
+    "prediction_rows": 187846,
+    "policies": 14,
+    "score_rows": 560,
+    "maximum_recomputed_differences": {
+      "rmse": 3.552713678800501e-15,
+      "mae": 7.105427357601002e-15,
+      "r2": 1.7763568394002505e-15,
+      "absolute_relative_volume_error": 3.3306690738754696e-16
+    },
+    "prediction_sha256": "ec077628d0441e64ea1eccffe9abf3d699457b24a512cd7d6634d6b70059b822"
+  },
+  {
+    "study": "featurebank93_v1",
+    "prediction_rows": 81534,
+    "policies": 6,
+    "score_rows": 240,
+    "maximum_recomputed_differences": {
+      "rmse": 3.552713678800501e-15,
+      "mae": 1.7763568394002505e-15,
+      "r2": 1.6653345369377348e-16,
+      "absolute_relative_volume_error": 4.718447854656915e-16
+    },
+    "prediction_sha256": "5a5bed17cbcf1ff8341b4a708f096036ea3b4d07954c8bebd2f71ac1f9d4864b"
+  },
+  {
+    "study": "clock_expanded_v2",
+    "prediction_rows": 21570,
+    "policies": 2,
+    "score_rows": 80,
+    "maximum_recomputed_differences": {
+      "rmse": 1.7763568394002505e-15,
+      "mae": 5.329070518200751e-15,
+      "r2": 3.174543961037557e-16,
+      "absolute_relative_volume_error": 2.220446049250313e-16
+    },
+    "prediction_sha256": "e4ced4393f6513288690f3f80125ec6d788be9a2120fcb410ac776d6e5a07851"
+  }
+]

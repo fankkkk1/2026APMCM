@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "numerical_logic_unchanged": true,
+  "changed_source_prose": [
+    {
+      "file": "competition/src/b/full10/feasibility.py",
+      "executed_snapshot": "competition/logs/repro/b_full10_20261126/snapshots/full10_execution_v1/feasibility.py",
+      "executed_sha256": "ffb7e816d08222a227d6639ab894bc8b3b5a9b4d5e2eb7b8487587017912c541",
+      "current_sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047"
+    },
+    {
+      "file": "competition/src/b/full10/refinement_prediction.py",
+      "executed_snapshot": "competition/logs/repro/b_full10_20261126/snapshots/full10_execution_v1/refinement_prediction.py",
+      "executed_sha256": "1aca5244f1f062e249914a754e9b86f10ce17f1fb23342f1269409d64c3a3a8d",
+      "current_sha256": "5e0b944611b84a87e98e3e225cb18ee8eb474754d5ae29ce33539575ed43c465"
+    },
+    {
+      "file": "competition/src/b/full10/transport_clock_study.py",
+      "executed_snapshot": "competition/logs/repro/b_full10_20261126/snapshots/full10_execution_v1/transport_clock_study.py",
+      "executed_sha256": "cf656f260f230ce96f1d4406b1aa70bb7efb641b9ae0c16c8f19b260c4591109",
+      "current_sha256": "30b4a42052a515d5cf5bee499b66e5f3b7395004177efc1bb9e7e1beed4397d5"
+    }
+  ],
+  "corrected_run_records": [
+    "competition/logs/repro/b_full10_20261126/causal_coarse_v1/run.json",
+    "competition/logs/repro/b_full10_20261126/common_horizon_v1/run.json"
+  ],
+  "script_sha256": "477e7cf027dabda4f74bd796eee02689c1cd7d329b0d1769c7c16c35cef66cd4"
+}

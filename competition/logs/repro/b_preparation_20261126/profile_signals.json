@@ -1,0 +1,616 @@
+{
+  "source": "competition\\data\\derived\\B_2026\\signals_overview.csv",
+  "n_rows": 13589,
+  "n_cols": 10,
+  "columns": {
+    "attachment": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 5.560600485686953,
+      "median": 6.0,
+      "sd": 2.9475513542383944,
+      "min": 1.0,
+      "max": 10.0,
+      "skewness": -0.04844458229133799,
+      "skew_label": "approximately symmetric",
+      "n_outliers_iqr": 0,
+      "outlier_lo": -4.5,
+      "outlier_hi": 15.5,
+      "needs_log_axis": "False"
+    },
+    "heat": {
+      "type": "categorical",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "n_unique": 10,
+      "categories": [
+        [
+          "6C02059",
+          1555
+        ],
+        [
+          "6B03205",
+          1479
+        ],
+        [
+          "6C02108",
+          1461
+        ],
+        [
+          "6C02107",
+          1459
+        ],
+        [
+          "6B03271",
+          1420
+        ],
+        [
+          "6B03270",
+          1413
+        ],
+        [
+          "6C02060",
+          1373
+        ],
+        [
+          "6C02058",
+          1343
+        ],
+        [
+          "6B03206",
+          1311
+        ],
+        [
+          "6C02057",
+          775
+        ]
+      ],
+      "min_group_n": 775,
+      "max_group_n": 1555,
+      "small_groups_flag": false
+    },
+    "sequence": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 695.538670983884,
+      "median": 680.0,
+      "sd": 412.5999233063702,
+      "min": 1.0,
+      "max": 1555.0,
+      "skewness": 0.09148581405957307,
+      "skew_label": "approximately symmetric",
+      "n_outliers_iqr": 0,
+      "outlier_lo": -720.5,
+      "outlier_hi": 2107.5,
+      "needs_log_axis": "True"
+    },
+    "time_s": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 347.269335491942,
+      "median": 339.5,
+      "sd": 206.2999616531851,
+      "min": 0.0,
+      "max": 777.0,
+      "skewness": 0.09148581405957307,
+      "skew_label": "approximately symmetric",
+      "n_outliers_iqr": 0,
+      "outlier_lo": -360.75,
+      "outlier_hi": 1053.25,
+      "needs_log_axis": false
+    },
+    "oxygen_m3": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 1635.4984524247552,
+      "median": 1623.49,
+      "sd": 1027.875250891604,
+      "min": 0.0,
+      "max": 3601.39,
+      "skewness": 0.04944112896847312,
+      "skew_label": "approximately symmetric",
+      "n_outliers_iqr": 0,
+      "outlier_lo": -1968.545,
+      "outlier_hi": 5215.895,
+      "needs_log_axis": false
+    },
+    "co2_m3_s": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 12.31784678784311,
+      "median": 13.81,
+      "sd": 6.9141873285487065,
+      "min": 0.0,
+      "max": 24.55,
+      "skewness": -0.6181051483171477,
+      "skew_label": "moderately skewed",
+      "n_outliers_iqr": 0,
+      "outlier_lo": -1.67,
+      "outlier_hi": 28.09,
+      "needs_log_axis": false
+    },
+    "co_m3_s": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 25.437932151004492,
+      "median": 33.63,
+      "sd": 19.742354612685773,
+      "min": 0.0,
+      "max": 63.79,
+      "skewness": -0.17343510470472617,
+      "skew_label": "approximately symmetric",
+      "n_outliers_iqr": 0,
+      "outlier_lo": -61.74499999999999,
+      "outlier_hi": 106.21499999999999,
+      "needs_log_axis": false
+    },
+    "spectral_mean": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 8220.331576306204,
+      "median": 7238.355642403518,
+      "sd": 5390.2424951407465,
+      "min": 522.6145578895945,
+      "max": 44040.59306301905,
+      "skewness": 1.2211137173899598,
+      "skew_label": "highly skewed",
+      "n_outliers_iqr": 192,
+      "outlier_lo": -6987.001221299463,
+      "outlier_hi": 22656.06472887152,
+      "needs_log_axis": "False"
+    },
+    "spectral_median": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 8480.505923909044,
+      "median": 7410.0,
+      "sd": 5888.8106772073215,
+      "min": 522.0,
+      "max": 65065.0,
+      "skewness": 1.692854321218789,
+      "skew_label": "highly skewed",
+      "n_outliers_iqr": 202,
+      "outlier_lo": -7620.5,
+      "outlier_hi": 23631.5,
+      "needs_log_axis": "True"
+    },
+    "spectral_p95": {
+      "type": "continuous",
+      "n_total": 13589,
+      "n_null": 0,
+      "missing_rate": 0.0,
+      "n": 13589,
+      "mean": 16672.935455147544,
+      "median": 14482.3,
+      "sd": 11201.039606263941,
+      "min": 585.0,
+      "max": 65535.0,
+      "skewness": 0.9893826854858668,
+      "skew_label": "moderately skewed",
+      "n_outliers_iqr": 188,
+      "outlier_lo": -15655.149999999998,
+      "outlier_hi": 47449.25,
+      "needs_log_axis": "True"
+    }
+  },
+  "correlation": {
+    "columns": [
+      "attachment",
+      "sequence",
+      "time_s",
+      "oxygen_m3",
+      "co2_m3_s",
+      "co_m3_s",
+      "spectral_mean",
+      "spectral_median",
+      "spectral_p95"
+    ],
+    "matrix": {
+      "attachment": {
+        "attachment": 1.0,
+        "sequence": 0.03,
+        "time_s": 0.03,
+        "oxygen_m3": 0.059,
+        "co2_m3_s": 0.322,
+        "co_m3_s": 0.238,
+        "spectral_mean": 0.383,
+        "spectral_median": 0.356,
+        "spectral_p95": 0.408
+      },
+      "sequence": {
+        "attachment": 0.03,
+        "sequence": 1.0,
+        "time_s": 1.0,
+        "oxygen_m3": 0.968,
+        "co2_m3_s": 0.041,
+        "co_m3_s": 0.646,
+        "spectral_mean": 0.101,
+        "spectral_median": 0.107,
+        "spectral_p95": 0.095
+      },
+      "time_s": {
+        "attachment": 0.03,
+        "sequence": 1.0,
+        "time_s": 1.0,
+        "oxygen_m3": 0.968,
+        "co2_m3_s": 0.041,
+        "co_m3_s": 0.646,
+        "spectral_mean": 0.101,
+        "spectral_median": 0.107,
+        "spectral_p95": 0.095
+      },
+      "oxygen_m3": {
+        "attachment": 0.059,
+        "sequence": 0.968,
+        "time_s": 0.968,
+        "oxygen_m3": 1.0,
+        "co2_m3_s": 0.047,
+        "co_m3_s": 0.684,
+        "spectral_mean": 0.14,
+        "spectral_median": 0.143,
+        "spectral_p95": 0.136
+      },
+      "co2_m3_s": {
+        "attachment": 0.322,
+        "sequence": 0.041,
+        "time_s": 0.041,
+        "oxygen_m3": 0.047,
+        "co2_m3_s": 1.0,
+        "co_m3_s": 0.397,
+        "spectral_mean": 0.342,
+        "spectral_median": 0.332,
+        "spectral_p95": 0.348
+      },
+      "co_m3_s": {
+        "attachment": 0.238,
+        "sequence": 0.646,
+        "time_s": 0.646,
+        "oxygen_m3": 0.684,
+        "co2_m3_s": 0.397,
+        "co_m3_s": 1.0,
+        "spectral_mean": 0.263,
+        "spectral_median": 0.256,
+        "spectral_p95": 0.263
+      },
+      "spectral_mean": {
+        "attachment": 0.383,
+        "sequence": 0.101,
+        "time_s": 0.101,
+        "oxygen_m3": 0.14,
+        "co2_m3_s": 0.342,
+        "co_m3_s": 0.263,
+        "spectral_mean": 1.0,
+        "spectral_median": 0.994,
+        "spectral_p95": 0.997
+      },
+      "spectral_median": {
+        "attachment": 0.356,
+        "sequence": 0.107,
+        "time_s": 0.107,
+        "oxygen_m3": 0.143,
+        "co2_m3_s": 0.332,
+        "co_m3_s": 0.256,
+        "spectral_mean": 0.994,
+        "spectral_median": 1.0,
+        "spectral_p95": 0.983
+      },
+      "spectral_p95": {
+        "attachment": 0.408,
+        "sequence": 0.095,
+        "time_s": 0.095,
+        "oxygen_m3": 0.136,
+        "co2_m3_s": 0.348,
+        "co_m3_s": 0.263,
+        "spectral_mean": 0.997,
+        "spectral_median": 0.983,
+        "spectral_p95": 1.0
+      }
+    },
+    "pairs_sorted": [
+      {
+        "a": "sequence",
+        "b": "time_s",
+        "r": 1.0,
+        "magnitude": "very strong"
+      },
+      {
+        "a": "spectral_mean",
+        "b": "spectral_p95",
+        "r": 0.996629783845479,
+        "magnitude": "very strong"
+      },
+      {
+        "a": "spectral_mean",
+        "b": "spectral_median",
+        "r": 0.9937762220038642,
+        "magnitude": "very strong"
+      },
+      {
+        "a": "spectral_median",
+        "b": "spectral_p95",
+        "r": 0.9831595687396335,
+        "magnitude": "very strong"
+      },
+      {
+        "a": "sequence",
+        "b": "oxygen_m3",
+        "r": 0.9677448311165305,
+        "magnitude": "very strong"
+      },
+      {
+        "a": "time_s",
+        "b": "oxygen_m3",
+        "r": 0.9677448311165305,
+        "magnitude": "very strong"
+      },
+      {
+        "a": "oxygen_m3",
+        "b": "co_m3_s",
+        "r": 0.683916166153766,
+        "magnitude": "strong"
+      },
+      {
+        "a": "sequence",
+        "b": "co_m3_s",
+        "r": 0.6463932099497526,
+        "magnitude": "strong"
+      },
+      {
+        "a": "time_s",
+        "b": "co_m3_s",
+        "r": 0.6463932099497526,
+        "magnitude": "strong"
+      },
+      {
+        "a": "attachment",
+        "b": "spectral_p95",
+        "r": 0.408252972268698,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "co2_m3_s",
+        "b": "co_m3_s",
+        "r": 0.3966634491449233,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "attachment",
+        "b": "spectral_mean",
+        "r": 0.3826858379487811,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "attachment",
+        "b": "spectral_median",
+        "r": 0.35600634871121367,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "co2_m3_s",
+        "b": "spectral_p95",
+        "r": 0.34784896729121556,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "co2_m3_s",
+        "b": "spectral_mean",
+        "r": 0.34203364418239474,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "co2_m3_s",
+        "b": "spectral_median",
+        "r": 0.3319359080056941,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "attachment",
+        "b": "co2_m3_s",
+        "r": 0.32162291162151396,
+        "magnitude": "moderate"
+      },
+      {
+        "a": "co_m3_s",
+        "b": "spectral_p95",
+        "r": 0.26310826370738516,
+        "magnitude": "weak"
+      },
+      {
+        "a": "co_m3_s",
+        "b": "spectral_mean",
+        "r": 0.26278245497349845,
+        "magnitude": "weak"
+      },
+      {
+        "a": "co_m3_s",
+        "b": "spectral_median",
+        "r": 0.2564236814112663,
+        "magnitude": "weak"
+      },
+      {
+        "a": "attachment",
+        "b": "co_m3_s",
+        "r": 0.23784577612974597,
+        "magnitude": "weak"
+      },
+      {
+        "a": "oxygen_m3",
+        "b": "spectral_median",
+        "r": 0.14297943246397302,
+        "magnitude": "weak"
+      },
+      {
+        "a": "oxygen_m3",
+        "b": "spectral_mean",
+        "r": 0.13993865600095048,
+        "magnitude": "weak"
+      },
+      {
+        "a": "oxygen_m3",
+        "b": "spectral_p95",
+        "r": 0.13597123335819225,
+        "magnitude": "weak"
+      },
+      {
+        "a": "sequence",
+        "b": "spectral_median",
+        "r": 0.10681552623543797,
+        "magnitude": "weak"
+      },
+      {
+        "a": "time_s",
+        "b": "spectral_median",
+        "r": 0.10681552623543797,
+        "magnitude": "weak"
+      },
+      {
+        "a": "sequence",
+        "b": "spectral_mean",
+        "r": 0.10082921999441749,
+        "magnitude": "weak"
+      },
+      {
+        "a": "time_s",
+        "b": "spectral_mean",
+        "r": 0.10082921999441749,
+        "magnitude": "weak"
+      },
+      {
+        "a": "sequence",
+        "b": "spectral_p95",
+        "r": 0.09485315397107276,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "time_s",
+        "b": "spectral_p95",
+        "r": 0.09485315397107276,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "attachment",
+        "b": "oxygen_m3",
+        "r": 0.05869968450756393,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "oxygen_m3",
+        "b": "co2_m3_s",
+        "r": 0.04703218355953247,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "sequence",
+        "b": "co2_m3_s",
+        "r": 0.04134234504436707,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "time_s",
+        "b": "co2_m3_s",
+        "r": 0.04134234504436707,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "attachment",
+        "b": "sequence",
+        "r": 0.02957126995477698,
+        "magnitude": "negligible"
+      },
+      {
+        "a": "attachment",
+        "b": "time_s",
+        "r": 0.02957126995477698,
+        "magnitude": "negligible"
+      }
+    ]
+  },
+  "group_summary": {
+    "by": [
+      "heat"
+    ],
+    "n_groups": 10,
+    "min_n_per_group": 775,
+    "max_n_per_group": 1555,
+    "median_n_per_group": 1416,
+    "small_groups_flag": false,
+    "tiny_groups_flag": false,
+    "per_group_counts": [
+      [
+        "6B03205",
+        1479
+      ],
+      [
+        "6B03206",
+        1311
+      ],
+      [
+        "6B03270",
+        1413
+      ],
+      [
+        "6B03271",
+        1420
+      ],
+      [
+        "6C02057",
+        775
+      ],
+      [
+        "6C02058",
+        1343
+      ],
+      [
+        "6C02059",
+        1555
+      ],
+      [
+        "6C02060",
+        1373
+      ],
+      [
+        "6C02107",
+        1459
+      ],
+      [
+        "6C02108",
+        1461
+      ]
+    ]
+  },
+  "warnings": [],
+  "suggestions": [
+    "分类 vs 连续，样本量充足 → 箱线图 / 小提琴图，或带误差棒的柱状图（误差棒说明 SD/SEM/CI）",
+    "≥3 个连续变量 → 相关性热力图（['attachment', 'sequence', 'time_s', 'oxygen_m3', 'co2_m3_s']）或 pairplot 散点矩阵",
+    "sequence 跨数个量级（1 ~ 1.56e+03）→ 用对数 y 轴",
+    "spectral_mean 高度偏态（skew=1.22）→ 考虑对数变换或小提琴图代替均值柱图",
+    "spectral_median 跨数个量级（522 ~ 6.51e+04）→ 用对数 y 轴",
+    "spectral_p95 跨数个量级（585 ~ 6.55e+04）→ 用对数 y 轴"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "query": "Bias error estimation cross validation model selection Varma Simon",
+  "cross_validated": [
+    {
+      "title": "Optimal classifier selection and negative bias in error rate estimation: an empirical study on high-dimensional prediction",
+      "authors": [
+        "Anne‐Laure Boulesteix",
+        "Carolin Strobl"
+      ],
+      "year": 2009,
+      "citations": 82,
+      "doi": "10.1186/1471-2288-9-85",
+      "abstract": "BACKGROUND: In biometric practice, researchers often apply a large number of different methods in a \"trial-and-error\" strategy to get as much as possible out of their data and, due to publication pressure or pressure from the consulting customer, present only the most favorable results. This strategy may induce a substantial optimistic bias in prediction error estimation, which is quantitatively assessed in the present manuscript. The focus of our work is on class prediction based on high-dimensional data (e.g. microarray data), since such analyses are particularly exposed to this kind of bias. METHODS: In our study we consider a total of 124 variants of classifiers (possibly including variable selection or tuning steps) within a cross-validation evaluation scheme. The classifiers are applied to original and modified real microarray data sets, some of which are obtained by randomly permuting the class labels to mimic non-informative predictors while preserving their correlation structure. RESULTS: We assess the minimal misclassification rate over the different variants of classifiers in order to quantify the bias arising when the optimal classifier is selected a posteriori in a data-driven manner. The bias resulting from the parameter tuning (including gene selection parameters as a special case) and the bias resulting from the choice of the classification method are examined both separately and jointly. CONCLUSIONS: The median minimal error rate over the investigated classifiers was as low as 31% and 41% based on permuted uninformative predictors from studies on colon cancer and prostate cancer, respectively. We conclude that the strategy to present only the optimal result is not acceptable because it yields a substantial bias in error rate estimation, and suggest alternative approaches for properly reporting classification accuracy.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "BMC Medical Research Methodology",
+      "volume": "9",
+      "issue": "1",
+      "pages": "85-85",
+      "url": "https://doi.org/10.1186/1471-2288-9-85"
+    },
+    {
+      "title": "A bias correction for the minimum error rate in cross-validation",
+      "authors": [
+        "Ryan J. Tibshirani",
+        "Robert John Tibshirani"
+      ],
+      "year": 2009,
+      "citations": 126,
+      "doi": "10.1214/08-aoas224",
+      "abstract": "Tuning parameters in supervised learning problems are often estimated by cross-validation. The minimum value of the cross-validation error can be biased downward as an estimate of the test error at that same value of the tuning parameter. We propose a simple method for the estimation of this bias that uses information from the cross-validation process. As a result, it requires essentially no additional computation. We apply our bias estimate to a number of popular classifiers in various settings, and examine its performance.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "The Annals of Applied Statistics",
+      "volume": "3",
+      "issue": "2",
+      "pages": "822-829",
+      "url": "https://doi.org/10.1214/08-aoas224"
+    },
+    {
+      "title": "Test Error Estimation after Model Selection Using Validation Error",
+      "authors": [
+        "Leying Guan"
+      ],
+      "year": 2018,
+      "citations": 2,
+      "doi": "10.48550/arxiv.1801.02817",
+      "abstract": "When performing supervised learning with the model selected using validation error from sample splitting and cross validation, the minimum value of the validation error can be biased downward. We propose two simple methods that use the errors produced in the validating step to estimate the test error after model selection, and we focus on the situations where we select the model by minimizing the validation error and the randomized validation error. Our methods do not require model refitting, and the additional computational cost is negligible. In the setting of sample splitting, we show that, the proposed test error estimates have biases of size $o(1/\\sqrt{n})$ under suitable assumptions. We also propose to use the bootstrap to construct confidence intervals for the test error based on this result. We apply our proposed methods to a number of simulations and examine their performance.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "arXiv",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "http://arxiv.org/abs/1801.02817"
+    },
+    {
+      "title": "Reliable estimation of prediction errors for QSAR models under model uncertainty using double cross-validation",
+      "authors": [
+        "Désirée Baumann",
+        "Knut Baumann"
+      ],
+      "year": 2014,
+      "citations": 198,
+      "doi": "10.1186/s13321-014-0047-1",
+      "abstract": "BACKGROUND: Generally, QSAR modelling requires both model selection and validation since there is no a priori knowledge about the optimal QSAR model. Prediction errors (PE) are frequently used to select and to assess the models under study. Reliable estimation of prediction errors is challenging - especially under model uncertainty - and requires independent test objects. These test objects must not be involved in model building nor in model selection. Double cross-validation, sometimes also termed nested cross-validation, offers an attractive possibility to generate test data and to select QSAR models since it uses the data very efficiently. Nevertheless, there is a controversy in the literature with respect to the reliability of double cross-validation under model uncertainty. Moreover, systematic studies investigating the adequate parameterization of double cross-validation are still missing. Here, the cross-validation design in the inner loop and the influence of the test set size in the outer loop is systematically studied for regression models in combination with variable selection. METHODS: Simulated and real data are analysed with double cross-validation to identify important factors for the resulting model quality. For the simulated data, a bias-variance decomposition is provided. RESULTS: The prediction errors of QSAR/QSPR regression models in combination with variable selection depend to a large degree on the parameterization of double cross-validation. While the parameters for the inner loop of double cross-validation mainly influence bias and variance of the resulting models, the parameters for the outer loop mainly influence the variability of the resulting prediction error estimate. CONCLUSIONS: Double cross-validation reliably and unbiasedly estimates prediction errors under model uncertainty for regression models. As compared to a single test set, double cross-validation provided a more realistic picture of model quality and should be preferred over a single test set.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "Journal of Cheminformatics",
+      "volume": "6",
+      "issue": "1",
+      "pages": "47-47",
+      "url": "https://doi.org/10.1186/s13321-014-0047-1"
+    },
+    {
+      "title": "Bootstrapping the out-of-sample predictions for efficient and accurate cross-validation",
+      "authors": [
+        "Ioannis Tsamardinos",
+        "Elissavet Greasidou",
+        "Giorgos Borboudakis"
+      ],
+      "year": 2018,
+      "citations": 277,
+      "doi": "10.1007/s10994-018-5714-4",
+      "abstract": "Cross-Validation (CV), and out-of-sample performance-estimation protocols in general, are often employed both for (a) selecting the optimal combination of algorithms and values of hyper-parameters (called a configuration) for producing the final predictive model, and (b) estimating the predictive performance of the final model. However, the cross-validated performance of the best configuration is optimistically biased. We present an efficient bootstrap method that corrects for the bias, called Bootstrap Bias Corrected CV (BBC-CV). BBC-CV's main idea is to bootstrap the whole process of selecting the best-performing configuration on the out-of-sample predictions of each configuration, without additional training of models. In comparison to the alternatives, namely the nested cross-validation (Varma and Simon in BMC Bioinform 7(1):91, 2006) and a method by Tibshirani and Tibshirani (Ann Appl Stat 822-829, 2009), BBC-CV is computationally more efficient, has smaller variance and bias, and is applicable to any metric of performance (accuracy, AUC, concordance index, mean squared error). Subsequently, we employ again the idea of bootstrapping the out-of-sample predictions to speed up the CV process. Specifically, using a bootstrap-based statistical criterion we stop training of models on new folds of inferior (with high probability) configurations. We name the method Bootstrap Bias Corrected with Dropping CV (BBCD-CV) that is both efficient and provides accurate performance estimates.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "Machine Learning",
+      "volume": "107",
+      "issue": "12",
+      "pages": "1895-1922",
+      "url": "https://doi.org/10.1007/s10994-018-5714-4"
+    },
+    {
+      "title": "Batch Effect Confounding Leads to Strong Bias in Performance Estimates Obtained by Cross-Validation",
+      "authors": [
+        "Charlotte Soneson",
+        "Sarah Gerster",
+        "Mauro Delorenzi"
+      ],
+      "year": 2014,
+      "citations": 114,
+      "doi": "10.1371/journal.pone.0100335",
+      "abstract": "BACKGROUND: With the large amount of biological data that is currently publicly available, many investigators combine multiple data sets to increase the sample size and potentially also the power of their analyses. However, technical differences (\"batch effects\") as well as differences in sample composition between the data sets may significantly affect the ability to draw generalizable conclusions from such studies. FOCUS: The current study focuses on the construction of classifiers, and the use of cross-validation to estimate their performance. In particular, we investigate the impact of batch effects and differences in sample composition between batches on the accuracy of the classification performance estimate obtained via cross-validation. The focus on estimation bias is a main difference compared to previous studies, which have mostly focused on the predictive performance and how it relates to the presence of batch effects. DATA: We work on simulated data sets. To have realistic intensity distributions, we use real gene expression data as the basis for our simulation. Random samples from this expression matrix are selected and assigned to group 1 (e.g., 'control') or group 2 (e.g., 'treated'). We introduce batch effects and select some features to be differentially expressed between the two groups. We consider several scenarios for our study, most importantly different levels of confounding between groups and batch effects. METHODS: We focus on well-known classifiers: logistic regression, Support Vector Machines (SVM), k-nearest neighbors (kNN) and Random Forests (RF). Feature selection is performed with the Wilcoxon test or the lasso. Parameter tuning and feature selection, as well as the estimation of the prediction performance of each classifier, is performed within a nested cross-validation scheme. The estimated classification performance is then compared to what is obtained when applying the classifier to independent data.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "PLoS ONE",
+      "volume": "9",
+      "issue": "6",
+      "pages": "e100335-e100335",
+      "url": "https://doi.org/10.1371/journal.pone.0100335"
+    },
+    {
+      "title": "On Estimating Model in Feature Selection With Cross-Validation",
+      "authors": [
+        "Chunxia Qi",
+        "Jiandong Diao",
+        "Like Qiu"
+      ],
+      "year": 2019,
+      "citations": 33,
+      "doi": "10.1109/access.2019.2892062",
+      "abstract": "Both wrapper and hybrid methods in feature selection need the intervention of learning algorithm to train parameters. The preset parameters and dataset are used to construct several sub-optimal models, from which the final model is selected. The question is how to evaluate the performance of these sub-optimal models? What are the effects of different evaluation methods of sub-optimal model on the result of feature selection? Aiming at the evaluation problem of predictive models in feature selection, we chose a hybrid feature selection algorithm, FDHSFFS, and conducted comparative experiments on four UCI datasets with large differences in feature dimension and sample size by using five different cross-validation (CV) methods. The experimental results show that in the process of feature selection, twofold CV and leave-one-out-CV are more suitable for the model evaluation of low-dimensional and small sample datasets, tenfold nested CV and tenfold CV are more suitable for the model evaluation of high-dimensional datasets; tenfold nested CV is close to the unbiased estimation, and different optimal models may choose the same approximate optimal feature subset.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "IEEE Access",
+      "volume": "7",
+      "issue": null,
+      "pages": "33454-33463",
+      "url": "https://doi.org/10.1109/access.2019.2892062"
+    },
+    {
+      "title": "Cross-validation pitfalls when selecting and assessing regression and classification models",
+      "authors": [
+        "Damjan Krstajić",
+        "Ljubomir J. Buturović",
+        "David E. Leahy",
+        "Simon Thomas"
+      ],
+      "year": 2014,
+      "citations": 1295,
+      "doi": "10.1186/1758-2946-6-10",
+      "abstract": "BACKGROUND: We address the problem of selecting and assessing classification and regression models using cross-validation. Current state-of-the-art methods can yield models with high variance, rendering them unsuitable for a number of practical applications including QSAR. In this paper we describe and evaluate best practices which improve reliability and increase confidence in selected models. A key operational component of the proposed methods is cloud computing which enables routine use of previously infeasible approaches. METHODS: We describe in detail an algorithm for repeated grid-search V-fold cross-validation for parameter tuning in classification and regression, and we define a repeated nested cross-validation algorithm for model assessment. As regards variable selection and parameter tuning we define two algorithms (repeated grid-search cross-validation and double cross-validation), and provide arguments for using the repeated grid-search in the general case. RESULTS: We show results of our algorithms on seven QSAR datasets. The variation of the prediction performance, which is the result of choosing different splits of the dataset in V-fold cross-validation, needs to be taken into account when selecting and assessing classification and regression models. CONCLUSIONS: We demonstrate the importance of repeating cross-validation when selecting an optimal model, as well as the importance of repeating nested cross-validation when assessing a prediction error.",
+      "sources": [
+        "openalex",
+        "anysearch"
+      ],
+      "cross_validated": true,
+      "venue": "Journal of Cheminformatics",
+      "volume": "6",
+      "issue": "1",
+      "pages": "10-10",
+      "url": "https://doi.org/10.1186/1758-2946-6-10"
+    }
+  ],
+  "openalex_only": [],
+  "anysearch_only": [],
+  "stats": {
+    "openalex_total": 16,
+    "anysearch_total": 10,
+    "cross_validated": 10,
+    "openalex_unique": 6,
+    "anysearch_unique": 0,
+    "filtered_irrelevant": 0,
+    "collapsed_duplicates": 0
+  }
+}

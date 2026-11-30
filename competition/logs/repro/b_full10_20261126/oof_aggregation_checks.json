@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "all_required_studies": true,
+  "script_sha256": "a5d3d99656670b3ee67312265cbd980ca772b9bf4921c3903085d8f5ddd6aff6",
+  "studies": [
+    {
+      "study": "causal_coarse_v1",
+      "prediction_rows": 187846,
+      "policies": 14,
+      "score_rows": 560,
+      "maximum_recomputed_differences": {
+        "rmse": 3.552713678800501e-15,
+        "mae": 7.105427357601002e-15,
+        "r2": 1.7763568394002505e-15,
+        "absolute_relative_volume_error": 3.3306690738754696e-16
+      },
+      "prediction_sha256": "ec077628d0441e64ea1eccffe9abf3d699457b24a512cd7d6634d6b70059b822"
+    },
+    {
+      "study": "featurebank93_v1",
+      "prediction_rows": 81534,
+      "policies": 6,
+      "score_rows": 240,
+      "maximum_recomputed_differences": {
+        "rmse": 3.552713678800501e-15,
+        "mae": 1.7763568394002505e-15,
+        "r2": 1.6653345369377348e-16,
+        "absolute_relative_volume_error": 4.718447854656915e-16
+      },
+      "prediction_sha256": "5a5bed17cbcf1ff8341b4a708f096036ea3b4d07954c8bebd2f71ac1f9d4864b"
+    },
+    {
+      "study": "fusion_fixed_v1",
+      "prediction_rows": 217424,
+      "policies": 16,
+      "score_rows": 640,
+      "maximum_recomputed_differences": {
+        "rmse": 3.552713678800501e-15,
+        "mae": 5.329070518200751e-15,
+        "r2": 4.440892098500626e-16,
+        "absolute_relative_volume_error": 4.961309141293668e-16
+      },
+      "prediction_sha256": "47cca22f0b07e2164e201140bf920ed25e874548c15ae86e3b125d5fbe452ac8"
+    },
+    {
+      "study": "clock_expanded_v2",
+      "prediction_rows": 21570,
+      "policies": 2,
+      "score_rows": 80,
+      "maximum_recomputed_differences": {
+        "rmse": 1.7763568394002505e-15,
+        "mae": 5.329070518200751e-15,
+        "r2": 3.174543961037557e-16,
+        "absolute_relative_volume_error": 2.220446049250313e-16
+      },
+      "prediction_sha256": "e4ced4393f6513288690f3f80125ec6d788be9a2120fcb410ac776d6e5a07851"
+    },
+    {
+      "study": "common_horizon_v1",
+      "prediction_rows": 297336,
+      "policies": 24,
+      "score_rows": 960,
+      "maximum_recomputed_differences": {
+        "rmse": 7.105427357601002e-15,
+        "mae": 3.552713678800501e-15,
+        "r2": 7.216449660063518e-16,
+        "absolute_relative_volume_error": 4.440892098500626e-16
+      },
+      "prediction_sha256": "052aa81d47f539fbb1211b028608d1f7627211b980e58a1be4ba93425469e67e"
+    },
+    {
+      "study": "common_horizon_v2",
+      "prediction_rows": 371670,
+      "policies": 30,
+      "score_rows": 1200,
+      "maximum_recomputed_differences": {
+        "rmse": 7.105427357601002e-15,
+        "mae": 3.552713678800501e-15,
+        "r2": 7.216449660063518e-16,
+        "absolute_relative_volume_error": 4.440892098500626e-16
+      },
+      "prediction_sha256": "527b99a2c09781a23a7ed04e1dacc8fa71890eeb49027b7a3b9944c1443b1e76"
+    }
+  ],
+  "definitions": "macro=mean per-heat scores; pooled=all OOF squared errors before square root; integral totals summed within heat, never across time resets"
+}

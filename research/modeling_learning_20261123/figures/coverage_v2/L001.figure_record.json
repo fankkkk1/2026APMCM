@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "L001_cluster_coverage",
+  "question_ids": [
+    "learning_independent_unit_and_finite_groups"
+  ],
+  "figure_kind": "synthetic_simulation_comparison",
+  "research_question": "在给定正态构造下，忽略组内依赖及组数很少分别怎样影响区间覆盖？",
+  "supported_claim": "独立单位与有限样本区间构造有不同职责；结论限定于本构造。",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "无相关性的对照及仅10组的有限样本边界",
+      "evidence_description": "rho=0; all G and methods",
+      "source_ids": [
+        "cluster_main_run1"
+      ],
+      "transformation_ids": [
+        "saved_results_to_csv"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "中等相关时逐行与组级区间的区别",
+      "evidence_description": "rho=0.5; all G and methods",
+      "source_ids": [
+        "cluster_main_run1"
+      ],
+      "transformation_ids": [
+        "saved_results_to_csv"
+      ]
+    },
+    {
+      "panel_id": "c",
+      "evidence_role": "强相关条件下同一判断的适用边界",
+      "evidence_description": "rho=0.9; all G and methods",
+      "source_ids": [
+        "cluster_main_run1"
+      ],
+      "transformation_ids": [
+        "saved_results_to_csv"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "cluster_main_run1",
+      "path": "research/modeling_learning_20261123/experiments/results/cluster_main_run1/results.json",
+      "sha256": "959e24d58393a6f2e9fe484d7da2f31a01466908cacf91d00d7d8a9d44652166",
+      "source_reference": "Self-authored, pre-specified synthetic study; not real competition data",
+      "variables_and_units": {
+        "groups": "count",
+        "rho": "correlation",
+        "coverage": "fraction",
+        "mc_low_high": "95% Wilson interval for Monte Carlo coverage"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_results_to_csv",
+      "inputs": [
+        "research/modeling_learning_20261123/experiments/results/cluster_main_run1/results.json"
+      ],
+      "script": "research/modeling_learning_20261123/prepare_coverage_figure.py",
+      "script_sha256": "5616acd0563b7e3a5ba8859bedc34ef0cd2f66c8a06519e1df17500d440aa9ad",
+      "run_record": "prepared by this script; exact CLI recorded in task tool call",
+      "parameters": {
+        "methods": [
+          "iid_row_percentile",
+          "cluster_percentile",
+          "group_mean_t",
+          "known_variance_normal"
+        ],
+        "rows": 36
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No exclusions; 9 conditions x 4 methods = 36 rows",
+      "output_path": "research/modeling_learning_20261123/figures/coverage_v2/coverage_input.csv",
+      "output_sha256": "24874fdc1f702890e9d0bdba76832b43f54528139f5432098adbc06949065ca6"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "26.2.0.3386108 (R2026b)",
+    "script": "research/modeling_learning_20261123/experiments/plot_cluster_coverage.m",
+    "script_sha256": "1620fc888a7b5b60907740640475185c95124f5bdb581830de4a775f196e4d13",
+    "inputs": [
+      {
+        "path": "research/modeling_learning_20261123/figures/coverage_v2/coverage_input.csv",
+        "sha256": "24874fdc1f702890e9d0bdba76832b43f54528139f5432098adbc06949065ca6"
+      }
+    ],
+    "run_record": "research/modeling_learning_20261123/figures/coverage_v2/plot_run.json",
+    "target_width_mm": 180,
+    "target_height_mm": 88,
+    "font_names": [
+      "Arial",
+      "mwb_cmmi10 (TeX rho in vector PDF)"
+    ],
+    "minimum_font_size_pt": 8.5
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "research/modeling_learning_20261123/figures/coverage_v2/L001_cluster_coverage.png",
+      "sha256": "08cae51d9cbc0d5d9cfca2dc03cdee175ad1e296a4d8a257911eb5c7d67464f8",
+      "width_mm": 180.08636017272033,
+      "height_mm": 88.05350944035222,
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "nominal_requested_dpi": 300
+    },
+    {
+      "format": "svg",
+      "path": "research/modeling_learning_20261123/figures/coverage_v2/L001_cluster_coverage.svg",
+      "sha256": "afea04e25ed72f6d70ebaaf0e71c44f03748fc81970bdaab60c7edd19cd0f97b",
+      "width_mm": 179.917,
+      "height_mm": 88.1944
+    },
+    {
+      "format": "pdf",
+      "path": "research/modeling_learning_20261123/figures/coverage_v2/L001_cluster_coverage.pdf",
+      "sha256": "1d29d8b077dcedd3b7f8944780bef96e26261478cace17543b56afd16d59e3be",
+      "width_mm": 179.91666666666666,
+      "height_mm": 88.19444444444444
+    },
+    {
+      "format": "MATLAB.fig",
+      "path": "research/modeling_learning_20261123/figures/coverage_v2/L001_cluster_coverage.fig",
+      "sha256": "501f18c5b13d1e7be95feed776469dcaa33a01168b36edb57733796a0d1f57f7",
+      "editable_source_objects": true
+    }
+  ],
+  "caption": {
+    "text": "图 L001 合成正态随机截距模型下的区间覆盖率。每组固定20行，独立组数为10、30、100；(a)ρ=0为独立行对照，(b)ρ=0.5与(c)ρ=0.9分别检查中等和较强组内依赖。每条件独立模拟2000次，两种percentile bootstrap每次均取1999个重抽样。点为包含总体均值0的比例，竖线为该覆盖率有限模拟估计的95% Wilson区间，不表示单次数据的抽样标准差或bootstrap区间；灰色虚线为名义0.95。横轴为对数刻度；连线只引导读取已测试组数，不推断中间取值。保留所有九条件及已知真实方差的理想正态参照，包括有限模拟偏离名义值的结果。数据纯属学习用合成构造，不是比赛成果。",
+    "uncertainty_definition": "95% Wilson intervals for finite Monte Carlo estimates of interval coverage",
+    "sample_size_and_replication_unit": "R=2000 independent simulated datasets per condition; G independent groups of 20 rows within each dataset",
+    "statistical_method": "No significance tests; binomial Wilson uncertainty for coverage proportion"
+  },
+  "manuscript_claims": [
+    {
+      "document": "research/modeling_learning_20261123/覆盖率模拟结果.md",
+      "kind": "learning_report_only",
+      "claim": "Methods differ under the specified cluster design; not a contest scientific conclusion."
+    }
+  ],
+  "conditions_and_limitations": [
+    "Normal independent random intercepts; equal cluster size; target marginal mean=0",
+    "First simulation run retained completely; subsequent independent-seed confirmation is separate",
+    "No formal manuscript embedding in this task",
+    "SVG glyphs are outlined, not editable text; edit native FIG or MATLAB source.",
+    "Near-nominal curves overlap because values are close; numerical tables are required for precise comparisons."
+  ],
+  "reviews": {
+    "data_consistency": "PASS: source JSON,36 CSV rows,36 MATLAB plotted rows; independent native FIG data audit also passed",
+    "automated_precheck": "PASS within stated geometric and file checks only",
+    "final_size_visual": "PASS: main and independent multimodal review of approximately96dpi color/grayscale renderings",
+    "schematic_semantics": "not_applicable_data_plot",
+    "manuscript_embedding": "not_applicable_learning_report_no_formal_manuscript",
+    "records": [
+      {
+        "at_utc": "2026-11-23T13:26:24.771638+00:00",
+        "reviewer": "main_agent",
+        "method": "Observed rendered color,96dpi final-size approximation,and grayscale; checked glyphs,clipping,overlap,axes,panel alignment,legend,limits",
+        "evidence": "research/modeling_learning_20261123/figures/coverage_v2/mechanical_audit.json",
+        "scope": "Learning use only; no formal manuscript embedding or independent scientific validation"
+      },
+      {
+        "reviewer": "learning_minimal_qa",
+        "evidence": "research/modeling_learning_20261123/experiments/results/qa_confirm_figure_run1/final_review.json",
+        "evidence_sha256": "59319fe760168bbfe919f2362854265671d14998c356eb9b95d25965c3e2ef90",
+        "status": "PASS with metadata completion note now addressed"
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "learning_only": true,
+  "not_competition_evidence": true,
+  "iteration_status": "accepted_for_learning_report_with_stated_limitations"
+}

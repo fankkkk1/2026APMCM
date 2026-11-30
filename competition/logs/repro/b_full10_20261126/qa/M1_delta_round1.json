@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_delta_receipt",
+  "gate": "M1_delta",
+  "status": "FAIL",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T07:53:05.732426+00:00",
+  "scope": "Replacement Attachment1 source/field audit, inheritance boundary, revised ten-heat validation design and changed complete-answer coverage. No author/model source files modified.",
+  "input_snapshots": [
+    {
+      "path": "competition/logs/repro/b_full10_20261126/model_contract.md",
+      "sha256": "47995d15dc8e054a2a2ceec1a2884366f944ba662bc4e34b4625263702bbdc17"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/input_update_audit.json",
+      "sha256": "acefdc3a38917d7aed630ee3cbe7b0e33b870abb5487606d18a6f7c34923bc55"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/frozen_prelabel_scores.csv",
+      "sha256": "2eafdd73ca6eb592e32b14ac8512b509ced2a8187c8ed858d28150d4f45d4a2a"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/M1_delta_checks.json",
+      "sha256": "962d0c6e036453eedca1a3ff9e40178289c1d9e13aa78194c694d0349b7058f9"
+    },
+    {
+      "path": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4"
+    },
+    {
+      "path": "题目分析报告.md",
+      "sha256": "0db1d3b286cdccdbb6b9b0f8455c84cdae61cfa4bb3b74d3649d4e4994c17e1b"
+    }
+  ],
+  "component_results": {
+    "replacement_data": "PASS",
+    "prelabel_score_replay": "PASS",
+    "ten_heat_validation_design": "PASS",
+    "unchanged_input_inheritance": "PASS_conditional",
+    "complete_Q2_outlier_treatment": "FAIL_missing_explicit_rule"
+  },
+  "confirmed": [
+    "Independent Excel COM read-only re-read matched every replacement NPZ value, all headers and all2047wavelength coordinates; raw source/snapshot hashes remained unchanged.",
+    "Sequence/time/wavelength/intensity/oxygen match prior6B03205 exactly; CO2 changed1479values and CO changed1384.",
+    "Original statement Table1 rows1,2,500,501,1300 match new oxygen/CO2/CO exactly.",
+    "All ten indexed files match their stored hashes. Counts full13589, masked13446, commonreceiver>=60s12389 independently recomputed.",
+    "All10prelabel candidates and20score rows independently checked by manual RMSE/MAE/R2/trapezoid-volume formulas; maximum numeric difference3.637978807091713e-12. Prediction CSV hash equals previously accepted prelabel hash.",
+    "Ten outer LOHO folds, train9 and training-group-only filter/PLS selection, fullprimary/masksecondary, shared receiver support, equalheat versus pooled metrics and9-expert budgets are explicit.",
+    "Q1 and oxygen-only calculations may be inherited only for exact unchanged fields and gas-independent operations. All gas-dependent fits/aggregates/LOHO outputs require recomputation; old9heat results remain historical.",
+    "Newlabel prelabel evaluation is one newly revealed heat, not ten independent untouched tests; after development reuse it is no longer untouched."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [
+      {
+        "id": "M1D-P1-01",
+        "severity": "P1",
+        "location": "model_contract.md Q2; prior题目分析报告.md lines148–159",
+        "finding": "The changed task requests a complete detailed answer to all three questions, and Q2 explicitly requires outlier treatment of gas signals. The contract currently specifies only max(0,GCV spline). GCV squared-error smoothing/nonnegativity is not a declared robust outlier flag/removal/downweighting rule. The frozen report explicitly identifies this as the completed nonrobust baseline and says the full robust gas treatment was unfinished. Recomputing the same baseline on ten heats does not close that coverage gap.",
+        "required_fix": "Add a precise gas-outlier audit and treatment policy before claiming Q2 outlier removal complete: specify any robust residual/local coherence or downweighting rule, its scale at repeated/constant values and endpoints, audit columns and comparison policy; or retain suspected points with a data-supported diagnostic justification. Preserve true process steps, disclose flags versus known errors, keep full/mask policies separate, and never use held-out gap values to define training-side repairs.",
+        "validation": "Targeted P1 should check the actual implemented gas treatment and audit, repeated-value/step/spike boundary fixtures and held-out-gap noninterference; full tenheat reconstruction/gap results then checked in P2."
+      }
+    ],
+    "P2": []
+  },
+  "next_input": "Minimal contract amendment for explicit gas outlier policy, then M1delta recheck. Input-integrity and prelabel-score passes need not be rerun if their hashes stay unchanged. New full10pipeline P1 is still required before scale-up.",
+  "not_reviewed": [
+    "New full10implementation or fits",
+    "Full10plots and final detailedreport",
+    "Any paper/W2 artifacts; paper priority superseded"
+  ]
+}

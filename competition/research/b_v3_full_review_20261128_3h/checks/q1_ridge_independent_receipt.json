@@ -1,0 +1,17 @@
+{
+  "status": "PASS_AUGMENTED_LS_REPLAY",
+  "created_utc": "2026-11-28T03:25:20.073982+00:00",
+  "compared_case_method_rows": 2400,
+  "fixed_ridge_fits": 150,
+  "maximum_relative_l2_score_difference": 1.0422218643668657e-14,
+  "maximum_RMSE_score_difference": 1.6984813555609435e-10,
+  "maximum_normal_matrix_condition_number": 798.1448769651746,
+  "improving_heats_by_width": {
+    "3": 10,
+    "9": 10,
+    "25": 10
+  },
+  "source_sha256": "a2d6677c133dd1a969c3662a610c68a67e9d2bd605f92c0503486495406e81e8",
+  "source_method": "Augmented weighted ridge solved by np.linalg.lstsq, not the source normal-equation solve.",
+  "scope": "Independent numerical replay of the already fixed recorded-domain Q1 comparison on the same data. No new method selection, independent heat, natural clean truth or uncapped peak information is added; Q3 predictors are unchanged."
+}

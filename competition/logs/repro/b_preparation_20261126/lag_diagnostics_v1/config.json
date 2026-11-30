@@ -1,0 +1,28 @@
+{
+  "scope": "offline descriptive Q2 diagnostics, not true delay validation",
+  "parent_config_sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef",
+  "oxygen": {
+    "flow_knot_spacing_s": 10,
+    "flow_penalty": 0.001,
+    "huber_delta": 1.345
+  },
+  "gas_spline": {
+    "degree": 3,
+    "spacing_s": 5,
+    "penalty": 0.001,
+    "scale": "per-heat IQR floor .01",
+    "nonnegative_coefficients": true
+  },
+  "lag_window_s": 90,
+  "step_s": 30,
+  "max_lag_s": 60,
+  "min_source_points": 61,
+  "min_raw_gas_updates": 8,
+  "min_q_CV": 0.02,
+  "peak_abs_min": 0.3,
+  "near_peak_tolerance": 0.05,
+  "exclude_from_parameter_fit": "boundary peaks, multiple disjoint near-peak ranges, low correlation",
+  "source_and_target_support": "identical number of samples for all lag candidates; reserve 60 s target tail",
+  "inverse_lag_fit": "two separate gases; nonnegative weighted LS, equal total weight per eligible heat",
+  "limitations": "thresholds are development rules, not p values; all labels used only for offline Q2, never to choose held-out prediction features/horizons"
+}

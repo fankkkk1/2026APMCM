@@ -1,0 +1,54 @@
+{
+  "scope": "Synthetic polynomial/basis algebra and dimensional-contract QA only. Not data-model validation, model selection, or a scientific figure.",
+  "A_raw_support_radii_frames": {
+    "M0": 4,
+    "M1_gain31_T9": 19,
+    "M2_gain31_T5": 17,
+    "M3_gain31_T31": 30
+  },
+  "B_gram_and_scale_checks": [
+    {
+      "spacing_s": 2.5,
+      "basis_count": 43,
+      "gram_max_abs_difference": 1.021405182655144e-14,
+      "same_quadratic_physical_roughness": 9.999999993960847e-05,
+      "expected": 9.999999999999999e-05,
+      "dimensionless_penalty": 1.999999997825952e-06
+    },
+    {
+      "spacing_s": 5.0,
+      "basis_count": 23,
+      "gram_max_abs_difference": 4.718447854656915e-16,
+      "same_quadratic_physical_roughness": 9.999999999386975e-05,
+      "expected": 9.999999999999999e-05,
+      "dimensionless_penalty": 1.99999999994489e-06
+    },
+    {
+      "spacing_s": 10.0,
+      "basis_count": 13,
+      "gram_max_abs_difference": 1.0408340855860843e-17,
+      "same_quadratic_physical_roughness": 0.0001000000000001694,
+      "expected": 9.999999999999999e-05,
+      "dimensionless_penalty": 2.0000000000109855e-06
+    },
+    {
+      "spacing_s": 20.0,
+      "basis_count": 8,
+      "gram_max_abs_difference": 1.3010426069826053e-18,
+      "same_quadratic_physical_roughness": 9.999999999993586e-05,
+      "expected": 9.999999999999999e-05,
+      "dimensionless_penalty": 2.000000000000069e-06
+    }
+  ],
+  "C_edge_counts": {
+    "bins": 41,
+    "internal_edges": 40,
+    "first_shifted_width_nm": 24,
+    "last_shifted_width_nm": 8,
+    "coverage_nm": [
+      350,
+      1006
+    ]
+  },
+  "D_phase_sign": "For hypothetical continuous first-order filters, matching phase of x(t) and y(t+H) gives H=delay+[atan(omega*Tg)-atan(omega*Tf)]/omega, tending to delay+Tg-Tf; not a general RMSE optimum or a literal discrete-EMA group-delay identity."
+}

@@ -1,0 +1,42 @@
+{
+  "engine": "xelatex",
+  "bibliography_backend": "biber",
+  "tools": {
+    "latexmk": {
+      "path": "E:\\texlive\\2023\\bin\\windows\\latexmk.EXE",
+      "version": "perl: warning: Setting locale failed."
+    },
+    "xelatex": {
+      "path": "E:\\texlive\\2023\\bin\\windows\\xelatex.EXE",
+      "version": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023)"
+    },
+    "bibtex": {
+      "path": "E:\\texlive\\2023\\bin\\windows\\bibtex.EXE",
+      "version": "BibTeX 0.99d (TeX Live 2023)"
+    },
+    "biber": {
+      "path": "E:\\texlive\\2023\\bin\\windows\\biber.EXE",
+      "version": null
+    },
+    "pandoc": {
+      "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.EXE",
+      "version": "pandoc 3.9"
+    },
+    "pdfimages": {
+      "path": "E:\\texlive\\2023\\bin\\windows\\pdfimages.EXE",
+      "version": "pdfimages version 23.02.0"
+    },
+    "pdftoppm": {
+      "path": "E:\\texlive\\2023\\bin\\windows\\pdftoppm.EXE",
+      "version": "pdftoppm version 23.02.0"
+    },
+    "pypdf": {
+      "available": true,
+      "version": "7.1.0"
+    }
+  },
+  "issues": [
+    "缺少或无法执行参考文献工具 biber"
+  ],
+  "passed": false
+}

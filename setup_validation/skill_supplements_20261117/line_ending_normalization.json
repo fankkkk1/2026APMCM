@@ -1,0 +1,217 @@
+{
+  "at": "2026-11-17T23:05:03.079664+08:00",
+  "reason": "Restore byte-identical upstream files after Windows Git automatic CRLF checkout conversion; no logical content edits and no Git configuration changes.",
+  "changed_file_count": 42,
+  "files": [
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\SKILL.md",
+      "before_sha256": "cd80217c03ac740b6c835b826f8d98d016b157e8cedd96419c84072b7225fa43",
+      "after_sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\common_biases.md",
+      "before_sha256": "d5bba4b6d80d36c98a80db1fc1b5996e95ae73eedf72a06ddef5a75ec684154b",
+      "after_sha256": "641e8e8e6dfadac1643ea8691b7d3e4e58cf013f134cd42c71301878096a5a39"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\core_capabilities.md",
+      "before_sha256": "73ccade3e8b3beeaebcd24dd5b1afe07a8f43daf4c06b723154ca610d2466ff5",
+      "after_sha256": "0f337b96aa2d7453433a17824368fbd0638b9469d4f90a5fd23f4167c9dee180"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\evidence_hierarchy.md",
+      "before_sha256": "ca1736acece138c4f067335b76f1df76b0e6cf4fcc42cd32bf6431dfbd572f16",
+      "after_sha256": "534fbe991ecfb2d162f755004dc528118ce74a78862917c2911595a522d76e6c"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\experimental_design.md",
+      "before_sha256": "abac57523425c97ee0dc3bbb1d0e48ce53ca6d33bc948cbafa87da32cd0930e9",
+      "after_sha256": "eca7e42025393984c07676f3d4bc354d217e5604dc2209c76215d31953a7c74c"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\logical_fallacies.md",
+      "before_sha256": "e58710ede21e7608ded9b2d9dabc03482174b92a48705ada2ebb8eb996fcc6bf",
+      "after_sha256": "becfc5bfac7b831dca67cc442cd0fcb42d8eea527a6fc2921c1b704e592ff593"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\review_sources.md",
+      "before_sha256": "c19a78e98a27f12c7ed38d524539fcdbf28db97d047bee166aa6d97ecc37911b",
+      "after_sha256": "71e75106f36f3e69b28959ad1fec503ccdb21b7f5361ab230173e4812accbf62"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\scientific_method.md",
+      "before_sha256": "36650d873a4cd90c3cd59ae97efe2951cbf610eed0d17e1b186af033308504cf",
+      "after_sha256": "5aa925b97c7a916f819dafc8b42a9c24e4bd3eb2836594e724f1e7f9ae75ea0f"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking\\references\\statistical_pitfalls.md",
+      "before_sha256": "a794c87cd95639890a9aa160d73d7fe439f666ee24598d0597582574dc2cb2c8",
+      "after_sha256": "0c43204a0a81110cfeb7c982fa4caa89f274bdcebf096e09e5adfccf31241cb9"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\SKILL.md",
+      "before_sha256": "4442ad43bdf61804ee4426a41c6770e4ac5059616a44b1f9e5204614bdc87605",
+      "after_sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\references\\brainstorming_methods.md",
+      "before_sha256": "9c3c59df5810d096db23229772d6a7a1003b24424dcce78d4768e730ec7d12b7",
+      "after_sha256": "2c3749f38c4a9ba0f310b04679b870cbf603d923aa30b82dd92720a7d2977632"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\references\\facilitation_workflows.md",
+      "before_sha256": "1d94411f9b438c1f7a926f5b698ff20c3641f91d6c432dfc9994beee9c95554f",
+      "after_sha256": "bfb2acc43472f4649b10f2c3db02180fa9c86636f375f82d8bc36b28075a5ccc"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\references\\idea_evaluation.md",
+      "before_sha256": "bc161011deee74c508adb24371c5e1c78324fc4c39f80699e993c7cf8d32ab9e",
+      "after_sha256": "5a5fcb319cdcc151a9acd17e0e501d270e55f7a9fb6a829c87c43af5b5705d14"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\references\\responsible_ai.md",
+      "before_sha256": "d60e25204dffe2ea8564621578f6390a23b89300f21ab0316ba655c0e10861e6",
+      "after_sha256": "d5b61b2555b72914d1e2cfb6e84496ce80fc2d24a3001c9eefa04cca336b9830"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\references\\sources.md",
+      "before_sha256": "b2c42e4a5443fd5cd5468b6e666c0e682f6b47ec75f4b9ca9913e80309643b03",
+      "after_sha256": "ab4ab107ea4f94b21ce85aec6e63d3701e56a546c4840ccfd8dab5f2cdd52210"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\scripts\\_common.py",
+      "before_sha256": "ff3094b9152f9c907cedcba6fda7fa3fca3ce63464a634c2396c91fba1d28075",
+      "after_sha256": "271bc1a013d83dc1bab41dc3fd3d70bae3d6f7549db70c678debfc50251efe19"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\scripts\\evaluate_matrix.py",
+      "before_sha256": "e621c1278c9bf89348a7d63ca8b16e1e2aabda44869c6ca32839a626861fe401",
+      "after_sha256": "ed38f33a7b35045217fe40b6b57ebb370c584891392899b74f4e4530e72f2215"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\scripts\\session_scaffold.py",
+      "before_sha256": "e12b735e28fd8098ebc429d6e8333518ff2b8eb25314b8f49683d258f9c75d92",
+      "after_sha256": "0af7b297a8f92f1c7456b7e14c717a017315b4a71b603ca5402434dee98db5ba"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming\\scripts\\validate_register.py",
+      "before_sha256": "823a5b22c710115fab8613d631eed7111371ade5920efa3c6ebe97f71e6b60c9",
+      "after_sha256": "765e57854efe9e28b4965d23b073eb67ffdc8cc0c7ac0b47d9240e4cc8ea1bd5"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\SKILL.md",
+      "before_sha256": "7954927bb48dc94f6d7b576e79d2fd08a27afd41f378c5222d01fbc8d751a69a",
+      "after_sha256": "79b4d20ba4b7a13fc3584bbef0ed0ae001d951e2b210ead76cc46da041258d6c"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\manifest.yaml",
+      "before_sha256": "6d19cbdc95086dcbad9a3ea97f0210ad6d6663cc493e17e7fa4c17e7059bec2d",
+      "after_sha256": "d8372e53a637e95421e5c9744ae27f6d2ca58782824e84509d733fb501af1ddf"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\classify.md",
+      "before_sha256": "2b42b2f8379a42cf499992cc7d93dcb4dd22e0d0613ca527a8d14edc60e93b5c",
+      "after_sha256": "eef1c49e738a9ca6ec0d6c2f7f222d749f0cd327b02e38046260f9ccd6416f1e"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\fcn2optimexpr-guide.md",
+      "before_sha256": "36401b50eabc2f75ed18033b24fbe353b3e327be175ec1246a390b9558b3917f",
+      "after_sha256": "cc360101fcf36f9f1c17e8e9fcc5ee357960afa834f95997d52abbada744c832"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\improving-results.md",
+      "before_sha256": "f0a05a2d8b82dc50bd44a4ad8ddbea951cd28a91b30835e5494f10416239c055",
+      "after_sha256": "2b634a9058f7d70ff1840ece42de63694459930bfe7985a1fbb01b8cfd8d6011"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\performance-levers.md",
+      "before_sha256": "aa08f9bcfe63d86afc0312d1afe9f16192082ce106ee4536e45bbfdd0ae9cd6c",
+      "after_sha256": "c172ce1d0ad9fc82dfa80bd8a8d106207dc68ca89f295bea43fee2697b1e0e5d"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\problem-based-guide.md",
+      "before_sha256": "dcf844d62f130b81c4bf1755c4f22a7de21067bd90e5f42e4671873a4d155262",
+      "after_sha256": "e0ea254b317a22b1905bd6603cc076ed2896e194165a16b34ad4e0169d32ab4b"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\solver-tuning.md",
+      "before_sha256": "f4491a8861b7385075cd9cca77fbfe11aa51c3562b088a6418360104d9c2cfca",
+      "after_sha256": "f5200ca6661136f6793ab77ef0dc32a2cd99bda330e0f2bcbff9dcf669bdd654"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization\\references\\validation-checklist.md",
+      "before_sha256": "8a4732f778c6ffdbde1a29d063f15f18d772812605e74153c8f767c5612dc8f6",
+      "after_sha256": "069acb9ef797ccc1d6814e61b0e452310518c8aa3cc118b08de71512a81f7d3c"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\SKILL.md",
+      "before_sha256": "a284a11d32b4902065d8f3d1f536141a56387c28b81b2cf880df42f9eba6ec34",
+      "after_sha256": "1b7a33ab5888f384c4509ee01672772e5a57d7643e56cc7c20d00c50f88fc5a6"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\manifest.yaml",
+      "before_sha256": "5c7bf6bed86141797e477163dd37e36d9b3121d497745856fae3855a4c84dda9",
+      "after_sha256": "282893a7ac35177e2cf826e2aede303718212218e0c74a3be7f2742b9f620a62"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\control-systems.md",
+      "before_sha256": "1876673f9ab364a3f1590c6a0d9b12051e8ed224ab617ea0a51d530ae726d13d",
+      "after_sha256": "e098d83a36a532650b98615d60592854e2d9f2a548513af0cc121c4eccad0b24"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\extract-pde-coefficients.md",
+      "before_sha256": "30f11a26f33e4e90c6777dcc2b76a9f29fa9593ffa90a0123c88a7908ca8dcbc",
+      "after_sha256": "a7fe2d351a25a19b926698e97925e4c14fc169bfe9fff8edde7dfc640711b25b"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\matlabFunction-patterns.md",
+      "before_sha256": "eb28d236daa36068d213c69fb1eae3353f7a7d57d1b0181a1833a83321249ba7",
+      "after_sha256": "32cf8cd2ffdb1bbb9f6e5882a4207ccf0e25aad32ff99ae6a6c76b4b9eb2d332"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\ode-solving.md",
+      "before_sha256": "4996082ea5ba68280f13f44806bdb588e3d5c9a0086798d81c94d197a30536e3",
+      "after_sha256": "f8e14d407d84573f4e0c2a6fe37008ea732958bcbdc8681f12568520a932892a"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\plotting-and-display.md",
+      "before_sha256": "22300712e5059f3025a8c07e45aa39a2273f95c3cb5e52d7535d88fb4d6f4f66",
+      "after_sha256": "403c1b4c58c21abaadab62987d47764a7cc15153798bd3cc6528c11b3af71865"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\rewrite-combine-expressions.md",
+      "before_sha256": "8d8a849a38a236448f7a8ba374162bd76e4b4cbb78b79c5d9b275a122bec5a84",
+      "after_sha256": "ee56e42ca3bd60333b3fd7b43e670695a11a2990d69ca3280d708b0e5769401f"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\simplification-and-polynomials.md",
+      "before_sha256": "c13dc3dcc75e294bc6b7165fb98083ad065281967d5ebec54eba568fc9dbf8fd",
+      "after_sha256": "376f740074870131fec0fa74b4fe5a22eb3f2516c170132540fb79879843b04b"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\symbolic-to-c-code.md",
+      "before_sha256": "f822a273226b9e2b426bd39bc038d75c3b19f52d2d6b0b0bbbfd28f98f87827f",
+      "after_sha256": "fe3704c55f003a9f6bbfdee9c1f54577af208cba2a491b9bd88caab9a2bb779d"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\symmatrix-workflow.md",
+      "before_sha256": "94f2bb4fdd84614084da4eb480d47999c6e630e7bfca25b11386857f36f92904",
+      "after_sha256": "18b59fd966de92b65b8fe7322afa92d9dec198de2694fbe6eb94c2a017a55305"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math\\references\\symunit-workflow.md",
+      "before_sha256": "485b0ecd4a3921507ce200992534e1ed15167344f620a4e4fdfdf8b8c2ffc68c",
+      "after_sha256": "116f1b032f07422c818a2559e855fc3631f1b2cbaa68f9820af2b554ba243e3d"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation\\SKILL.md",
+      "before_sha256": "dba6b69f6005b2b7601ea550bd374964dbd9ccd3dc3f37fdd234821bf3c578cb",
+      "after_sha256": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3"
+    },
+    {
+      "path": "C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation\\manifest.yaml",
+      "before_sha256": "f734b043dd2a3cad153b287fbd739e45082024b2cdb3aedaf108f69207e2a917",
+      "after_sha256": "30a02bddd5985141455516e028a02d70e880373d9ca3be8d776a0cdaa181f018"
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+  "source_count": 74,
+  "total_lines": 9400,
+  "files": [
+    {
+      "path": "competition/paper/full10_first_draft_20261127/src/plot_paper_figures.m",
+      "sha256": "228b0e3bfef6de9300b7ff9836a905ec1440f9927e8ce4552f9870db2a0fdbc1",
+      "lines": 205,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/src/b/full_data_update.py",
+      "sha256": "806a39b7d7de66ef4f7fd0b7c69e257c1a9cb6ca87213660c2d98202f6546182",
+      "lines": 67,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_first_draft_20261127/src/prepare_paper_data.py",
+      "sha256": "ba595f61433b8a56e2b2527ecf442af7d69cb258fe85ba5f949901b7f9bafcf2",
+      "lines": 93,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/clock_hgb.py",
+      "sha256": "efe905dcfd35ec49d101e95f2091815d610ca3943e470df6c6b78d373f6a8b99",
+      "lines": 117,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d",
+      "lines": 194,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/inherit_context.py",
+      "sha256": "25f99c6e8bb7a60f27cda362a9c6df809cd3b9f3abca61df1117b57ccb5013c4",
+      "lines": 68,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/plot_phase1.m",
+      "sha256": "7e2a95ddc89152d19562b665714d4f025d16e71b81d696f7d3631decd948a051",
+      "lines": 143,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/plot_phase2.m",
+      "sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+      "lines": 197,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/prepare_phase1_figures.py",
+      "sha256": "f9bc5ce93dc09e6937f6d36cd95ded2a7b962a9e29b2bb464fb3c049ddebb13f",
+      "lines": 76,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/prepare_phase2_figures.py",
+      "sha256": "6a86958efd24d02dc2d32b4c08d43a93cf55ad39a0f77f402dd008a64075a23f",
+      "lines": 82,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q1_gain.py",
+      "sha256": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+      "lines": 158,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q1_lowrank.py",
+      "sha256": "0e006a7fe5cc0bc64af37e23bd6649431c5796993b1c7a9094d66e4e99150bfa",
+      "lines": 197,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q1_stress.py",
+      "sha256": "6aedd0f0b37f579b9857e6861d3478674aae7145a7094f0d3901c8645f59c4eb",
+      "lines": 175,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q2_curvature.py",
+      "sha256": "1ac2b957b774cafaafc58f087015f110ff826fb82f37b205d419c055b370c679",
+      "lines": 155,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q2_diagnostics.py",
+      "sha256": "d37195f906aa22522a6ebaacc7de736eebc9b0e6b015faf207fb345dc2b83141",
+      "lines": 147,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_ablation.py",
+      "sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2",
+      "lines": 108,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_nested.py",
+      "sha256": "1ae3396ecbfffb8aeba53635d43fd19660e96e6eb4aa21f56b97529f56775fe5",
+      "lines": 229,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/q3_time_baseline.py",
+      "sha256": "8001f1a63270de68fc88e546fa013d046180e7c521958e3d5103306eb825afdf",
+      "lines": 87,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/summarize_second.py",
+      "sha256": "7ed1c790e842314e1cb0df5003c39ffae2e1527f461b65a7643a65a0784ced14",
+      "lines": 173,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_integrated_20261126/src/common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3",
+      "lines": 23,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_integrated_20261126/src/integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435",
+      "lines": 239,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_integrated_20261126/src/reproduce_integration.py",
+      "sha256": "d4202083df3cc84ffc0fb5649c92b8b9acbc989451043900f0f3f846388af8bf",
+      "lines": 15,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_integrated_20261126/src/summarize_integration.py",
+      "sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62",
+      "lines": 84,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/audit_inputs.py",
+      "sha256": "5a3c68ed256c37359a05da4d546c58c22d76fe7bcb762bf7c6d2df832756f4b4",
+      "lines": 145,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/feasibility.py",
+      "sha256": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+      "lines": 421,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/feasibility.py",
+      "sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047",
+      "lines": 421,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/gas_quality.py",
+      "sha256": "48c2acca7f3732044ebe007335eedf359d150b40f1400d27f9c3497925a963d0",
+      "lines": 41,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/oxygen_replay.py",
+      "sha256": "52954e8dfff4851256dd2be3f910cf3c6958ad377d0707f07666a036dbc1dd31",
+      "lines": 33,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_clock.py",
+      "sha256": "2ebecf9db45950a68433699ec0468c885928fd0944c6e124e885df0e0c05249e",
+      "lines": 97,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb",
+      "lines": 149,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_counter.py",
+      "sha256": "1fac46115dc957e472069e5c5b4e70b57125e05d3f994ee115a0b2bcc4d7ac7c",
+      "lines": 105,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_dynamics.py",
+      "sha256": "b6b4bad60935ead39e5c34f1646b8c89a99fb8ae91ab711cb35ea8e434ebd9c7",
+      "lines": 145,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d",
+      "lines": 94,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_fusion.py",
+      "sha256": "54444579b6e0bd29b9b70395e37af97509f117a43f7f409eaba55a4923d007b0",
+      "lines": 89,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_gas.py",
+      "sha256": "234310c6e869ee2b1a1ef8003c68cd7a8638a7d58ddeb1a2681deabd02b8f8f3",
+      "lines": 117,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_prediction.py",
+      "sha256": "5e0b944611b84a87e98e3e225cb18ee8eb474754d5ae29ce33539575ed43c465",
+      "lines": 191,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_saturation_budget.py",
+      "sha256": "d035e2e3a725b60e55e186d18cf260b6948f087ab4260a32917593bf44849ad7",
+      "lines": 78,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/refinement_spectra.py",
+      "sha256": "aa674c607a1a4d79af7b75993fade5f41d16b72a9adffc8a8c3f6fa09ba95311",
+      "lines": 183,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/full10/transport_clock_study.py",
+      "sha256": "30b4a42052a515d5cf5bee499b66e5f3b7395004177efc1bb9e7e1beed4397d5",
+      "lines": 220,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/src/b/oxygen_smoothing_selection.py",
+      "sha256": "f62c4fbc44091221d03da10d673b492e5d12824fad4ec5c33c603ee0bbea31bb",
+      "lines": 73,
+      "kind": ".py"
+    },
+    {
+      "path": "utils/apply_publication_style.m",
+      "sha256": "0b829c059c69fdb6e7548bd056e35a6621c0602722e8fffb65f3c0f3b9fcdd51",
+      "lines": 69,
+      "kind": ".m"
+    },
+    {
+      "path": "utils/audit_publication_figure.m",
+      "sha256": "c3363a6cab172ee8a764b3f2c7d765ad9ec1e3d8afcd3e3c7de42e4ba17a503b",
+      "lines": 97,
+      "kind": ".m"
+    },
+    {
+      "path": "utils/export_publication_figure.m",
+      "sha256": "533f84a70ce6ef8a8e78ab813f5801dd4d4918421841582054801c9fd601b9b3",
+      "lines": 45,
+      "kind": ".m"
+    },
+    {
+      "path": "requirements-modeling.in",
+      "sha256": "1a4fabeceb846535cc8ae89ee6c47f1c9b435563ad346a98beda783abbf820b7",
+      "lines": 103,
+      "kind": ".in"
+    },
+    {
+      "path": "requirements-modeling.lock.txt",
+      "sha256": "8327d6da22cefafcad58dfbf05fbdfdf59c459eda0ef1d08a1054c365ad5737a",
+      "lines": 258,
+      "kind": ".txt"
+    },
+    {
+      "path": "competition/data/derived/B_2026_updated_20261126/index.json",
+      "sha256": "2efeb4af18fb993b86d1d617cd1a13d1b2816bc55f53508fecb61e50a5e1bbc4",
+      "lines": 62,
+      "kind": ".json"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/prototype_config.json",
+      "sha256": "7df63b332e62604dd64c97383b9b41b156accd8c7a368989cd918c5baaebeeff",
+      "lines": 91,
+      "kind": ".json"
+    },
+    {
+      "path": "competition/logs/repro/b_preparation_20261126/prototype_config.json",
+      "sha256": "5f54c5b1812737dd697342a7001aabd4c4231d4a09a299c5c7f34042981890ef",
+      "lines": 90,
+      "kind": ".json"
+    },
+    {
+      "path": "competition/paper/full10_second_draft_20261127/src/fusion_v2.py",
+      "sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+      "lines": 239,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_second_draft_20261127/src/prepare_revision.py",
+      "sha256": "8053d28af86a6df4b45718c55d449da81570a652ea7c2d71b8c0f66658267046",
+      "lines": 65,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_second_draft_20261127/src/plot_revision.m",
+      "sha256": "507014696fe275dfae86cd4fd903377a44aed5a6739b6c62f05ab96d70152bc9",
+      "lines": 110,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/src/run_clock_remaining.py",
+      "sha256": "198012fb8bd8609215f820bea3645619ae2e82913e7b639f3a0c428f1b1b47cb",
+      "lines": 163,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_paper_review_20261127/src/q1_matched_bands.py",
+      "sha256": "d89a7d6be396f6bd276b50ba120aff2e92f25d8e965820260ca74e49ca7e5a33",
+      "lines": 51,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_paper_review_20261127/src/q1_boundary_injections.py",
+      "sha256": "3dfd93b4e601bcb34dec15b75be08d3b19ca52026f6fb16a5ac2dbfe9b2beeb7",
+      "lines": 70,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_paper_review_20261127/src/q1_natural_repairs.py",
+      "sha256": "ae75e7bb49368a173e153f57e0869557c593e101275f9c19fa5e895846650e1f",
+      "lines": 39,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_paper_review_20261127/src/q2_thresholds.py",
+      "sha256": "bf7e965268db1aef8204acb91be5bee3b0566059dd07c14a9f79fc226f961162",
+      "lines": 59,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_paper_review_20261127/src/q2_joint_changes.py",
+      "sha256": "2a63e09266b7ff57ea47dc1744e371ed9bfaeeb09cfefda4aae809b207cf30bb",
+      "lines": 49,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/research/b_paper_review_20261127/src/q2_joint_change_scan.py",
+      "sha256": "88f7c3735e97aa62dc0df9287eafe803f9638eec039e9e65ec21aa4f153b754c",
+      "lines": 32,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_second_draft_20261127_q1_resolved/src/q1_boundary_resolution.py",
+      "sha256": "dd275056da12a21860d160e43e1e18f116dd0b052fd6e21592f7457affcf2ed3",
+      "lines": 257,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_second_draft_20261127_q1_resolved/src/plot_q1_closed.m",
+      "sha256": "ad8666b0e82e5d7cb160363beffaddd18e48f9288579e49fa6f6111240b9a8b0",
+      "lines": 97,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/paper/full10_third_draft_20261128/src/prepare_figures_v3.py",
+      "sha256": "c9b8c48383130747f180bd742dc48aababf6502743418ead583c5bc5c63308ef",
+      "lines": 157,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_third_draft_20261128/src/plot_figures_v3.m",
+      "sha256": "33cbce0adf61c54ee8f01d384445a06c9b65df561cee47c6aa8c978415ce2ebc",
+      "lines": 320,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/paper/full10_fourth_draft_20261128/src/replay_leads_v4.py",
+      "sha256": "66b48da600bf8561261e90cfbee20271da7f0a4be5394f316860b579700ba4f9",
+      "lines": 187,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_fourth_draft_20261128/src/prepare_diagnostics_v4.py",
+      "sha256": "0c4f5c550122713d246097fa38d7e95e35eb32016c5a3b0c724f5aed5f84b5cf",
+      "lines": 95,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_fourth_draft_20261128/src/plot_horizons_v4.m",
+      "sha256": "1de579bad3e310481029c527f1b1daec700dceda25eff2c021ba158b258e964e",
+      "lines": 55,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/paper/full10_sixth_draft_20261128/src/plot_iteration.m",
+      "sha256": "5f7cd4ba5419ec12a6660318eefbc027a137b2867bc763b702bea121bd2ee093",
+      "lines": 223,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/replay_leads_v4.py",
+      "sha256": "66b48da600bf8561261e90cfbee20271da7f0a4be5394f316860b579700ba4f9",
+      "lines": 187,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/audit_reconstruction_final.py",
+      "sha256": "eba49461e7ca04e097b4cde1a6f6c5a69cefc70504b5a209f43d314993418965",
+      "lines": 114,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/plot_final_figures.m",
+      "sha256": "e330ebf92ae85b61361c7e24fc54fcfe0423a0632aabbd658c1fa9f51cbd3478",
+      "lines": 79,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/replay_validation_final.py",
+      "sha256": "61574a4bef53b62081bc14b81c65f601df68ff7856b04d342bf600436eb1c8dc",
+      "lines": 42,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/audit_raw_workbooks_final.py",
+      "sha256": "55aff0c9e7ed389eae624a5379671797554446fd1886dbfc842bdce70d479e40",
+      "lines": 74,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/verify_final_replays.py",
+      "sha256": "79244048bdd5dd8747b44e7a002a3c7ba4578f753cb433f4a26ad618e1f88a23",
+      "lines": 69,
+      "kind": ".py"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/refine_raw_legend_final.m",
+      "sha256": "77cc44dc37671c10314915d36c411389c4a0e346d0d204d3eb9fbe52fa434148",
+      "lines": 73,
+      "kind": ".m"
+    },
+    {
+      "path": "competition/paper/full10_final_draft_20261129/src/refine_oof_spacing_final.m",
+      "sha256": "6abe0f8acf32636522e1155e391eb873799ce099b992d37d82225d1c1bde5123",
+      "lines": 45,
+      "kind": ".m"
+    }
+  ],
+  "local_import_edges": [
+    {
+      "from": "competition\\src\\b\\oxygen_smoothing_selection.py",
+      "module": "feasibility",
+      "to": "competition\\src\\b\\feasibility.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_common.py",
+      "module": "feasibility",
+      "to": "competition\\src\\b\\full10\\feasibility.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_featurebank.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_featurebank.py",
+      "module": "refinement_prediction",
+      "to": "competition\\src\\b\\full10\\refinement_prediction.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_prediction.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_counter.py",
+      "module": "feasibility",
+      "to": "competition\\src\\b\\full10\\feasibility.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_counter.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_gas.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_gas.py",
+      "module": "refinement_counter",
+      "to": "competition\\src\\b\\full10\\refinement_counter.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_gas.py",
+      "module": "gas_quality",
+      "to": "competition\\src\\b\\full10\\gas_quality.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_fusion.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_fusion.py",
+      "module": "refinement_featurebank",
+      "to": "competition\\src\\b\\full10\\refinement_featurebank.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\oxygen_replay.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\oxygen_replay.py",
+      "module": "feasibility",
+      "to": "competition\\src\\b\\full10\\feasibility.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_clock.py",
+      "module": "transport_clock_study",
+      "to": "competition\\src\\b\\full10\\transport_clock_study.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_clock.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\transport_clock_study.py",
+      "module": "feasibility",
+      "to": "competition\\src\\b\\full10\\feasibility.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_spectra.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_saturation_budget.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_saturation_budget.py",
+      "module": "refinement_spectra",
+      "to": "competition\\src\\b\\full10\\refinement_spectra.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "module": "refinement_featurebank",
+      "to": "competition\\src\\b\\full10\\refinement_featurebank.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q1_gain.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q1_gain.py",
+      "module": "q1_stress",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\q1_stress.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q1_stress.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q1_lowrank.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q1_lowrank.py",
+      "module": "q1_stress",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\q1_stress.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q2_curvature.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q2_curvature.py",
+      "module": "refinement_counter",
+      "to": "competition\\src\\b\\full10\\refinement_counter.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q2_diagnostics.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q2_diagnostics.py",
+      "module": "feasibility",
+      "to": "competition\\src\\b\\full10\\feasibility.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\clock_hgb.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\clock_hgb.py",
+      "module": "refinement_clock",
+      "to": "competition\\src\\b\\full10\\refinement_clock.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\clock_hgb.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\clock_hgb.py",
+      "module": "transport_clock_study",
+      "to": "competition\\src\\b\\full10\\transport_clock_study.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q3_ablation.py",
+      "module": "q3_nested",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\q3_nested.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q3_nested.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\q3_time_baseline.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase1_figures.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase2_figures.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\inherit_context.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\inherit_context.py",
+      "module": "refinement_dynamics",
+      "to": "competition\\src\\b\\full10\\refinement_dynamics.py"
+    },
+    {
+      "from": "competition\\research\\b_deep5h_20261126\\src\\summarize_second.py",
+      "module": "common",
+      "to": "competition\\research\\b_deep5h_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "module": "common",
+      "to": "competition\\research\\b_integrated_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "module": "refinement_featurebank",
+      "to": "competition\\src\\b\\full10\\refinement_featurebank.py"
+    },
+    {
+      "from": "competition\\research\\b_integrated_20261126\\src\\summarize_integration.py",
+      "module": "common",
+      "to": "competition\\research\\b_integrated_20261126\\src\\common.py"
+    },
+    {
+      "from": "competition\\paper\\full10_first_draft_20261127\\src\\prepare_paper_data.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    },
+    {
+      "from": "competition\\src\\b\\full10\\refinement_dynamics.py",
+      "module": "refinement_common",
+      "to": "competition\\src\\b\\full10\\refinement_common.py"
+    }
+  ],
+  "external_modules": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "hashlib",
+    "importlib",
+    "joblib",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "platform",
+    "re",
+    "scipy",
+    "sklearn",
+    "subprocess",
+    "sys",
+    "threadpoolctl",
+    "time",
+    "warnings",
+    "win32com"
+  ]
+}

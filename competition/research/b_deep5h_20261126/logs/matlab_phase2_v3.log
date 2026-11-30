@@ -1,0 +1,7 @@
+{错误使用 legend (第 184 行)
+至少一个指定对象无效或已删除。
+
+出错 plot_phase2 (第 102 行)
+lg=legend(ax,h,{'CO2','CO'},'Box','off','FontSize',8,'Orientation','horizontal');lg.Layout.Tile='south';
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

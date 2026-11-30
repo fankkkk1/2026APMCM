@@ -1,0 +1,71 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "seconds": 110.3208156000037,
+  "gain_rows_recomputed": 2720,
+  "gain_reference_windows": 40,
+  "actual_gain_method_case_replays": 24,
+  "natural_sparse_audit_rows": 40,
+  "lowrank_metric_rows": 10080,
+  "lowrank_prediction_score_rows": 7200,
+  "lowrank_choices": 720,
+  "lowrank_windows": 40,
+  "lowrank_macro_rows": 84,
+  "lowrank_actual_refit_cases": 2,
+  "max_recorded_projection_identity_error": 1.4988472685217857e-09,
+  "sample_clock_rows": 70,
+  "sample_hold_runs": 21666,
+  "gas_pair_recorded_coincidence": [
+    {
+      "heat": "6B03205",
+      "same_frame": 0.4827586206896552,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6B03206",
+      "same_frame": 1.0,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6B03270",
+      "same_frame": 1.0,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6B03271",
+      "same_frame": 1.0,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6C02057",
+      "same_frame": 0.9670103092783505,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6C02058",
+      "same_frame": 0.948943661971831,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6C02059",
+      "same_frame": 0.9447236180904522,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6C02060",
+      "same_frame": 0.9406631762652705,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6C02107",
+      "same_frame": 0.9386973180076629,
+      "within_half_second": 1.0
+    },
+    {
+      "heat": "6C02108",
+      "same_frame": 0.9523809523809523,
+      "within_half_second": 1.0
+    }
+  ],
+  "scope": "Recorded-reference/natural-alteration and change-time numerical component. No clean-truth noise rates,sensor refresh-rate/hardware synchronization,latent-peak recovery or overallP2 accepted."
+}

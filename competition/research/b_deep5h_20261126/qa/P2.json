@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_final_P2_research_addendum_acceptance",
+  "gate": "P2",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T14:08:22.693177+00:00",
+  "scope": "Completed ten-heat developmental research addendum in b_deep5h_20261126: actual numerical results, conditional derivations, MATLAB figures, Chinese research reportv2, bilingual revision notesv3, evidence/reproduction entry and provenance packaging. This is not acceptance of a future formal English competition manuscript or submission.",
+  "represented_stage": "Research addendum, independent final review; elapsed requested research duration is managed separately and is not inferred from this receipt timestamp.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "unresolved_issues": [],
+  "prerequisite_gates": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\M1.json",
+      "sha256": "8433c47785bce5980f568504ce31931073a142a7eae17376902359093b6b51e3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P1.json",
+      "sha256": "251d5b106f4a9571563473c364cc6e7383cce4ba4dccef14af4b0e1579097cf3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\M1_delta2.json",
+      "sha256": "bd2aa6ad8a12e522b9036990c870afff8f8cbeb722fd548bfec5d3153c97a87c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P1_delta2.json",
+      "sha256": "1ed90fb7d2c92a95c215a1bd15ebe57f030b1025cf9d9b641cfdc87e0bf32e70"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\M1_deltaD.json",
+      "sha256": "a0fdde35845ec5566a02ed10752cb20434ffff5efaf256befe32b16d21b67bfa"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P1_deltaD.json",
+      "sha256": "debe07aff17fc75b7d9c4997d39bc63025deee3b4cf0cb7233009e20e51c85e5"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P1_deltaD_runner.json",
+      "sha256": "3b24325b23c90611c98491a012c7e4a726a275d1227c433ad1529419e0f3b591"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\M1_deltaE.json",
+      "sha256": "e416ab4ebcbe5344cbeddf6372dce93cb9d6c4a0faa7dffd02eae77fd4ebdf99"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P1_deltaE.json",
+      "sha256": "2e2cba8f88438dd660be76bb1c9a60e51b194fad7b01217111a76556f81abfe8"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\M1_F.json",
+      "sha256": "add723c74f2eefbfa3590c5eb89203a3e27a5f7fd34f7d2f649f2a12b4f35a1a"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P1_F.json",
+      "sha256": "f6e97646a87979386c5f02064ba0157e5f481ad5d5e704792ff364da79fab526"
+    }
+  ],
+  "components": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_phase1_numeric.json",
+      "sha256": "4262cf2c945b1c8308cf1346dc975e86c72eb988eb13027ed61fbb906df845d5",
+      "record_type": "independent_P2_first_batch_numeric_component_receipt",
+      "status": "PASS_COMPONENT",
+      "scope": "First-batch numerical component audit for ten completed studies plus phase1 saved-result aggregation. This receipt neither signs overall P2 nor accepts second-batch outcomes, figures, visual readability, final report/paper, physical truth or independent future generalization. Reviewer outputs are under qa only."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_phase2_numeric.json",
+      "sha256": "8b0e8125677576cf3b3328854f213841102360d8c9dd0710b4fa270eb9285507",
+      "record_type": "independent_P2_second_batch_ABCE_numeric_component_receipt",
+      "status": "PASS_COMPONENT",
+      "scope": "Completed second-batch ABC/E raw numerical, saved-selection, physical-objective and pure-aggregation component; historical prelabel scoring separately audited. Does not accept full D results, figures, final report/paper or overall P2. Author files were read only; reviewer writes are under qa."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_context_numeric.json",
+      "sha256": "3f626d489b91ae2c6751929a8d7aa6563ddb4a5d13f523349baea13c2f16e2d2",
+      "record_type": "independent_P2_measurement_and_inherited_context_component",
+      "status": "PASS_COMPONENT",
+      "scope": "Measurement-domain/context and clarification component only; no new figures, final report, fullD or overallP2 accepted."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_DF_numeric.json",
+      "sha256": "995351b19be9ee53b27f1e520b39db792db318eb47cf2a4d82e28226581f8760",
+      "record_type": "independent_P2_completed_DF_numeric_component",
+      "status": "PASS_COMPONENT",
+      "scope": "Completed ten-heat D and fixed F numerical/support/selection/aggregation component. No final report, clock figure, full inner refit scan or overall P2 accepted."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_figures_standalone.json",
+      "sha256": "748e2e46f4d22816d34f87762e2fef7055ee524875a44a6dd554be96ed3d480d",
+      "record_type": "independent_P2_standalone_14figure_component_receipt",
+      "status": "PASS_COMPONENT",
+      "scope": "Thirteen MATLAB data figures plus overallflow standalone science/data/color/grayscale/160mm-target review. Does not accept pendingDclockfigure, finalreport captions/embedding or overallP2."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_clock_figure_component.json",
+      "sha256": "428410fc4c448db365d44fbda03bec54124602eb7c20940dc535c92032f2453a",
+      "record_type": "independent_P2_clock_standalone_component",
+      "status": "PASS_COMPONENT",
+      "scope": "Standalone actual MATLAB clock-figure values, color, grayscale and final-width PDF150 review; final report embedding is accepted separately."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+      "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2",
+      "record_type": "independent_P2_final_report_and_embedding_component",
+      "status": "PASS_COMPONENT",
+      "scope": "Final Chinese research addendum v2 and bilingual revision paragraphs v3; not the formal English competition manuscript or submission approval."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_reproduction_component.json",
+      "sha256": "6c34027b5d134a99c07c5b6c79c517c393bded0698dbf68e56339aed87531765",
+      "record_type": "independent_P2_reproduction_entry_component",
+      "status": "PASS_COMPONENT",
+      "scope": "Clean-process non-executing refit plan, current source-gate fault probes, actual default complete saved-evidence audit and static refit inspection."
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_package_component.json",
+      "sha256": "ee9c22b331639c736045750026327d63052ae326e4586071c5b5d335afcbf998",
+      "record_type": "independent_P2_packaging_component",
+      "status": "PASS_COMPONENT",
+      "scope": "Actual per-figure-template, runtime manifest, MATLAB clock execution receipt and immutable old-delivery integration; future research-manifest freeze is verified separately."
+    }
+  ],
+  "integration": {
+    "path": "competition\\research\\b_deep5h_20261126\\qa\\component_integration_v1\\checks.json",
+    "sha256": "d9a73585c37c3d04af9c4408870594b496b654c1434606bf9ba67c30b11a82a7"
+  },
+  "accepted_author_artifact_snapshot": {
+    "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_accepted_author_artifacts.json",
+    "sha256": "229ab6f98ac6d8f11ef8299f1124ccbb74a990e4e474f44baf3f46de225122d9"
+  },
+  "actual_final_outputs": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\五小时深化研究报告.md",
+      "sha256": "635b054b89b74da62d22c384641c6e72885f6154b74748187fb6d2ee32048f54"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\论文修订建议_中英对照.md",
+      "sha256": "a0b89626fcf1058be8954d6d1c4825838beffe7f73509ac0a1846d063fc105e5"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\机理与评价口径澄清.md",
+      "sha256": "5b9956f55bdf1597d9d505c8100fe3c54d7c80404370c800908efae13647df6c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\reports\\B_deep_research_report_final_v2.pdf",
+      "sha256": "41a6aadd4e4f76a9843b76e57568ac4f5de85f346ac914edb3ecd85c4ae65bd6"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\reports\\B_manuscript_revision_notes_final_notes_v3.pdf",
+      "sha256": "746ffec2ae0ea12175e6ac35e478f7097098076dc54c4e57780905d4c439cb5a"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\figure_records_index.json",
+      "sha256": "8dd6b9493e80856ab5eafae52b647bdc0d8d21d7fa71685494f43bd7b3803976"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\复现清单.json",
+      "sha256": "d7985049f79575fc96b024a65b1f13084f9f023c53ab2462d882526dee3471e3"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\阅读与复现说明.md",
+      "sha256": "33fa0374c35782f3aeb1202c86f88d58b54d08de81d7088ad4182231557de9f1"
+    }
+  ],
+  "previous_frozen_authority": {
+    "path": "competition\\results\\b_full10_20261126\\delivery_manifest.json",
+    "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee",
+    "artifacts_independently_rehashed": 462,
+    "untouched": true
+  },
+  "checked_result_counts": {
+    "saved_prediction_rows_rescored": 4312970,
+    "note": "Gas rows across declared models/supports, not independent observations",
+    "actual_heats": 10,
+    "actual_raw_frames": 13589,
+    "raw_spectral_nodes": 27816683,
+    "figure_records": 15,
+    "report_embedded_figures": 13,
+    "report_tables": 22,
+    "numeric_report_tables": 21,
+    "report_pages": 15,
+    "bilingual_sections": 12,
+    "bilingual_pages": 3
+  },
+  "substantive_acceptance": [
+    "Q1record-domainreconstruction and perturbation/natural-alteration evidence are kept distinct from unknowncleantruth. Coherentprotection and censoredlowerbounds retained; lowrankcomparison includesunfavorableerrors and nofinite-latentpeak claim.",
+    "Q2integral/flowconsistency,physicalcurvature/gapchecks,rawtail scenarios,causal-originonset and686-stateclock evidence are numerically and mathematically scoped. They do not confertrueinstantaneousflow or puretransportidentification.",
+    "The fixedHGB20s/250m3selection preference and improvedsame-state averagealignment are positivelyreported. Broadnear-optima,response-mapdifference,oxygeninputforalignment andlaterclockreceivers restrictphysicalinterpretation.",
+    "Q3full/common/clock supports,source-only transforms/nestedselection,macro aggregation andvolumeintegrals wereindependently checked. Strongoxygen/timecontrols,smallCO2residualbenefit,worseCOandadversedomaintransfer remainvisible.",
+    "Historicalone-heatprelabelpredictionchronology andallcandidates/scoresarepreserved separately; repeatedten-heatdevelopment isnotrelabeled anewblindtest.",
+    "Allactualscientificfigureswere drawn/exportedinMATLAB; values,nativeobjects,color/grayscale,final-sizePDFand13research-reportembeddingswerechecked. Source/data/figure/caption/claim/reviewstatesarebound.",
+    "DefaultreproductionCLIactuallyrecomputedsavedpredictionsandprovenance; five sourcebindingfaultschemarejections and13jobplanwerechecked. Fullchainrefit isavailable but wasnotclaimedexecutedbythisfinalaudit."
+  ],
+  "closure_of_historical_component_pending_scopes": {
+    "full_D_and_F": "P2_DF_numeric",
+    "clock_standalone": "P2_clock_figure_component",
+    "final_report_and_13_embeddings": "P2_final_report_component",
+    "reproduction_entry": "P2_reproduction_component",
+    "figure_records_and_runtime": "P2_package_component"
+  },
+  "actual_review_boundaries": [
+    "Independent representative full-budget fits and complete saved-output/selection/arithmetic replays are specified in componentreceipts. No claim that every inner estimator grid was independently refitted.",
+    "No new physical truth, instrument calibration, independent future production test, deployed latency, furnace-state/control performance or globally best model is accepted.",
+    "Originalcheckpoints,failures,QA rework andsupersededversions remain retained; onlynamedfinaloutputsare accepted. No authorfile was editedbytheQCagent.",
+    "FormalEnglishpaperlayout/pagebudget,finalsubmissioncitations/disclosures,commitmentletter/signaturesandupload are outside thisresearchaddendum acceptance."
+  ],
+  "freeze_handoff": {
+    "state": "READY_FOR_AUTHOR_MANIFEST_FREEZE",
+    "requirement": "After writing any truthful finalsessionrecord, freeze research_manifest.json including thisP2. Then run qa/check_research_freeze.py read-only; append its distinct integrity receipt without modifying frozen files.",
+    "manifest_integrity_not_yet_claimed": true
+  }
+}

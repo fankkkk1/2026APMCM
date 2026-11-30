@@ -1,0 +1,37 @@
+{
+  "status": "NOT_READY",
+  "checked_at": "2026-11-16T12:23:36.437803+00:00",
+  "deadline": "2026-11-30T09:00:00+08:00",
+  "blockers": [
+    "赛题尚未正式发布；当前仅能完成赛前环境演练",
+    "填入2026年正式队号 team_id（不得沿用演示队号）",
+    "从开赛实际题面填写 official_problem_codes 和 problem_code",
+    "匿名词库未就绪：Fill the private identity-term lists before formal review.",
+    "paper_docx 未就绪：missing or empty",
+    "paper_pdf 未就绪：Use a nonempty project-relative path with forward slashes.",
+    "pledge 未就绪：Use a nonempty project-relative path with forward slashes.",
+    "ai_pdf 未就绪：missing or empty",
+    "AI使用记录未就绪：AI record 1: fill version from real records",
+    "支撑材料未就绪：Support files are required but the explicit whitelist is empty",
+    "参赛队人工复核日期未填写",
+    "人工复核待完成：official_rules_problem_and_upload_limits_rechecked",
+    "人工复核待完成：team_id_and_problem_match_registration",
+    "人工复核待完成：identity_terms_complete_and_team_paper_anonymous",
+    "人工复核待完成：paper_english_abstract_first_and_layout_reviewed",
+    "人工复核待完成：models_results_citations_and_sources_verified_by_team",
+    "人工复核待完成：official_pledge_all_members_signed_and_readable",
+    "人工复核待完成：code_in_paper_appendix_and_support_if_used",
+    "人工复核待完成：support_reviewed_no_original_problem_data_or_private_info",
+    "人工复核待完成：ai_records_body_marks_and_references_verified",
+    "人工复核哈希与当前文件不一致；重新生成待复核清单并由队伍核对"
+  ],
+  "metrics": {},
+  "review_binding_sha256": {
+    "config": "d692d8d6a33fe5caaf657db5e0fd610d5a01129498bc5d818508d41ad5191ee7",
+    "rules_requirements": "e45849209242bb65cd1adb5efad647784cfa98215c32e4af12b1d51c84074a59"
+  },
+  "support_files": [],
+  "team_id": null,
+  "problem_code": null,
+  "uploaded": false
+}

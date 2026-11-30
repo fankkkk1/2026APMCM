@@ -1,0 +1,546 @@
+{
+  "status": "PASS_WITH_STATED_LIMITS_AND_WORDING_CORRECTIONS",
+  "reviewer": "independent v2_review agent",
+  "created_utc": "2026-11-28T02:49:31.958948+00:00",
+  "scope": "Second-pass evidence QC only; no predictive-model fitting or authoritative file writes.",
+  "branch_recovery": {
+    "held_heats": 10,
+    "source_only_references": 20,
+    "prediction_rows": 54356,
+    "component_metric_groups": 120,
+    "reference_max_difference": 7.105427357601002e-15,
+    "recovered_tree_max_difference": 7.105427357601002e-15,
+    "frozen_mixture_max_difference": 3.552713678800501e-15,
+    "half_mixture_identity_max_error_after_CSV": 7.105427357601002e-15,
+    "MSE_identity_max_error": 2.842170943040401e-14,
+    "saved_algebra_max_difference": 2.1316282072803006e-14,
+    "component_metrics_max_difference": 5.684341886080801e-13,
+    "macro_metrics_max_difference": 5.684341886080802e-14,
+    "five_weight_grid_metrics_max_difference": 5.684341886080801e-13,
+    "minimum_recovered_tree_value": -1.6653345369377348e-16,
+    "macro_metrics": [
+      {
+        "family": "C",
+        "gas": "CO",
+        "branch": "mixture",
+        "rmse": 6.053363955814979,
+        "r2": 0.8851913097688338,
+        "volume_error": 0.09059682507624009,
+        "signed_volume_error": 0.017137346326221298,
+        "window30_rmse_m3": 172.7551358579042
+      },
+      {
+        "family": "C",
+        "gas": "CO",
+        "branch": "reference",
+        "rmse": 6.186288484825632,
+        "r2": 0.8791646616436799,
+        "volume_error": 0.09419405647521979,
+        "signed_volume_error": 0.021231788117449614,
+        "window30_rmse_m3": 175.088350232505
+      },
+      {
+        "family": "C",
+        "gas": "CO",
+        "branch": "tree",
+        "rmse": 6.009109046286707,
+        "r2": 0.8857752943215325,
+        "volume_error": 0.08699959367726043,
+        "signed_volume_error": 0.013042904534992994,
+        "window30_rmse_m3": 170.86865976200662
+      },
+      {
+        "family": "C",
+        "gas": "CO2",
+        "branch": "mixture",
+        "rmse": 2.1947613839598765,
+        "r2": 0.8311807165274996,
+        "volume_error": 0.07861311853743827,
+        "signed_volume_error": 0.010342834824239592,
+        "window30_rmse_m3": 62.0509223981245
+      },
+      {
+        "family": "C",
+        "gas": "CO2",
+        "branch": "reference",
+        "rmse": 2.2568445078842574,
+        "r2": 0.8161086926909524,
+        "volume_error": 0.07983378602404871,
+        "signed_volume_error": 0.01147129893061575,
+        "window30_rmse_m3": 63.34299686795034
+      },
+      {
+        "family": "C",
+        "gas": "CO2",
+        "branch": "tree",
+        "rmse": 2.1822713035340464,
+        "r2": 0.8343009439158389,
+        "volume_error": 0.07739245105082783,
+        "signed_volume_error": 0.00921437071786343,
+        "window30_rmse_m3": 60.957987638170394
+      },
+      {
+        "family": "CL",
+        "gas": "CO",
+        "branch": "mixture",
+        "rmse": 5.776658304899172,
+        "r2": 0.8983625646841876,
+        "volume_error": 0.09096726195893892,
+        "signed_volume_error": 0.009659505702430193,
+        "window30_rmse_m3": 161.3493455528158
+      },
+      {
+        "family": "CL",
+        "gas": "CO",
+        "branch": "reference",
+        "rmse": 5.99743834181569,
+        "r2": 0.8885874528566637,
+        "volume_error": 0.08482269829706426,
+        "signed_volume_error": 0.013088162602351083,
+        "window30_rmse_m3": 168.64985607967094
+      },
+      {
+        "family": "CL",
+        "gas": "CO",
+        "branch": "tree",
+        "rmse": 6.095125362828104,
+        "r2": 0.8888921757985064,
+        "volume_error": 0.0971118256208136,
+        "signed_volume_error": 0.006230848802509323,
+        "window30_rmse_m3": 167.29552440598852
+      },
+      {
+        "family": "CL",
+        "gas": "CO2",
+        "branch": "mixture",
+        "rmse": 2.00427808647689,
+        "r2": 0.8544110395763826,
+        "volume_error": 0.06265064509055415,
+        "signed_volume_error": 0.010721559520201965,
+        "window30_rmse_m3": 55.18682773271881
+      },
+      {
+        "family": "CL",
+        "gas": "CO2",
+        "branch": "reference",
+        "rmse": 2.1750225026405055,
+        "r2": 0.8233670054586453,
+        "volume_error": 0.07747878942183833,
+        "signed_volume_error": 0.0177581042746641,
+        "window30_rmse_m3": 60.74452490522812
+      },
+      {
+        "family": "CL",
+        "gas": "CO2",
+        "branch": "tree",
+        "rmse": 2.080544745639144,
+        "r2": 0.8492996626005755,
+        "volume_error": 0.057028764583172985,
+        "signed_volume_error": 0.0036850147657398213,
+        "window30_rmse_m3": 55.79889109652777
+      }
+    ],
+    "boundary": "The source-only historical branch was recomputed from historical labels and saved choices. Tree outputs were algebraically recovered from frozen half mixtures, not independently executed. MSE identities are algebraic consistency, not independent validation. Fixed-weight scans are descriptive and do not select a new winner.",
+    "five_weight_grid_macro_max_difference": 2.842170943040401e-14
+  },
+  "new_predictive_model_fits": 0,
+  "optical_and_progress_strata": {
+    "native_frame_rows": 13589,
+    "cap_fraction_max_CSV_difference": 9.71445146547012e-17,
+    "frame_state_mismatches": 0,
+    "broad_cap_frames": 25,
+    "broad_cap_counts_by_heat": {
+      "6B03205": 0,
+      "6B03206": 0,
+      "6B03270": 0,
+      "6B03271": 0,
+      "6C02057": 6,
+      "6C02058": 11,
+      "6C02059": 0,
+      "6C02060": 0,
+      "6C02107": 4,
+      "6C02108": 4
+    },
+    "point_metric_groups": 336,
+    "point_metric_max_difference": 1.7763568394002505e-15,
+    "paired_point_metric_max_difference": 1.7763568394002505e-15,
+    "optical_macro_max_difference": 8.881784197001252e-16,
+    "phase_component_groups": 960,
+    "phase_component_max_difference": 1.7763568394002505e-15,
+    "phase_paired_max_difference": 1.7763568394002505e-15,
+    "phase_macro_max_difference": 8.881784197001252e-16,
+    "high_progress_CO": [
+      {
+        "support": "complete",
+        "gas": "CO",
+        "oxygen_stratum": "C_ge2500",
+        "heats": 10,
+        "frames": 3486,
+        "process": 6.370052317266986,
+        "optical": 6.598000443257241,
+        "delta": 0.22794812599025543,
+        "improving_heats": 3
+      },
+      {
+        "support": "tails_omitted_scoring_only",
+        "gas": "CO",
+        "oxygen_stratum": "C_ge2500",
+        "heats": 10,
+        "frames": 3343,
+        "process": 5.260817130030172,
+        "optical": 5.355085333209069,
+        "delta": 0.0942682031788967,
+        "improving_heats": 4
+      }
+    ],
+    "cap_macros": [
+      {
+        "gas": "CO",
+        "dimension": "cap_stratum",
+        "stratum": "broad_ge10pct",
+        "heat_count": 4,
+        "scored_frames": 25,
+        "process_macro_rmse": 6.098047663682815,
+        "fusion_macro_rmse": 5.413465869063285,
+        "mean_paired_rmse_change": -0.6845817946195304
+      },
+      {
+        "gas": "CO",
+        "dimension": "cap_stratum",
+        "stratum": "narrow_lt10pct",
+        "heat_count": 8,
+        "scored_frames": 67,
+        "process_macro_rmse": 4.610528736498457,
+        "fusion_macro_rmse": 3.9349965784865972,
+        "mean_paired_rmse_change": -0.6755321580118598
+      },
+      {
+        "gas": "CO",
+        "dimension": "cap_stratum",
+        "stratum": "uncapped",
+        "heat_count": 10,
+        "scored_frames": 13497,
+        "process_macro_rmse": 6.050363901162516,
+        "fusion_macro_rmse": 5.778064944239643,
+        "mean_paired_rmse_change": -0.2722989569228732
+      },
+      {
+        "gas": "CO2",
+        "dimension": "cap_stratum",
+        "stratum": "broad_ge10pct",
+        "heat_count": 4,
+        "scored_frames": 25,
+        "process_macro_rmse": 2.3476664622089816,
+        "fusion_macro_rmse": 2.1370022523646646,
+        "mean_paired_rmse_change": -0.2106642098443171
+      },
+      {
+        "gas": "CO2",
+        "dimension": "cap_stratum",
+        "stratum": "narrow_lt10pct",
+        "heat_count": 8,
+        "scored_frames": 67,
+        "process_macro_rmse": 1.9814880816892138,
+        "fusion_macro_rmse": 1.8012701982291377,
+        "mean_paired_rmse_change": -0.18021788346007592
+      },
+      {
+        "gas": "CO2",
+        "dimension": "cap_stratum",
+        "stratum": "uncapped",
+        "heat_count": 10,
+        "scored_frames": 13497,
+        "process_macro_rmse": 2.193675517587406,
+        "fusion_macro_rmse": 2.003202383858999,
+        "mean_paired_rmse_change": -0.19047313372840682
+      }
+    ],
+    "boundaries": [
+      "Raw counter cutpoints are descriptive strata, not physical phases or verified endpoint labels.",
+      "Broad means at least 10% of 2047 channels equal 65535, hence at least 205 capped channels; no causal effect or sensor-fault claim follows.",
+      "Macro averages include only heats with a populated stratum; sparse cap strata have different heat/time support.",
+      "Tail omission only changes scoring support; it does not retrain any branch or validate a gate chosen from held-heat errors.",
+      "Point errors are scored without integrating across disjoint stratum samples."
+    ]
+  },
+  "injection_support": {
+    "interior_narrow_reference_range": "100 <= I <= 16000",
+    "interior_displayed_factors": [
+      0.25,
+      1.5,
+      4.0
+    ],
+    "interior_displayed_lengths_frames": [
+      1,
+      5
+    ],
+    "common_scoring_context": "gain comparison excludes first/last 30 frames of each reference window",
+    "boundary_reference_range": "100 < I < 15000",
+    "boundary_unique_positions": 320,
+    "boundary_reference_min": 310.0,
+    "boundary_reference_max": 14732.0,
+    "boundary_positions_per_factor_per_method": 320,
+    "boundary_factors": [
+      0.5,
+      1.5,
+      2.5
+    ],
+    "boundary_intervention_instances_per_method": 960,
+    "damaged_windows": 60,
+    "saved_paired_method_case_rows": 120,
+    "boundary_source_rule": "16 positions per head/tail window, 10 heats, same positions reused across three factors",
+    "limitations": [
+      "The 100-16000 support applies to narrow-channel tests, not every coherent-band/frame stress case. It describes recorded reference values before multiplication.",
+      "960 is a count of scored node interventions across 60 damaged windows; it is not 960 distinct locations or independent natural-clean observations."
+    ]
+  },
+  "event_baselines_and_oxygen_settings": {
+    "event_rows": 50,
+    "event_max_difference": 2.842170943040401e-14,
+    "prediction_groups": 285,
+    "prediction_max_difference": 4.263256414560601e-14,
+    "threshold_1_MAE": [
+      {
+        "threshold": 1.0,
+        "support": "all10",
+        "model": "inverse_flow",
+        "absolute_error": 3.2136267097451823
+      },
+      {
+        "threshold": 1.0,
+        "support": "all10",
+        "model": "mean_constant",
+        "absolute_error": 7.066666666666667
+      },
+      {
+        "threshold": 1.0,
+        "support": "all10",
+        "model": "median_constant",
+        "absolute_error": 4.85
+      },
+      {
+        "threshold": 1.0,
+        "support": "ordinary9",
+        "model": "inverse_flow",
+        "absolute_error": 3.384304173374612
+      },
+      {
+        "threshold": 1.0,
+        "support": "ordinary9",
+        "model": "mean_constant",
+        "absolute_error": 1.8055555555555556
+      },
+      {
+        "threshold": 1.0,
+        "support": "ordinary9",
+        "model": "median_constant",
+        "absolute_error": 1.6944444444444444
+      }
+    ],
+    "selected_settings_match_all_10_replay_pairs": true,
+    "saved_knot_spacing_matches_selected_settings": true,
+    "selected_parameters_sha256": "5eff0ee131b02e44168088712d62cd772807e01e2452fd786a30956f454f8004",
+    "settings": [
+      {
+        "heat": "6B03205",
+        "spacing_s": 5,
+        "penalty": 0.1
+      },
+      {
+        "heat": "6B03206",
+        "spacing_s": 5,
+        "penalty": 0.001
+      },
+      {
+        "heat": "6B03270",
+        "spacing_s": 10,
+        "penalty": 0.1
+      },
+      {
+        "heat": "6B03271",
+        "spacing_s": 20,
+        "penalty": 0.1
+      },
+      {
+        "heat": "6C02057",
+        "spacing_s": 5,
+        "penalty": 0.001
+      },
+      {
+        "heat": "6C02058",
+        "spacing_s": 10,
+        "penalty": 0.1
+      },
+      {
+        "heat": "6C02059",
+        "spacing_s": 5,
+        "penalty": 0.1
+      },
+      {
+        "heat": "6C02060",
+        "spacing_s": 5,
+        "penalty": 0.001
+      },
+      {
+        "heat": "6C02107",
+        "spacing_s": 5,
+        "penalty": 0.1
+      },
+      {
+        "heat": "6C02108",
+        "spacing_s": 5,
+        "penalty": 0.1
+      }
+    ],
+    "boundary": "First single-frame CO2 crossing at threshold 1; early rate is available from t<=10 s. Constants are computed only from remaining source heats, and the nine-heat support removes A5 before all refitting arithmetic. Historical parameter selection is distinguished from unchanged ten-heat replay."
+  },
+  "fixed_oxygen_solver_diagnostic": {
+    "saved_spline_hashes_verified": 10,
+    "all_solvers_report_success": true,
+    "warm_started_at_saved_coefficients": true,
+    "zero_iteration_solutions": 3,
+    "reported_maxima": {
+      "directional_derivative_absolute_error": 8.134299722510618e-11,
+      "objective_decrease": 1.1972274838178976e-09,
+      "maximum_counter_curve_change_m3": 0.0028234320175215544,
+      "maximum_dense_flow_change_m3_s": 0.0006445924267624919,
+      "projected_gradient_max": 4.414467653364278e-06
+    },
+    "optimizer_rerun_in_QC": false,
+    "boundary": "Saved warm-start L-BFGS-B results only diagnose numerical sensitivity of the fixed basis, scale, penalty and observation objective. Counter changes are checked at native times and flow changes on a finite 10N grid. Some stops use relative objective reduction despite nonzero projected gradients. This is not physical flow-error accuracy, a continuous-time supremum bound, parameter-selection validation or an exact global-optimality certificate."
+  },
+  "variant_protocol_clarification": {
+    "decision": "RETAIN_AS_MINOR_PROTOCOL_CLARITY",
+    "numeric_error_established": false,
+    "common_protections": "M0 and all gain variants include broad temporal-score fraction >=25%, same-sign neighbor support veto and final cap retention; their protected sets need not be identical because their scores differ.",
+    "M0": {
+      "domain": "raw intensity",
+      "temporal_width": 9,
+      "MAD_floor": 1.0,
+      "cap_values_in_temporal_statistics": true,
+      "frame_gain": false,
+      "wavelength_test": false
+    },
+    "M1": {
+      "domain": "log1p minus estimated frame gain",
+      "gain_reference_width": 31,
+      "temporal_width": 9,
+      "MAD_floor": 0.005,
+      "cap_values_excluded_from_statistics": true,
+      "wavelength_test": false
+    },
+    "M2": "Same log/gain/cap-statistic conventions as M1, temporal width 5, plus 7-channel wavelength screening.",
+    "M3": "Same conventions as M2, temporal width 31.",
+    "recommendation": "Describe M0-M3 as full screening-rule variants on matched perturbations, stating shared protections and simultaneous changes. Do not attribute M0-to-M1 differences to gain alone. A log-only/no-gain control is needed only for an isolated gain-effect claim; it is not mandatory for reporting the current rule-variant comparison.",
+    "sources": [
+      "q1_stress.py lines 14-29",
+      "q1_gain.py lines 34-73 and 80-127"
+    ]
+  },
+  "normalized_weight_wording": {
+    "decision": "RETAIN_R10_WITH_PRECISE_PENALTY_WORDING",
+    "numeric_error_established": false,
+    "reason": "An individual unnormalized exp(-D/2) decreases with its own D, but its normalized share need not decrease along a trajectory where all source distances change. Optical mismatch terms can also change.",
+    "recommended_phrase": "The oxygen-range penalty increases with the distance beyond the source interval.",
+    "counterexample": {
+      "old_distances": [
+        0,
+        0
+      ],
+      "new_distances": [
+        1,
+        4
+      ],
+      "first_old_share": 0.5,
+      "first_new_share": 0.8175744761936437
+    },
+    "boundary": "A softmax concentration or effective-source statistic is not a calibrated probability of correctness or uncertainty interval."
+  },
+  "candidate_dispositions": [
+    {
+      "id": "R08",
+      "decision": "RETAIN_MINOR_WITH_DOMAIN_QUALIFIERS",
+      "note": "Support and 320x3 counts verified; specify narrow-channel reference support and dependent intervention instances."
+    },
+    {
+      "id": "R09",
+      "decision": "RETAIN_MINOR_REPORTING_OPPORTUNITY",
+      "note": "All ten selected spacing/penalty pairs match replay configuration and knot grids. No wrong oxygen model or missing parser is shown."
+    },
+    {
+      "id": "R10",
+      "decision": "RETAIN_MINOR_WORDING_CORRECTION",
+      "note": "Limit monotonicity to the outside-oxygen-range penalty, not normalized weight or total evolving distance."
+    },
+    {
+      "id": "R11",
+      "decision": "RETAIN_EXISTING_EVIDENCE_OPPORTUNITY",
+      "note": "The source-only median baseline is 4.850/1.694444 s and its old successful log is hash-bound. Preserve both declared mean and robust median comparisons."
+    },
+    {
+      "id": "R12",
+      "decision": "OPTIONAL_STYLE_ONLY",
+      "note": "No new numerical finding; no exhaustive prose re-audit in this pass."
+    },
+    {
+      "id": "R13",
+      "decision": "RETAIN_DESCRIPTIVE_STRATUM_RESULT",
+      "note": "All reported high-progress CO numbers and support/improvement counts reproduced. Thresholds are exploratory oxygen strata, not physical-phase or endpoint labels."
+    }
+  ],
+  "required_claim_boundaries": [
+    "Recovered tree outputs are not independently executed tree predictions; their agreement and algebraic identities are not a new independent validation.",
+    "The five-weight scan cannot choose a new final weight from outer-held scores. Process-only averaging is worse than its tree alone for both point and 30 s errors; optical mixture is not best on every metric, including CO2 whole-window volume error versus the five-input tree.",
+    "Do not describe 960 node interventions as 960 independent locations, heats or natural-clean observations. Narrow-channel reference intensity limits do not describe all coherent-band/frame stress cases.",
+    "Do not attribute M0-to-M1 changes uniquely to gain, or imply that coherent/cap protection first appears in M2.",
+    "Do not call C=500/1500/2500 thresholds physical stages or an endpoint, infer a causal cap/tail effect, diagnose faults, or select a gate directly from these outer scores.",
+    "Normalized historical weights need not decrease; only the corresponding outside-range penalty is monotone in distance when defined that way.",
+    "Fixed-objective solver sensitivity does not establish measured physical flow accuracy, exact global optimality, globally optimal hyperparameters or a continuum-wide error bound."
+  ],
+  "not_covered": [
+    "No independent execution or refitting of the HGB tree branches, original Q1 detection/repair algorithms or any new predictive model.",
+    "The saved L-BFGS-B optimizer was not rerun. Its reported new coefficient vectors are not contained in the inspected receipt, so diagnostic new curves/maxima were assessed through source, reported results and input hashes rather than independently reconstructed.",
+    "No independent numerical replay of every reference-weight/effective-source summary row; its definition and source-only use were inspected.",
+    "No causal, fault, physical-phase, endpoint or external-test validation; no final-paper production or repetition of prior QC gates.",
+    "No exhaustive assessment of optional R12 wording across the complete manuscript."
+  ],
+  "evidence_sha256": {
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\branch_recovery_contract.json": "8a5cd6e8364b587fa9757c0cd2e326edfcc64b6566c7e0893f103b8ea5b2dac5",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\delivered_oxygen_settings.json": "41bbfbef7017b3b1a12ea1a758e4d937a3caa9dd54fc71b7ca0824a88b76a59e",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\events_and_execution_receipt.json": "d2def165d86f5bbb26faf1d51a843dc612f017c14e1091d8126caa669f5159c5",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\onset_independent_events.csv": "a4a0acde3d9b997c876166a3c21d7e0c18109327827e407a95fa905d91543dcb",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\onset_independent_macro.csv": "a95a06e274af3efec2cdc0d0bdeb01a9da51d5d02698fd673c59fcec518414f6",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\onset_independent_predictions.csv": "45b132c973d65332fb9f284fe1146d9688edf2975159bee6bb944eec96ecc040",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\optical_quality_all_point_metrics.csv": "ce9bb28556a8aa3397adf6f13430704ef5c30f4f7b9b608cec0b204996e9987e",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\optical_quality_frame_states.csv": "7dda1a5268804b2df330dede8296ea78ac5dac17932dc34b437691f52537c4ae",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\optical_quality_paired_rmse_macro.csv": "eda272a27b35e41b0735aae29916df517f55e69bcd261850fc2561596112f4c9",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\optical_quality_paired_rmse_per_heat.csv": "e3338ff0e66727941340c06359ed280fe0b13a5ea31f28d6146cb272399e337b",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\optical_quality_stratification_contract.json": "10ce079f52da522b1d9498d3eaa4e90572744fd739fc178aeba0971f962732ce",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\oxygen_independent_solver.json": "d1dec9d4cd301a3ef0b7ae739b5c2a20394256ffef4634419ce5a65877c5d8e1",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\phase_alternative_contract.json": "31db4b9472ee363b8e756b4c6a3b667184113a5f7b01c0f9f9947d484e9e60fa",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\phase_component_metrics_macro.csv": "c09fbe4c52ddbd0fc2e5bd9f2f0008b1506521cbba20d5eda4c1e946f527e2b8",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\phase_component_metrics_per_heat.csv": "3ea348ebb6055e24e0234d44c30c7ebad6a843d32befa146aec704016e59caf7",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\phase_paired_sensitivity.csv": "fc9769e948ce741bbc165de14e4fbd1964a70250f2de6c5742c529535f4f5ed4",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\phase_paired_sensitivity_macro.csv": "ab89bed57d069d13a712fe63aa7f24bf95e7c63814ba93aec5c3e7ce474e5084",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_error_algebra.csv": "a24e814ba67f90b87e96d991e18c4136ebe1738a2f20e37cf93ce232ad742f64",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_macro.csv": "b60bb896c38c3c6215c57e6720684bfcc9d5c0051792178567636cf9e0ddd790",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_per_heat.csv": "821fa0e933aad27a7c125ab108109f628f7719b4e5d5334dafc5c79306c73523",
+    "competition\\research\\b_v3_full_review_20261128_3h\\checks\\recovered_branch_predictions.csv": "fccf99326be03283359bad9f32941817693e96ce78be26a1b33dc8e151ef3051",
+    "competition\\research\\b_v3_full_review_20261128_3h\\src\\audit_events_and_execution.py": "9ef34e413df5e6ac282fbdd6deed33f069979f85b3c36e69097ee5bb559a8b49",
+    "competition\\research\\b_v3_full_review_20261128_3h\\src\\audit_optical_quality_support.py": "0b4e04c7cb6b012ee7febca5cdc5445eca1768f49cb9fc634ad28cfe8790150c",
+    "competition\\research\\b_v3_full_review_20261128_3h\\src\\audit_oxygen_solver_accuracy.py": "36bc77759009abd631cab930d9dfd49135313dcae5f5db0228a85898008e88e9",
+    "competition\\research\\b_v3_full_review_20261128_3h\\src\\audit_phase_alternatives.py": "b3873bda65a6e2805727f2095985eb305159ddb10d40c964d9027b097da040f9",
+    "competition\\research\\b_v3_full_review_20261128_3h\\src\\recover_frozen_branches.py": "8f1e462828401cc86538182bd6a082b8063244b96eb08f54c57bc3702592a0bc",
+    "competition/research/b_deep5h_20261126/src/q1_stress.py": "6aedd0f0b37f579b9857e6861d3478674aae7145a7094f0d3901c8645f59c4eb",
+    "competition/research/b_deep5h_20261126/src/q1_gain.py": "72fed9c2a6825baf6513f6c0c29f4a0fb87d1c92dd078d38c6b71b0f5e7a5d53",
+    "competition/research/b_deep5h_20261126/src/plot_phase2.m": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+    "competition/paper/full10_third_draft_20261128/src/q1_boundary_resolution.py": "dd275056da12a21860d160e43e1e18f116dd0b052fd6e21592f7457affcf2ed3",
+    "competition/src/b/full10/oxygen_replay.py": "52954e8dfff4851256dd2be3f910cf3c6958ad377d0707f07666a036dbc1dd31",
+    "competition/research/b_paper_review_20261127/runs/source_checks/manifest.json": "30066351335355f20bf5daaa90c9e8e7cde9a5b96c93b74e7eb97025b5210664"
+  },
+  "authoritative_paper_unchanged": true,
+  "issue_register_modified_by_reviewer": false,
+  "optimizer_rerun_in_QC": false,
+  "completed_utc": "2026-11-28T02:56:57.330438+00:00",
+  "blocking_numeric_discrepancies": []
+}

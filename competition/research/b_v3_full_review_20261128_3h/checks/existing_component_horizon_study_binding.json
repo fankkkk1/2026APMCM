@@ -1,0 +1,12 @@
+{
+  "status": "PASS_SAVED_RUN_BINDINGS",
+  "source": "competition\\research\\b_paper_review_20261127\\src\\q3_process_templates.py",
+  "source_sha256": "e884e55820a7afabe700363cb1d48783b17c740f5c6d9c30be5ef8909c9c2352",
+  "log": "competition\\research\\b_paper_review_20261127\\runs\\forecast_checks\\q3_process_templates.txt",
+  "log_sha256": "7554f8ada728451d0b5766b2ddd0f683cab86e2240566f282f052cea34b63f9f",
+  "returncode": 0,
+  "cached_inputs": "competition\\research\\b_deep5h_20261126\\results\\feature_cache_9e4c9f16556d.npz",
+  "cached_inputs_sha256": "a310c4559921de4e1c1f62f6f5b1bdea5dee28d82bd47a041cb00a6e54af8754",
+  "new_model_fitted": false,
+  "note": "The old run already contains equal-heat tree/reference/mixture, final-architecture lead and tail-scoring diagnostics. Reuse this evidence after checking correspondence; do not relabel the old fixed companion Figure 14 as these results."
+}

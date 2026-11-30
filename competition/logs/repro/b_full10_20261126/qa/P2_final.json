@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_final_receipt",
+  "gate": "P2",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T09:22:11.203027+00:00",
+  "scope": "Complete-ten-label detailed technical solution for all three ProblemB questions, current data/results/report/figures/source and post-evaluation models. This accepts the local technical-analysis delivery, not a final English competition-paper or submission.",
+  "frozen_delivery_manifest": {
+    "path": "competition/results/b_full10_20261126/delivery_manifest.json",
+    "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee"
+  },
+  "accepted_final_outputs": [
+    {
+      "path": "competition/results/b_full10_20261126/B_完整数据三问详细解答.pdf",
+      "sha256": "104537b2ec04b07af2d8da01a9f0a6635228557c3a1fd120651ef5ee523c61b0",
+      "pages": 26,
+      "images": 32
+    },
+    {
+      "path": "competition/results/b_full10_20261126/B_符号与口径说明.pdf",
+      "sha256": "e241cc5e055d6080a4657e8ae71f10e1856681fd902b03f32a094fbb54b0335f",
+      "pages": 3,
+      "images": 0
+    }
+  ],
+  "authoritative_reports": [
+    {
+      "path": "题目分析报告.md",
+      "sha256": "8b5e45d875a7b4f3bbd68011cb265312fbf03b8651e5d0cc1787a764bca936ca"
+    },
+    {
+      "path": "术语表格.md",
+      "sha256": "a563939568cbc1697f141b610b91b5d3215a304fce8ac427f43de8a529ac9590"
+    }
+  ],
+  "independent_components": [
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/M1_delta.json",
+      "sha256": "0aae3b3297fcb917e1a37e6b3c5bf075ffac818c2ca629267241e2b8104627d7"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P1_full10.json",
+      "sha256": "82037dfea9f2cde65740bd61e1e9cb14af970940f3e7ad9ceeea60bc721a9b48"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P1_horizon_oxygen.json",
+      "sha256": "21c7ed6d28cda1927123ab379adb01180a6ec640b4c3926b0c45005881739eca"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_numeric_replay.json",
+      "sha256": "1ca7893af18deec7333f95e1986ef5f5525cef870f10696e02d0ed178063f87c"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_report_tables.json",
+      "sha256": "bdca05c0fe109f2254d4bd579f27db4d3c1d1bd2485904096f2e8a053daa6a0c"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_numeric_component.json",
+      "sha256": "72b780e507b2546f20d5b96a4f7c27668f6b62682822381e24da883ba7817bde"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_visual_v4.json",
+      "sha256": "181132e45acce3fff882a6bc8e0f0a9ae0e941aeac95e2b6c7a9c35a69d5a725"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/svg_outline_applicability.json",
+      "sha256": "03a17f401a046a165376ecd28cfc792919e691c0e6980bed3686176295309aa6"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_flow_semantics.json",
+      "sha256": "a703a3f6b3f7e26434d52e4269ab7f02c1c73ae9051185bf2727c64d80d3d2a5"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_delivery_checks.json",
+      "sha256": "c527194ac4af00f9dd38e70e195146c0be14640e7448ec4a2996e53de8b8dcf6"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_replay_configuration.json",
+      "sha256": "70b96687779211a20e4e7ed1e68704ff3720dcb2d51091d8b073a8cf904ac71b"
+    }
+  ],
+  "summary": {
+    "artifacts_sha_verified": 462,
+    "input_sha_verified": 11,
+    "unique_files_including_nested_references_checked": 487,
+    "heats": 10,
+    "labeled_rows": 13589,
+    "quality_masked_rows": 13446,
+    "primary_oof_rows": 40767,
+    "common_horizon_targets": 12389,
+    "total_saved_prediction_rows_replayed": 1177380,
+    "perheat_scores_replayed": 3680,
+    "onset_forecasts_independently_reestimated": 450,
+    "report_tables_checked": 19,
+    "table_data_rows": 133,
+    "table_numeric_components": 593,
+    "logical_figures": 35,
+    "embedded_figures": 32,
+    "final_report_pages": 26,
+    "notation_pages": 3
+  },
+  "confirmed": [
+    "ReplacementAttachment1 independently reread inread-onlyExcel and matchedallNPZfields; changedonlygascolumns, includingexactagreementwithoriginalstatementTable1examples. Tenheat/currentindex andgas-independentinheritanceboundariesverified.",
+    "Allchangedgas-dependentfits/aggregatesandLOHOprotocolscovertenheats; train9outerexclusion, traininggroups-onlyselection,rawcausalinputsandrawgaslabelsverified.",
+    "Sixstudies savedOOFtruth/masks/timekeysandmanualMAE/RMSE/R2/windowmetricsreplayed; macroandpooledareseparateandnumericallyconsistent. No fullindependentrefitofalllearnersclaimed.",
+    "Allnineteendisplayednumerictablesmatchprecisestudy/family/budget/H/train/evaluationselectorsatdisplayedprecision; strongC-onlybaselineandadverseoptical/fusion/expert/negativeR2resultsarepreserved.",
+    "Oxygennonnegativebasis/integral,Huber1/nlossandeta/(2mD)penaltycheckedagainstcoefficients. Safe-retained-counterscale,n,mD,k=0plateaubranchandTf=0brancharedefinedconsistently.",
+    "Gasimpulseauditretainsunsupportedcandidates; main4candidatepoints/0repairsandall180sensitivityrowsverified. Heldgapvaluesremovedbeforeprocessing. Positive-piecegasintegralsindependentlyverified.",
+    "Prelabelpredictionhashunchangedandsingle-newly-revealed-heatinterpretationseparatefromtenheatdevelopmentalscores.",
+    "v4reportandnotationretainalltenappendixcurve/predictionpairs,formulasandsubscriptsrendercorrectly,andprevioushighestpoint/titleclippingisclosedbyactualMATLABheadroomrepairandchanged-PDF-pageinspection.",
+    "All35figureexportsandnestedsources/steps/export/reviewhashbindingsverified. Threeperquestionschematicsemanticschecked; overallflowalsoactuallyviewedinreportandstandalonegrayscaleandagreeswithoffline/onlinebranchesandsharedvalidationmeaning.",
+    "Provenanceclosure22recordschecked:3directnativeflowdrawingrecords,2byte-identicalinheritedsurfacegroupsand17basepreparationreplayrecords. Eightinheritedformatsbyteequaland6replayMAT/CSVexactbyvariables/columns.",
+    "Current-sourceandhistorical-executionsourcemetadataaredistinguished;3numericalexecutionsourcesretainoriginalsnapshotsafterwording-onlycorrections.",
+    "AllthreefinalH0joblibsarepost-evaluationfull13589-row/10-heatmodels,budgets1/93/95with2gasestimatorsandfixedHGBsettings. Storedinput/sourcehashes,gasorder/units/dimensionsand21finitepredictionprobesindependentlychecked. No training-scoreornewindependentaccuracyclaimintroduced.",
+    "reproduce_all.py--checkindependentlyexecutedreturncode0with11stepsandmodel_refits_performed=False. Priorindividualfull-studyexecutionandcurrentconfigurationcheckarenotmisrepresentedasasecondall-modelrefit."
+  ],
+  "visual_evidence": {
+    "all_v3_pages_layout_contacts": 26,
+    "v3_fullresolution_report_pages": [
+      3,
+      6,
+      10,
+      11,
+      12,
+      14,
+      15,
+      17,
+      21,
+      23
+    ],
+    "notation_fullresolution_pages": [
+      1,
+      2,
+      3
+    ],
+    "v4_changed_fullresolution_pages": [
+      6,
+      8,
+      12,
+      13,
+      15
+    ],
+    "direct_outlined_svg_renders_viewed": 9,
+    "native_MATLAB_FIGs_readonly_inspected": 35,
+    "additional_standalone_views": [
+      "flow_q1_model",
+      "flow_q2_model",
+      "flow_q3_model",
+      "flow_overall_model_grayscale",
+      "result_q3_horizons_grayscale",
+      "result_q3_oof_6B03205_grayscale"
+    ]
+  },
+  "accepted_limitations": [
+    {
+      "id": "SVG-TEXT-OUTLINES",
+      "status": "Documented format limitation accepted under project rules",
+      "detail": "NineSVGsusevector-glyphpathswithoutcharacter-leveltextediting/search. OriginalupstreamstrictFAILisretained;projectadaptedvisual/sourceintegritypasses. All35SVGshavenoimageelements,andnativeFIG/MATLABsourceprovideseditabletext. Thisdoesnotsatisfyafutureexplicitrequirementfor<text>ineverySVG."
+    },
+    {
+      "id": "HISTORICAL-PREPARATION-SOURCE",
+      "status": "Documented provenance limitation with independent current replay",
+      "detail": "Exacthistoricalprepare_figures.pyversionwithhash18f1...wasnotretained. Current-sourceisolatedreplaymatchedall6savedbaseinputs exactly;17recordsbindthisactualposthocreplayand2surfacegroupsexplicitlyinheritbyte-identicalMATLABexports. No inventedhistoricexecutionsnapshotornewrenderclaim."
+    },
+    {
+      "id": "DEVELOPMENTAL-GENERALIZATION",
+      "status": "Scientific scope retained in report",
+      "detail": "Tenheatsarelimiteddevelopmentdata,ninepreviouslyreusedandoneinitialprelabelchecksubsequentlyusedfordevelopment. No uniquelyidentifiedpuretransportdelay,clean-signalgroundtruth,blindnewaccuracy,hard-realtimeguaranteeorclosed-loopcontrolclaim."
+    },
+    {
+      "id": "UNIFIED-REPLAY-EXECUTION",
+      "status": "Execution scope explicit",
+      "detail": "Fullstudiesranasindividualrecordedcommands.Unifiedreplay--checkvalidatesconfigurationonly;reviewdidnotrunasecondfulltrainingcampaign."
+    }
+  ],
+  "closed_material_findings": [
+    "W1/P1featureprotocolandunit/interpretationboundaries",
+    "M1deltaexplicitgas-outlierpolicy",
+    "P1candidateblockauditpersistence",
+    "P2notationeight-to-nineweights/experts,S_h,safe-counter/mDandTf=0definitions",
+    "P2highestpoint/titleheadroomclipping",
+    "P2directflowsteprefs/fonts/semantics,inheritedrunbindingand19historicalpreparationhashscopes"
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "revalidation_rule": "Receipt binds the exact frozenmanifesthash above. Ifauthoritative data,code,numericaloutputs,report,figuresorboundrecordschange,recheckaffectedcomponentsandissueanewreceipt. Keepthisreceipt external to the frozenmanifest rather than editingthemanifeststatusafteracceptance.",
+  "not_accepted_as_complete": [
+    "FinalEnglishcompetitionmanuscript,abstract/TOC/submissionpagebudget",
+    "Pledge/signatures/AIdeclarationorplatformsubmission",
+    "Independentfuture-heatproductionperformanceorphysicaltransportgroundtruth"
+  ]
+}

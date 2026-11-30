@@ -1,0 +1,171 @@
+{
+  "status": "PREPARED_NOT_VISUALLY_ACCEPTED",
+  "figures": [
+    {
+      "id": "raw_q1_coherent_change",
+      "q": "Q1",
+      "question": "Does a large coherent change scale all recorded wavelengths equally?",
+      "panels": [
+        "event versus local median spectrum",
+        "UV/NIR observed time context"
+      ],
+      "claim": "Observed coherence; physical versus instrument origin remains unknown",
+      "height_mm": 90
+    },
+    {
+      "id": "raw_q3_band_boundaries",
+      "q": "Q3",
+      "question": "Where do candidate lines fall relative to numerical bin boundaries?",
+      "panels": [
+        "Na candidate region",
+        "K candidate region"
+      ],
+      "claim": "Nominal peak/edge geometry, not proof of actual calibration error",
+      "height_mm": 90
+    },
+    {
+      "id": "result_q1_gap_scale",
+      "q": "Q1",
+      "question": "Does interpolation performance depend on missing-block scale?",
+      "panels": [
+        "time gaps",
+        "wavelength gaps"
+      ],
+      "claim": "Ten-heat held-raw block comparisons; no clean-signal truth",
+      "height_mm": 95
+    },
+    {
+      "id": "raw_q2_tail_events",
+      "q": "Q2",
+      "question": "What changes accompany each of the two undeclared tail transitions?",
+      "panels": [
+        "A5 gas",
+        "A7 gas",
+        "A5 counter increment",
+        "A7 counter increment",
+        "A5 brightness",
+        "A7 brightness"
+      ],
+      "claim": "Different spectral responses; common failure cause unestablished",
+      "height_mm": 145
+    },
+    {
+      "id": "process_q2_regularization",
+      "q": "Q2",
+      "question": "How much can estimated flow change over the declared parameter grid?",
+      "panels": [
+        "high-flow heat",
+        "ordinary heat"
+      ],
+      "claim": "Parameter envelope is sensitivity, not a confidence interval or true flow range",
+      "height_mm": 90
+    },
+    {
+      "id": "process_q3_residual_change",
+      "q": "Q3",
+      "question": "Does nested spectral residual shrinkage improve each heat and gas?",
+      "panels": [
+        "CO2 paired error change",
+        "CO paired error change"
+      ],
+      "claim": "Small CO2 improvement and mixed CO effects on identical targets",
+      "height_mm": 110
+    },
+    {
+      "id": "result_q3_information_blocks",
+      "q": "Q3",
+      "question": "Which fixed information blocks transfer best within the available ten heats?",
+      "panels": [
+        "two gases normalized to their own oxygen baselines"
+      ],
+      "claim": "High dimensionality does not guarantee additional predictive information",
+      "height_mm": 105
+    },
+    {
+      "id": "result_q3_cross_domain",
+      "q": "Q3",
+      "question": "Does within-domain LOHO imply transfer to the other prefix/grid domain?",
+      "panels": [
+        "CO2 domain ratios",
+        "CO domain ratios"
+      ],
+      "claim": "Transfer is asymmetric and optical-only unstable; no hardware-cause inference",
+      "height_mm": 80
+    }
+  ],
+  "sources": [
+    {
+      "path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138"
+    },
+    {
+      "path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase1_summary_v1\\block_by_heat.csv",
+      "sha256": "6f655bf198654f216cae8efec1c42a588c6d196aaf309020ac391be5357d98a9"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\events_v1\\tail_windows.csv",
+      "sha256": "ee3061719654adeaf33e0a9362027decaa8739820866280d0ec80dffcfd4ccfc"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\oxygen_sensitivity_v1\\sensitivity_curves.csv",
+      "sha256": "2c720c2c343733d57701541afd9675cb84887a9d0429165868fa1d33e9b2f042"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\domains_v1\\macro_metrics.csv",
+      "sha256": "b2428eba251d0879c9f942fc84c4b2e6b29fa9ad41bcb2787fd419b2a6128265"
+    },
+    {
+      "path": "competition\\results\\b_full10_20261126\\continuous_signals_10heats.csv",
+      "sha256": "f9f831e46b1241e7501fc18fe03f7103e39e850378854247c5329f99e24a8d0c"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\residual_v1\\per_heat_metrics.csv",
+      "sha256": "11aca185e3152e55fd42faa83d9f79c5c3caaa35b4b10388b8fe66f5e817eb47"
+    }
+  ],
+  "backend": "MATLAB",
+  "target_width_mm": 160,
+  "planned_font_pt": 8,
+  "source_sha256": "f9bc5ce93dc09e6937f6d36cd95ded2a7b962a9e29b2bb464fb3c049ddebb13f",
+  "seconds": 1.0762885000003735
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_visual_recheck",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T08:55:07.805161+00:00",
+  "scope": "v4changedfigure/PDFpages and reportclarifications. Complementsallpagev3layoutreview; finalmanifest/perfigurerecordbindingstillpending.",
+  "snapshots": [
+    {
+      "path": "competition/results/b_full10_20261126/B_full10_detailed_solution_v4.pdf",
+      "sha256": "104537b2ec04b07af2d8da01a9f0a6635228557c3a1fd120651ef5ee523c61b0"
+    },
+    {
+      "path": "competition/results/b_full10_20261126/B_full10_notation_v4.pdf",
+      "sha256": "e241cc5e055d6080a4657e8ae71f10e1856681fd902b03f32a094fbb54b0335f"
+    },
+    {
+      "path": "题目分析报告.md",
+      "sha256": "8b5e45d875a7b4f3bbd68011cb265312fbf03b8651e5d0cc1787a764bca936ca"
+    },
+    {
+      "path": "术语表格.md",
+      "sha256": "a563939568cbc1697f141b610b91b5d3215a304fce8ac427f43de8a529ac9590"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/axis_headroom_repairs.json",
+      "sha256": "4d0f37f21074b38784dfd84124796457fdbfe8a8bc86463d72f38049e0cecf4b"
+    },
+    {
+      "path": "competition/src/b/full10/repair_axis_limits.m",
+      "sha256": "ae409f01b3c10987a1c31a279883e43e5b77290dfd5ecc3e0e82b9e8bb6b0812"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/qa/P2_report_tables.json",
+      "sha256": "bdca05c0fe109f2254d4bd579f27db4d3c1d1bd2485904096f2e8a053daa6a0c"
+    }
+  ],
+  "closed_findings": [
+    {
+      "id": "P2V-P1-01",
+      "resolution": "NativeMATLAB12%headroomrepairandv4PDFpages6/12/15actuallyviewed:highestmarkersandcurvesfullyinsideaxeswithclearspacebelowpaneltitles."
+    }
+  ],
+  "actually_viewed_v4_pages": [
+    6,
+    8,
+    12,
+    13,
+    15
+  ],
+  "v3_unchanged_visual_evidence": "All26reportpagesin4contacts,reportpages3/6/10/11/12/14/15/17/21/23andall3notationpagesfullresolutionviewed;v4maintains26/3pages.",
+  "confirmed": [
+    "CO/(CO+CO2)denominatorexplicitandtableheaderclarified;singleheatfusionexpertnamingcorrected.",
+    "All19tablesrerununderrevisedsourcehashandPASS.",
+    "Nochangedfigurevalueorqualitysupportdetected;onlyaxisheadroomandprosechanged."
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "not_final": "Needcompletedmanifest,perfigurerecord/caption/runhashclosureandfileauditbeforefinalcompleteP2."
+}

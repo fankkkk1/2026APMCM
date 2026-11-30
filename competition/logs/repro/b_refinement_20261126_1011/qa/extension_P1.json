@@ -1,0 +1,30 @@
+{
+  "gate": "M1/P1 refinement extensions",
+  "status": "PASS",
+  "reviewer": "independent b_m1_review subagent",
+  "scope": "Bounded development prototypes, not full P2",
+  "source_sha256": {
+    "refinement_common.py": "d4134cfe1471261857dd09633e66efc20ceaf2059de6def9efcc84f879122de0",
+    "refinement_dynamics.py": "5a9d6cbb416b1859f0ab576e592e9eaff759319b4f055b388f8c875c925c9822",
+    "refinement_prediction.py": "ae173b3ea0a8e0769a4d35cc6f6eca93f9812deb80bfabc1f747330fbb013234",
+    "refinement_spectra.py": "610f7332be633f5444c258d6d2576e582d3979edc1afe6398a7de6f3cd53cadc",
+    "refinement_counter.py": "246a8a928e8fb941c0343fd11f9bdc75a76d1af55a3db6725fd2e47d840faacf"
+  },
+  "checks": [
+    "M1 precise definitions and symbols",
+    "Causal mutation and prefix invariance",
+    "Nested heat selection and common receiver targets",
+    "Analytic first-order response and raw-array event target",
+    "Both-axis hidden spectral mutation and censor constraints",
+    "Counter hidden-value invariance and independent Gauss integration"
+  ],
+  "independent_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "P0": [],
+  "P1": [],
+  "unresolved_P2": []
+}

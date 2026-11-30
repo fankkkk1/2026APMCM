@@ -1,0 +1,100 @@
+{
+  "not_competition_evidence": true,
+  "status": "PASS",
+  "script_sha256": "2b7b55231e646bd1a8dfd6123fddb485bc6248e2dd123660e37634171963b6b6",
+  "pca": {
+    "retained_variance_ratio": 0.9999000099990001,
+    "top_pc_linear_prediction_population_mse": 1.0,
+    "both_features_population_mse": 1.1093356479670479e-31,
+    "population_points": [
+      [
+        10.0,
+        0.1
+      ],
+      [
+        10.0,
+        -0.1
+      ],
+      [
+        -10.0,
+        0.1
+      ],
+      [
+        -10.0,
+        -0.1
+      ]
+    ],
+    "target": [
+      1.0,
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "limit": "Complete finite population enumeration; no claim of holdout evaluation or PCA universally harming prediction"
+  },
+  "ahp": {
+    "constructions": [
+      {
+        "weights": [
+          0.99,
+          0.005,
+          0.005
+        ],
+        "a_times_w": [
+          "297/100",
+          "3/200",
+          "3/200"
+        ],
+        "lambda_max_exact": 3,
+        "consistency_index_exact": 0
+      },
+      {
+        "weights": [
+          0.1,
+          0.4,
+          0.5
+        ],
+        "a_times_w": [
+          "3/10",
+          "6/5",
+          "3/2"
+        ],
+        "lambda_max_exact": 3,
+        "consistency_index_exact": 0
+      }
+    ],
+    "proof": "A=w*(1/w)^T has rank one and positive eigenvalue trace(A)=3; A*w=3*w",
+    "limit": "Zero internal consistency index cannot identify which preference weights are justified by the actual task"
+  },
+  "topsis": {
+    "definition": "all benefits, Euclidean column normalization, fixed weights, sample-based ideal and anti-ideal",
+    "weights": [
+      0.51,
+      0.49
+    ],
+    "original_points": [
+      [
+        5.0,
+        8.0
+      ],
+      [
+        8.0,
+        5.0
+      ]
+    ],
+    "added_dominated_point": [
+      5.0,
+      1.0
+    ],
+    "original_closeness": [
+      0.49,
+      0.51
+    ],
+    "after_addition_closeness": [
+      0.7161587820249575,
+      0.6187071892941719,
+      0.0
+    ],
+    "limit": "This explicit vector-normalized variant; not a claim that every TOPSIS implementation uses these defaults"
+  }
+}

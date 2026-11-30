@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-26T09:19:29.519309+00:00",
+  "manifest_sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee",
+  "artifacts": 462,
+  "inputs": 11,
+  "unique_actual_files_hash_checked": 487,
+  "final_pdfs": [
+    {
+      "path": "competition/results/b_full10_20261126/B_完整数据三问详细解答.pdf",
+      "sha256": "104537b2ec04b07af2d8da01a9f0a6635228557c3a1fd120651ef5ee523c61b0",
+      "pages": 26,
+      "images": 32
+    },
+    {
+      "path": "competition/results/b_full10_20261126/B_符号与口径说明.pdf",
+      "sha256": "e241cc5e055d6080a4657e8ae71f10e1856681fd902b03f32a094fbb54b0335f",
+      "pages": 3,
+      "images": 0
+    }
+  ],
+  "nested_figure_records": 35,
+  "embedded_figures": 32,
+  "posthoc_base_preparation_records": 17,
+  "inherited_surface_records": 2,
+  "isolated_preparation_inputs_exact": 6,
+  "inherited_formats_byte_equal": 8,
+  "closure_records": 22,
+  "models": [
+    {
+      "budget": "oxygen",
+      "dimension": 1,
+      "gas_models": 2,
+      "training_heats": 10,
+      "training_rows": 13589,
+      "finite_prediction_probes": 21,
+      "scope": "post-evaluation full-data models; no new accuracy claim"
+    },
+    {
+      "budget": "optical93",
+      "dimension": 93,
+      "gas_models": 2,
+      "training_heats": 10,
+      "training_rows": 13589,
+      "finite_prediction_probes": 21,
+      "scope": "post-evaluation full-data models; no new accuracy claim"
+    },
+    {
+      "budget": "fusion93_process2",
+      "dimension": 95,
+      "gas_models": 2,
+      "training_heats": 10,
+      "training_rows": 13589,
+      "finite_prediction_probes": 21,
+      "scope": "post-evaluation full-data models; no new accuracy claim"
+    }
+  ],
+  "source_scope": "Read-only inspection, model prediction probes only. No fitting, no overwrite of outputs, no second full replay claimed.",
+  "pending": "Independent final receipt will additionally bind already completed numeric/report/visual components and documented SVG/history limitations."
+}

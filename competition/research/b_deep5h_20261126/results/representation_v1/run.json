@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "seconds": 1026.7225188000011,
+  "source_sha256": "015149d9d6f6e8cf9121fba14551edb239b45d6f39a5234d071398978775d5dc",
+  "optical_candidates": [
+    "base93",
+    "edge93",
+    "quad93",
+    "uv93",
+    "contrast6",
+    "contrast_brightness_quality11"
+  ],
+  "fusion_candidates": [
+    "base95",
+    "edge95",
+    "quad95",
+    "uv95",
+    "C_contrast7",
+    "C_brightness5",
+    "C_contrast_brightness_quality12",
+    "oxygen"
+  ],
+  "note": "All fixed candidates and nested selector reported; dataset repeatedly used for development"
+}

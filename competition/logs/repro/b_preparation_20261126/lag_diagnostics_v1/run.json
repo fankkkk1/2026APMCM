@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 3.5247490000001562,
+  "code_sha256": "aebb977a5ac552920983aaa3b911f836135381ee5f3eeda55debfc99149fb664",
+  "parent_code_sha256": "134fcf0a443dfc5c252fbe87db518375a48fa0a1837482640f2109991f744159",
+  "config_sha256": "e1d3d7c02aa0fcbf0fac6ab03db0ce34f9f0628992cea9cdbe3cb35917fe5972",
+  "fits": [
+    {
+      "gas": "CO2",
+      "eligible_windows": 92,
+      "heats": [
+        "6B03206",
+        "6B03270",
+        "6B03271",
+        "6C02057",
+        "6C02058",
+        "6C02059",
+        "6C02060",
+        "6C02107",
+        "6C02108"
+      ],
+      "status": "descriptive_fit_only",
+      "tau0_s": 36.137107423702844,
+      "k_m3": 0.0,
+      "q_min_m3_s": 2.8396736163588385,
+      "q_max_m3_s": 11.298597190365783,
+      "scaled_design_condition": 7.958598873752416,
+      "weighted_rmse_s": 15.470471236202776,
+      "parameter_bound_hit": true,
+      "window_weighting": "equal total weight per heat; within heat rho^2/(1+width/window)"
+    },
+    {
+      "gas": "CO",
+      "eligible_windows": 102,
+      "heats": [
+        "6B03206",
+        "6B03270",
+        "6B03271",
+        "6C02057",
+        "6C02058",
+        "6C02059",
+        "6C02060",
+        "6C02107",
+        "6C02108"
+      ],
+      "status": "descriptive_fit_only",
+      "tau0_s": 32.449319947185494,
+      "k_m3": 0.0,
+      "q_min_m3_s": 2.8396736163588385,
+      "q_max_m3_s": 11.298597190365783,
+      "scaled_design_condition": 7.851015926636828,
+      "weighted_rmse_s": 16.86351179662896,
+      "parameter_bound_hit": true,
+      "window_weighting": "equal total weight per heat; within heat rho^2/(1+width/window)"
+    }
+  ],
+  "limitations": [
+    "Local candidate peaks do not establish physical transport truth",
+    "No confidence intervals claimed",
+    "All labels used offline; this output does not set held-out prediction horizons"
+  ]
+}

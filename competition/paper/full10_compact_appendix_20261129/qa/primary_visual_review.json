@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "b828f0af370364072132a24d335d89da0adfe410795c336b39b4888106f1deb0",
+  "actual_final_pages_viewed": [
+    34,
+    35,
+    36,
+    159,
+    165,
+    175
+  ],
+  "checks": [
+    "B.1 prose complete on page34",
+    "Code begins page35 in independent wider portrait section",
+    "8pt source with compact line spacing is legible",
+    "Wrapped long code lines remain visible",
+    "B.2.63 explicitly identifies identical187-line final path in B.2.67",
+    "B.2.67 full source starts on page165",
+    "Final code and Page175of175 present"
+  ],
+  "unresolved_issues": []
+}

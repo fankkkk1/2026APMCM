@@ -1,0 +1,494 @@
+{
+  "checked_at_utc": "2026-11-23T14:45:34.270607+00:00",
+  "not_formal_competition_certification": true,
+  "status": "technical_checks_pass_time_pending",
+  "time_requirement": {
+    "deadline_utc": "2026-11-23T14:48:00+00:00",
+    "at_check_utc": "2026-11-23T14:45:34.033651+00:00",
+    "reached": false,
+    "completion": null
+  },
+  "errors": [],
+  "checks": {
+    "preservation": {
+      "AGENTS.md": {
+        "original_text_is_complete_prefix": true,
+        "current_sha256": "519d444f8adb08bef6b3c40e5ec19ebfb772feae20d97974b970e32d98a5b1c2"
+      },
+      "README.md": {
+        "original_text_is_complete_prefix": true,
+        "current_sha256": "550d45e65550d3a11eefe6b4d4bc8f00b03ebba282fee315db8dd9567cd3eaa1"
+      },
+      "competition/写作规定.md": {
+        "original_text_is_complete_prefix": true,
+        "current_sha256": "9adacf441878df9bf91aee1bc73d3ce95c229a7542aab1cd52e5fcf2466a0c26"
+      },
+      "competition/绘图规定.md": {
+        "byte_identical_to_before": true,
+        "sha256": "c81e22a7416550ae482b3f6d9cf416f64dea4479d03403c5c535fa2c42d310bf"
+      },
+      "competition/logs/repro/run.template.json": {
+        "byte_identical_to_before": true,
+        "sha256": "bdfea970cce704300e9e0a1dcfb5114882c55a3473397f98521ae05ca94f58e8"
+      }
+    },
+    "sources": {
+      "counts": {
+        "retrieval_entries": 73,
+        "http_fetch_success_entries": 63,
+        "failed_retrieval_entries": 10,
+        "scoped_reading_records": 59,
+        "supplementary_scoped_reading_records": 21,
+        "note": "Records are not independent studies or full-paper reads; include selected sections,abstracts and same-study deepening."
+      },
+      "raw_files": [
+        {
+          "id": "R01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M04",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M05",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M06",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M07",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M08",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M09",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M10",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M11",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M12",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M13",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M14",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M15",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M16",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C04",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C08",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C09",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C10",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "W01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "W02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "W03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M22",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M23",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M24",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M25",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M26",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M27",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M28",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M29",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M30",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M31",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "M32",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C11",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C12",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "C13",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "D01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "D02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "D03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "D04",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "D05",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "D06",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E04",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E05",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E06",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E07",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "E08",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "F01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "F02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "F03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "G01",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "G02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "F04",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "H02",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "H03",
+          "matches_saved_bytes_and_sha256": true
+        },
+        {
+          "id": "I01",
+          "matches_saved_bytes_and_sha256": true
+        }
+      ],
+      "scope": "Identity and scope records only; not truth or full-text reading certification"
+    },
+    "strict_json": {
+      "files_checked": 102,
+      "errors": []
+    },
+    "python_syntax": {
+      "files_checked": 33,
+      "errors": [],
+      "scope": "Parsing only, not behavior"
+    },
+    "prose_and_links": {
+      "markdown_files": 26,
+      "local_links_checked": 124,
+      "broken": [],
+      "replacement_character_files": []
+    },
+    "selected_run_bindings": {
+      "runs": [
+        {
+          "result": "minimal_run1/results.json",
+          "result_sha256": "1024ce33dde7522965b4af1f30f3b068aae530b9835a7152ac277bb629c7bee8",
+          "source": "experiments/core_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "not_provided_in_original_result"
+        },
+        {
+          "result": "model_run2/results.json",
+          "result_sha256": "cf78d5c44f5622bb1f362cd27401f9ef6a2b945dc4a9af4ddf1ebe1e3279a5fb",
+          "source": "experiments/model_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "decision_run1/results.json",
+          "result_sha256": "07285af3a77d0b808ac215e2159e828e7e7b9f939de54c0afef5373c9f914989",
+          "source": "experiments/decision_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "decision_boundary_run2/results.json",
+          "result_sha256": "41526e3d001dfcb216a2e88865fb98b3f6dc5e225c952b43774a3480c5506dcf",
+          "source": "experiments/decision_boundary_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "pareto_geometry_run1/results.json",
+          "result_sha256": "a2c524fcd877f9a9c64ab0c38a579288c0535e47198ce8eae25a5bc06967cf09",
+          "source": "experiments/pareto_geometry_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "assessment_boundary_run1/results.json",
+          "result_sha256": "9244c93ec770c7d9f35c609fd9979ac17eb62dc52cacae0cba32a40919abb6a0",
+          "source": "experiments/assessment_boundary_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "temporal_contract_run1/results.json",
+          "result_sha256": "e19abf02fee3ad285bef8e29965807a147b43d2641db242c798a93ac50eae1e9",
+          "source": "experiments/temporal_contract_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "interchange_run1/python_verification.json",
+          "result_sha256": "4e663bfb6badf69318ce33f1a13e7867ee5739eb890d0bef1ef98192bbf9ad02",
+          "source": "experiments/interchange_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "distance_benchmark_run1/results.json",
+          "result_sha256": "79fcf0bc8db155542bbac6fad32fe3b33dafa3bb1c8eff336d4bf3ed34a81aea",
+          "source": "experiments/distance_benchmark.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "completed"
+        },
+        {
+          "result": "cluster_main_run1/results.json",
+          "result_sha256": "959e24d58393a6f2e9fe484d7da2f31a01466908cacf91d00d7d8a9d44652166",
+          "source": "experiments/snapshots/cluster_coverage_study_v1.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "completed"
+        },
+        {
+          "result": "cluster_confirm_run1/results.json",
+          "result_sha256": "65ecd2800882fdabe63c25717c9309d3e88acb7c2c5b6c7d4d29714522f1ed65",
+          "source": "experiments/cluster_coverage_study.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "completed"
+        },
+        {
+          "result": "calibration_window_run1/results.json",
+          "result_sha256": "9989f3776e2774695a9d6147c411040c9f0209b68abc7d945625b68ca5e53f3c",
+          "source": "experiments/calibration_window_study.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "completed"
+        },
+        {
+          "result": "estimand_language_run1/results.json",
+          "result_sha256": "3f139cf1e8e3099348a704957cd95370b3cd5d283214915c1b0b2be125bb9b48",
+          "source": "experiments/estimand_language_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "ode_events_run1/python_results.json",
+          "result_sha256": "3d89dd4157e52be0025d35029b3ddfde7bd0118889817b1879f369b40f134055",
+          "source": "experiments/ode_event_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        },
+        {
+          "result": "robust_budget_run1/results.json",
+          "result_sha256": "9ea9077516b97583b9c72219f765404c1aed2765aa5ee611df738d2df4275085",
+          "source": "experiments/robust_budget_checks.py",
+          "source_matches_executed_sha256": true,
+          "reported_status": "PASS"
+        }
+      ],
+      "historical_scope": "Selected current runs only. Earlier nonfinal outputs are retained; not every historical source revision is claimed replayed."
+    },
+    "native_review_snapshot_bindings": {
+      "run_matlab_checks.m": {
+        "current_sha256": "90dd1e778de5a5e871e45f76f7fa23cfb92ae6b51970ec6e1cb735cf3de54cab",
+        "matches_independent_review_snapshot": true
+      },
+      "run_interchange_checks.m": {
+        "current_sha256": "5b90ad5dc3b7f723c4ced16c11fb195815f53557ce7bc866281912105833fe0a",
+        "matches_independent_review_snapshot": true
+      },
+      "plot_cluster_coverage.m": {
+        "current_sha256": "1620fc888a7b5b60907740640475185c95124f5bdb581830de4a775f196e4d13",
+        "matches_independent_review_snapshot": true
+      },
+      "run_ode_event_checks.m": {
+        "current_sha256": "349282b56d17e2ffd997fbfe6e76e4f6fb1b28a7f5eb248a5e6c620182d4e11a",
+        "matches_independent_review_snapshot": true
+      }
+    },
+    "figure_record": {
+      "exports": [
+        {
+          "format": "png",
+          "sha256_matches": true
+        },
+        {
+          "format": "svg",
+          "sha256_matches": true
+        },
+        {
+          "format": "pdf",
+          "sha256_matches": true
+        },
+        {
+          "format": "MATLAB.fig",
+          "sha256_matches": true
+        }
+      ],
+      "status": "accepted_for_learning_report_with_stated_limitations",
+      "limitations": [
+        "Normal independent random intercepts; equal cluster size; target marginal mean=0",
+        "First simulation run retained completely; subsequent independent-seed confirmation is separate",
+        "No formal manuscript embedding in this task",
+        "SVG glyphs are outlined, not editable text; edit native FIG or MATLAB source.",
+        "Near-nominal curves overlap because values are close; numerical tables are required for precise comparisons."
+      ],
+      "formal_manuscript_embedding": "not_applicable_learning_report_no_formal_manuscript"
+    },
+    "environment_observed_versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "SALib": "1.6.0",
+      "pulp": "4.2.0",
+      "pytest": "9.2.0",
+      "pymoo": "0.6.2",
+      "psutil": "7.2.2"
+    },
+    "software_actions": {
+      "installation_upgrade_or_skill_install_commands_executed_by_task": [],
+      "scope": "Observed task actions; no claim of a full machine-wide package inventory baseline"
+    }
+  },
+  "limits": [
+    "Integrity checks do not establish model validity or contest-rule compliance",
+    "Original official rule and dependency files were not task edit targets; only named snapshots have byte baselines",
+    "Historical nonfinal source revisions are not all certified replayable",
+    "No formal paper pagination or embedding was performed"
+  ]
+}

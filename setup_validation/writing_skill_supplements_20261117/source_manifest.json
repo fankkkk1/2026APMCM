@@ -1,0 +1,383 @@
+{
+  "checked_at": "2026-11-17T23:20:33.471054+08:00",
+  "scope": "Read-only upstream inspection before installing four authorized writing supplements.",
+  "sources": [
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ref": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+      "skills": [
+        {
+          "name": "scientific-writing",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "ref": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+          "path": "skills/scientific-writing",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/scientific-writing/SKILL.md",
+          "skill_md_sha256": "511a2096bebecd8cf0f8212b9d262d37154ae1ba566eb385d93ac968682edbd1",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "446993fcd4716ae54ab74bc2a91e3bc5af5235c7",
+              "size": 14897
+            },
+            {
+              "path": "assets/REPORT_FORMATTING_GUIDE.md",
+              "git_blob_sha": "c8e67f3539929acd5c95e9926e9b730090322ef9",
+              "size": 2713
+            },
+            {
+              "path": "assets/authorship_template.json",
+              "git_blob_sha": "5dd0cd83269684612a82af798bc99f922b140c98",
+              "size": 1239
+            },
+            {
+              "path": "assets/claim_evidence_template.csv",
+              "git_blob_sha": "1745c057b4487456d07c3f20d00181050d972c39",
+              "size": 218
+            },
+            {
+              "path": "assets/consistency_manifest_template.json",
+              "git_blob_sha": "97d8c9a8c1815269c14f01ef9d3426bc6e1c8209",
+              "size": 891
+            },
+            {
+              "path": "assets/manuscript_manifest_template.json",
+              "git_blob_sha": "7e68378e36fa8120eca16bfac3d69f1d8007c1d7",
+              "size": 1012
+            },
+            {
+              "path": "assets/manuscript_scaffold.md",
+              "git_blob_sha": "96cdd508ad5caed48bd97a504d3be98287b2250f",
+              "size": 1979
+            },
+            {
+              "path": "assets/reporting_coverage_template.json",
+              "git_blob_sha": "7ef65f95f4e09d45d76b6a068c5eff74ca3a98f6",
+              "size": 189
+            },
+            {
+              "path": "assets/reporting_guidelines.json",
+              "git_blob_sha": "97daa2730c606a9b8060db7f952560d7ee12bfa3",
+              "size": 16009
+            },
+            {
+              "path": "assets/source_manifest_template.json",
+              "git_blob_sha": "666c084b4dc530e1260442e24790e35b7e1c14ec",
+              "size": 599
+            },
+            {
+              "path": "references/authorship_ai_confidentiality.md",
+              "git_blob_sha": "dcddcb4ecde28f93a1a5c23b9fac182d0716bc54",
+              "size": 4919
+            },
+            {
+              "path": "references/citation_styles.md",
+              "git_blob_sha": "7f82a625fa96c5abef58659a64c65070b4807c67",
+              "size": 3945
+            },
+            {
+              "path": "references/cli_reference.md",
+              "git_blob_sha": "05c1d113720af67cad6458e8bddadcdbcc49ebdd",
+              "size": 4101
+            },
+            {
+              "path": "references/evidence_workflow.md",
+              "git_blob_sha": "6a54eb95d87be854d38046851c87f2a08a487390",
+              "size": 5033
+            },
+            {
+              "path": "references/figures_tables.md",
+              "git_blob_sha": "7022338d438e439aa475b4ecacf6ba7314b26aed",
+              "size": 3915
+            },
+            {
+              "path": "references/imrad_structure.md",
+              "git_blob_sha": "c53506c127ee6f5feb9f6a262398dc85243e73bb",
+              "size": 4512
+            },
+            {
+              "path": "references/journal_policies.md",
+              "git_blob_sha": "6750fd916fcddc53077a1de5fbf50ca9015835b2",
+              "size": 3010
+            },
+            {
+              "path": "references/professional_report_formatting.md",
+              "git_blob_sha": "6238874aa69129b4f206d5b552325463a9b33653",
+              "size": 3230
+            },
+            {
+              "path": "references/reporting_guidelines.md",
+              "git_blob_sha": "fe55f07c153bd1e939f612247fc53ff836d34e35",
+              "size": 4785
+            },
+            {
+              "path": "references/research_integrity_open_science.md",
+              "git_blob_sha": "63eb73027c03d25170649a2d10a67c1eef365585",
+              "size": 4149
+            },
+            {
+              "path": "references/source_ledger.md",
+              "git_blob_sha": "f5cf28854c089fb9c7fd2afe30cd29312ee426ea",
+              "size": 11473
+            },
+            {
+              "path": "references/writing_principles.md",
+              "git_blob_sha": "5fcd5012957fe6670e1e31e103c51d8cfbefa048",
+              "size": 3904
+            },
+            {
+              "path": "scripts/_common.py",
+              "git_blob_sha": "fd4a863823f76529f26531142d26a87bfca47ffa",
+              "size": 7977
+            },
+            {
+              "path": "scripts/audit_claims.py",
+              "git_blob_sha": "299f73fe51111471b697f0c7ce1f251e611d5945",
+              "size": 10039
+            },
+            {
+              "path": "scripts/check_consistency.py",
+              "git_blob_sha": "415be5ce6dae79965f00a3c7cada62a9f012e547",
+              "size": 14209
+            },
+            {
+              "path": "scripts/check_references.py",
+              "git_blob_sha": "dbc3830643883f785ddc41a9b7a18bef1f4a7c5a",
+              "size": 7075
+            },
+            {
+              "path": "scripts/lint_manuscript.py",
+              "git_blob_sha": "81472e6e476a31c582a193761a03fb66e9d0fdfe",
+              "size": 5881
+            },
+            {
+              "path": "scripts/scaffold_manuscript.py",
+              "git_blob_sha": "f60dd74b9b4f2c65faf1f4703e193cb7e8f1fe80",
+              "size": 4328
+            },
+            {
+              "path": "scripts/select_reporting_guidelines.py",
+              "git_blob_sha": "7d23b877cef342ba21074fcfaec7dd47c00a7607",
+              "size": 7580
+            },
+            {
+              "path": "scripts/validate_authorship.py",
+              "git_blob_sha": "5b62a08b2433a54544b3a578a12735cc6cc91885",
+              "size": 11518
+            },
+            {
+              "path": "scripts/validate_manifest.py",
+              "git_blob_sha": "8ad84a317a904b6f7b137691ca7d1cb27d1bb30f",
+              "size": 14393
+            }
+          ]
+        },
+        {
+          "name": "citation-management",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "ref": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+          "path": "skills/citation-management",
+          "url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/citation-management/SKILL.md",
+          "skill_md_sha256": "dc79fe1e8438dcf598040615d5323360c6a7ed0b868fc3ffc82512c871a1e3ff",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "b63b589d4d423969a63e032e62c2b74969147c1c",
+              "size": 16630
+            },
+            {
+              "path": "assets/bibtex_template.bib",
+              "git_blob_sha": "4cc74a8ed142e441a53f9957f1feef39e59f4cf1",
+              "size": 9305
+            },
+            {
+              "path": "assets/citation_checklist.md",
+              "git_blob_sha": "d321768a3b4520f9981a6ac9ae90c1d8c570b00e",
+              "size": 10434
+            },
+            {
+              "path": "references/api_contracts.md",
+              "git_blob_sha": "99e5b1bcf3d181a22ebcf57f8b5387847dfab352",
+              "size": 6712
+            },
+            {
+              "path": "references/best_practices.md",
+              "git_blob_sha": "bc4ed3b0f1f3a6f751c4376b5caf0929ea53ca07",
+              "size": 2723
+            },
+            {
+              "path": "references/bibtex_formatting.md",
+              "git_blob_sha": "31d05a016583c59a9b55671c6e09d1698848fa79",
+              "size": 19394
+            },
+            {
+              "path": "references/citation_validation.md",
+              "git_blob_sha": "2474645bf7482c70483467507e77bcfe992c0a15",
+              "size": 18996
+            },
+            {
+              "path": "references/core_workflow.md",
+              "git_blob_sha": "0b8dab6057e63d3c84f5fda84c3d83450d8b1850",
+              "size": 20986
+            },
+            {
+              "path": "references/example_workflows.md",
+              "git_blob_sha": "8685e5bd11c05cdd6649d478429173c05c0823a2",
+              "size": 3382
+            },
+            {
+              "path": "references/google_scholar_search.md",
+              "git_blob_sha": "15149523b3570d0444e35e3d864731385ea5a398",
+              "size": 17993
+            },
+            {
+              "path": "references/metadata_extraction.md",
+              "git_blob_sha": "ae972e9511a9cc790cfb5aa495ea822806e51413",
+              "size": 21419
+            },
+            {
+              "path": "references/pubmed_search.md",
+              "git_blob_sha": "0927bbb262be116ba76e711af67acd3289791a10",
+              "size": 19233
+            },
+            {
+              "path": "references/script_reference.md",
+              "git_blob_sha": "ea8df755381fe63d90ddd5da6600c44d98d7ca0b",
+              "size": 7536
+            },
+            {
+              "path": "references/search_strategies.md",
+              "git_blob_sha": "5e1d501e01daace93a9896a48c206301019d8545",
+              "size": 2727
+            },
+            {
+              "path": "scripts/_common.py",
+              "git_blob_sha": "645d6beed8601c63a46f6148f1ad4f035a1cdf5f",
+              "size": 10912
+            },
+            {
+              "path": "scripts/doi_to_bibtex.py",
+              "git_blob_sha": "f6412724860834f68bcc600a342a4a8ab27b9e34",
+              "size": 6783
+            },
+            {
+              "path": "scripts/extract_metadata.py",
+              "git_blob_sha": "d3c3a7e0ab9ad358c9b6ef8aebf04486475a3bec",
+              "size": 29650
+            },
+            {
+              "path": "scripts/format_bibtex.py",
+              "git_blob_sha": "dd05a9f728e52cdcae035cff975454de1d23d5ff",
+              "size": 11075
+            },
+            {
+              "path": "scripts/search_google_scholar.py",
+              "git_blob_sha": "ddec828873708b3fac52cad160319848e76b461e",
+              "size": 8746
+            },
+            {
+              "path": "scripts/search_openalex.py",
+              "git_blob_sha": "e66a6bddeec8309da379f4e71da218ad364be721",
+              "size": 12055
+            },
+            {
+              "path": "scripts/search_pubmed.py",
+              "git_blob_sha": "9d9967a3650ff3ff426cbc259e8cf8eec8bb9c40",
+              "size": 14912
+            },
+            {
+              "path": "scripts/validate_citations.py",
+              "git_blob_sha": "0513c351ba734443a0fbd9ee57e97100592a2503",
+              "size": 28361
+            }
+          ]
+        }
+      ],
+      "license": {
+        "path": "LICENSE.md",
+        "local_file": "setup_validation\\writing_skill_supplements_20261117\\licenses\\K-Dense-AI__scientific-agent-skills.txt",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      }
+    },
+    {
+      "repo": "HKUSTDial/Supervisor-Skills",
+      "ref": "4bd3fef393e5ffc891c74309a5ef6c5ad3ad12c8",
+      "skills": [
+        {
+          "name": "paper-polish",
+          "repo": "HKUSTDial/Supervisor-Skills",
+          "ref": "4bd3fef393e5ffc891c74309a5ef6c5ad3ad12c8",
+          "path": "skills/paper-polish",
+          "url": "https://raw.githubusercontent.com/HKUSTDial/Supervisor-Skills/4bd3fef393e5ffc891c74309a5ef6c5ad3ad12c8/skills/paper-polish/SKILL.md",
+          "skill_md_sha256": "fde7964acfea805a399d52da0355dac3139b51be9b2aa456348538c4713f75ce",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "51c620067f7b37260cc2497b8907a5b1dcd0121a",
+              "size": 12311
+            },
+            {
+              "path": "references/academic-phrasebank.md",
+              "git_blob_sha": "fd2055ff4fb36bf35908e5f48f6ab189a3b6f441",
+              "size": 4559
+            },
+            {
+              "path": "references/ai-tone-guardrails.md",
+              "git_blob_sha": "61507e47816d5118f36354560c56332e141bedbf",
+              "size": 4512
+            },
+            {
+              "path": "references/section-conventions.md",
+              "git_blob_sha": "fc341ef2bb4b971bdd46435a55cce31c5d4f63de",
+              "size": 4395
+            }
+          ]
+        },
+        {
+          "name": "pre-submission-reviewer",
+          "repo": "HKUSTDial/Supervisor-Skills",
+          "ref": "4bd3fef393e5ffc891c74309a5ef6c5ad3ad12c8",
+          "path": "skills/pre-submission-reviewer",
+          "url": "https://raw.githubusercontent.com/HKUSTDial/Supervisor-Skills/4bd3fef393e5ffc891c74309a5ef6c5ad3ad12c8/skills/pre-submission-reviewer/SKILL.md",
+          "skill_md_sha256": "639a96684ad6ca50fb1141287c4d3f2af76653b95cb2dae3dd7897d212bd8c35",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "git_blob_sha": "9d03e557c462f00460919c181af0f47f97737697",
+              "size": 12686
+            },
+            {
+              "path": "references/forbidden-patterns.md",
+              "git_blob_sha": "121897a2543d63e4a57accd190d6f12f1a0aa279",
+              "size": 4801
+            },
+            {
+              "path": "references/grammar-rules.md",
+              "git_blob_sha": "caa399f117681f0035a3ed15f5a005248968f9e7",
+              "size": 4767
+            },
+            {
+              "path": "references/latex-rules.md",
+              "git_blob_sha": "b98d3af9fc1b35ac54d384a6f97765db0ae37f99",
+              "size": 4439
+            },
+            {
+              "path": "references/logic-and-structure.md",
+              "git_blob_sha": "f1980f164a58da2986e5ee1827f8ba4242a8836c",
+              "size": 4663
+            },
+            {
+              "path": "references/section-guides.md",
+              "git_blob_sha": "f4fb73eb202196af142a22fe2baf0d3af3fdf59b",
+              "size": 5334
+            }
+          ]
+        }
+      ],
+      "license": {
+        "path": "LICENSE",
+        "local_file": "setup_validation\\writing_skill_supplements_20261117\\licenses\\HKUSTDial__Supervisor-Skills.txt",
+        "sha256": "b35c958b79726c115cf817635abcbc2aa1121cae5e9a1c22819f7c44f58fcaf0"
+      }
+    }
+  ]
+}

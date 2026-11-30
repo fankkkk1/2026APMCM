@@ -1,0 +1,45 @@
+--- independently_reviewed_report
++++ clarified_report
+@@ -80,8 +80,8 @@
+ | C 区间 (m³) | 原生帧数 | CO₂：过程 / 光学 RMSE | CO：过程 / 光学 RMSE |
+ |---|---:|---:|---:|
+ | <500 | 2,492 | 1.2115 / 1.2372 | 0.7579 / 0.7955 |
+-| 500–1500 | 3,830 | 2.2841 / 1.9144 | 6.4207 / 6.0031 |
+-| 1500–2500 | 3,781 | 1.8417 / 1.6672 | 5.4811 / 4.9618 |
++| [500,1500) | 3,830 | 2.2841 / 1.9144 | 6.4207 / 6.0031 |
++| [1500,2500) | 3,781 | 1.8417 / 1.6672 | 5.4811 / 4.9618 |
+ | ≥2500 | 3,486 | 2.1986 / 2.2301 | 6.3701 / 6.5980 |
+ 
+ 每一行均覆盖十炉，先在炉内评分再等权平均，单位为 m³/s。中间两个供氧区间贡献了主要优势。C≥2500 时，CO 仅三炉改善，光学混合宏 RMSE 略高。仅在评分时去掉 A5/A7 尾段后，该区间仍有 3,343 帧，过程/光学 CO RMSE 为 5.2608/5.3551，四炉改善。CO₂ 的不利宏差较小，且并非每炉均变差。
+@@ -105,7 +105,7 @@
+ 
+ ### 2.5 已有的流量支持保护值得列为候选，但证据集中在 A5
+ 
+-旧实验还包含一个因果保护规则：观察满 10 s 后，若目标早期供氧斜率超出源炉早期斜率范围的 0.8–1.2 倍，则回退到五输入树，暂不采用历史参考分支；此前仍使用固定混合。它没有切换到纯供氧模型。本轮从冻结分支重新组成这一既有规则，结果与旧日志一致。
++旧实验还包含一个因果保护规则：观察满 10 s 后，若目标前 10 s 的供氧斜率位于 `[0.8 × min(源炉早期斜率), 1.2 × max(源炉早期斜率)]` 之外，则从 t=10 s 起固定回退到五输入树，不采用历史参考分支；此前仍使用固定混合。它没有切换到纯供氧模型。本轮从冻结分支重新组成这一既有规则，结果与旧日志一致。
+ 
+ | 方案 | CO₂ / CO RMSE (m³/s) | CO₂ / CO 整炉体积误差 (%) | CO₂ / CO 30 s 体积 RMSE (m³) |
+ |---|---:|---:|---:|
+@@ -254,11 +254,13 @@
+ | 位置 | 原表述的关注点 | 建议 |
+ |---|---|---|
+ | 摘要 | 13,589 observations 可能被快速阅读为独立样本量 | 使用 “13,589 spectral frames”，保留十炉及开发性限定 |
++| §3.1，实页 5 | “an observed process fluctuation” 单独看略易预设变化的物理来源 | 可选改为 “an observed broadband variation”；全文已有原因未知的限定，不据此判定存在实质因果错误 |
+ | §3.1，实页 6 | “A candidate is also retained…” 的 retained 可指候选还是原始记录 | 改为 “The original observation is retained when…” |
+ | §3.1，实页 6–7 | 边界规则使用 “compare”“Veto” 祈使语气 | 改为 “For boundary proposals, we compare…” 和 “A replacement is vetoed when…”；规则本身不变 |
+ | §4.1，实页 12 | “four progress positions” 容易与累计供氧进度混淆 | 明确缺口位于观测时间/帧位置约 20%、40%、60%、80% 附近 |
+ | §4.1，实页 12 | “Its heat-averaged…” 的就近先行词是 linear baseline，但 3.545 指积分模型 | 改为 “The integrated model's heat-averaged cumulative-volume RMSE is 3.545 m³, compared with 3.618 m³ for linear interpolation.” |
+ | §4.2，实页 12 | 零修复后重复否认“成功去除天然故障” | 可压缩为 “No gas observations met this repair rule.”，同时保留相邻的持续变化及未知尾段处理说明 |
++| §4.2，实页 12 | “The same routine outer gaps compare gas smoothers…” 的主语不自然 | 改为 “Gas smoothers are compared using the same routine outer gaps, without fitting hidden target values.” |
+ | §5.5，实页 24 | 实现输出相等与预测准确率是两种证据 | 将 “Its reported spectral-only accuracy remains applicable” 收窄为 “The corresponding whole-heat-out results are reported in Table 6.”，保留全数据拟合未增加独立测试的后句 |
+ | §6，实页 24 | “Their data-processing actions…Table 10” 容易指向前面的 46 处修复，而该表列七处保留决策 | 改为 “The seven veto decisions and retained records are listed in Table 10.” |
+ 
+@@ -270,7 +272,7 @@
+ 
+ 当前结论三段均有实质内容，局限也有依据。若正式改稿，可在保留这些边界的同时，用一条 Q1 缺口结果和一组 Q3 误差强化结果主线。例如：
+ 
+-> Coherence-aware screening and a boundary consensus rule retained seven original records, leaving 46 spectral nodes repaired. A bilinear surface preserved the repaired native-grid observations. In matched recorded-domain tests, neighboring-band regression reduced the relative L2 error for 25-channel gaps from 0.0763 to 0.0423, while temporal gaps remained harder. Natural saturated peak heights were not identified.
++> Coherence-aware screening and a boundary consensus rule retained seven original records, leaving 46 spectral nodes repaired. A bilinear surface preserved the repaired native-grid observations. In matched recorded-domain tests, neighboring-band regression reduced the relative L2 error for 25-channel gaps from 0.0763 with linear interpolation to 0.0423, while temporal gaps remained harder. Natural saturated peak heights were not identified.
+ >
+ > The oxygen representation linked nonnegative flow to its integral, and gas volumes were integrated consistently with nonnegative receiver curves. The inverse-flow onset model achieved 3.214 s MAE against 7.067 s for the mean-time baseline; removing the sole high-flow heat reversed the ranking. These event and alignment results characterize apparent timing rather than a uniquely calibrated transport delay.
+ >

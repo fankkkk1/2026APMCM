@@ -1,0 +1,93 @@
+{
+  "status": "PASS_COMPONENT_INTEGRATION",
+  "created_utc": "2026-11-26T14:06:38.388376+00:00",
+  "receipt_bindings": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_phase1_numeric.json",
+      "sha256": "4262cf2c945b1c8308cf1346dc975e86c72eb988eb13027ed61fbb906df845d5"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_phase2_numeric.json",
+      "sha256": "8b0e8125677576cf3b3328854f213841102360d8c9dd0710b4fa270eb9285507"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_context_numeric.json",
+      "sha256": "3f626d489b91ae2c6751929a8d7aa6563ddb4a5d13f523349baea13c2f16e2d2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_DF_numeric.json",
+      "sha256": "995351b19be9ee53b27f1e520b39db792db318eb47cf2a4d82e28226581f8760"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_figures_standalone.json",
+      "sha256": "748e2e46f4d22816d34f87762e2fef7055ee524875a44a6dd554be96ed3d480d"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_clock_figure_component.json",
+      "sha256": "428410fc4c448db365d44fbda03bec54124602eb7c20940dc535c92032f2453a"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+      "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_reproduction_component.json",
+      "sha256": "6c34027b5d134a99c07c5b6c79c517c393bded0698dbf68e56339aed87531765"
+    }
+  ],
+  "input_manifests": [
+    {
+      "origin": "P2_phase1_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/input_hashes.json",
+      "sha256": "92aa2feb941f1ddc20a29563939996e89bfb7eb2562e2498c3ed9cedd10e30f3"
+    },
+    {
+      "origin": "P2_phase2_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/second_prediction_numeric_v1/input_hashes.json",
+      "sha256": "4ab3ff732eaf10fc9e8076689d0f76d8b44a88cc093660f882e4c96be76ac809"
+    },
+    {
+      "origin": "P2_phase2_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/second_physics_numeric_v1/input_hashes.json",
+      "sha256": "21a481f85ce664a7b2fdae330d3b2f69439b301447f1713668137c8a04f4781d"
+    },
+    {
+      "origin": "P2_phase2_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/second_signal_numeric_v1/input_hashes.json",
+      "sha256": "55ff09b55592cc3ca2c5d82f41bda35f6f28c30a79a800cb19158443413825c4"
+    },
+    {
+      "origin": "P2_phase2_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/second_aggregation_prelabel_v2/input_hashes.json",
+      "sha256": "7cbd604813763869b7614c084c9dd3b994447768fb1fbd4811bd9e6d45cbd989"
+    },
+    {
+      "origin": "P2_context_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/domain_context_numeric_v2/input_hashes.json",
+      "sha256": "f9860c5b56ab7cdca3fe99c362d5f2a908d26def31da86cb8aa4b98d2cfcbe73"
+    },
+    {
+      "origin": "P2_DF_numeric",
+      "path": "competition/research/b_deep5h_20261126/qa/DF_numeric_v1/input_hashes.json",
+      "sha256": "ff67cf29f68f05fc3db780ade47a30df4c63f52add3ed38501dac953d9879980"
+    },
+    {
+      "origin": "P2_figures_standalone",
+      "path": "competition/research/b_deep5h_20261126/qa/figure_component_v2/input_hashes.json",
+      "sha256": "6d175333b10c9aaa153ee6207e73a41805827e0183336670d7be720f45a9c0f3"
+    }
+  ],
+  "unique_accepted_input_files": 924,
+  "bound_input_references": 1511,
+  "direct_receipt_bindings_verified": 77,
+  "accepted_postreview_clarification_changes": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\机理与评价口径澄清.md",
+      "sha256": "fb538bbfa5f150c82ff024be8cfa55c49e683fe0303ef8f7f61bda27f2e55fd8",
+      "origin": "P2_context_numeric",
+      "current_sha256": "5b9956f55bdf1597d9d505c8100fe3c54d7c80404370c800908efae13647df6c"
+    }
+  ],
+  "unexplained_drift": [],
+  "seconds": 3.1705810999992536
+}

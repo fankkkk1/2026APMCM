@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_P2_first_batch_numeric_component_receipt",
+  "gate": "P2_phase1_numeric_component",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T11:39:55.639657+00:00",
+  "scope": "First-batch numerical component audit for ten completed studies plus phase1 saved-result aggregation. This receipt neither signs overall P2 nor accepts second-batch outcomes, figures, visual readability, final report/paper, physical truth or independent future generalization. Reviewer outputs are under qa only.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "bound_input_manifest": {
+    "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/input_hashes.json",
+    "sha256": "92aa2feb941f1ddc20a29563939996e89bfb7eb2562e2498c3ed9cedd10e30f3"
+  },
+  "bound_input_file_count": 114,
+  "prior_P1_receipt": {
+    "path": "competition/research/b_deep5h_20261126/qa/P1.json",
+    "sha256": "251d5b106f4a9571563473c364cc6e7383cce4ba4dccef14af4b0e1579097cf3"
+  },
+  "checks": {
+    "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/independent_checks.json",
+    "sha256": "b6bf959ecdbf33ffb543221315ed15cb5c580dae54fcc6c57ed10e15b7cccb8a"
+  },
+  "independent_script": {
+    "path": "competition/research/b_deep5h_20261126/qa/check_phase1_numeric.py",
+    "sha256": "5adf6ecba21bfcacdd4c0891186e5685e286965007d0b94b6b1b61e1bc66247b"
+  },
+  "actual_execution": {
+    "command": ".venv\\Scripts\\python.exe -B -X utf8 competition/research/b_deep5h_20261126/qa/check_phase1_numeric.py",
+    "exit_code": 0,
+    "seconds": 139.68386639999517,
+    "successful_output_directory": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4",
+    "source_hashes_frozen_during_review": true,
+    "full_model_scan_replayed": false
+  },
+  "completed_studies": [
+    "structural_v1",
+    "events_v1",
+    "oxygen_sensitivity_v1",
+    "injection_v1",
+    "spectral_blocks_v1",
+    "residual_v1",
+    "gating_v1",
+    "ablation_v1",
+    "feature_selection_v1",
+    "domains_v1"
+  ],
+  "confirmed": [
+    "Ten batch execution records all have actual returncode0 and bound current source/log hashes. Design executed-source snapshots match recorded hashes. The pure aggregation source/run input hashes are also checked; no author PASS flag alone is treated as verification.",
+    "Across five prediction studies,2407488 rows are checked against raw heat/time/gas keys, current truths, origin time and C, horizon pairing, quality masks, finite values and final max(0,p) projection.3840 per-heat rows and444 macro rows are independently recomputed for counts, RMSE,MAE,R2,volumes,relative volume error and equal-heat aggregation. Independent pooledRMSE is kept in QA output beside macroRMSE.",
+    "Full-H0 ablation replays the frozen three-primary-model raw prediction curves on81534 gas rows to absolute tolerance1e-12; observed maximum floating difference is7.105427357601002e-15. This is numerical agreement, not byte/bitwise identity.",
+    "Common-H0/20/60 receiver support has12389 target rows per gas/model, versus13589 for fullH0; quality-masked counts are12246 and13446. Common protocols also restrict model training origins by their pairing rules. Residual matched bases, gating matched bases and selected feature predictions agree with corresponding same-support fixed models on520338 rows. FullH0 and commonH0 are not interchangeable denominators.",
+    "Ninety residual choices,30 gating choices and90 feature-budget choices follow their saved trial losses and defined ties;2204 fit-ledger entries satisfy group-source/crossfit complement rules. This checks saved selection arithmetic and source sets, not a refit of every inner trial.",
+    "A residual final prediction (6B03206,H0,process2,alpha0.5/0) and gating final prediction (6B03205,H0,beta0.25 per gas, finite/uniform bandwidths) were independently reconstructed by direct sklearn fitting, group-OOF residual targets and independent source-window/IQR/kernel weights, and matched saved predictions within1e-10/1e-9.",
+    "Thirty cross-domain records have4sourceB->6targetC or6sourceC->4targetB, disjoint complete domain heat sets and correct actual row counts. They differ in both training and target composition/counts; wavelength-grid/heat-prefix groups do not establish hardware causality.",
+    "All680 artificial-injection cases in40 original-recorded-reference windows were reconstructed, with baseline/injected threshold and repair masks, common positions, allowed support, cap handling and independently recomputed recall/error/additional-repair denominators.120 selected case outputs were actually rerun through the fixed rule. Single-point macro repair recall is0.6828125 forx4 and0.263671875 forx0.25; five-frame recall across multipliers ranges0.000234375 to0.0065625. These are perturbation-reference stress results, not true-noise accuracy/false-positive rates.",
+    "All2880 block-interpolation metric rows were independently rebuilt using only observed coordinates/values, then scored against held original recorded nodes. Linear andPCHIP use the same held targets. This is a hidden-observation interpolation experiment, not proof of a clean latent spectrum.",
+    "Two tail-event records were recomputed from raw gas/counter/intensity data.6C02057 at376s has23rows and brightness ratio1.1135280156089666;6C02059 at717.5s has120rows and brightness ratio0.31885680266433303. The two brightness changes have opposite directions. Unknown cause remains unknown.",
+    "Every frozen-primary-model tailSSE decomposition by heat and pooled gas/phase is independently reconstructed.143declared-tail rows represent a pooledSSE share, not a macroRMSE share or evidence to delete outcomes. All aggregation tables used for Q1 injection/blocks, oxygen envelopes and tails were independently checked.",
+    "Ninety raw oxygen sensitivity rows and two unverified-level-shift details have checked positive solver states, IRLS below30, recorded finite objectives and curve-based metrics.Three actual raw-curve fits were independently rerun and matched within1e-9. This checks numerical reconstruction and smoothing sensitivity, not instantaneous-flow ground truth.",
+    "Fifty conditional algebra-equivalence rows, six cap examples and nine pulse-integral examples were checked. These are algebraic/constructed demonstrations and are not empirical calibration or physical-delay/peak-height estimates.",
+    "Accepted old frozen delivery manifest remains byte-identical to its accepted hash. No authoritative author source/result/report was edited."
+  ],
+  "counts": {
+    "prediction_rows": 2407488,
+    "per_heat_metric_rows": 3840,
+    "macro_metric_rows": 444,
+    "q1_injection_cases": 680,
+    "original_reference_windows": 40,
+    "rule_outputs_replayed": 120,
+    "block_metric_rows": 2880,
+    "saved_choices": 210,
+    "fit_ledger_entries": 2204,
+    "cross_domain_fit_records": 30,
+    "oxygen_raw_fits": 90,
+    "oxygen_alternative_details": 2
+  },
+  "selected_numeric_boundaries": {
+    "injection": {
+      "cases_reconstructed": 680,
+      "reference_windows": 40,
+      "saved_rule_output_replays": 120,
+      "single_point_macro_repair_recall_x4": 0.6828125,
+      "single_point_macro_repair_recall_x025": 0.263671875,
+      "five_frame_macro_repair_recall_range": [
+        0.00023437500000000005,
+        0.006562500000000001
+      ],
+      "meaning": "Artificial perturbation reference only; not real-noise detection/false-positive/clean-truth rates."
+    },
+    "tail_events": [
+      {
+        "heat": "6C02057",
+        "cut_s": 376.0,
+        "rows": 23,
+        "brightness_ratio": 1.1135280156089666
+      },
+      {
+        "heat": "6C02059",
+        "cut_s": 717.5,
+        "rows": 120,
+        "brightness_ratio": 0.31885680266433303
+      }
+    ],
+    "pooled_tail_sse_shares": [
+      {
+        "model": "fusion93_process2",
+        "gas": "CO",
+        "phase": "declared_tail",
+        "n": 143,
+        "sse": 159202.41351246633,
+        "full_sse": 757237.4248598663,
+        "pooled_sse_fraction": 0.21024107933113342
+      },
+      {
+        "model": "fusion93_process2",
+        "gas": "CO2",
+        "phase": "declared_tail",
+        "n": 143,
+        "sse": 19714.759396595582,
+        "full_sse": 84698.51769381182,
+        "pooled_sse_fraction": 0.23276392472256885
+      },
+      {
+        "model": "optical93",
+        "gas": "CO",
+        "phase": "declared_tail",
+        "n": 143,
+        "sse": 151223.87042828221,
+        "full_sse": 2015278.6430820336,
+        "pooled_sse_fraction": 0.0750386905291719
+      },
+      {
+        "model": "optical93",
+        "gas": "CO2",
+        "phase": "declared_tail",
+        "n": 143,
+        "sse": 18371.20342974421,
+        "full_sse": 221116.40768074925,
+        "pooled_sse_fraction": 0.08308385443864842
+      },
+      {
+        "model": "oxygen",
+        "gas": "CO",
+        "phase": "declared_tail",
+        "n": 143,
+        "sse": 78198.59272135662,
+        "full_sse": 603256.2518340152,
+        "pooled_sse_fraction": 0.129627488291448
+      },
+      {
+        "model": "oxygen",
+        "gas": "CO2",
+        "phase": "declared_tail",
+        "n": 143,
+        "sse": 14492.388982842389,
+        "full_sse": 72793.46255979351,
+        "pooled_sse_fraction": 0.19908915544356953
+      }
+    ],
+    "protocol_support": {
+      "full_H0_per_gas": 13589,
+      "full_H0_quality_masked": 13446,
+      "common_per_gas": 12389,
+      "common_quality_masked": 12246
+    }
+  },
+  "evidence_outputs": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/ablation_v1_per_heat_recomputed.csv",
+      "sha256": "ade0f61f7f6b2908d093a5da9641f9761974f35787728663f2290dad9668c2fc"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/domains_v1_per_heat_recomputed.csv",
+      "sha256": "4f683f7d4d6b4a02714994a1aacb3c71d7999b77c854ab61a7338af7c46683f0"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/feature_selection_v1_per_heat_recomputed.csv",
+      "sha256": "e7789b3cfd8df19ce237d44904e2da20bee08dbcfb3e5443a6160c906d1d0164"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/gating_v1_per_heat_recomputed.csv",
+      "sha256": "0dc49053b2c7bd9f99e3d006eacd9be481dc066249a14774361b7326bd7802fe"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/independent_checks.json",
+      "sha256": "b6bf959ecdbf33ffb543221315ed15cb5c580dae54fcc6c57ed10e15b7cccb8a"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/input_hashes.json",
+      "sha256": "92aa2feb941f1ddc20a29563939996e89bfb7eb2562e2498c3ed9cedd10e30f3"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/macro_and_pooled_recomputed.csv",
+      "sha256": "9c0c27cd483a44f6bb75638b5c86ca85f064ccf093b54467d8a4533a215a0707"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/phase1_numeric_v4/residual_v1_per_heat_recomputed.csv",
+      "sha256": "66a35ebcf3a06770c261b2292a7d8903481380025ee2172fdf9eb27e8268c144"
+    }
+  ],
+  "qa_rework_history": [
+    {
+      "directory": "qa/phase1_numeric_v1",
+      "issue": "Overly strict exact float equality against a previously serialized CSV.",
+      "resolution": "Maximum observed discrepancy7.11e-15; scientifically appropriate absolute1e-12 comparison used. Partial files preserved."
+    },
+    {
+      "directory": "qa/phase1_numeric_v2",
+      "issue": "QA final-probe lookup used concatenated global row indices on a per-heat array.",
+      "resolution": "Lookup now uses verified local time/.5 indices. Author results unchanged."
+    },
+    {
+      "directory": "qa/phase1_numeric_v3",
+      "issue": "Independent source-median oracle retained float32 arrays before subtraction, while model explicitly stores median summaries in float64.",
+      "resolution": "Independent median summaries cast to float64 before distance arithmetic; v4 final probe matches. This was QA arithmetic alignment, not a model-source change."
+    }
+  ],
+  "not_reviewed": [
+    "Second-batch ABC full results or deferred D",
+    "All inner training fits/OOF losses regenerated; only declared final-model probes refit",
+    "All event scan rows/window exports independently rederived; the two main tail-event metrics were rederived",
+    "Scientific figure exports/visual quality/final manuscript size",
+    "Final report table/claim alignment or overall P2"
+  ],
+  "next_required": "Combine this numerical component with independently reviewed second-batch outcomes, the actual final report and actual MATLAB figures before any overallP2 signature. Preserve macro/pooled/protocol-support distinctions and development/physical-truth boundaries."
+}

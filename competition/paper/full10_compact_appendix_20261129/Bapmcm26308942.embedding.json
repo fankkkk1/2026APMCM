@@ -1,0 +1,1682 @@
+{
+  "status": "PASS",
+  "source_word_pdf": "competition/paper/full10_compact_appendix_20261129/Bapmcm26308942_word_export.pdf",
+  "source_sha256": "e2568baff060e9f039fa5a4912d8ae51b207f6b64d95611fd67f12963028df7c",
+  "final_pdf": "competition/paper/full10_compact_appendix_20261129/Bapmcm26308942.pdf",
+  "final_sha256": "b828f0af370364072132a24d335d89da0adfe410795c336b39b4888106f1deb0",
+  "pages": 175,
+  "figures": [
+    {
+      "number": 1,
+      "id": "flow_overall_model",
+      "page": 3,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/flow_overall_model.pdf",
+      "source_sha256": "cd1b477b43d1f1d3e81156a0c9482e151c42e89455fdad76b7115d9a3320b34d",
+      "source_streams": [
+        "51f8f184199d3c66b01a90ccdd5d917ee900841f500687772317405840ffae55"
+      ],
+      "source_fonts": [
+        {
+          "name": "Arial-BoldMT",
+          "format": "ttf",
+          "bytes": 13452,
+          "sha256": "88013f31ba4fea3d92ccbfa23c0876f6f2ab07056b070bf3d42c2e0d5094b5ad"
+        },
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 17680,
+          "sha256": "54ff57d859d0dd1b824b9a0b2d359daef1765e93e40c7e649392868bbbfd2efd"
+        },
+        {
+          "name": "Tahoma",
+          "format": "ttf",
+          "bytes": 5832,
+          "sha256": "763b27c9bffcaf96e1b3ccd033365b346787e26bf336273ce545ac50e56169be"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 77,
+      "bbox": [
+        90.7249984741211,
+        348.6400146484375,
+        504.5150146484375,
+        603.3900146484375
+      ],
+      "proportional_scale": 0.9990196078431373,
+      "source_page_size": [
+        414.0,
+        255.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22268,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22352,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22267,
+          "name": "fullpage",
+          "sha256": "51f8f184199d3c66b01a90ccdd5d917ee900841f500687772317405840ffae55",
+          "pre_save_xref": 22351,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 2,
+      "id": "raw_q1_coherent_change",
+      "page": 6,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/raw_q1_coherent_change.png",
+      "source_sha256": "bef19b8b54c1438436d1b41535341f11bc42c03a2c65c9f253789b872508180c",
+      "bbox": [
+        90.7249984741211,
+        293.6500244140625,
+        504.57501220703125,
+        571.6500244140625
+      ],
+      "effective_dpi": 400.1438848920863,
+      "original_pixels": [
+        2300,
+        1545
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 3,
+      "id": "process_q1_gain_stress",
+      "page": 7,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/process_q1_gain_stress.png",
+      "source_sha256": "16ddafe108b006e9ccfdd2f6cfdde7bc7f439461bbb5fd0a75392bd5263e5754",
+      "bbox": [
+        90.7249984741211,
+        191.5999755859375,
+        504.57501220703125,
+        450.3499755859375
+      ],
+      "effective_dpi": 400.1391304347826,
+      "original_pixels": [
+        2300,
+        1438
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 4,
+      "id": "result_q1_surfaces_1",
+      "page": 8,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/result_q1_surfaces_1.png",
+      "source_sha256": "7d4042fc33cf46bb5e66a9a159be77fb264e7cf5f37cb67d19406f31563368c8",
+      "bbox": [
+        90.7249984741211,
+        76.00003051757812,
+        504.5350036621094,
+        520.4000244140625
+      ],
+      "effective_dpi": 400.1800234979861,
+      "original_pixels": [
+        2300,
+        2470
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 5,
+      "id": "result_q1_surfaces_2",
+      "page": 9,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/result_q1_surfaces_2.png",
+      "source_sha256": "9998726848e481118c1d08813dde5adb1069d83c3bf185d08de5092501f16328",
+      "bbox": [
+        90.7249984741211,
+        76.00003051757812,
+        504.5350036621094,
+        520.4000244140625
+      ],
+      "effective_dpi": 400.1800234979861,
+      "original_pixels": [
+        2300,
+        2470
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 6,
+      "id": "result_q1_lowrank_blocks",
+      "page": 11,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q1_lowrank_blocks.pdf",
+      "source_sha256": "41de6f708e6155affd19c110c6eaf318999ebb8de1a2bc900939e8306ae7b94b",
+      "source_streams": [
+        "0c40c9f710c1ceb0b5c5fc03e78d67f3afd3882899995d4ec70eeb1d76145e21"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 17836,
+          "sha256": "469d071072852d0ca37ab8131e73e3f459e0fef6b7b7c96bfc5a98a4d52c8eeb"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 120,
+      "bbox": [
+        90.7249984741211,
+        77.26995849609375,
+        504.57501220703125,
+        394.3199768066406
+      ],
+      "proportional_scale": 0.9970126361966883,
+      "source_page_size": [
+        414.0,
+        318.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22278,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22369,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22277,
+          "name": "fullpage",
+          "sha256": "0c40c9f710c1ceb0b5c5fc03e78d67f3afd3882899995d4ec70eeb1d76145e21",
+          "pre_save_xref": 22368,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 7,
+      "id": "result_q2_six_6B03270",
+      "page": 13,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03270.pdf",
+      "source_sha256": "03c3e0a40b47e9e696fd8af8bc29353c967fa773447c2635ac5f3b991cceb6f5",
+      "source_streams": [
+        "f98f864dc97b612f1742cdd4d9d67f6d4786a8332793d19d75a350c4396ca7cc"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16336,
+          "sha256": "0563361eeaada8ad93245f7c871e95d6d82995cdcfa95e5e6f7d87b41b166bec"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        415.3699951171875,
+        504.5249938964844,
+        707.3699951171875
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22292,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22393,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22291,
+          "name": "fullpage",
+          "sha256": "f98f864dc97b612f1742cdd4d9d67f6d4786a8332793d19d75a350c4396ca7cc",
+          "pre_save_xref": 22392,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 8,
+      "id": "result_q2_six_6C02057",
+      "page": 14,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02057.pdf",
+      "source_sha256": "20158a41d7842e92cdd07281ad88e2183a74a0986490b4a1a043c3f9b0917940",
+      "source_streams": [
+        "2787ac36dde06c4f21768b64fcee3a38db27b4ab03acaa211baae94695dcaae2"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16148,
+          "sha256": "2c03056fc3f17f47196ba2689f9070735b2755abf09c52d35633733c71adbc87"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 77,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22302,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22411,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22301,
+          "name": "fullpage",
+          "sha256": "2787ac36dde06c4f21768b64fcee3a38db27b4ab03acaa211baae94695dcaae2",
+          "pre_save_xref": 22410,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 9,
+      "id": "result_q2_progress_relations",
+      "page": 15,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_progress_relations.pdf",
+      "source_sha256": "62f32007eabb2f473839690137a1ba263de4492da80a36f70a89f8c02d8a6c01",
+      "source_streams": [
+        "609a8d9dd8c7958673167376a5ffb7ae16f801a3c942048c0bbe12d0df3416ff"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16368,
+          "sha256": "bea17248db2d5ccd86b1b40c49feed551ebfe9df78ba4c684139e67d951a949a"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 91,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22311,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22435,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22310,
+          "name": "fullpage",
+          "sha256": "609a8d9dd8c7958673167376a5ffb7ae16f801a3c942048c0bbe12d0df3416ff",
+          "pre_save_xref": 22434,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 10,
+      "id": "result_q2_onset",
+      "page": 16,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_onset.pdf",
+      "source_sha256": "16b4891c9aa15fd2e262110e5f9e85ce46065c1afe3ae4b44c5289bf562d23b8",
+      "source_streams": [
+        "d488349a3cb0628c86f76e450a88409d16d7089b4f2c746cdf52cce2de648802"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16956,
+          "sha256": "b6315d4bc1f504b0b35820ee1cce7295ef3a1de394749ca32991b76b4820d409"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 51,
+      "bbox": [
+        90.7249984741211,
+        372.5999755859375,
+        504.56500244140625,
+        610.6499633789062
+      ],
+      "proportional_scale": 0.9960250535270659,
+      "source_page_size": [
+        414.0,
+        239.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22320,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22452,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22319,
+          "name": "fullpage",
+          "sha256": "d488349a3cb0628c86f76e450a88409d16d7089b4f2c746cdf52cce2de648802",
+          "pre_save_xref": 22451,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 11,
+      "id": "result_q2_clock_profiles",
+      "page": 18,
+      "mode": "png",
+      "source_png": "competition/figures/full10_final_paper_20261129/result_q2_clock_profiles.png",
+      "source_sha256": "df6ae1bf9e0f2c352de4228a50c3e7b251e415b39cabbc1a76eebdb7d81ad8a6",
+      "bbox": [
+        90.7249984741211,
+        77.26995849609375,
+        504.57501220703125,
+        394.3199768066406
+      ],
+      "effective_dpi": 400.13875626317787,
+      "original_pixels": [
+        2300,
+        1762
+      ],
+      "pixel_max_difference": 0
+    },
+    {
+      "number": 12,
+      "id": "result_q3_lowdim_comparison",
+      "page": 21,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q3_lowdim_comparison.pdf",
+      "source_sha256": "66881ddcc0381aa9a89135065ba0f04ae1b4030e319aa1a89385208a766aa964",
+      "source_streams": [
+        "4556d54174ec9882f351ee63bfa547e009c45d22c9e98cc2e487dd6434b5d887"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16924,
+          "sha256": "aa9228ed33bfb2c0d8c0e02d3ab2cc8e9d7424983e49e6fb5f099dfe7ccf1f50"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 174,
+      "bbox": [
+        90.7249984741211,
+        263.1000061035156,
+        504.57501220703125,
+        546.5
+      ],
+      "proportional_scale": 0.9978873024524098,
+      "source_page_size": [
+        414.0,
+        284.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22329,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22470,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22328,
+          "name": "fullpage",
+          "sha256": "4556d54174ec9882f351ee63bfa547e009c45d22c9e98cc2e487dd6434b5d887",
+          "pre_save_xref": 22469,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 13,
+      "id": "result_q3_oof_examples",
+      "page": 22,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q3_oof_examples.pdf",
+      "source_sha256": "afbc4daa553414052a1c26c269438f67d696e6c427cdbcc96eeff056b4e5619c",
+      "source_streams": [
+        "2c57c9bbd2f9a8bf5b21beb176837196d35470a5ece5e422866e189634c98d51"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16180,
+          "sha256": "8c8b2d7c64c05db90188b500a60a36d2787d36ad05db6a13d6c47832b5ee56a9"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 112,
+      "bbox": [
+        90.7249984741211,
+        329.5699768066406,
+        504.5350036621094,
+        664.219970703125
+      ],
+      "proportional_scale": 0.9989552056611474,
+      "source_page_size": [
+        414.0,
+        335.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22338,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22488,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22337,
+          "name": "fullpage",
+          "sha256": "2c57c9bbd2f9a8bf5b21beb176837196d35470a5ece5e422866e189634c98d51",
+          "pre_save_xref": 22487,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 14,
+      "id": "process_q3_horizons",
+      "page": 23,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/process_q3_horizons.pdf",
+      "source_sha256": "169d2c09c3235b409075a685d454059cb17511a482ab71250f2cca786e9e175c",
+      "source_streams": [
+        "98126fe90924f8897b9410408e3f5cc82416982ecf2a146101dd290b6acc5e38"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 17000,
+          "sha256": "4a0068d35ca5c12904b5e59641e1b550b74cb581980f57db48a592befd9249f5"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 128,
+      "bbox": [
+        90.7249984741211,
+        291.3499755859375,
+        504.5350036621094,
+        603.1499633789062
+      ],
+      "proportional_scale": 0.9993589352338742,
+      "source_page_size": [
+        414.0,
+        312.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22347,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22506,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22346,
+          "name": "fullpage",
+          "sha256": "98126fe90924f8897b9410408e3f5cc82416982ecf2a146101dd290b6acc5e38",
+          "pre_save_xref": 22505,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 15,
+      "id": "result_q2_six_6B03205",
+      "page": 27,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03205.pdf",
+      "source_sha256": "9f26ade1b79d6e5f912445ff01abd32fc62c7d82cf47cdd8697230494afe6531",
+      "source_streams": [
+        "92f3ccf99acf381e19027906d8d1da9bafdb6f969fd949e04a249f96adea3673"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16268,
+          "sha256": "94ceff70089c32db40a7022655b93a1635ba7c5eb9a542b6e5ace63ffa6638aa"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        268.699951171875,
+        504.5249938964844,
+        560.699951171875
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22355,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22530,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22354,
+          "name": "fullpage",
+          "sha256": "92f3ccf99acf381e19027906d8d1da9bafdb6f969fd949e04a249f96adea3673",
+          "pre_save_xref": 22529,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 16,
+      "id": "result_q2_six_6B03206",
+      "page": 28,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03206.pdf",
+      "source_sha256": "9c69f9110b4cb1fb83130affe1ee19c70bfcbb17204579934a5d1670af6b5c27",
+      "source_streams": [
+        "ee3e72e394ac8e8c0badfeba353dba9028439a1c4839d42b83b2c6e88598a068"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16472,
+          "sha256": "2df29539722feca8101f24471e1d7ac0b260eff88a37d27e933134854bfca46a"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 74,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22363,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22547,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22362,
+          "name": "fullpage",
+          "sha256": "ee3e72e394ac8e8c0badfeba353dba9028439a1c4839d42b83b2c6e88598a068",
+          "pre_save_xref": 22546,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 17,
+      "id": "result_q2_six_6B03271",
+      "page": 28,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6B03271.pdf",
+      "source_sha256": "cabb7fcfa1f744c66b5aee8cd0aa42ac8b626e85486cc69122a6430bf2025c98",
+      "source_streams": [
+        "fa4582b17b8436fc50e6d18406a9b584fd405d9f63b2a1f5b7bff8ae5879edb3"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16336,
+          "sha256": "36742cd609fe6484a5bb43181d3e0f81ee0d5b61f50f91f2059776e20017ed1c"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 72,
+      "bbox": [
+        90.7249984741211,
+        406.79998779296875,
+        504.5249938964844,
+        698.7999877929688
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22371,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22569,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22370,
+          "name": "fullpage",
+          "sha256": "fa4582b17b8436fc50e6d18406a9b584fd405d9f63b2a1f5b7bff8ae5879edb3",
+          "pre_save_xref": 22568,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 18,
+      "id": "result_q2_six_6C02058",
+      "page": 29,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02058.pdf",
+      "source_sha256": "b9df0c4cb44d195b4a638d21f44012f40590553d2db74ed77fa96e9bc7bb88fc",
+      "source_streams": [
+        "1565076ec2fef9b63ebeea44948def423d01c37aeff3ae746fdb2de5ca8dd48e"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16284,
+          "sha256": "f0c64b528e59e98700ed57927fcff3a850f5beefafeb09b48f67a1930dc08990"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22380,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22593,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22379,
+          "name": "fullpage",
+          "sha256": "1565076ec2fef9b63ebeea44948def423d01c37aeff3ae746fdb2de5ca8dd48e",
+          "pre_save_xref": 22592,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 19,
+      "id": "result_q2_six_6C02059",
+      "page": 29,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02059.pdf",
+      "source_sha256": "aaab69a479b0e2e1fd8291cbf4485a37b468bcf4a0821aef2d2116d8f38084fb",
+      "source_streams": [
+        "d32a554288bb0dc3bad094f50b2842d0b523c8ecae94241b8b507aeb14f871b8"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16472,
+          "sha256": "3a21d2c6f42ce860b7fa6bb5be5c029d8df4a54e89aca45a29cba24eef81b8a7"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 79,
+      "bbox": [
+        90.7249984741211,
+        406.79998779296875,
+        504.5249938964844,
+        698.7999877929688
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22391,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22616,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22390,
+          "name": "fullpage",
+          "sha256": "d32a554288bb0dc3bad094f50b2842d0b523c8ecae94241b8b507aeb14f871b8",
+          "pre_save_xref": 22615,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 20,
+      "id": "result_q2_six_6C02060",
+      "page": 30,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02060.pdf",
+      "source_sha256": "481d243f7ac6222b1d97b46dd0a899c936ebb265be31c7abf849a12c2380bda1",
+      "source_streams": [
+        "77a8c26b29520de017634e6448b90d9d63a2e62c45bddb450c74311e701be440"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16156,
+          "sha256": "528b4bb07bc84a375e6cef1b2b771999f0a4033b92f7b529df0fcb3e5974ec1c"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 75,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22400,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22640,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22399,
+          "name": "fullpage",
+          "sha256": "77a8c26b29520de017634e6448b90d9d63a2e62c45bddb450c74311e701be440",
+          "pre_save_xref": 22639,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 21,
+      "id": "result_q2_six_6C02107",
+      "page": 30,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02107.pdf",
+      "source_sha256": "91f22f38aecd116c19e659bfba8e825b84942bd7c4463a1a10af16bc10be12a6",
+      "source_streams": [
+        "bc1288c9b3ad2883343e33219bb7bad90a4d065a2ca8998d33537cceb7deeab9"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16148,
+          "sha256": "030201a19ca3f3049e7e9fcd5c72ce8c1dc504fb3c7105be583b774edb87950d"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 72,
+      "bbox": [
+        90.7249984741211,
+        406.79998779296875,
+        504.5249938964844,
+        698.7999877929688
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22408,
+          "name": "fzFrm1",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22662,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22407,
+          "name": "fullpage",
+          "sha256": "bc1288c9b3ad2883343e33219bb7bad90a4d065a2ca8998d33537cceb7deeab9",
+          "pre_save_xref": 22661,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    },
+    {
+      "number": 22,
+      "id": "result_q2_six_6C02108",
+      "page": 31,
+      "mode": "matlab_pdf_form",
+      "source_pdf": "competition/figures/full10_final_paper_20261129/result_q2_six_6C02108.pdf",
+      "source_sha256": "6dcd61bbc9d43d0f03ac640064711a86372bccae1141f1dce959827286fed880",
+      "source_streams": [
+        "276eb7a57289aeac7a4bdbbfc03850f04815564aa75cf25d389cfaac5d086a08"
+      ],
+      "source_fonts": [
+        {
+          "name": "ArialMT",
+          "format": "ttf",
+          "bytes": 16284,
+          "sha256": "5706de559aa28eaae05aa6d43ca9e069a0c093c1b8ef0f0aedc35b64c905bda4"
+        },
+        {
+          "name": "mwb_cmsy10",
+          "format": "ttf",
+          "bytes": 1188,
+          "sha256": "f597d74fdb0fd46d6fd9e63703f68cbda0cff144abb9519dad99bbf7411f0eee"
+        }
+      ],
+      "source_raster_components": 0,
+      "source_vector_paths": 73,
+      "bbox": [
+        90.7249984741211,
+        74.19998168945312,
+        504.5249938964844,
+        366.1999816894531
+      ],
+      "proportional_scale": 0.9965870307167235,
+      "source_page_size": [
+        414.0,
+        293.0
+      ],
+      "copied_forms": [
+        {
+          "xref": 22416,
+          "name": "fzFrm0",
+          "sha256": "5fde0e20b3f948fd2fa1ddf6f664207320590f3cd0eea95f66b6293a830a144f",
+          "pre_save_xref": 22686,
+          "xref_bound_to_final_pdf": true
+        },
+        {
+          "xref": 22415,
+          "name": "fullpage",
+          "sha256": "276eb7a57289aeac7a4bdbbfc03850f04815564aa75cf25d389cfaac5d086a08",
+          "pre_save_xref": 22685,
+          "xref_bound_to_final_pdf": true
+        }
+      ],
+      "keep_proportion": true,
+      "source_labels_searchable": true,
+      "source_form_exact_after_save": true
+    }
+  ],
+  "vector_figure_count": 17,
+  "png_figure_count": 5,
+  "native_word_words_positions_preserved": true,
+  "page_geometry_outline_links_preserved": true,
+  "native_word_drawing_text_streams_preserved_except_image_paint": true,
+  "native_stream_hashes_after_image_paint_removal": {
+    "1": [
+      "e713bbd02e359080b92375791775bf3374f6aeb51b8d920afabf812437f34ac1"
+    ],
+    "2": [
+      "982fd89d04c8fc3abcc9520b1153badeccd06f9333a8172b6453d64ec9fc4940"
+    ],
+    "3": [
+      "fbf962f2698fd052103fdeb3da92bc7d13c71b8f6beb78df99f8332b1478fe82"
+    ],
+    "4": [
+      "b5c79c7e79970226d08c6551242ced9f2eae3b80c9822db0b2ea347a529036da"
+    ],
+    "5": [
+      "e600705474fe50ee79b90704416324b08f47afe1e4f027d4b166a150314c520b"
+    ],
+    "6": [
+      "131764461f3a9fb27bb558a66b90927b92ae5731aef4f8e901b2bbfc4618f18c"
+    ],
+    "7": [
+      "4853b22d3a4d3ce2e1b46a409da1913b99da16a4e4e564a081ec5f844b981f4c"
+    ],
+    "8": [
+      "1f0bec9c111e991b0f488f825e3fe5a88de13f85a97132dfcecfd13655b4cee2"
+    ],
+    "9": [
+      "ad5b82931b03591f6a23d55a921c428cd5556d25dc935942cd40e85d30a27cf2"
+    ],
+    "10": [
+      "b231a7cd6baa8bb43461426793b171004045482587c674ef4ea18f4ffb3b06df"
+    ],
+    "11": [
+      "98e3b814188c876749208f48c12e81eea719dc42ecf7eb5d61c09a6900b48013"
+    ],
+    "12": [
+      "a7e571ad05a639caecff8a4d0b151640771bdb2a5a12afc9f0470950ac882d41"
+    ],
+    "13": [
+      "326cfeb130897485d936a053d5f0771175891f8b6ef1f8922aa12ce6ca662f50"
+    ],
+    "14": [
+      "9b53a02d5a99dc6793c9219f28c7d8e3dd5b2d54a7481c8dcf281ac41c83b930"
+    ],
+    "15": [
+      "c14352cb609b9bd25f1f3b92a79418ecf504e03eaa55e2e00cbee31fdd568917"
+    ],
+    "16": [
+      "36c5abb3a778b171f91c4da7e61d666925fb453d1815dbb1c3996a8c05208ad8"
+    ],
+    "17": [
+      "b325e923dd272997ce25d96092e086f60a76d0cc0d7cd060b74907b39025bb15"
+    ],
+    "18": [
+      "6e477721aa08b04b8406b49efa9b43aa46d5bb3c08f1d230aff94101ad7c2c6d"
+    ],
+    "19": [
+      "7e88254636ec0daf36f32fa5c5b428854dde0d12e607a9b84c4e1c5c28aadc56"
+    ],
+    "20": [
+      "5ff0ad1c5ff127f03a387c876ad6879a9cd8d0b96c9aed939f3da5fafcf4fa07"
+    ],
+    "21": [
+      "e0ab81f9b550929f00cb61be23f21e966a26286f7b97666260da0b1c9adbce03"
+    ],
+    "22": [
+      "bdc11b7383e9f4096a2825161f1c746b3efc57cb798af000d419aac8d5936011"
+    ],
+    "23": [
+      "2e5f1aadc288df72f2fa75177d90f212656f950cfec03c0870ab1ae6f1c3b158"
+    ],
+    "24": [
+      "ce6c74e165a55cfe045fe33ec2f4a73b66e1b1a0c8e55cd958fe91c92b98f2f7"
+    ],
+    "25": [
+      "7ab02ec35075a328c5155c64eb79e85993c538dd8ea2393e3d40780e21beaa2a"
+    ],
+    "26": [
+      "93eed0a8e831bf6759e438f1f9a807cae617a9b63699cfa224ad5e1423df9675"
+    ],
+    "27": [
+      "709e831db3fc3e0fdfe96e81c368026e151e84cbb2ee0a4a63633f4e26e761a4"
+    ],
+    "28": [
+      "e54b22bafdfbc62c89d7a0bf9c3e15434fa22aca4e31ee0d75bfe54e58bf5e09"
+    ],
+    "29": [
+      "1d72ca7764863c11948627aa74712c5060626f59001cd4655f3a8ec5cc7d2a03"
+    ],
+    "30": [
+      "057232adcab8bb750a2203135b487a0d37631fcddf3346339996ad300f639961"
+    ],
+    "31": [
+      "4e6fba2b62aece39e83918bfd4becd1933f801e64de6cd65c464684dc815f44a"
+    ],
+    "32": [
+      "ef8e75172c08fd46af2d6f803208db19325a5160eeb5d8947589a563b4ee7fe6"
+    ],
+    "33": [
+      "6dc783d12018115365cf5e7cc97d8d5fc6ea7b39909f1978216f70623207f66b"
+    ],
+    "34": [
+      "03e11ac0d52ac043f753a23872c40df1af9b1e91b1b4a459565b7c9c14b3cf13"
+    ],
+    "35": [
+      "7b1d240aec032ce5e2effe8822134ef48c505569b5a1038ca052a6d19c7f022c"
+    ],
+    "36": [
+      "2cbad425259da0b48e3afb96f5eb535b7f9bcde043dd20eae7cfdcdb9ea0452f"
+    ],
+    "37": [
+      "8b1d0fd9a256943aa6f4a31ffa6bcb289a9976f4040c2003323ea5822aced844"
+    ],
+    "38": [
+      "433f180418fc7a85ed6aaa760fefa93081386d2c356a2b9785735d8e8adf383a"
+    ],
+    "39": [
+      "b6bc1b494a573872f5a3c92345440e9ba2ab280a44e08f0b3f51025d1b171fdb"
+    ],
+    "40": [
+      "a0f365d4a09e32f2ab9e6349c63115fc58258ab7afdcec13c6cd465cb38baa10"
+    ],
+    "41": [
+      "a5a97a3571744389c4dc7da9390f8dac1a27c11b99ba6c65d134a9cb75157059"
+    ],
+    "42": [
+      "f25c61c0b34656297da10620fc5169ce112edd9cab4d5da6dcd95d7e0a1a9ae7"
+    ],
+    "43": [
+      "410f915d7ed79ff011ef05b27ed4a3d239f972156d1adca1af205e9fc68efebc"
+    ],
+    "44": [
+      "fa8f1be389fba7264c692137e3bc52889a77b6b096321e6970cd1f0214a81e25"
+    ],
+    "45": [
+      "041be29cf4e2752e1c2b5ac40269b202eb3d844fc3f16ce1139358ba9b1608ec"
+    ],
+    "46": [
+      "d1e2e017c1b197036c1a5c44d9699c9717380ebcdab0f685a7ab599704a55e6e"
+    ],
+    "47": [
+      "eccaf445535f5a0fb0fa64f5084c9a572233c972aa2af3c61e3933e6eba38708"
+    ],
+    "48": [
+      "eaf07d50da48639ada04b533de595589626ea7fe18b864a32eb4ebba393c0609"
+    ],
+    "49": [
+      "2d4dfa1f248d6fb0e478228ae7de97fe39aacb5e878c03ce51b89fe3838f87f0"
+    ],
+    "50": [
+      "28dc091d9280056e6dce386ef4714c8efdb2c617649a15b8eaeccf160a11cafc"
+    ],
+    "51": [
+      "abe91dfef1d9e422682d7b04ed7453ed1379f106e448c87c9e9ef4d917b66169"
+    ],
+    "52": [
+      "4197380329080a2e2cf3e6e57f86a625e002cde17920e597ffa9e47c57b36367"
+    ],
+    "53": [
+      "8b4006429c4240563c55aeeb407c7686abe45e2b40b35099a3dcae526e0ca6a4"
+    ],
+    "54": [
+      "d139d3d2952d88bc30930afc48c57da7e631c6d3b49cbabd678cf4e3b4506e57"
+    ],
+    "55": [
+      "ac4a05ecebb52834ae08768866b20c7ce55c9741ddf4f98c5c8988742be22076"
+    ],
+    "56": [
+      "c44e862ff6550b342b433246c4e4a1abe3854cc72447ea1f13c4a0483fa49e42"
+    ],
+    "57": [
+      "67aa397f008ee159d9724ab592c735278691e71aec24bf584a2757b950d65050"
+    ],
+    "58": [
+      "d7c46530051e0e9950664c0ac901038adc50617c52c2a3b3267e25dd7448bb0b"
+    ],
+    "59": [
+      "e242e48cd99dc4b1d415b38c270665663c516cf8e49816e67d6f991c07723976"
+    ],
+    "60": [
+      "8ef3c3f98a5687081ad23a693bbf6b33c7480e6fb0b57b58e4b7fad3f267ac3d"
+    ],
+    "61": [
+      "d4f051a2b37e002b183a814654ee8d013fb9c02635da8276d545bae6856d52ce"
+    ],
+    "62": [
+      "1a33ceba35f8c67c665c84bfa5868df26eb8eb8082b91f66cbd85c932c069a37"
+    ],
+    "63": [
+      "e1e008c553e7c92d3d4b8ac33945e77122699c7b56a2311c01f2c8a47c79e861"
+    ],
+    "64": [
+      "75af883818e27c21b23152ec009a89cfe0251c9ff2696fe6493acf9c7613df3d"
+    ],
+    "65": [
+      "a2f1147866cbd5be93871555e1882a993d98b9553ec36dadfb0bbb4936a0c21c"
+    ],
+    "66": [
+      "0fb34e34efb4a3bd5dad63b9a831323e1b2ec5ef5d602963738a082609e9e0a8"
+    ],
+    "67": [
+      "c4ded18a192d45d69b3599f8e438b948d246b98699dd1bc3975ea0ac8f3c4b8b"
+    ],
+    "68": [
+      "af976bafbb3acce426a4ce3c84ce5cbea139d511d76866b3609aa7c83529394b"
+    ],
+    "69": [
+      "dc909799b1d0172c7cae359f6bc405d51a6cd944a7e1fed7e16e9f38b76c4c66"
+    ],
+    "70": [
+      "c6dcc265c58589c964254f5e308b2f35181507301e78e36437f14a86bb3fc1c8"
+    ],
+    "71": [
+      "82c288ad78f0d3368705e774a675eeec5daf0c87061ec30129f0634d8cdd54cd"
+    ],
+    "72": [
+      "42972f169731089ed4c0af9d1a5d8356d0ee12d723174df6300268c6c95263c7"
+    ],
+    "73": [
+      "e96efb0d45d75413a078504ba1293dabaa8208cfe790ed9f061ebc3d9f6ed5f5"
+    ],
+    "74": [
+      "12e0efd5f95d305aaa9c969b10d254a661126b0e921c4366cd79622cca10bedd"
+    ],
+    "75": [
+      "6a553193d64e76b1e712918853371d7f3a343fa087f17d35fcbe833eb6529b8b"
+    ],
+    "76": [
+      "b2f2325bce05a9a9547c5b304cf72234ac479b6bd74c1305ce0ec2a6b684cb9c"
+    ],
+    "77": [
+      "ca117ba5ab65e4951c31d140a71213005d9264313b359e946d6c81984406c8fd"
+    ],
+    "78": [
+      "ad934f76dc8e842399a09e6ffaf3772d206ca6138e4995e6baad5e22c1d9aa63"
+    ],
+    "79": [
+      "aa854df1c804015e2e6e2f229a1d8cb114dbcf238ecbf6167ba3ab32ceb1f690"
+    ],
+    "80": [
+      "6f1ce3dd6f45282a1751ced47d2413792f8ddc7ec7567e64c0e30298916e9eb3"
+    ],
+    "81": [
+      "7b7eac41dea2b2e5c550ffe9c72514a0fd831cb7f038d823ecad004a2a4ac5ec"
+    ],
+    "82": [
+      "3de62c464fdb3ecdeda91a6dff6c8cf3a751fab1196939cff893382ed1ed031b"
+    ],
+    "83": [
+      "252484c3760f26305a1b43c4b4b5882c5cbb0aa000b0c7a53ea9f8d67604b4c1"
+    ],
+    "84": [
+      "0c022a5e963464c8684dd06d578ee0c6bc41e1e3dbe5cc5f52f9f9a0f587feee"
+    ],
+    "85": [
+      "a8104e1aa1acfe84c795cdf7cc52840c2d646c2de670cce221e23f7f705a3619"
+    ],
+    "86": [
+      "e5f7abbdc58fe412231418ca967ef9bae5dbcff132ec0c6286488793d3269859"
+    ],
+    "87": [
+      "086f532862ef863622afe25785e39352e44906c7084210f47d0daf4f59ee130e"
+    ],
+    "88": [
+      "970bb6931bc0c19c47c9d3573441fb18411440c0f6f268dd25976e6eae9b96cb"
+    ],
+    "89": [
+      "a1f9448decad2f281bb3f44af62f4c178ae7aace2edebaeb36eaec46f86f8fca"
+    ],
+    "90": [
+      "eec529e8ff88600f3fe2b45edd2a0926aab28cec293d820508f8ed7c77182742"
+    ],
+    "91": [
+      "94c054273817b613d31430e20c98193b0afec324526871b0e2246cb2d9010049"
+    ],
+    "92": [
+      "e0b351807fdfdefbb8630845c7e27003d13da16cd88702d21757ceb2c84cba99"
+    ],
+    "93": [
+      "c41c20734c7ebeadf2bf99b96f6f85562e4a8af25c108450cfbd0bea1b7f2428"
+    ],
+    "94": [
+      "4992743e3dc8fcedb8cd93bac9a3cb9c535ffcccdf0abe61ba9988b04df64f5c"
+    ],
+    "95": [
+      "5ba51a6e5371bda93b7be137d110bc402c05e83d6feb6412e3e87dbd51a2b61a"
+    ],
+    "96": [
+      "e1eac19a05d9099bc4cc5a706d8c0f86d85cdfabeeefc35f499262cb116fcb37"
+    ],
+    "97": [
+      "bfa668d7ed55b8c8c4b85c8bfaf847ca42c0ce7fca198e409ebad45d19559d80"
+    ],
+    "98": [
+      "cff98b2ae5caed57cbb5e858abc8d135c4135cdab326a92e0b42580d08d9b047"
+    ],
+    "99": [
+      "05a6aa201db186ddf59313e5be9bd97c5377a1add001cd646a148751b30e7507"
+    ],
+    "100": [
+      "857527d950e9f934df26934458e5fb92716a185503a46a3e7aa0c73766d88f42"
+    ],
+    "101": [
+      "9ebcb60fb36b558183d84e237962965687e099907cbe04995b881bde0475c3ee"
+    ],
+    "102": [
+      "b48577f54e1f765aa9b6a0ec1270c3a5dd8f1a91b3cda3dea0de6ab7c617e0b4"
+    ],
+    "103": [
+      "eb99c9360eeed4c8a67a7930453c2f79ddce07161777fe3138dd02844f45a7fb"
+    ],
+    "104": [
+      "1a67421782352b617ca5456dbb8c93fecc90eea94e8f4ead095c60f2996ffbd5"
+    ],
+    "105": [
+      "70200ce967d7d2fc7d3ad19fbe89ce63e9c217004fb3ebb8c45233e4093d8a77"
+    ],
+    "106": [
+      "2ee18ee23b15b490f59ab3c514bba3cb2e4e5892043f332f4d5acaaae1efc368"
+    ],
+    "107": [
+      "29aaa78a0e4592c225a8e6bac05887625bc5156fc7ef809ee12232667be9d183"
+    ],
+    "108": [
+      "9f3843d80094262340ded1e422e16a12990f750f3176fbebf454f255e385e32e"
+    ],
+    "109": [
+      "58db49bd849d79b037b77b7be598ace5992b6dd6dc65a7f21d9a0eef64a9dcc1"
+    ],
+    "110": [
+      "3de43b126c8a57404b5a577d491dd6b1fed627e2b73dc5f5767c7686c8be3a51"
+    ],
+    "111": [
+      "27620d52c82c6b51ccce5252abef051c3807348d22084b65d7433e031029a1ee"
+    ],
+    "112": [
+      "c5fba6a0ece4b5c8803d1eee3d33917a7295e32294d1b651db5e814b2ab87336"
+    ],
+    "113": [
+      "c688b1bf94bdcf29667d140359ecfdad44f2cdddfb952b3b43573e9c3f4bd11b"
+    ],
+    "114": [
+      "f9435ba72c20a852377fec016977017adee86cc0a6db6d990520fed2750fedfb"
+    ],
+    "115": [
+      "ac21b54265ddd8e0caf0780c210b4f40b76eea4cc220c89cd6dc38a678351d33"
+    ],
+    "116": [
+      "f1d923f3e9607884adcaa426dadf454e5a99c6836386c584cb6421c0511e0a82"
+    ],
+    "117": [
+      "0695141c1dd162c661afe6ec83ffc496e69ae49deadb17535001e9a11a14614c"
+    ],
+    "118": [
+      "591808230f09aef10df1d261d98f509aaa667580be475c251d1fc6a837205e55"
+    ],
+    "119": [
+      "44fbf26bba81cf2fbfddcda3b23f8c5b73a19fc14b24837f02f3baf74fdeb45e"
+    ],
+    "120": [
+      "c157b034bbff8926a40c77ff07750a4dbe5a6f08c94959abeca8747882591df2"
+    ],
+    "121": [
+      "1b0232b3514917d4be12b656d9bd2f828c225b6e1cba3acbff7e2192e461da5e"
+    ],
+    "122": [
+      "595df9185ea5133f8dce2bc072e46d94df5e1afae8949b101d80c22a6f317c74"
+    ],
+    "123": [
+      "162716b2662a4633cbe95572931aafd5800509030362ca8071a9e11794d66d17"
+    ],
+    "124": [
+      "217cebcd1fc47badb3d0480586cc8ea5e97ef18573b49aeb176d6bfe9c941a3c"
+    ],
+    "125": [
+      "826a981b3e245fca96d897e73d1524a5c07b293c9d2a1304024ba63650ed551e"
+    ],
+    "126": [
+      "0665ec85b98bd44e97641555c280b13604d0bd48e7aa91a6c82e052a62c320ec"
+    ],
+    "127": [
+      "886615201e86d07bba47a415ee23085651c482352f1666a5a40d6cfca4588f51"
+    ],
+    "128": [
+      "c4a1928ab99735d14ac6dde2ee53909ca33cfadfeabf129387b1044ff3e15b7b"
+    ],
+    "129": [
+      "994bd90f9b28107f2678fd0bf89d9ec3a138cde7b9bf36c972cd1d54f29c23c2"
+    ],
+    "130": [
+      "8d5e1841c7111b4e6eb7752aaf2d73fd89bd3ef0178aca9ef4c15cb023fed695"
+    ],
+    "131": [
+      "d2aa3c99357e9628cf7ba107536e5ff74c2b9e5126c20235f6146e1431a4da0e"
+    ],
+    "132": [
+      "0c7946e9b3728a16fc8af8294b4a7c044c0e4d0b8d73a72fb75ce9492d1fbe31"
+    ],
+    "133": [
+      "8d9e27cc64f46f5cea9cb5f46d7a03c0de8244dac233517731720ad90f19bf98"
+    ],
+    "134": [
+      "8554d2afba2accb301f0dec323d6f4bb3f88aa29a3076d63f009d8c30dc6d496"
+    ],
+    "135": [
+      "480028a48413206cf1c26af519fd63842a5afee271a28476268c1b4110662b65"
+    ],
+    "136": [
+      "fadf2a70771541cb299fa155b9dd4d3ed140c9968c96b9390facac5a2d02fdeb"
+    ],
+    "137": [
+      "1cffe2ad1d61d79a043d58c2dff216797fc22c847d8bc3d65968e7c4b8083ac0"
+    ],
+    "138": [
+      "9997cfe0cfa88a4dba4c6710eb91aa647e3d8a5362ac510590ac1f21b3baec21"
+    ],
+    "139": [
+      "f87773e1e72e2b3da5aeecbccf378a7fc449aa241604d13e153a0c5f6706f6d1"
+    ],
+    "140": [
+      "b4bbdfbc631d0aa79daba2f3cbffb0b244c2a46c85e659e2ae323a3704bb6644"
+    ],
+    "141": [
+      "4cc3330499f5f8fb130132311282294c1d6ce936c6c4c5731e0bcf415648907b"
+    ],
+    "142": [
+      "d00f6cf804dc8d6c2bcda940f603b919e70a909d46bddb720b26db4d4ee67a48"
+    ],
+    "143": [
+      "b2f84dd4af5b78f3067477f340f54fc21cca5c3b0ce4175b2020579ed31c9260"
+    ],
+    "144": [
+      "9205dad1cd03331476156977a72a5423bb5c8ac9441e85acfee04b76907a4e98"
+    ],
+    "145": [
+      "136c6df85e6e4e8adf3342872d9bb6a1f2cc4a78a7e7c5c4946c296cff90bf83"
+    ],
+    "146": [
+      "a1acf5b285ab2c98437e57e889999bc5fe67224c24820c5693f25280a4a3c675"
+    ],
+    "147": [
+      "edc1275c3508728f29329fd5f8a2f4183eb15264d8f3dc1b40bb0ed582e92b0e"
+    ],
+    "148": [
+      "af98e2994c809f8460e44b107ac6dfec55797375df8effe78603968e90054167"
+    ],
+    "149": [
+      "74f92528888f0e81a8cc0c511e621a561b54dd62968aeab82e0a02d24d334429"
+    ],
+    "150": [
+      "5a0c56cb74a89cb76413a05c8c479711fa8c0eb79c3c27c40f94b8a41b7fc6ff"
+    ],
+    "151": [
+      "59380a2970e2e3c51f5f6b7e82916e90e70b23a160c8dd134e836c5411d73335"
+    ],
+    "152": [
+      "0d2299fa81dc3e66536b20339c9b62dbb72845e5b510f5fd9723ddc8e575b17c"
+    ],
+    "153": [
+      "47ec91a2a4f5e303a87cd2a5e0de3f3d940e176e2dd816fdbf03fbf739ae44e3"
+    ],
+    "154": [
+      "4075c2efcc80c0e0c3ec7dcdb1fcdb790e1ee7e1f0b1c3dd16056bb7f7a4ff95"
+    ],
+    "155": [
+      "4b46d1949caf56bdd64138c7b8df2d862d0c9cbabba3a355d8ffe39a56b68225"
+    ],
+    "156": [
+      "04f4705bc7ebf5a190b388ca11bfbc5b5dbb8aa28adb30aaed96c97e6f67badc"
+    ],
+    "157": [
+      "0d2b3a2672ba3a13d63d5be9fd1407065787bf1789b969e103a826d06d6aceea"
+    ],
+    "158": [
+      "f4ef4a0435b8c36feb929578a59d51c5bc41061ac77baf2e4f74cc2cd0a781a1"
+    ],
+    "159": [
+      "8d986dca115a0b50f0cf0662fff996e22104eb7bc4f684cb79a5eb507be79eca"
+    ],
+    "160": [
+      "612d1268740aef158fbf34cfb412e930b435b9ace7800c584912ab40cf5bcdba"
+    ],
+    "161": [
+      "fe85e1de4425d17cc439784c8b778b033a6c70ba7f0bfc2fefab36fde9a4086b"
+    ],
+    "162": [
+      "18438d37a94a0f154cf34994857857eb452691ec216c67f7024a65035b9f5a45"
+    ],
+    "163": [
+      "6e8b1eca5732cfdb010a79c28f01cc8fa7d4439bfbdceb1f9a2ed11d590b3bb5"
+    ],
+    "164": [
+      "fcd476231a5b63ee11bb87ba6374e2bc578f0c90e2731bb76ae2724775d44d2e"
+    ],
+    "165": [
+      "c1730542424adc62381c50b2b9e7a2de07129a35df274b2872d90b591f3aaaf8"
+    ],
+    "166": [
+      "890f8a5c3ce3cc488f424831daaa794ae2148cb927fa1902bc20837b66e8d8fe"
+    ],
+    "167": [
+      "4b18dfdaddb2fa57c7dc71c1ea4bdd65f3b4bd77fa93bb3a5670f34114d5a2b6"
+    ],
+    "168": [
+      "6aebb5a2290feba31be155f0751f17bdd3f938708799e7c88dfe937151d80d2e"
+    ],
+    "169": [
+      "d1e6e09b58bec1f70c19353c163a7c1fb111bc945d80eb111e71c2ef87c2663a"
+    ],
+    "170": [
+      "8597b006c405c265c26594614e6b8e9b1ce3fe5b98bfdb0616666ffe7fc1b316"
+    ],
+    "171": [
+      "7b513b711d00eb47be451efc28ed75729ff6c1f4c37c03d2738a56cd584000ac"
+    ],
+    "172": [
+      "048349b0ca5543b4b6ed3abd586fc2dbba18d465c1b11919604a9b761ade3af5"
+    ],
+    "173": [
+      "814ae7f310630be80c85cffecfdd0639d134c55edb7f0a14c5183aeadac95580"
+    ],
+    "174": [
+      "c1a6f70f9edacada312fac1543c91de34c495ed03bae5b7b02763ddbf60f6057"
+    ],
+    "175": [
+      "8397fa7e1be23461039c5e9fab5a5d7d9226cefc0750973b2d9ad080b7f7ae87"
+    ]
+  },
+  "word_image_paint_operators_removed": [
+    {
+      "number": 1,
+      "page": 3,
+      "image_resource": "Image87",
+      "operators_removed": 1
+    },
+    {
+      "number": 6,
+      "page": 11,
+      "image_resource": "Image105",
+      "operators_removed": 1
+    },
+    {
+      "number": 7,
+      "page": 13,
+      "image_resource": "Image108",
+      "operators_removed": 1
+    },
+    {
+      "number": 8,
+      "page": 14,
+      "image_resource": "Image110",
+      "operators_removed": 1
+    },
+    {
+      "number": 9,
+      "page": 15,
+      "image_resource": "Image112",
+      "operators_removed": 1
+    },
+    {
+      "number": 10,
+      "page": 16,
+      "image_resource": "Image114",
+      "operators_removed": 1
+    },
+    {
+      "number": 12,
+      "page": 21,
+      "image_resource": "Image121",
+      "operators_removed": 1
+    },
+    {
+      "number": 13,
+      "page": 22,
+      "image_resource": "Image123",
+      "operators_removed": 1
+    },
+    {
+      "number": 14,
+      "page": 23,
+      "image_resource": "Image125",
+      "operators_removed": 1
+    },
+    {
+      "number": 15,
+      "page": 27,
+      "image_resource": "Image130",
+      "operators_removed": 1
+    },
+    {
+      "number": 16,
+      "page": 28,
+      "image_resource": "Image132",
+      "operators_removed": 1
+    },
+    {
+      "number": 17,
+      "page": 28,
+      "image_resource": "Image133",
+      "operators_removed": 1
+    },
+    {
+      "number": 18,
+      "page": 29,
+      "image_resource": "Image135",
+      "operators_removed": 1
+    },
+    {
+      "number": 19,
+      "page": 29,
+      "image_resource": "Image136",
+      "operators_removed": 1
+    },
+    {
+      "number": 20,
+      "page": 30,
+      "image_resource": "Image138",
+      "operators_removed": 1
+    },
+    {
+      "number": 21,
+      "page": 30,
+      "image_resource": "Image139",
+      "operators_removed": 1
+    },
+    {
+      "number": 22,
+      "page": 31,
+      "image_resource": "Image141",
+      "operators_removed": 1
+    }
+  ],
+  "no_redaction_or_text_operator_rewrite": true,
+  "limitation": "Scientific content originates from MATLAB. Vector Forms may include source raster components; each source is reported. This is not a blanket all-vector or journal acceptance claim.",
+  "copied_form_xrefs_bound_after_final_pdf_save": true
+}

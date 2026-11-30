@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_incremental_minimal_implementation_review",
+  "gate": "P1",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-27T01:34:53.655568+00:00",
+  "scope": "Actual same-function20-round four-heat180s verticalslice, directraw-feature construction and independentfits/metrics/leakage tests. Full150-roundten-heat/domain/finalbundle mode was read-only inspected, not executed or accepted as a numerical result.",
+  "prerequisite": {
+    "path": "competition\\research\\b_integrated_20261126\\qa\\M1.json",
+    "sha256": "6e53606e6125428413014d1b4de520353c433f15cc29736f1cc162bef1ab3a6b"
+  },
+  "source_snapshots": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3"
+    }
+  ],
+  "inherited_source_snapshots": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\src\\common.py",
+      "sha256": "1549ed2a842c1be457fe0cf051172db017fd679b15b04b478dbb73f013e4a79d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_common.py",
+      "sha256": "e0e52be78a2510a8a8b42bf085b0d9a723a4d866449471795771af31bf74f9fb"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\refinement_featurebank.py",
+      "sha256": "c96e7005bb9e83d9a3abeb345a00eb49b25123cd29423711b61952d360744a9d"
+    },
+    {
+      "path": "competition\\src\\b\\full10\\feasibility.py",
+      "sha256": "29cd1de92fda7174b538e5e73514568ea43527c5bc2956d5331154fdedafe047"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\check_P1_independent.py",
+      "sha256": "b574e858384f8aa4f5ad1acb01eed82db4ff0a5ff28681c4e960f4a10d9f1d4f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p1_independent_v1\\checks.json",
+      "sha256": "7db31ec3ca928234e1091f9b0561bc493f02f1fbc388e7350e20116c819eb79d"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p1_independent_v1\\author_entry.stdout.txt",
+      "sha256": "12dcd61537c2e0737af0fd71287f8cca1be97d276941b03351d0bdf77f6225f5"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p1_independent_v1\\author_entry.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p1_independent_v1\\per_heat_metrics_recomputed.csv",
+      "sha256": "7e15f2014205d426b2b9841156c15060d278f8aca524d54afa4ca15227ffc624"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\executed_integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\checks.json",
+      "sha256": "9f0cc72add6863c7c7fbbaf76ddef4cbf902bb03a3a8567038340e8b0c581c8b"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\choices.json",
+      "sha256": "b83c38b15a54ceedaae266169763a3952467ec165b8f95e5473afe4788930cac"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\predictions.csv",
+      "sha256": "59e052dacd728053f22fe70d36d7ad28cbdb3a78c12b7ada35e495b03187ef40"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\per_heat_metrics.csv",
+      "sha256": "45b3a5cdcbd2a89df857f9881a337cb4989354997d2e9ae61b2be8f6467a91dd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\minimal_qc_v1\\macro_metrics.csv",
+      "sha256": "3cf85fe04dfabdb1316171b85be2c82445449ed2d6dfb10daedfe1f864a89fcc"
+    }
+  ],
+  "actual_execution": {
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "minimal",
+      "--output",
+      "minimal_qc_v1"
+    ],
+    "exit_code": 0,
+    "independent_check_seconds": 15.258803800000123,
+    "authors_minimal_report_seconds": 3.615486499999861,
+    "scope": "The independentchecks walltime includes actualCLIreplay,104directgasfits,numericalchecks and oldfreezehashes; not a full-study runtime."
+  },
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "actual_results": {
+    "real_heats": 4,
+    "real_frames": 1444,
+    "gas_prediction_rows": 14440,
+    "max_iter": 20,
+    "independent_single_gas_fits": 104,
+    "prediction_max_difference": 0.0,
+    "per_heat_metric_rows": 80,
+    "macro_metric_rows": 20,
+    "selected_inputs": [
+      {
+        "held": "6B03205",
+        "selected": "C_brightness5"
+      },
+      {
+        "held": "6B03206",
+        "selected": "fusion_brightness6"
+      },
+      {
+        "held": "6C02057",
+        "selected": "C_brightness5"
+      },
+      {
+        "held": "6C02059",
+        "selected": "C_brightness5"
+      }
+    ],
+    "causal_prefix_checks": 20,
+    "frozen_old_artifacts_checked_before_and_after": 2827
+  },
+  "confirmed": [
+    "FromprojectROOTthe requestedminimal--outputminimal_qc_v1commandactuallyexit0. Predictions,perheat/macroCSVandchoicesarebyte/valueidenticaltotheauthorminimalrun,excepttimingmetadata.",
+    "RawNPZrecords independently rebuiltbrightness4andcontrast6usingcausalmedian/EMA,andC/q10usingrawendpointdifferences.Allfourfloat32featurematrices exactlymatchthenewimplementation;5/6columnordersandfirst0–10s q10semanticsarecorrect.",
+    "Allfourheldheats hadindependentdirectsklearn20-roundfitsforfixedmodelsandallthreeinnerOOFgroups:104single-gasfits. Everyfixedrawpredictionmaxdifference0;innergasmacroRMSE,normalization,Jandselectedinputindependentlymatch.",
+    "Innertrain/validationgroupsaredisjoint,eachsourceheatvalidatesonceandtheouterheldheatisabsent. Selectedfusioncopiesonejointlychosenfixedinputforbothgases.",
+    "Twentyactualprefix/futuremutationcheckscovert=0,0.5,9.5,10,50sacrossfourheats.Allfeatureprefixesareexactlyunchanged;held6C02059labelsreplacedthroughactualouter_foldleaveitschoiceandpredictionsunchanged,extendingtheauthor6B03205check.",
+    "IsolatedQA-onlyfixturesverifyclippedratherthanrawloss,equalheatweighting,explicit0/0andpositive/0ratios,andtiesat0,0.5e-12and2e-12withdeclared5-dimensionalpreference.Thesearefunctionprobes,notcompetitionperformanceevidence.",
+    "All80savedperheatrowsand20macrorowsrecomputedusingoriginalunits,nonnegativepredictionsandmatchingnativegridvolumeintegrals.",
+    "Botholdmanifestsandall462+2365listedartifactswerehashedbeforeandafter;unchanged. Nooldcache/writeriscalled:inputsandlegacyhelpersareloadedread-only;allactualnewoutputsareundertheintegrationdirectory.",
+    "Fullmodeusesthesameouter_fold/select/fitfunctionswithfixed150budget. Bothdomaintrain/CV/targetmasksusev>=60andselectonlysources.AlltenCVselectionprecedesfinalalltenfit;trainingaccuracyisnotreportedasvalidation.OldfullH0perkeyreplayandjoblibroundtripassertionsarepresent."
+  ],
+  "rework": {
+    "required": false,
+    "return_to_role": null,
+    "remaining": []
+  },
+  "next_gate": {
+    "allowed": "Run the declared full integration experiment on this accepted source hash",
+    "required_after_run": "Independent P2 numeric/source/replay/recommendation review, with scoped M1 recheck if the contract is materially changed"
+  },
+  "limits": [
+    "ThisP1doesnotclaimfulltenheat/domain/finalmodelnumericalresults,serializedfinalbundleacceptanceorimprovementoveroldbaselines.",
+    "Q1/Q2andtheold15MATLABfiguresareinheritedonlywiththeiracceptedscopes;thisP1doesnotredraworacceptnewfigure/paperlayouts.",
+    "Authorfileswereunmodifiedbythereviewer;onlynewQAandtheexplicitlyrequestedminimal_qc_v1outputwerewritten."
+  ]
+}

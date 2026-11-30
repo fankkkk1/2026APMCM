@@ -1,0 +1,378 @@
+{
+  "status": "PASS",
+  "not_competition_evidence": true,
+  "created_at_utc": "2026-11-23T14:32:10.571600+00:00",
+  "script_sha256": "ccdb8ad58387347fad3f500bb63acfa0a54d0065791a0a3a92d299153d67f1e2",
+  "arithmetic": "Exact rational arithmetic; no sampled probabilities or solver tolerance",
+  "model": {
+    "decision": "nonnegative dimensionless t",
+    "capacity_units": 15,
+    "load_units": "t*(10+4*u1+2*u2+u3)",
+    "budget_set": "-1<=u_j<=1, sum(abs(u_j))<=Gamma",
+    "probability_example": "independent equiprobable signs +/-1; not a calibrated data model"
+  },
+  "cases": [
+    {
+      "gamma": "0",
+      "support_primal": "0",
+      "support_dual": "0",
+      "vertex_count": 1,
+      "maximizer": [
+        "0",
+        "0",
+        "0"
+      ],
+      "optimal_t": "3/2",
+      "max_load_in_budget_set": "15",
+      "max_load_in_full_box": "51/2",
+      "independent_symmetric_sign_violation_probability": "1/2",
+      "sign_outcomes": [
+        {
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "load": "9/2",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "load": "15/2",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1
+          ],
+          "load": "21/2",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "load": "27/2",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1
+          ],
+          "load": "33/2",
+          "violates": true
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1
+          ],
+          "load": "39/2",
+          "violates": true
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1
+          ],
+          "load": "45/2",
+          "violates": true
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "load": "51/2",
+          "violates": true
+        }
+      ]
+    },
+    {
+      "gamma": "1",
+      "support_primal": "4",
+      "support_dual": "4",
+      "vertex_count": 4,
+      "maximizer": [
+        "1",
+        "0",
+        "0"
+      ],
+      "optimal_t": "15/14",
+      "max_load_in_budget_set": "15",
+      "max_load_in_full_box": "255/14",
+      "independent_symmetric_sign_violation_probability": "1/4",
+      "sign_outcomes": [
+        {
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "load": "45/14",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "load": "75/14",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1
+          ],
+          "load": "15/2",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "load": "135/14",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1
+          ],
+          "load": "165/14",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1
+          ],
+          "load": "195/14",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1
+          ],
+          "load": "225/14",
+          "violates": true
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "load": "255/14",
+          "violates": true
+        }
+      ]
+    },
+    {
+      "gamma": "3/2",
+      "support_primal": "5",
+      "support_dual": "5",
+      "vertex_count": 10,
+      "maximizer": [
+        "1",
+        "1/2",
+        "0"
+      ],
+      "optimal_t": "1",
+      "max_load_in_budget_set": "15",
+      "max_load_in_full_box": "17",
+      "independent_symmetric_sign_violation_probability": "1/8",
+      "sign_outcomes": [
+        {
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "load": "3",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "load": "5",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1
+          ],
+          "load": "7",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "load": "9",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1
+          ],
+          "load": "11",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1
+          ],
+          "load": "13",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1
+          ],
+          "load": "15",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "load": "17",
+          "violates": true
+        }
+      ]
+    },
+    {
+      "gamma": "3",
+      "support_primal": "7",
+      "support_dual": "7",
+      "vertex_count": 8,
+      "maximizer": [
+        "1",
+        "1",
+        "1"
+      ],
+      "optimal_t": "15/17",
+      "max_load_in_budget_set": "15",
+      "max_load_in_full_box": "15",
+      "independent_symmetric_sign_violation_probability": "0",
+      "sign_outcomes": [
+        {
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "load": "45/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "load": "75/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1
+          ],
+          "load": "105/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "load": "135/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1
+          ],
+          "load": "165/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1
+          ],
+          "load": "195/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1
+          ],
+          "load": "225/17",
+          "violates": false
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "load": "15",
+          "violates": false
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Support enumeration uses a nonnegative coefficient row; general signed decisions require absolute-value handling",
+    "Budget-feasibility guarantee is conditional on membership in the chosen set",
+    "Gamma is not a confidence level or a generally calibrated violation probability",
+    "No claim to reproduce the paper numerical applications or general probability bounds"
+  ]
+}

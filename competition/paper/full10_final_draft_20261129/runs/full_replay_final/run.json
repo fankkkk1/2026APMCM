@@ -1,0 +1,187 @@
+{
+  "status": "AUTHOR_PASS",
+  "mode": "full",
+  "elapsed_s": 379.66868509999995,
+  "code_sha256": "66b48da600bf8561261e90cfbee20271da7f0a4be5394f316860b579700ba4f9",
+  "cache_sha256": "a310c4559921de4e1c1f62f6f5b1bdea5dee28d82bd47a041cb00a6e54af8754",
+  "implementation_sha256": "3721b34d0432d475d9841896d2ce39d847620439ef6d4a83f2ad6d6da3bd42a7",
+  "leads_and_starts": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      60
+    ],
+    [
+      10,
+      60
+    ],
+    [
+      20,
+      60
+    ],
+    [
+      30,
+      60
+    ],
+    [
+      40,
+      60
+    ],
+    [
+      50,
+      60
+    ],
+    [
+      60,
+      60
+    ]
+  ],
+  "independent_unit": "heat",
+  "seed": 20261126,
+  "description": "Source-only selection per lead and cropped support; fixed 0.5 mixture; full-prefix features; target labels scoring only.",
+  "files": [
+    {
+      "name": "frozen_prediction_comparison.json",
+      "sha256": "03feb84f8d0688ac16ee094634c2f470fd778287b554c639584b34527a25eff2"
+    },
+    {
+      "name": "H00_start00.npz",
+      "sha256": "6cc4f05ae93cfd3d9860b8e6e44492dce7e1f783fdaca19ebea9610dafc23cd6"
+    },
+    {
+      "name": "H00_start00_choices.json",
+      "sha256": "ae85d169b31b0b11dbae2ed85bac6431812e2c81a9f9fc45ce988873024ae993"
+    },
+    {
+      "name": "H00_start00_metrics.csv",
+      "sha256": "8d48609e09b1a9b235656c751085e3aee12ce94436c14d7cd0fa51544803d3bc"
+    },
+    {
+      "name": "H00_start00_windows.csv",
+      "sha256": "d25644d3b00c6faf20325f845c69d9d5209a1cbc39ebd950b02d11a250c3056e"
+    },
+    {
+      "name": "H00_start60.npz",
+      "sha256": "7aee616ef43ccdf896fda8aa66ce346d4e79ae183976480d1a06c33ac04e6e46"
+    },
+    {
+      "name": "H00_start60_choices.json",
+      "sha256": "5b55f6dca8769f141805a5eeef9261af7d40fd89a4a7d5dc033e17bfb770cfe2"
+    },
+    {
+      "name": "H00_start60_metrics.csv",
+      "sha256": "3192c89f48944c1f5c4ec59c8c601cf6223ed682f11635bd484a5f1ced4b0f5a"
+    },
+    {
+      "name": "H00_start60_windows.csv",
+      "sha256": "6bc5323ef99d61842aecaf6ca8c36336b68bbbcf84a88c1e79b22ae955f3b581"
+    },
+    {
+      "name": "H10_start60.npz",
+      "sha256": "22a825fbb46bbe5730cf61d825a74c09a094340e1d332268691f3f58f70f5bb4"
+    },
+    {
+      "name": "H10_start60_choices.json",
+      "sha256": "7b49da1d4705f9edfda4ff44960f6fab4222ea6245405bc84d1920050451e9d2"
+    },
+    {
+      "name": "H10_start60_metrics.csv",
+      "sha256": "898d40d1c98d70ccaf949391f44d5c7bf225ef4ffe7d03e3d8017d8f027296fc"
+    },
+    {
+      "name": "H10_start60_windows.csv",
+      "sha256": "ee9e1762d5d2de6e6c3f8b27682f92966f9830cc5b9f22ddec63fb8a4f66f8db"
+    },
+    {
+      "name": "H20_start60.npz",
+      "sha256": "2a2c1610bd0c3e0c93035d7785eb064385326fe4316944f22f5805f5f8634219"
+    },
+    {
+      "name": "H20_start60_choices.json",
+      "sha256": "90b69f3db6f8416b919ac7e8c2e1ff65f6216858deeffaf590ba0fde4b5aceec"
+    },
+    {
+      "name": "H20_start60_metrics.csv",
+      "sha256": "2bcddd757f364ebd4ba915394d43e25f1fda71d5fa61b11b252f65623ee4f697"
+    },
+    {
+      "name": "H20_start60_windows.csv",
+      "sha256": "27c9f2eeb470443a4a7927045ab882dd3240dd9550242daac12c5fe8fc558a0d"
+    },
+    {
+      "name": "H30_start60.npz",
+      "sha256": "b5cd731a552df39ff32b7ee717d2525c9a4533cde5f16568b216fd977269efc3"
+    },
+    {
+      "name": "H30_start60_choices.json",
+      "sha256": "76d95e27110d8cd64d299d6d8a2497ee83d31d1b2b131fa8d3aea1880b891b06"
+    },
+    {
+      "name": "H30_start60_metrics.csv",
+      "sha256": "46e05582e69197cac3eaf2c7135dd372631d8f3ba9820b497f204f9960ee9bd0"
+    },
+    {
+      "name": "H30_start60_windows.csv",
+      "sha256": "9e8eb934966783cd0906c661052d98ef1861c390ab0b4dfac1b1733db7488b75"
+    },
+    {
+      "name": "H40_start60.npz",
+      "sha256": "1703551f7718eadfd00c1f4d2cb671b4a53ab242cc46b8e00cc60fba4c01565a"
+    },
+    {
+      "name": "H40_start60_choices.json",
+      "sha256": "b87263ede82f39341b4fd83cee9c4a9541f7d5f171fa5a77e0d82f1353402f2a"
+    },
+    {
+      "name": "H40_start60_metrics.csv",
+      "sha256": "0393df803c84c6e866c18515b9e793590e597a5ae5da1cde14e83c0365111fd7"
+    },
+    {
+      "name": "H40_start60_windows.csv",
+      "sha256": "4224c3f6f53b72bcc67c7abc3d2356b34f882e7ea74006a3e96d28c2f9df0fc4"
+    },
+    {
+      "name": "H50_start60.npz",
+      "sha256": "2085af6acdaacae358cd0dca96815bf617103b4e258559d07ebaadf010ee5621"
+    },
+    {
+      "name": "H50_start60_choices.json",
+      "sha256": "66bec345bc3c5aba8b89d403e18704e8a29857587bd4ef000491a1aff6a87301"
+    },
+    {
+      "name": "H50_start60_metrics.csv",
+      "sha256": "8155aac1f96505b948f9360bab888eb4869e7aea57e36f5166aae6e692fc19a8"
+    },
+    {
+      "name": "H50_start60_windows.csv",
+      "sha256": "627b04285c0e3158cdd14b9d3b7b1c8f6e7a4a8314eee307d01752184304515d"
+    },
+    {
+      "name": "H60_start60.npz",
+      "sha256": "58d58c1da5bcbba93b1d4d70a4d1e211b4e4bce99ec5d2c2f44c9b0ba6a66d85"
+    },
+    {
+      "name": "H60_start60_choices.json",
+      "sha256": "a7695a66d0ff1decf9ced84af14cd2d7e7fc5dd1e85ffadd74b58faf8486f4bc"
+    },
+    {
+      "name": "H60_start60_metrics.csv",
+      "sha256": "6470630919e24009de273d1921912454c87a64a2b9847d5abe2be99d62bf8c4b"
+    },
+    {
+      "name": "H60_start60_windows.csv",
+      "sha256": "5a5269fe101dd2d39328743affa45f0d9538bb2eaa67f13aa96187f70c74d77b"
+    },
+    {
+      "name": "macro_metrics.csv",
+      "sha256": "409d8a1d45f10dd463381bff1cb3e426ac2d0fd80bbc093763a8cbecbc3d6ddc"
+    },
+    {
+      "name": "window_macro.csv",
+      "sha256": "726f43927d5951b2a59c033a931cf23b4c1f67b5002caf8bd9ce4a77b68ead5c"
+    }
+  ]
+}

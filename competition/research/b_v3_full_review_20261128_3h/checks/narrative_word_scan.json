@@ -1,0 +1,18 @@
+[
+  {
+    "paragraph_index0": 116,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "A descriptive fit to all ten heats gives kon=110.869 m³, yielding Table 4. It is distinct from the mean raw oxygen counter at crossing (116.930 m³) and the mean counter increment from the first frame (115.368 m³). Varying the crossing threshold from 0.5 to 5 m³/s changes the fitted progress scale from 103.526 to 143.494 m³. Reaching a higher gas threshold includes more reaction development; the event is not a pure tracer-arrival experiment.",
+    "term": "yielding",
+    "status": "context_review_required; vocabulary alone is not a defect under project policy"
+  },
+  {
+    "paragraph_index0": 208,
+    "style": "Normal",
+    "section": "Front matter",
+    "text": "The numerical calculations use Python 3.12.16, numpy 2.5.5, scipy 1.18.1, pandas 2.3.3, scikit-learn 1.9.1, joblib 1.6.0, pywin32 312. MATLAB R2026b draws and exports all scientific figures. Microsoft Excel 16.0 reads the binary workbooks, and Microsoft Word 16.0 exports the editable manuscript to PDF. No code below requires modifying the original workbooks.",
+    "term": "excel",
+    "status": "context_review_required; vocabulary alone is not a defect under project policy"
+  }
+]

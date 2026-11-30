@@ -1,0 +1,604 @@
+PDF PAGE 1
+nature photonics
+
+
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+Attosecond transient interferometry
+
+
+
+Received: 22 February 2023           Omer Kneller       1,10    , Chen Mor1,10, Nikolai D. Klimkin       2,10, Noa Yaffe        1,
+                                   Michael Krüger        3, Doron Azoury       4, Ayelet J. Uzan-Narovlansky        5,
+Accepted: 23 September 2024                                Yotam Federman        1, Debobrata Rajak6, Barry D. Bruner        1, Olga Smirnova        2,7,
+Published online: xx xx xxxx                 Serguei Patchkovskii2, Yann Mairesse       6, Misha Ivanov       2,8,9 &
+                                              Nirit Dudovich         1 
+  Check for updates
+
+                                 Attosecond transient absorption resolves the instantaneous response of a
+                              quantum system as it interacts with a laser field, by mapping its sub-cycle
+                                dynamics onto the absorption spectrum of attosecond pulses. However, the
+                              quantum dynamics are imprinted in the amplitude, phase and polarization
+                                       state of the attosecond pulses. Here we introduce attosecond transient
+                                    interferometry and measure the transient phase, as we follow its evolution
+                                     within the optical cycle. We demonstrate how such phase information
+                                   enables us to decouple the multiple quantum paths induced in a light-driven
+                                    system, isolating their coherent contribution and retrieving their temporal
+                                      evolution. Applying attosecond transient interferometry reveals the Stark
+                                           shift dynamics in helium and retrieves long-term electronic coherences
+                                        in neon. Finally, we present a vectorial generalization of our scheme,
+                                        theoretically demonstrating the ability to isolate the underlying anomalous
+                                    current in light-driven topological materials. Our scheme provides a
+                                       direct insight into the interplay of light-induced dynamics and topology.
+                                 Attosecond transient interferometry holds the potential to considerably
+                                  extend the scope of attosecond metrology, revealing the underlying
+                                  coherences in light-driven complex systems.
+
+
+Strong-field light–matter interactions have revolutionized the ability   fast dynamics (with attosecond precision) and narrow spectral fea-
+to manipulate quantum systems on extremely short timescales. During   tures (with sub-electronvolt resolution9). Over the past decades, this
+the strong-field interaction, the basic properties of the medium can  scheme was applied in a large variety of systems, revealing fundamen-
+be substantially modified, altering the instantaneous quantum state   tal attosecond-scale phenomena in atoms1–3,10–20, molecules21–27 and
+of matter within less than one optical cycle1–8. Attosecond transient    solids4–8,28–30.
+absorption spectroscopy has emerged to be one of the most potent      Although attosecond transient absorption has been at the heart
+metrology schemes in attosecond science. This scheme resolves the   of attosecond science for more than a decade, it imposes fundamental
+instantaneous response of a quantum system as it interacts with a   challenges31. The primary challenge is set by the inevitable presence
+laser field, and maps it into the absorption spectrum of attosecond   of multiple quantum paths, all of which are coherently mapped into
+pulses in the extreme-ultraviolet (XUV) regime. Transient absorp-   the same absorption spectrum. Decoupling these different quantum
+tion spectroscopy allows the simultaneous characterization of both   pathways is instrumental to disentangling the complex dynamics that
+
+
+1Department of Physics of Complex Systems, Weizmann Institute of Science, Rehovot, Israel. 2Max-Born-Institut, Berlin, Germany. 3Department of
+Physics and Solid State Institute, Technion—Israel Institute of Technology, Haifa, Israel. 4Department of Physics, Massachusetts Institute of Technology,
+Cambridge, MA, USA. 5Department of Physics, Princeton University, Princeton, NJ, USA. 6Université de Bordeaux—CNRS—CEA, CELIA, Talence, France.
+7Technische Universität Berlin, Berlin, Germany. 8Blackett Laboratory, Imperial College London, London, UK. 9Department of Physics, Humboldt
+University, Berlin, Germany. 10These authors contributed equally: Omer Kneller, Chen Mor, Nikolai D. Klimkin.     e-mail: omer.kneller@weizmann.ac.il;
+nirit.dudovich@weizmann.ac.il
+
+Nature Photonics
+
+PDF PAGE 2
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+underlie the interaction. Transient absorption does not immediately   order, for centrally symmetric systems, each arm is composed of a sin-
+offer a clear route to addressing this challenge. Here we present an   gle XUV photon and two IR photons, coupling neighbouring harmonic
+approach to directly identify the dynamics of individual quantum paths   orders into the absorption spectrum (Fig. 1b). Scanning the XUV–IR
+by increasing the dimensionality of measurement.                    delay controls the relative phase between the paths, leading to oscilla-
+    As in many branches of physics, the complex properties of quan-   tions in the absorption spectrum with 2ωIR frequency, where ωIR is the
+tum phenomena can be revealed by retrieving the phase informa-   angular frequency of the fundamental field. Although transient absorp-
+tion, hidden in most experimental observables. Indeed, amplitude   tion induces an internal interferometer, it imposes a fundamental
+modulations of the transmitted attosecond pulses encode the transient   limitation—one cannot access the complex contribution of each indi-
+absorption or gain. Phase modulations encode the transient change in   vidual quantum path.
+the index of refraction, representing the transient phase, naturally lost      Adding an external coherent source enables us to lift the degen-
+in the intensity measurements. In the infrared (IR) range, the complex,   eracy and isolate the coherent contribution of each path. Each quan-
+multipath evolution of electronic wavefunctions in molecules was  tum path accumulates a linear phase of eiΩΔt, which is dictated by the
+recovered by interfering the optical emission induced by the nonlinear   absorbed frequency Ω. The SPRINT signal at harmonic 13, for example,
+interaction with an additional coherent reference field32–34. Pioneer-   follows
+ing studies in the XUV range have reconstructed the transient phase
+based on the Fano lineshape of the excitation35 or the Kramers–Kronig       ISPRINT (H13, Δt) = ||ε15e15iωIRΔt + ε13e13iωIRΔt + ε11e11iωIRΔt + Eref|| 2,  (1)
+relations36, whereas a direct measurement resolved its evolution in
+free-induction decay37. Recently, complex attosecond transient absorp-  where εi is the complex amplitude of each quantum path. Performing
+tion spectroscopy was demonstrated38, following the transient phase of   a Fourier analysis with respect to Δt allows us to map each path onto
+XUV pulses on a femtosecond timescale, validating the Kramers–Kronig   an isolated Fourier peak, identifying its complex contribution (Fig. 1c).
+relations. However, retrieving the sub-cycle evolution of the transient     We demonstrate the SPRINT scheme via a one-dimensional
+phase in a broad range of phenomena—from sub-cycle band structure   approach, controlling a single delay line. This scheme allows for an
+dynamics in solids and chemical shifts in molecules to interference of   attosecond-scale time-resolved measurement over a large tempo-
+multiple quantum paths—remains a major challenge. Reconstructing   ral range. It consists of three primary stages (Methods). In the first
+the rich dynamics that underlie such phenomena requires the estab-   stage, we prepare an attosecond pulse train (APT) via high-harmonic
+lishment of a direct scheme to resolve the full complex properties of   generation47, by focusing an intense IR laser field into a gas target. The
+the transient interaction with attosecond precision.                   IR and APT co-propagate and are refocused by a two-segment mirror
+     In this Article, we establish sub-cycle phase-resolved attosecond   that controls their relative delay Δt with attosecond resolution. In the
+interferometry (SPRINT), integrating two fundamental schemes in   second stage, the combined XUV–IR field is transmitted within a second
+attosecond science—attosecond transient absorption and XUV–XUV   gas cell, inducing a perturbative nonlinear XUV–IR interaction. Finally,
+interferometry38–45. Transient interferometry enables us to recover the   the IR field is focused into a third gas jet, generating a secondary source
+lost phase information, identify individual quantum paths induced   of high-harmonic generation, serving as the reference field.
+in a light-driven system and isolate their coherent contribution. We       Figure 2 describes experimentally resolved transient interfer-
+first establish this scheme in helium atoms, demonstrating quantum  ometry in helium, focusing on harmonic 13. First, we perform the
+channel separation and retrieving their individual temporal evolution.   well-established transient absorption measurement by switching
+Next, we initiate a wavepacket composed of multiple excited states   off the reference beam. Scanning Δt reproduces the expected 2ωIR
+in neon and apply the SPRINT scheme to follow long-term electronic   oscillations1,3, having an ~1.3 fs period (Fig. 2a, d). Next, we perform
+coherences. Finally, we apply a vectorial generalization of our scheme  XUV–XUV interferometry by removing the interaction cell. Figure 2b,e
+to topological materials. We theoretically demonstrate the ability to   confirms that the signal is dominated by 13ωIR oscillations, correspond-
+optically isolate the underlying anomalous current in light-driven   ing to an ~200 as period. The weak Fourier peaks observed at (13 ± 1)ωIR
+topological materials, and resolve its temporal evolution with attosec-   are associated with a minute leak of IR intensity through the aluminium
+ond precision. Here transient interferometry provides a direct insight    filter, being fully isolated in our Fourier analysis (Methods). Finally,
+into the interplay of light-induced dynamics and topology, revealing  we integrate both components of the interaction—transient absorp-
+substantial delays in the emission from the topological state, which   tion and XUV–XUV interferometry—via the triple-source interaction.
+are completely absent from the trivial one.                         Scanning Δt leads to 13ωIR oscillations that beat with 2ωIR periodicity
+     In transient absorption metrology, attosecond pulses are transmit-   (Fig. 2c). The Fourier analysis (Fig. 2f) reveals that the beating of the
+ted through a field-driven quantum system, mapping its instantaneous   2ωIR and 13ωIR oscillations forms two new background-free (13 ± 2)ωIR
+interaction with light into the transient amplitude and phase of the   sidebands. The asymmetry of the (13 ± 2)ωIR sidebands reflects the
+transmitted attosecond pulses. The nonlinear XUV–IR interaction   transient amplitude and phase, being coupled in the frequency domain,
+modifies the transmitted attosecond pulses as a function of the two   as well as the symmetry breaking between the nonlinear mechanisms
+fields’ delay Δt, following E(ω, Δt) = A(ω, Δt)eiΔϕ(ω,Δt), where ω is the XUV   influencing harmonic 13. We can extract the transient phase by return-
+frequency. XUV–XUV interferometry interferes these modified pulses   ing to the time domain. Applying the analytic signal analysis48 enables
+with an additional, decoupled source of attosecond pulses, serving as   us to isolate the transient phase and follow its evolution within the IR
+a coherent reference, via ISPRINT(ω, Δt) = ∣A(ω, Δt)eiΔϕ(ω,Δt) + Eref(ω)∣2. This   optical cycle (Supplementary Section 3). The retrieved transient phase
+measurement provides direct access to the transient phase Δϕ(ω, Δt),    is presented in Fig. 2g, showing a clear sub-cycle evolution, dominated
+allowing us to follow its evolution within the fundamental optical cycle  by the expected 2ωIR oscillation.
+with attosecond precision (Fig. 1a).                                  As described by equation (1), the dynamics are determined by the
+    Recovering the phase information enables us to directly decouple   coherent summation of quantum paths, each being characterized by
+the various quantum paths induced by the nonlinear interaction, isolat-   a frequency pair (Ω, ω), converting an absorbed XUV frequency Ω into
+ing their coherent contribution. We start with absorption-only meas-  an emitted frequency ω. The SPRINT scheme reveals the amplitude
+urements, emphasizing the fundamental limitation imposed by the lack  and phase of each frequency component in this plane, allowing the
+of phase information. In the frequency domain, transient absorption   identification of individual quantum paths. In the following, we focus
+is viewed as an internal quantum path interferometer46, each being  on the (13 ± 2)ωIR sidebands. Here sideband 11 follows the same diago-
+characterized by a nonlinear process, converting an absorbed XUV   nal slope as the linear signal, shifted by 2ωIR, revealing the dominant
+frequency Ω to an emitted frequency ω. In the leading perturbative   role of the off-resonant nonlinear mechanism. In contrast, sideband
+
+Nature Photonics
+
+PDF PAGE 3
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+               a                     ∆t                     ∆φ (∆t)
+                      XUV 1 + IR                                                           Interferogram
+                                                                                                             ωXUV
+
+
+                                                                                                     ∆t
+                                                              Reference XUV
+
+
+
+              b                        c
+                       Harmonic 15             1s4p
+                                                  1s2p
+                       Harmonic 13
+
+                       Harmonic 11                                                                                                                                                                                                                                        amplitude
+                                                                                                                                                                                    Fourier
+                                                             1s2     ≈
+                                                                                     2ωIR         11ωIR       13ωIR       15ωIR    Oscillation
+                                                                                                                     frequency
+
+
+Fig. 1 | SPRINT. a, Integrating attosecond transient absorption with XUV–XUV       (harmonic 11 and harmonic 15 in orange and purple, respectively) via four-wave-
+interferometry. A phase-locked XUV–IR (XUV 1 + IR) beam, with a relative delay Δt    mixing processes, involving two additional IR photons. Harmonic 15 is resonant
+is focused into helium atoms, inducing a nonlinear interaction. The underlying      with the 1s4p excited state. c, In an absorption-only measurement, the dynamics
+dynamics are encoded in the transient amplitude and phase of the transmitted      of all the three quantum paths are mapped into the 2ωIR Fourier peak, preventing
+light, characterized by 2ωIR oscillations. Interfering the transmitted XUV field       access to their individual coherent contribution. In contrast, within SPRINT, the
+(black) with a reference XUV source (magenta) provides access to the transient      reference source interferes with each individual path, mapping its individual
+phase Δϕ (Δt). Manipulating Δt encodes the transient amplitude and phase,         contribution onto a distinct Fourier peak. This peak identifies the absorbed XUV
+mapped into the instantaneous amplitude and phase of the interferogram.        photon energy that initiates each path, simultaneously resolving its amplitude
+b, Illustration of the nonlinear XUV–IR interaction. Harmonic 13 (magenta) is       and phase evolution.
+modified by multipath interference. These paths couple adjacent odd harmonics
+
+
+15 of harmonic 13 shows a rich spectral pattern, indicating the role of       In the next step, we apply SPRINT to resolve electronic coher-
+multiple interfering paths. Such response reflects the resonant excita-   ences in neon53, demonstrating the ability of this scheme to probe
+tion by harmonic 15, profoundly modifying the nonlinear interaction.  more complex dynamics that are extremely challenging to retrieve by
+    The ability to recover the complex information associated with   standard transient absorption measurements12. We resonantly excite a
+each quantum path allows direct access to its temporal evolution.   wavepacket composed of several electronic states in the energy range
+Fourier filtering each sideband and performing a two-dimensional   of 20.5–20.8 eV, lying within the bandwidth of harmonic 13. A delayed
+inverse Fourier transform projects this path into the time domain,   IR field maps their coherence into the emission of harmonic 15 via the
+reconstructing its temporal waveform. Focusing on the resonant exci-   four-wave-mixing mechanism. Finally, the coherent superposition of
+tation mapped to sideband 15, we present its reconstructed slowly   the multistate excitation is resolved via the SPRINT scheme (Fig. 3a,b).
+varying amplitude envelope in Fig. 2h, whereas Fig. 2i presents the  A Fourier analysis with respect to the delay reveals the underlying elec-
+reconstructed field itself at several representative values of the delay.   tronic coherences (Fig. 3c), focusing on sideband 13 of harmonic 15.
+As in spectral interferometry with an external reference field49, this   In contrast to the helium results, in neon, the sideband is characterized
+reconstruction is performed up to a one-dimensional convolution  by several sharp features along the horizontal axis (excitation fre-
+with the reference field, which represents the temporal analogue of the   quency), each contributing to emission in the range of ~24.2–24.4 eV.
+well-known point spread function of an optical microscope.          The main features are centred at 20.57 eV and 20.66 eV, corresponding
+    Figure 2h reveals the role of the resonant dynamics. Its evolu-   to the spin–orbit split (2p1/2)5s and (2p3/2)5s excited states, respectively,
+tion in the time and delay plane (t, Δt) follows a diagonal path, peak-  and at 20.71 eV ((2p3/2)4d/f) and 20.76 eV ((2p3/2)5p). Indeed, all of these
+ing at Δt ≈ −20 fs (negative delays correspond to the XUV arriving   states are coherently mapped into the same emitted frequencies in
+before the IR), followed by an additional extended horizontal feature   harmonic 15.
+at Δt < −40 fs. Solving the time-dependent Schrödinger equation, in      The SPRINT measurement enables us to reconstruct the temporal
+a restrictive excitation model50 (Supplementary Section 4), reveals   evolution of this process (Fig. 3d). This result is obtained by applying
+the origin of this response. At the peak of the laser pulse, the resonant   a Fourier filter around the resonant features and around the linear
+1s4p level is strongly Stark shifted to higher energy3, being effectively   Fourier peak. For simplicity, we integrate over the optical frequency in
+off-resonant with respect to harmonic 15. However, after ~20 fs, the   the range of 24.25–24.35 eV, focusing on the evolution with delay. The
+Stark shift subsides and this level once again lies within the band-   reconstructed dynamics are dominated by three distinct timescales,
+width of harmonic 15. Such resonant dynamics have been observed   simultaneously captured by our measurement. The longest of these
+in XUV free-induction decay and high-harmonic generation metrol-   reflects the electronic coherences, dictated by the spectral separa-
+ogy, inducing the so-called Stückelberg oscillations51,52. Our analysis   tion between the resonances, evolving during tens of femtoseconds.
+time resolves the formation of these oscillations in an XUV excitation.   These so-called quantum beats46 are highly visible in our measurement,
+Finally, the horizontal feature occurs when the XUV–IR overlap is neg-   reflected as periodic revivals in the interferometric coherence. Next,
+ligible, corresponding to the perturbed free-induction decay regime9.  we observe the 1.3 fs timescale, corresponding to the 2ωIR oscillations
+
+Nature Photonics
+
+PDF PAGE 4
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+
+                             Intensity (normalized)                                      Amplitude (normalized)
+        a       0                                 1                 d    0                                 1
+
+                     20.8
+                     (eV)  20.6
+                          ħωxuv  20.4
+
+                      20.2
+        b                                     e
+
+                     20.8
+                     (eV)  20.6
+                          ħωxuv  20.4
+
+                      20.2
+        c                                                         f
+                     20.8
+                     (eV)  20.6
+                          ħωxuv  20.4
+
+                      20.2
+                           –24           –22           –20            –18             0          2         4          11           13           15
+                                            Delay (fs)                                               Oscillation frequency, ωIR                 Inverse
+                                                                                                                                                  Fourier
+                            Phase (rad)                                                                                               transform
+        g        –3         0          3                  h
+
+                    20.65
+
+                                                                                20
+
+                    (eV)  20.55                                                                                  (fs)   0
+                        ħωxuv                                                                                           Time –20
+
+                    20.45                                                                                –40
+
+
+                           –24           –22          –20           –18                       –60      –40       –20      0        20
+                                           Delay (fs)                                                   Delay (fs)
+                i
+                  2,000
+                             (a.u.)
+                    1,000
+
+                                                                                                                             ∆t = –30 fs
+                   0                                                                                                      ∆t = –15 fs                                            Amplitude
+                                                                                                                             ∆t = 0 fs
+
+                   –1,000
+                                      –40              –30              –20                –10             0                 10
+                                                                  Time (fs)
+
+Fig. 2 | Resolving the sub-cycle transient phase in helium. a, Attosecond               all three gas sources. The beating pattern between the 1.3 fs and 200 as
+transient absorption. Intensity of harmonic 13 in the absence of the reference        periodicities encodes the transient phase information. d–f, Fourier analysis of
+source. Negative delays correspond to the XUV preceding the IR. The 1.3 fs         a–c (d–f, respectively) focusing on the low- and high-oscillation frequencies.
+periodicity corresponds to the 2ωIR oscillations. For visibility, we focus on several     g, Retrieved transient phase of harmonic 13, presenting a pronounced sub-cycle
+oscillation periods where the XUV precedes the IR by ~20 fs. b, Attosecond         phase oscillation at 2ωIR. h, Experimentally retrieved temporal evolution of the
+interferometry. Interferometric signal of harmonic 13 in the absence of nonlinear    envelope of the resonant sideband 15 in harmonic 13. i, Reconstructed oscillating
+interaction with helium atoms. The 200 as periodicity corresponds to the optical   waveform of the generated field at several representative values of the delay, as
+period of harmonic 13. c, Attosecond transient interferometry, obtained with        highlighted in h. The waveforms are vertically shifted for visibility.
+
+
+associated with the four-wave-mixing process. Finally, the inset in   Transient absorption resolves them by interfering the generated
+Fig. 3d shows the attosecond timescale, corresponding to the optical   signal with the excitation field, separated by Δt. However, performing
+period of harmonic 15 itself.                                      a high-contrast interferometric measurement between two signals
+    Despite these coherences being well resolved by SPRINT, they   separated by large delays is challenging. SPRINT overcomes this
+are not visible in the transient absorption signal, represented by   limitation by interfering the generated signal with the external refer-
+a 2ωIR Fourier peak. What is the fundamental difference between   ence, which is synchronized with the generated field, for all delays.
+SPRINT and transient absorption that limits their detection? An   Therefore, SPRINT is ideally suited to resolve lasting coherences,
+intuitive answer can be obtained in the time domain (Fig. 3a). Elec-   allowing their high-contrast interferometric measurement, over a
+tronic coherences are commonly resolved at large time delays Δt.   large temporal dynamic range.
+
+Nature Photonics
+
+PDF PAGE 5
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+             a                                              Nonlinear generated    External reference
+                         Excitation                     pulse                pulse
+                         pulse
+
+                                              ∆t                                                             24.4
+
+
+                                                                                                                        24.2
+                                                                       Time                           21     23     25      27
+           b                        c   24.50                                                                          0.7
+
+                                                                           24.45                                                                     0.6
+                                           ∆t
+                            2s22p5(2p3/2)5p                                 24.40                                                                       0.5    Fourier
+                           2s 22p5(2p3/2)4d/f                                      (eV)
+                                                                           24.35                             2s                               22p                                                  5(                                              2p1/2)5s      Harmonic                                                                                                                                                      0.4                                                          13      Harmonic
+                             2s                               22p                                                  5(                                                                       15             ħωxuv 24.30                                                                                                                                                                                                                                                                                                                                                                                                                                                                      amplitude                                            2p3/2)5s
+                                                                                                                                                       0.3                                                                             24.25                                                                                                                                                 (a.u.)
+
+                                                                          24.20                                                                        0.2
+                                    2s22p6
+                                                                                    19.0       19.5      20.0      20.5       21.0        21.5       22.0
+                                                                                                 Oscillation energy (eV)
+           d    1.0
+
+
+
+                             0.5
+
+
+
+                       0                                                                                          (normalized)
+
+                            –0.5
+                                                                    Amplitude
+
+                               –1.0
+
+
+                                 –1.5         –30            –28            –26
+                                 –60          –50          –40          –30           –20            –10          0             10
+                                                                           Delay (fs)
+
+Fig. 3 | Resolving electronic coherences in neon. a, Illustration of the pulse       A delayed IR pulse maps its coherent evolution onto harmonic 15 via four-wave
+sequence in SPRINT, focusing on large delays Δt. Transient absorption relies         mixing. c, Fourier analysis of the SPRINT result, focusing on this four-wave-
+on resolving the interference between the excitation pulse (magenta) and the       mixing process, revealing the coherent contribution of multiple electronic
+nonlinear generated field (purple). Their large temporal separation reduces         resonances. The inset presents a broader view of the horizontal axis, also showing
+their interference signal, hindering its detection. In contrast, SPRINT resolves       the linear interferometric signal. d, Reconstruction of the evolution of electronic
+the interference of the generated field with the external reference, both being       coherences with delay across multiple timescales. The measurement reflects
+synchronized to the IR pulse, enhancing the detection of coherences at large       quantum beats over tens of femtoseconds, 2ωIR oscillations corresponding to
+delays. b, Harmonic 13 of an APT resonantly excites a wavepacket, composed        the four-wave-mixing timescale and attosecond beating at the XUV frequency
+of several spin–orbit split excited states in neon in the range of 20.5–20.8 eV.           itself (inset).
+
+
+     In the final stage, we theoretically demonstrate a vectorial gener-  90° rotation of the IR polarization between the sources60. The interfer-
+alization of the SPRINT scheme, and apply it to probe ultrafast dynam-  ence signal provides two important advantages. First, it serves as a
+ics in topological systems. The discovery of topological states of matter   heterodyne detector of the weak orthogonal polarization component
+is at the heart of a large variety of fundamental condensed-matter   generated by the system, allowing the identification and isolation of
+phenomena54. Integrating topology with attosecond metrology raises   the anomalous current’s contribution. Second, as in scalar SPRINT, it
+a fundamental question: what is the link between the topological state   identifies and decouples the multiple quantum paths that contribute
+of matter and the dynamical properties of its response? Pioneering   to this anomalous emission, enabling their temporal reconstruction.
+studies have revealed the origin of ultrafast dynamics in topologi-      The vectorial SPRINT signal follows
+cal systems55–59. In these systems, the Berry curvature generates an
+                                                                                                                                  (x)               (x)         2       (y)                (y)anomalous electronic current, induced orthogonally to the driving       I SPRINT(ω, Δt) =  || Ein (ω, Δt) + E gen(ω, Δt)|| + ||Egen(ω, Δt) + E ref (ω)|| 2,
+field. Establishing an all-optical measurement of this current would                                                                         (2)
+reveal its temporal evolution on ultrafast timescales.
+    Vectorial SPRINT resolves the complex optical emission—both  where we have decomposed the transmitted field as ⃗E = (Ein(x)
+phase and amplitude—induced by the anomalous currents via the          (x)          (y)
+                                             + Egen)̂ x + E gen̂ y , ⃗E in is the incident excitation field and ⃗E gen is theinterference of the optical emission with an orthogonally polarized
+external reference field. This scheme can be directly realized by a simple   emission due to the induced current. In the frequency domain, ⃗E gen is
+
+Nature Photonics
+
+PDF PAGE 6
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+a                                         b
+                                                                                           27                                                                                –3.6                                                                                                                                                                                                                                                                                                                                                                                                                     Fourier
+                                                                                      25                          FWM+
+                                                                                                                                                                                    –3.8
+                                                                                    23                                                                                                                          (ωIR)                                                                                                                                                                                                                                                             amplitude
+                                                                                                       21                                                                             –4.0
+                                                    Reference XUV                 ħωxuv  19                                      FWM–                                   (log10,
+                                                                                                                                                                                       –4.2
+                                                                                                          17
+
+                                                                                                    15                                                                                                                                                                                  –4.4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            normalized)
+                                                                                                               15        17       19        21      23      25       27
+                                                                                                                   Oscillation frequency, ωIR
+c                                         d
+
+         1.0                                                                                                   1.0
+                                                                          Topological                                                                                 Topological       0.8                                                                                      0.8                                                                                             Trivial                                                                                                             Trivial
+       0.6                                                                                     0.6
+       0.4                                                                                     0.4
+       0.2                                                                                         0.2
+       0                                                                   0   (normalized)                                                                                                                                                                                                                                                                                                                                               (normalized)
+      –0.2                                                                                       –0.2
+ (t)                                                                                    (t)
+E(y)gen  –0.4                                                                                               E(x)gen  –0.4
+      –0.6                                                                                    –0.6
+      –0.8                                                                                     –0.8
+       –1.0                                                                                              –1.0
+          0        2,000      4,000      6,000      8,000     10,000     12,000           0        2,000      4,000      6,000      8,000     10,000     12,000
+                                 Time (as)                                                              Time (as)
+
+Fig. 4 | Probing topological material via vectorial SPRINT. a, An x-polarized        of distinct wave-mixing processes. FWM±, four-wave-mixing processes.
+attosecond pulse train in the XUV range (black) and a y-polarized IR pulse (red)        c, Reconstructed waveform of the y component of the oscillating electric field,
+interact with a Haldane solid in its topological or trivial phase. The nonlinear       comparing between the topological and trivial cases for the FWM− process.
+interaction induces coherent XUV emission in both polarization components     A few cycles of the IR central frequency are plotted as a guide to the eye. d, Same
+(black and orange). The y-polarized component is heterodyned by its              data as c, for the x-polarized component. After ~6 fs, the y component of the two
+interference with an external reference XUV pulse (magenta). b, Fourier analysis    waveforms is shifted by ~π. Such a shift is completely absent in the x-polarized
+of the orthogonal SPRINT signal, revealing the individual spectral contributions    components.
+
+
+directly proportional to the induced current, encoding the anomalous   dominated by the linear response, slightly broadened by intraharmonic
+transient current, dictated by the topological state of the system. Note   four-wave-mixing processes. The two neighbouring diagonal side-
+that the x-polarized term in equation (2) is equivalent to a transient   bands, following ω = Ω ± 2ωIR, represent four-wave-mixing processes
+absorption measurement, whereas transient interferometry is directly  (FWM±, respectively).
+performed along the y direction, leading to oscillations in the XUV      The ability to separate the different processes enables us to
+frequency range. Therefore, a Fourier analysis with respect to Δt allows   retrieve their individual dynamics. By taking cuts in this plane, along
+us to separate these two terms. The x-polarized term is mapped into   the diagonal lines, and performing an inverse Fourier transform, we
+the low-frequency regime and the y-polarized term is mapped into the  can retrieve their temporal evolution. In the following, we focus on
+high-frequency regime, allowing its isolation without an XUV polarizer.   the FWM− channel (Fig. 4b), having a remarkable dynamical response
+   We simulate ultrafast dynamics in topological systems using the   to the topological phase transition. Figure 4c presents the inverse
+prototypical example of the Haldane model61, with an additional   Fourier transform of this diagonal cut, comparing between the trivial
+deeply bound band (Supplementary Section 5 provides a complete   (red line) and topological (blue line) states. The temporal evolution
+description). The transient currents are induced by an x-polarized   of the two states shows a striking difference. After approximately 6 fs,
+attosecond pulse train and a y-polarized ~800 nm few-cycle pulse,   the topological and trivial states begin to oscillate out of phase, and
+whereas the transmitted radiation interferes with the y-polarized   remain out of phase for the duration of the signal. For comparison, we
+external reference (Fig. 4a). We calculate the induced emission ⃗E gen   plot the emission along the parallel direction (Fig. 4d). As can be clearly
+as a function of the XUV–IR delay Δt. We focus on the comparison   observed, the temporal evolution—both amplitude and phase—are
+between a topological state (topological parameter, λ = 0.95; Sup-   almost identical as we switch from the trivial to the topological states.
+plementary Section 5) and a trivial state (λ = 1.05), in the vicinity of the     A frequency analysis of the FWM− process reveals the origin of
+topological phase transition (λ = 1).                                 these dynamics. The orthogonal emission undergoes an ~π phase shift
+    Figure 4b presents the Fourier transform of the vectorial SPRINT   of the Fourier peak associated with resonant XUV absorption into the K
+scheme with respect to Δt. As in the scalar case, this representation   valley (19ωIR), dominated by a strong Berry curvature that flips its sign
+maps the different quantum paths that contribute to the interaction.   across the topological phase transition55,61. In contrast, this phase shift
+The generated field ⃗E gen is composed of different nonlinear mecha-    is absent in the parallel component (Supplementary Section 5). This
+nisms associated with upconversion, downconversion or intraha-   result can be understood by its analogy to transport measurements. In
+rmonic four-wave-mixing processes. The various nonlinear processes   such experiments, the anomalous orthogonal current reveals the topo-
+map into different sidebands in the two-dimensional frequency plane   logical state of the material, corresponding to the so-called anomalous
+(Fig. 4b). The bright central diagonal line follows ω = Ω and is therefore   Hall currents. Indeed, our measurement represents an ultrafast optical
+
+Nature Photonics
+
+PDF PAGE 7
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+version of this scheme. The orthogonally polarized IR field acts with or    12.  Goulielmakis, E. et al. Real-time observation of valence electron
+against the anomalous velocity of the electrons, amplifying its signa-       motion. Nature 466, 739–743 (2010).
+ture in the experimental results. The resultant orthogonal current is   13.  Wang, H. et al. Attosecond time-resolved autoionization of argon.
+then heterodyned by the interference with the orthogonal reference        Phys. Rev. Lett. 105, 143002 (2010).
+and enables us to reveal its dynamical properties.                         14.  Chen, S. et al. Light-induced states in attosecond transient
+    To conclude, in this study, we have established attosecond tran-       absorption spectra of laser-dressed helium. Phys. Rev. A 86,
+sient interferometry, integrating attosecond transient absorption with      063408 (2012).
+XUV–XUV interferometry. This scheme follows the sub-cycle evolution    15.  Ott, C. et al. Lorentz meets Fano in spectral line shapes: a universal
+of the transient phase, enabling us to decouple the underlying quantum      phase and its laser control. Science 340, 716–720 (2013).
+paths and reconstruct their individual temporal evolution. Attosecond   16.  Ott, C. et al. Reconstruction and control of a time-dependent
+transient interferometry is ideally suited to resolve sub-cycle dynam-       two-electron wave packet. Nature 516, 374–378 (2014).
+ics as well as long-term electronic coherences with attosecond preci-    17.  Kaldun, A. et al. Observing the ultrafast buildup of a Fano
+sion. Applying it to topological systems establishes a new and exciting       resonance in the time domain. Science 354, 738–741 (2016).
+approach to isolate the anomalous current and resolve the interplay   18.  Sabbar, M. et al. State-resolved attosecond reversible and
+of its dynamics with the system’s topology.                                     irreversible dynamics in strong optical fields. Nat. Phys. 13,
+    Attosecond transient interferometry holds the potential to con-       472–478 (2017).
+siderably extend the scope of attosecond metrology, uncovering new   19.  Drescher, L. et al. Extreme-ultraviolet spectral compression by
+phenomena, so far hidden in absorption-only measurements. The       four-wave mixing. Nat. Photon. 15, 263–266 (2021).
+unmediated access to the underlying dynamics will identify devia-   20. Gaynor, J. D. et al. Nonresonant coherent amplitude transfer in
+tions from theoretical approximations, resolving the influence of       attosecond four-wave-mixing spectroscopy. Phys. Rev. A 107,
+multielectron interactions62, electronic coherences20 or non-adiabatic      023526 (2023).
+transitions27. This scheme can be directly applied to laser-driven solids    21.  Loh, Z.-H. & Leone, S. R. Ultrafast strong-field dissociative
+in which the band structure can be transiently modified63,64 within the        ionization dynamics of CH2Br2 probed by femtosecond soft X-ray
+optical cycle, disentangling the multiple quantum paths and resolv-        transient absorption spectroscopy. J. Chem. Phys. 128, 204302
+ing their coherent properties and coupling mechanisms. Probing the       (2008).
+vectorial dynamics of electronic currents will reveal the dynamical sym-   22.  Pertot, Y. et al. Time-resolved X-ray absorption spectroscopy with a
+metry properties of a large range of light-driven quantum systems65,66.       water window high-harmonic source. Science 355, 264–267 (2017).
+                                                                        23.  Warrick, E. R. et al. Attosecond transient absorption spectroscopy
+Online content                                                       of molecular nitrogen: vibrational coherences in the b′1Σ+u state.
+Any methods, additional references, Nature Portfolio reporting sum-      Chem. Phys. Lett. 683, 408–415 (2017).
+maries, source data, extended data, supplementary information,   24.  Kobayashi, Y., Chang, K. F., Zeng, T., Neumark, D. M. & Leone, S. R.
+acknowledgements, peer review information; details of author contri-        Direct mapping of curve-crossing dynamics in IBr by attosecond
+butions and competing interests; and statements of data and code avail-        transient absorption spectroscopy. Science 365, 79–83 (2019).
+ability are available at https://doi.org/10.1038/s41566-024-01556-2.     25.  Saito, N. et al. Real-time observation of electronic, vibrational,
+                                                             and rotational dynamics in nitric oxide with attosecond soft X-ray
+References                                                         pulses at 400 eV. Optica 6, 1542–1546 (2019).
+1.   Holler, M., Schapper, F., Gallmann, L. & Keller, U. Attosecond         26. Peng, P. et al. Coherent control of ultrafast extreme ultraviolet
+    electron wave-packet interference observed by transient                 transient absorption. Nat. Photon. 16, 45–51 (2022).
+    absorption. Phys. Rev. Lett. 106, 123601 (2011).                          27.  Matselyukh, D. T., Despré, V., Golubev, N. V., Kuleff, A. I. &
+2.   Wirth, A. et al. Synthesized light transients. Science 334,                Wörner, H. J. Decoherence and revival in attosecond charge
+    195–200 (2011).                                                      migration driven by non-adiabatic dynamics. Nat. Phys. 18,
+3.   Chini, M. et al. Subcycle a.c. Stark shift of helium excited states          1206–1213 (2022).
+    probed with isolated attosecond pulses. Phys. Rev. Lett. 109,         28.  Schultze, M. et al. Attosecond band-gap dynamics in silicon.
+    073601 (2012).                                                    Science 346, 1348–1352 (2014).
+4.   Schiffrin, A. et al. Optical-field-induced current in dielectrics.        29.  Lucchini, M. et al. Attosecond dynamical Franz-Keldysh effect in
+    Nature 493, 70–74 (2013).                                                 polycrystalline diamond. Science 353, 916–919 (2016).
+5.   Schultze, M. et al. Controlling dielectrics with the electric field of    30. Schlaepfer, F. et al. Attosecond optical-field-enhanced
+     light. Nature 493, 75–78 (2013).                                             carrier injection into the GaAs conduction band. Nat. Phys. 14,
+6.  Sommer, A. et al. Attosecond nonlinear polarization and light–         560–564 (2018).
+    matter energy transfer in solids. Nature 534, 86–90 (2016).            31.  Leone, S. R. et al. What will it take to observe processes in ‘real
+7.   Moulet, A. et al. Soft X-ray excitonics. Science 357, 1134–1138 (2017).        time’? Nat. Photon. 8, 162–166 (2014).
+8.   Zürch, M. et al. Direct and simultaneous observation of ultrafast      32.  Gallagher, S. M. et al. Heterodyne detection of the complete
+    electron and hole dynamics in germanium. Nat. Commun. 8,              electric field of femtosecond four-wave mixing signals. J. Opt.
+    15734 (2017).                                                       Soc. Am. B 15, 2338–2345 (1998).
+9.  Wu, M., Chen, S., Camp, S., Schafer, K. J. & Gaarde, M. B. Theory      33. Hybl, J. D., Albrecht Ferro, A. & Jonas, D. M. Two-dimensional
+     of strong-field attosecond transient absorption. J. Phys. B: At. Mol.        Fourier transform electronic spectroscopy. J. Chem. Phys. 115,
+    Opt. Phys. 49, 062003 (2016).                                  6606–6622 (2001).
+10.  Loh, Z.-H. et al. Quantum state-resolved probing of                 34.  Brixner, T., Mančal, T., Stiopkin, I. V. & Fleming, G. R.
+     strong-field-ionized xenon atoms using femtosecond high-order         Phase-stabilized two-dimensional electronic spectroscopy.
+    harmonic transient absorption spectroscopy. Phys. Rev. Lett. 98,              J. Chem. Phys. 121, 4221–4236 (2004).
+    143601 (2007).                                                    35. Kaldun, A. et al. Extracting phase and amplitude modifications
+11.  Loh, Z.-H., Greene, C. H. & Leone, S. R. Femtosecond induced            of laser-coupled Fano resonances. Phys. Rev. Lett. 112, 103001
+    transparency and absorption in the extreme ultraviolet by                 (2014).
+    coherent coupling of the He2s2p (1Po) and 2p2 (1Se) double          36. Stooß, V. et al. Real-time reconstruction of the strong-field-driven
+     excitation states with 800nm light. Chem. Phys. 350, 7–13 (2008).        dipole response. Phys. Rev. Lett. 121, 173005 (2018).
+
+Nature Photonics
+
+PDF PAGE 8
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+37.  Beaulieu, S. et al. Phase-resolved two-dimensional spectroscopy    56. Schmid, C. P. et al. Tunable non-integer high-harmonic
+     of electronic wave packets by laser-induced XUV free induction         generation in a topological insulator. Nature 593, 385–390
+    decay. Phys. Rev. A 95, 041401 (2017).                                     (2021).
+38. Leshchenko, V. et al. Kramers–Kronig relation in attosecond           57.  Baykusheva, D. et al. All-optical probe of three-dimensional
+     transient absorption spectroscopy. Optica 10, 142–146 (2023).           topological insulators based on high-harmonic generation by
+39. Zerne, R. et al. Phase-locked high-order harmonic sources. Phys.          circularly polarized laser fields. Nano Lett. 21, 8970–8978 (2021).
+     Rev. Lett. 79, 1006–1009 (1997).                                    58.  Bai, Y. et al. High-harmonic generation from topological surface
+40. Cavalieri, S., Eramo, R., Materazzi, M., Corsi, C. & Bellini, M.                states. Nat. Phys. 17, 311–315 (2021).
+    Ramsey-type spectroscopy with high-order harmonics. Phys. Rev.    59.  Ito, S. et al. Build-up and dephasing of Floquet–Bloch bands on
+     Lett. 89, 133002 (2002).                                            subcycle timescales. Nature 616, 696–701 (2023).
+41.  Kovačev, M. et al. Extreme ultraviolet fourier-transform spectroscopy   60. Azoury, D. et al. Interferometric attosecond lock-in measurement
+    with high order harmonics. Phys. Rev. Lett. 95, 223903 (2005).              of extreme-ultraviolet circular dichroism. Nat. Photon. 13, 198–204
+42. Azoury, D. et al. Electronic wavefunctions probed by all-optical           (2019).
+    attosecond interferometry. Nat. Photon. 13, 54–59 (2019).             61.  Haldane, F. D. M. Model for a quantum Hall effect without Landau
+43. Azoury, D., Krüger, M., Bruner, B. D., Smirnova, O. & Dudovich, N.           levels: condensed-matter realization of the ‘parity anomaly’.
+     Direct measurement of Coulomb-laser coupling. Sci. Rep. 11,             Phys. Rev. Lett. 61, 2015 (1988).
+    495 (2021).                                                       62.  Uiberacker, M. et al. Attosecond real-time observation of electron
+44.  Koll, L.-M., Maikowski, L., Drescher, L., Witting, T. & Vrakking, M. J.         tunnelling in atoms. Nature 446, 627–632 (2007).
+    Experimental control of quantum-mechanical entanglement in an   63. Lakhotia, H. et al. Laser picoscopy of valence electrons in solids.
+    attosecond pump-probe experiment. Phys. Rev. Lett. 128, 043201        Nature 583, 55–59 (2020).
+     (2022).                                                         64. Uzan-Narovlansky, A. J. et al. Observation of light-driven band
+45.  Kneller, O. et al. A look under the tunnelling barrier via attosecond-        structure via multiband high-harmonic spectroscopy. Nat. Photon.
+    gated interferometry. Nat. Photon. 16, 304–310 (2022).                    16, 428–432 (2022).
+46. Chini, M., Wang, X., Cheng, Y. & Chang, Z. Resonance effects        65. Neufeld, O., Podolsky, D. & Cohen, O. Floquet group theory and
+    and quantum beats in attosecond transient absorption of helium.           its application to selection rules in harmonic generation. Nat.
+      J. Phys. B: At. Mol. Opt. Phys. 47, 124009 (2014).                   Commun. 10, 405 (2019).
+47.  Corkum, P. B. & Krausz, F. Attosecond science. Nat. Phys. 3,          66. Uzan-Narovlansky, A. J. et al. Revealing the interplay between
+    381–387 (2007).                                                     strong field selection rules and crystal symmetries. Phys. Rev.
+48. Smith, J. O. Mathematics of the Discrete Fourier Transform (DFT):            Lett. 131, 223802 (2023).
+    With Audio Applications (Julius Smith, 2008).
+49.  Lepetit, L., Chériaux, G. & Joffre, M. Linear techniques of phase         Publisher’s note Springer Nature remains neutral with regard to
+    measurement by femtosecond spectral interferometry for               jurisdictional claims in published maps and institutional affiliations.
+     applications in spectroscopy. J. Opt. Soc. Am. B 12, 2467–2474 (1995).
+50. Reduzzi, M. et al. Polarization control of absorption of virtual      Open Access This article is licensed under a Creative Commons
+    dressed states in helium. Phys. Rev. A 92, 033408 (2015).             Attribution 4.0 International License, which permits use, sharing,
+51.  Bengs, U., Patchkovskii, S., Ivanov, M. & Zhavoronkov, N.             adaptation, distribution and reproduction in any medium or format,
+     All-optical Stückelberg spectroscopy of strongly driven Rydberg    as long as you give appropriate credit to the original author(s) and the
+     states. Phys. Rev. Res. 4, 023135 (2022).                            source, provide a link to the Creative Commons licence, and indicate
+52. Mayer, N. et al. Role of spin-orbit coupling in high-order harmonic      if changes were made. The images or other third party material in this
+    generation revealed by supercycle Rydberg trajectories. Phys.        article are included in the article’s Creative Commons licence, unless
+     Rev. Lett. 129, 173202 (2022).                                      indicated otherwise in a credit line to the material. If material is not
+53.  Fleischer, A. et al. Probing angular correlations in sequential        included in the article’s Creative Commons licence and your intended
+    double ionization. Phys. Rev. Lett. 107, 113003 (2011).              use is not permitted by statutory regulation or exceeds the permitted
+54. Hasan, M. Z. & Kane, C. L. Colloquium: topological insulators.        use, you will need to obtain permission directly from the copyright
+     Rev. Mod. Phys. 82, 3045 (2010).                                    holder. To view a copy of this licence, visit http://creativecommons.
+55.  Silva, R., Jiménez-Galán, Á., Amorim, B., Smirnova, O. &              org/licenses/by/4.0/.
+     Ivanov, M. Topological strong-field physics on sub-laser-cycle
+     timescale. Nat. Photon. 13, 849–854 (2019).              © The Author(s) 2024
+
+
+
+
+
+Nature Photonics
+
+PDF PAGE 9
+Article                                                                                https://doi.org/10.1038/s41566-024-01556-2
+
+Methods                                                              Chair. N.D. acknowledges the Minerva Foundation, the Israeli Science
+Supplementary Fig. 1 presents a schematic of the experimental setup   Foundation, the Crown Center of Photonics and the European
+for SPRINT. An amplified Ti:sapphire laser system operated at a 1 kHz   Research Council (ERC) for financial support. M.I. acknowledges
+repetition rate delivers approximately 30 fs pulses at a central wave-   support from SFB 1477 ‘Light–matter interaction at interfaces’
+length of 792 nm, generating the IR field. The laser beam is focused   (grant no. 441234705). O.S. acknowledges funding from the European
+into a continuous-flow gas cell, generating the first APT. We spatially   Union (ERC, ULISSES, grant no. 101054696). This project has received
+separate the co-propagating laser field and APT beams with a thin   funding from the European Union’s Horizon 2020 research and
+aluminium filter (200 nm thickness). Both beams are then refocused   innovation programme under grant agreement no. 899794. O.K.
+and recombined by a curved two-segment mirror (75 cm focal length)   acknowledges the Azrieli Foundation for the award of an Azrieli
+into the interaction gas cell, inducing the nonlinear XUV–IR interac-   Fellowship. D.A. acknowledges financial support from the Zuckerman
+tion. This cell is placed upstream from the focal plane of the IR beam to  STEM Leadership Program.
+reduce its intensity, thereby suppressing XUV emission by the IR alone.
+The third gas source (continuous-flow glass nozzle, orifice of approxi-  Author contributions
+mately 10 µm), is placed approximately two times the IR Rayleigh   N.D., M.I., O.S. and Y.M. supervised the study. O.K., C.M. and N.D.
+length downstream. The higher intensity enables the generation of   conceived and designed the experiments. O.K., C.M., N.Y., D.A. and
+the reference APT. Following the cutoff of the harmonics in the second   M.K. built the experimental setup. O.K., C.M. and N.Y. performed the
+APT source, together with the geometry of the beam, we calibrate the   experiments and analysed the data. N.D.K. developed and performed
+IR intensity at the interaction cell as 10 TW cm–2. In the helium (neon)   the simulations of the Haldane model, supervised by M.I. The results
+experiments, both APT sources are generated in krypton (argon).   were analysed and interpreted by N.D.K., O.K., M.I. and N.D. N.Y.
+The inner part of the focusing mirror reflects the APT in the spectral   developed and performed the helium simulations, supervised by N.D.,
+range of 17–51 eV. A piezo-stage controls the temporal delay Δt with a    S.P., O.S. and M.I. B.D.B. supported the operation of the laser system.
+step size of 6.7 as and an accuracy of about 1 as, over a range of 200 fs.   All authors interpreted the experimental and theoretical results,
+The co-propagating APT beams are spectrally resolved by a flat-field   discussed the results and contributed to the final manuscript.
+aberration-corrected concave grating and recorded by a microchannel
+plate detector, imaged by a charge-coupled device camera.       Competing interests
+                                                           The authors declare no competing interests.
+Data availability
+The main data supporting the findings of this study are available within  Additional information
+the article and its Supplementary Information. Additional data are   Supplementary information The online version contains supplementary
+available from the corresponding authors upon reasonable request.    material available at https://doi.org/10.1038/s41566-024-01556-2.
+
+Code availability                                        Correspondence and requests for materials should be addressed to
+The codes that support the findings of this study are available from the  Omer Kneller or Nirit Dudovich.
+corresponding authors upon reasonable request.
+                                                              Peer review information Nature Photonics thanks the anonymous
+Acknowledgements                                          reviewers for their contribution to the peer review of this work.
+We thank J. Leonard for helpful discussions, Y. Pilas for his technical
+support and G. Han for his contribution to the mechanical design.        Reprints and permissions information is available at
+N.D. is the incumbent of the Robin Chemers Neustein Professorial        www.nature.com/reprints.
+
+
+
+
+
+Nature Photonics

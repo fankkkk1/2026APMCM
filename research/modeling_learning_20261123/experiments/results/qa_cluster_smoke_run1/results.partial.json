@@ -1,0 +1,568 @@
+{
+  "not_competition_evidence": true,
+  "design": "normal random intercept with fixed equal cluster size",
+  "target": "unconditional marginal mean=0; independent unit=cluster",
+  "started_at_utc": "2026-11-23T12:35:32.998794+00:00",
+  "seed": 20261123,
+  "cluster_size": 20,
+  "nominal_coverage": 0.95,
+  "repetitions_requested_per_case": 5,
+  "bootstrap_resamples": 99,
+  "bootstrap_batch": 128,
+  "groups": [
+    10,
+    30,
+    100
+  ],
+  "rho": [
+    0.0,
+    0.5,
+    0.9
+  ],
+  "max_seconds": 120.0,
+  "methods": [
+    "iid_row_percentile",
+    "cluster_percentile",
+    "group_mean_t",
+    "known_variance_normal"
+  ],
+  "script_sha256": "f9efe916a1b3d18209127ec9289891fbc9460f657fe81e73a67dc1fa839c682c",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "cases": [
+    {
+      "case_id": "G10_rho0",
+      "groups": 10,
+      "rho": 0.0,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.005,
+      "empirical_mean_variance": 0.0035135698131963156,
+      "mean_row_se": 0.06867363553173707,
+      "mean_group_se": 0.07166637893390568,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.2632816384672426,
+          "mean_width_mcse": 0.01132598940103314
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.24696995206604777,
+          "mean_width_mcse": 0.03153008768468569
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.3242412248742902,
+          "mean_width_mcse": 0.03763482071242475
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.27718076486993554,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G10_rho0_metrics.npz",
+      "metrics_sha256": "2a1ed17ad072dd3c6391c0d82971a75a217468069f8000f9be0d661946e3f32e",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.0,
+        "mcse": 0.0
+      }
+    },
+    {
+      "case_id": "G10_rho0.5",
+      "groups": 10,
+      "rho": 0.5,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.052500000000000005,
+      "empirical_mean_variance": 0.02311615428170627,
+      "mean_row_se": 0.07220971269392064,
+      "mean_group_se": 0.24022466947935167,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.4,
+          "coverage_mcse": 0.21908902300206645,
+          "coverage_wilson_95_interval": [
+            0.11762077423264794,
+            0.769275718723987
+          ],
+          "mean_width": 0.2665139141868297,
+          "mean_width_mcse": 0.005563981860379881
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.7913631855486175,
+          "mean_width_mcse": 0.036229856049979525
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 1.0868519134870935,
+          "mean_width_mcse": 0.059554428208287345
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.8981683318542057,
+          "mean_width_mcse": 5.551115123125783e-17
+        }
+      },
+      "metrics_file": "G10_rho0.5_metrics.npz",
+      "metrics_sha256": "5c89bf51be96bfe401e1cd3ba737f8f6dbc4e0ee36ecdba70a9489924e2ad356",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.6,
+        "mcse": 0.24494897427831783
+      }
+    },
+    {
+      "case_id": "G10_rho0.9",
+      "groups": 10,
+      "rho": 0.9,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.0905,
+      "empirical_mean_variance": 0.04297559532138489,
+      "mean_row_se": 0.08369655501227219,
+      "mean_group_se": 0.37878301020274247,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.4,
+          "coverage_mcse": 0.21908902300206645,
+          "coverage_wilson_95_interval": [
+            0.11762077423264794,
+            0.769275718723987
+          ],
+          "mean_width": 0.3056611201048556,
+          "mean_width_mcse": 0.031109481337037892
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 1.316481812583234,
+          "mean_width_mcse": 0.12432510598920332
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 1.7137333993527988,
+          "mean_width_mcse": 0.2074769104731353
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 1.1792404729703239,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G10_rho0.9_metrics.npz",
+      "metrics_sha256": "cbc3a5456045e36abd8e4b970997f93d72bc267925bd8a8a7a3726726b3bdac6",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.6,
+        "mcse": 0.24494897427831783
+      }
+    },
+    {
+      "case_id": "G30_rho0",
+      "groups": 30,
+      "rho": 0.0,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.0016666666666666668,
+      "empirical_mean_variance": 0.0022008174110188464,
+      "mean_row_se": 0.040444632311192795,
+      "mean_group_se": 0.04155030673660039,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.14568531274374102,
+          "mean_width_mcse": 0.006323777887124002
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.1570695862386339,
+          "mean_width_mcse": 0.008871077219061135
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.1699598379548026,
+          "mean_width_mcse": 0.0062161941851980405
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.16003038921184368,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G30_rho0_metrics.npz",
+      "metrics_sha256": "430d47c1d2f8d0e830bb3c0032110d1090fcef6c0cddb22b55c03c3e50dc6ae6",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.0,
+        "mcse": 0.0
+      }
+    },
+    {
+      "case_id": "G30_rho0.5",
+      "groups": 30,
+      "rho": 0.5,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.0175,
+      "empirical_mean_variance": 0.014723215232061151,
+      "mean_row_se": 0.041115686710079646,
+      "mean_group_se": 0.13452893464710478,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.4,
+          "coverage_mcse": 0.21908902300206645,
+          "coverage_wilson_95_interval": [
+            0.11762077423264794,
+            0.769275718723987
+          ],
+          "mean_width": 0.14276020085635505,
+          "mean_width_mcse": 0.009445174772075963
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.5209508713075711,
+          "mean_width_mcse": 0.029887300616189987
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.5502851297295841,
+          "mean_width_mcse": 0.026104695509816193
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.5185577281736228,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G30_rho0.5_metrics.npz",
+      "metrics_sha256": "bfc9bbcb8efc7473642aa058505d62dc3b08c854bdde21dd1d16328fc59e9668",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.6,
+        "mcse": 0.24494897427831783
+      }
+    },
+    {
+      "case_id": "G30_rho0.9",
+      "groups": 30,
+      "rho": 0.9,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.030166666666666668,
+      "empirical_mean_variance": 0.01567721481518737,
+      "mean_row_se": 0.039523248222148956,
+      "mean_group_se": 0.170085646947547,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.4,
+          "coverage_mcse": 0.21908902300206645,
+          "coverage_wilson_95_interval": [
+            0.11762077423264794,
+            0.769275718723987
+          ],
+          "mean_width": 0.1488369408678651,
+          "mean_width_mcse": 0.008906515004671605
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.6974910126779907,
+          "mean_width_mcse": 0.05456900726353781
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.6957284136768819,
+          "mean_width_mcse": 0.06287644981243239
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.6808348045087181,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G30_rho0.9_metrics.npz",
+      "metrics_sha256": "e4fe93090208e7877c8527b403dde610785e5b3b257e1a186e6a7da1a431b2a6",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.6,
+        "mcse": 0.24494897427831783
+      }
+    },
+    {
+      "case_id": "G100_rho0",
+      "groups": 100,
+      "rho": 0.0,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.0005,
+      "empirical_mean_variance": 0.0006366677552273642,
+      "mean_row_se": 0.022378807735903575,
+      "mean_group_se": 0.02319056268295178,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.8,
+          "coverage_mcse": 0.17888543819998315,
+          "coverage_wilson_95_interval": [
+            0.3755346297625253,
+            0.9637758913675698
+          ],
+          "mean_width": 0.08245595118503615,
+          "mean_width_mcse": 0.0010091998080635786
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 0.8,
+          "coverage_mcse": 0.17888543819998315,
+          "coverage_wilson_95_interval": [
+            0.3755346297625253,
+            0.9637758913675698
+          ],
+          "mean_width": 0.08230585651347597,
+          "mean_width_mcse": 0.004909185061029754
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.0920302151846806,
+          "mean_width_mcse": 0.002811453182046994
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 0.8,
+          "coverage_mcse": 0.17888543819998315,
+          "coverage_wilson_95_interval": [
+            0.3755346297625253,
+            0.9637758913675698
+          ],
+          "mean_width": 0.08765225405765815,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G100_rho0_metrics.npz",
+      "metrics_sha256": "9809048a38425bbb7121c1ae7b7281139fa988b6817f0216784f476115b74965",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.0,
+        "mcse": 0.0
+      }
+    },
+    {
+      "case_id": "G100_rho0.5",
+      "groups": 100,
+      "rho": 0.5,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.00525,
+      "empirical_mean_variance": 0.008232483448706624,
+      "mean_row_se": 0.02221583288934857,
+      "mean_group_se": 0.07238949926272983,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.2,
+          "coverage_mcse": 0.1788854381999832,
+          "coverage_wilson_95_interval": [
+            0.036224108632430196,
+            0.6244653702374747
+          ],
+          "mean_width": 0.07753480105450514,
+          "mean_width_mcse": 0.0024730539603857456
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 0.8,
+          "coverage_mcse": 0.17888543819998315,
+          "coverage_wilson_95_interval": [
+            0.3755346297625253,
+            0.9637758913675698
+          ],
+          "mean_width": 0.2770380601312608,
+          "mean_width_mcse": 0.005874242616628318
+        },
+        "group_mean_t": {
+          "empirical_coverage": 0.8,
+          "coverage_mcse": 0.17888543819998315,
+          "coverage_wilson_95_interval": [
+            0.3755346297625253,
+            0.9637758913675698
+          ],
+          "mean_width": 0.28727294310792195,
+          "mean_width_mcse": 0.00728016538515824
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 0.8,
+          "coverage_mcse": 0.17888543819998315,
+          "coverage_wilson_95_interval": [
+            0.3755346297625253,
+            0.9637758913675698
+          ],
+          "mean_width": 0.2840257650893254,
+          "mean_width_mcse": 2.482534153247273e-17
+        }
+      },
+      "metrics_file": "G100_rho0.5_metrics.npz",
+      "metrics_sha256": "79f3b9d5d987b814e2f56411b0ad0f3493dba11257c8508870d940fa40b04435",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 0.6,
+        "mcse": 0.24494897427831783
+      }
+    },
+    {
+      "case_id": "G100_rho0.9",
+      "groups": 100,
+      "rho": 0.9,
+      "completed_repetitions": 5,
+      "requested_repetitions": 5,
+      "theoretical_mean_variance": 0.00905,
+      "empirical_mean_variance": 0.007524152944905062,
+      "mean_row_se": 0.02306113901583928,
+      "mean_group_se": 0.09894149685654302,
+      "methods": {
+        "iid_row_percentile": {
+          "empirical_coverage": 0.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_width": 0.08694911248142388,
+          "mean_width_mcse": 0.005730301607520688
+        },
+        "cluster_percentile": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.3694654699636679,
+          "mean_width_mcse": 0.00843307461500026
+        },
+        "group_mean_t": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.3926427905561737,
+          "mean_width_mcse": 0.009644089417321826
+        },
+        "known_variance_normal": {
+          "empirical_coverage": 1.0,
+          "coverage_mcse": 0.0,
+          "coverage_wilson_95_interval": [
+            0.5655175352168251,
+            1.0
+          ],
+          "mean_width": 0.37290858036404495,
+          "mean_width_mcse": 0.0
+        }
+      },
+      "metrics_file": "G100_rho0.9_metrics.npz",
+      "metrics_sha256": "117c396fd3acf3fd0d8bf531ddf2b38c2b05cc33c0fc8dd2ab502796a43ae940",
+      "paired_cluster_minus_row_coverage": {
+        "difference": 1.0,
+        "mcse": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_lowrank_gap_delta_receipt",
+  "gate": "M1_deltaE",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T12:09:24.289112+00:00",
+  "scope": "Contract-only review of E: same-support raw-recorded-domain SVD projection plus coordinate-linear factor interpolation. No author E code was written, no real E fit was executed, and no ABC/D source, original input or frozen delivery was edited.",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "input_contract": {
+    "path": "competition/research/b_deep5h_20261126/低秩缺口对照增量合同.md",
+    "sha256": "ad6fc3fb4c51c63cd5dd2d00955c2dd23af1c2b2b31402bdbc20ceeb316d49c8"
+  },
+  "preserved_snapshot": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE_contract_snapshot.md",
+    "sha256": "ad6fc3fb4c51c63cd5dd2d00955c2dd23af1c2b2b31402bdbc20ceeb316d49c8"
+  },
+  "prior_same_support_numeric_component": {
+    "path": "competition/research/b_deep5h_20261126/qa/P2_phase1_numeric.json",
+    "sha256": "4262cf2c945b1c8308cf1346dc975e86c72eb988eb13027ed61fbb906df845d5"
+  },
+  "same_support_sources": {
+    "block_metrics": {
+      "path": "competition/research/b_deep5h_20261126/results/spectral_blocks_v1/block_metrics.csv",
+      "sha256": "56c263055ec40c634de2db0dac3a5e192ab861b4f9e5d8e2fbf34a034256dec6"
+    },
+    "reference_run": {
+      "path": "competition/research/b_deep5h_20261126/results/injection_v1/run.json",
+      "sha256": "acb712acf1da97d53a23abb97848c5effb7e22450edb06b1d51affb7406ca4e9"
+    },
+    "reference_window_count": 40,
+    "shape_per_window": [
+      137,
+      2047
+    ],
+    "outer_gap_cases_per_window": 18
+  },
+  "confirmed": [
+    "The missing axis is oriented as rows: time gaps use137by2047 Z; wavelength gaps transpose it to2047by137. Only retained rows enter economy direct SVD. With m observed rows and n other-axis columns, U_r is mbyr,V_r is nbyr,the interpolation matrix W is dby m,and predicted hidden rows are dby n. All declared r2/4/8/16 are feasible projection dimensions for the actual outer/inner masks.",
+    "The model is defined in raw recorded intensity without denoising/log/centering/normalization. It uses coordinate-linear interpolation of retained factor scores and clips only predictions to the recorded0..65535 range. Retained original nodes remain unchanged. It is not unconstrained low-rank completion or natural capped-peak extrapolation.",
+    "The pre-clipping identity W(U_r Sigma_r)V_rT = (W Z_O)(V_r V_rT) is valid when both sides use the same retained-row SVD and interpolation weights. Independent synthetic algebra gives maximum difference4.440892098500626e-15. This validates an implementation identity, not an empirical or physical claim.",
+    "Nonidentification language is now conditional and correct: compatible nonzero observed low-rank factors permit different hidden factors; if rank(Z_O)>r,no exact rank<=r completion exists. Preserving raw observed rows means the final filled matrix need not have rank<=r. Entrywise clipping can also raise rank,so r remains a projection dimension.",
+    "Inner block targets are unambiguously original-axis index0.25(N-1) and0.75(N-1),chosen sequentially with distance/small-index ties,observed left/right supports,outer exclusion and nonoverlap. Each inner fit removes the outer plus current inner block; it does not remove the other inner validation block unnecessarily.",
+    "Rank selection uses two predeclared inner relative-L2 errors equally;1e-12 ties prefer smaller rank. Both valid losses are required. Outer hidden values never enter SVD,interpolation or rank choice. Current inner hidden values are allowed only in their declared validation loss,not their fit/prediction. Final selected-rank prediction uses the original outer-only retained set,restoring the temporary inner blocks.",
+    "Relative-L2 zero denominators and empty uncapped scoring targets are NA,not zero. Two invalid inner losses cannot silently select a default rank. No legal blocks/support or insufficient valid losses produces explicit failure rather than boundary clamping.",
+    "All methods share original recorded hidden targets and full/uncapped score masks. Aggregate windows/centers within each heat/axis/size before equal-heat averaging. The fixed-rank outer diagnostic minimum is not an untouched final-test score. Previous linear/PCHIP results may be reused only after exact key/target checks.",
+    "Saved hidden predictions,masks,rank trials,source snapshots,timing and reference NPZ hashes suffice to reconstruct original retained nodes without redundant full repaired matrices. The original NPZ data remain read-only.",
+    "The scope/time guard requires smallest-real-slice P1 before full40windows,one complete actual-window timing pilot,and honest incomplete status if the remaining budget is insufficient. New candidates stop near21:30 to protect summaries/figures/final independent review.",
+    "Relevant equations were rendered and actually inspected in a one-page QA note. No scientific competition figure or paper was produced by this reviewer."
+  ],
+  "resolved_during_review": [
+    "Added rank-feasibility and final-matrix rank limitations.",
+    "Made inner-block index targets and sequential selection deterministic.",
+    "Added zero-denominator/empty-target NA and invalid-inner-loss failure behavior."
+  ],
+  "algebra_evidence": {
+    "checks": {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE_algebra_checks.json",
+      "sha256": "fac5da2b8add1c8ed451b72dca40343ca27cd7433a357eca89a634f54f73e933"
+    },
+    "script": {
+      "path": "competition/research/b_deep5h_20261126/qa/check_lowrank_contract_algebra.py",
+      "sha256": "35a3cdb1acc034483da90f6c9307528875634efcbc87699a40e21020bda92253"
+    },
+    "distinct_same-observed_rank2_completions": true,
+    "projection_identity_max_abs_difference": 4.440892098500626e-15,
+    "linear_factor_example_max_abs_difference": 1.7763568394002505e-15,
+    "clip_can_increase_rank": true,
+    "scope": "Synthetic algebra counterexamples and identity only; no author E implementation or data-model validation."
+  },
+  "notation_evidence": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE_notation.tex",
+      "sha256": "ece9e3011645b20efbd875c3f0c2df6f39d983e2b57038a52e4ee894b52413e8"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE_notation.pdf",
+      "sha256": "7f5b1feccfa8dc7fc6ddd5f59af58965e5aa780877071063302c87045fd484f2"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE_notation.png",
+      "sha256": "679a78df6155d16ea948cbb78a0dd62803d64441afe1b8a1d38c398958b41196"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/M1_deltaE_notation_compile.txt",
+      "sha256": "e2b672d0704aa232cec50dd7546393820425e7ffe2bbe13fa90026f38d8712e9"
+    }
+  ],
+  "next_gate": {
+    "gate": "P1_deltaE",
+    "required": [
+      "Inspect actual author source and run a smallest real time-gap and spectral-line-gap slice. Check dimensions/transposition and actual coordinate interpolation,with no hidden rows fed to SVD or factor construction.",
+      "Outer-hidden values changed toNaN/extreme values must not alter per-rank predictions,inner losses/rank choice or final selected prediction. For a current inner fit,changing that inner hidden target must not change its prediction,but can legitimately change validation loss and selected rank.",
+      "Check deterministic inner indices,disjoint sets,visible brackets,and that final chosen prediction uses outer-only training data with inner blocks restored. Check finite raw input contracts and explicit zero-denominator/empty/illegal-support failure paths.",
+      "Run a compatible synthetic rank2 model with coordinate-linear factors,the pre-clipping projector identity,retained-node unchanged and cap/range checks. Compare reconstructed predictions rather than arbitrary singular-vector signs.",
+      "Replay the same original-target linear/PCHIP metrics and save actual source/data/coordinate/mask/rank/prediction hashes. Only then use one complete actual-window timing pilot to decide full40window completion without reducing scope and calling it full."
+    ]
+  },
+  "not_reviewed": [
+    "Any E implementation, actual SVD runtime or full40window result",
+    "ABC/D full outcomes/figures or overallP2",
+    "Clean latent spectrum truth or natural saturation peak height"
+  ],
+  "acceptance_boundary": "M1_deltaE PASS permits implementation and the smallest P1 delta only. It neither certifies actual low-rank efficacy nor bypasses P1/timing or signs totalP2."
+}

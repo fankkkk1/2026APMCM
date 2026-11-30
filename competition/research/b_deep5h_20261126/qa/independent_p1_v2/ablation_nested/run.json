@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "seconds": 6.972996099997545,
+  "source_sha256": "a8ee900fe3ca061017d76dfdb8571e29a8eb832a98f329e0646bac30a489f3c2",
+  "horizons": [
+    0
+  ],
+  "candidates": {
+    "process": [
+      "oxygen",
+      "process2",
+      "process16"
+    ],
+    "optical": [
+      "optical93",
+      "shape82",
+      "brightness4",
+      "contrasts6",
+      "shape_brightness86",
+      "optical_no_caps92"
+    ],
+    "fusion": [
+      "fusion95",
+      "fusion_shape84",
+      "fusion_brightness6"
+    ]
+  },
+  "metric": "Inner equal-heat RMSE, separately per gas; near ties prefer fewer features/name"
+}

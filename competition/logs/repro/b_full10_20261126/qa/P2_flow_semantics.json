@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_schematic_semantics_receipt",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T09:14:49.703732+00:00",
+  "scope": "Threeunembeddedsupplementaryperquestionschematics; actualcolorPNGforeachseenatfull1890x650resolution, nativeMATLABsourceandactualreport/modelcontractchecked. Noauthoritativefigureorrecordmodified.",
+  "figures": [
+    {
+      "id": "flow_q1_model",
+      "meaning": "Nativegrid/capobservation -> declaredcoherence/localrepair -> boundedbilinearsurface -> matchedrawblockreconstructionvalidation -> allten3Dsurfacesandaudit.",
+      "validated_against": "Report3.1–3.3; paper_figure_data.py, inheritedsameblockprotocol and full10modelcontract."
+    },
+    {
+      "id": "flow_q2_model",
+      "meaning": "Receivercounter/gas -> nonnegativeoxygenqandintegralC -> isolatedimpulseauditandnonnegativegasfit -> onset/progressclockdiagnostics -> gapchecksandsixcurves.",
+      "validated_against": "Report4.1–4.7; full10gas_quality/refinement_gas/refinement_dynamics/refinement_clock."
+    },
+    {
+      "id": "flow_q3_model",
+      "meaning": "Current/pastrawinputs -> causalfeatureswithoutQ1offlinefutureprocessing -> PLS/HGBtrainedinsidegroups -> tenouterLOHOandpooled/expertcomparisons -> OOF/horizon/windowvolumeoutputs.",
+      "validated_against": "Report5.1–5.9; full10refinement_prediction/refinement_featurebank/refinement_fusion/add_horizon_oxygen."
+    }
+  ],
+  "confirmed": [
+    "Allfiveboxesin eachdiagramandfourleft-to-rightarrowsactuallyviewed;arrowsjoinboxedgescorrectly;nooverlap/clipping/missingglyphs.",
+    "Noclaimofphysicalcausalidentification,uniquedelay,noisegroundtruth,superiorfusionorclosedloopcontrolisinvented.",
+    "Q3explicitlyrestrictscurrent/pastinputsandforbidsQ1smoothing;tenLOHOandpooled/expertlabelsagreewithactualcode.",
+    "Methodmodulenamescorrespondtoactuallyexecutedprimitivesandvalidatedsavedoutputs."
+  ],
+  "interpretation_boundary": "Theseareconceptualmethod/validationmodulechains,not aninstructiontocleanfulltruthbeforewithholding. Q1/Q2gapbenchmarksremainstrictlyrawholdout-first,thenfitretaineddata,asdeclaredinreport3.3/4.2;diagramvalidationboxincludesrerunningthatprocedure. Nohiddenvalueissuppliedtoinitialprocessing.",
+  "snapshots": [
+    {
+      "path": "competition/src/b/full10/plot_full10.m",
+      "sha256": "0807f9463239cdd2e0cc05975bfa8e94117ce66bf085783675fa80cf9f00c127"
+    },
+    {
+      "path": "题目分析报告.md",
+      "sha256": "8b5e45d875a7b4f3bbd68011cb265312fbf03b8651e5d0cc1787a764bca936ca"
+    },
+    {
+      "path": "competition/logs/repro/b_full10_20261126/model_contract.md",
+      "sha256": "6caaa0a8c1fa6e20f51793c02c9daa4d0e9413323a6e3560ba30a1cb042bc810"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.png",
+      "sha256": "8aa21027af9e9f46aa805c43f0b6cfede81db13e0c1963674aaac1c056d5dfcc"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.svg",
+      "sha256": "dcf773e9dc04b23126921226738efe94f585c19bb596bbbbee0b03d70c52e8f4"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q1_model.fig",
+      "sha256": "341c1c2ddda1282d23eb9149860b82d9fdbeec0801f5367df7daa1b2ad80a835"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q2_model.png",
+      "sha256": "dfded26188126dec2d9f07400461455560d3ae6140c620dfcbe2f08e9bdd212e"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q2_model.svg",
+      "sha256": "c459e24238835c18c026b31555608c34d6700784cf4a809513914d9e3389fd72"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q2_model.fig",
+      "sha256": "7dd52d354c21efa0d59e349ba4f310c4876b4c1eed96264a820690d122cfe493"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q3_model.png",
+      "sha256": "8d6b09a8db43bc02633c6141b7d738f47e369dc15a7e45f149b813512d3278bf"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q3_model.svg",
+      "sha256": "956940dad10a565bc9e27175b7592039634b962b18b18631ea06ec6f20cb4d3f"
+    },
+    {
+      "path": "competition/figures/b_full10_20261126/flow_q3_model.fig",
+      "sha256": "4e0af13672345e02f7e9ca3a88f8f668bcd2c7cfff8e2617d35b8446c257b71a"
+    }
+  ],
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  }
+}

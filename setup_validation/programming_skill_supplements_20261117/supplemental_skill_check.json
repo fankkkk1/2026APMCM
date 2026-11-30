@@ -1,0 +1,233 @@
+{
+  "checked_at": "2026-11-17T23:24:08.420458+08:00",
+  "interpreter": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+  "group": "programming",
+  "scope": "Pinned file integrity, skill metadata, licenses, and Python CLI help.",
+  "skills": [
+    {
+      "name": "python-testing-patterns",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\python-testing-patterns",
+      "status": "PASS",
+      "version": "unspecified",
+      "repository": "wshobson/agents",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
+      "verified_file_count": 3,
+      "skill_md_sha256": "a1020718f31629c2a5b20731cad1804dbb81b18800495c5cebdf16e6cac9c175",
+      "declared_license": "unspecified",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a1020718f31629c2a5b20731cad1804dbb81b18800495c5cebdf16e6cac9c175"
+        },
+        {
+          "path": "references/advanced-patterns.md",
+          "sha256": "f560ee8b3cffc0fe971e78269bed21dc74f541c2056eae58d34259d9e537176a"
+        },
+        {
+          "path": "references/details.md",
+          "sha256": "39411069cafe265c7000e9a605aa3c17448981756799f3981137ed2d9cc24c20"
+        }
+      ]
+    },
+    {
+      "name": "python-performance-optimization",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\python-performance-optimization",
+      "status": "PASS",
+      "version": "unspecified",
+      "repository": "wshobson/agents",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
+      "verified_file_count": 3,
+      "skill_md_sha256": "807aa725cc2b46b4d68a11a52e5b345be0449e80b7f4b60c32bfd2c35345afb5",
+      "declared_license": "unspecified",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "807aa725cc2b46b4d68a11a52e5b345be0449e80b7f4b60c32bfd2c35345afb5"
+        },
+        {
+          "path": "references/advanced-patterns.md",
+          "sha256": "3109ef651c7591017505aeed1d171fbf9000ee522c1b4dac35f90192974b20f0"
+        },
+        {
+          "path": "references/details.md",
+          "sha256": "8643031fabcbaf555ae1b4e702f1b5159689a31a4b286280d4df2822c9731281"
+        }
+      ]
+    },
+    {
+      "name": "matlab-review-code",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-review-code",
+      "status": "PASS",
+      "version": "1.1",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 2,
+      "skill_md_sha256": "74cf2aee3aa503d0e34b7bf1a12c2447ea94f79e81c22e6779064ce57b6c2bce",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "74cf2aee3aa503d0e34b7bf1a12c2447ea94f79e81c22e6779064ce57b6c2bce"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "c322d0af9ab4b6a4abe161c3ab9ae5079f031a9bb722bfcfe38b660e6a8fbfe6"
+        }
+      ]
+    },
+    {
+      "name": "matlab-debug-code",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-debug-code",
+      "status": "PASS",
+      "version": "3.1",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 2,
+      "skill_md_sha256": "dc66c23c71a406e9172e7ce6356878cb417e12f7eeb9c038141a28d7568b6fbb",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "dc66c23c71a406e9172e7ce6356878cb417e12f7eeb9c038141a28d7568b6fbb"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "c1577b225caf5f841f76fe59dd1e84ce7b66dd1c6215a47de48af72ad2da013f"
+        }
+      ]
+    },
+    {
+      "name": "matlab-write-tests",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-write-tests",
+      "status": "PASS",
+      "version": "1.0",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 8,
+      "skill_md_sha256": "ec1d39f9f5967a851eb3868dc667756068d6f62622bf4814bb2dee37351440aa",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ec1d39f9f5967a851eb3868dc667756068d6f62622bf4814bb2dee37351440aa"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "402314a2dd92cfccc9226b4d535b03574305ba01bfec68d1a80fb09eacbcb187"
+        },
+        {
+          "path": "references/app-testing-guidance.md",
+          "sha256": "e20f806c9987bc1bbf9f8df5307c429f08352662c3447f6276121eef97add401"
+        },
+        {
+          "path": "references/baseline-tests-guidance.md",
+          "sha256": "2ced700ed0854a5c18c9eb6762059b21edc6ca929fb8686aac625ac3efd00b85"
+        },
+        {
+          "path": "references/constraints-guidance.md",
+          "sha256": "715366925cc002d6638490165f74b9b509cf118a06fd963a64066004ca4ee89b"
+        },
+        {
+          "path": "references/fixtures-guidance.md",
+          "sha256": "89b541b2ba238cbf60c4782c3866773ab879b8dd9044b409c7f5514ecddc34ab"
+        },
+        {
+          "path": "references/mocking-guidance.md",
+          "sha256": "0bdbde95deb15fdb185073ce974e850d980a10fea51f498aa6cc57d910000a79"
+        },
+        {
+          "path": "references/parameterized-tests-guidance.md",
+          "sha256": "46f30758264a5c09eae4c77f5e74f2b72d8ead687551fe9b6f218faea8e617b5"
+        }
+      ]
+    },
+    {
+      "name": "matlab-optimize-performance",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-optimize-performance",
+      "status": "PASS",
+      "version": "1.1",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 18,
+      "skill_md_sha256": "9cd466493bd14ecee92a1da3ca54f7970fcb02eaaa82efc63e630b4e9b78d560",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9cd466493bd14ecee92a1da3ca54f7970fcb02eaaa82efc63e630b4e9b78d560"
+        },
+        {
+          "path": "assets/measurement-templates.md",
+          "sha256": "8c9b30aa2a06de17636019f76f00cde431e277efad00bf98a3690ac4563801e6"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "7fd26a2cddff37f83e560b2ae2041e41a09559bc6d997767f21a274ed3bc6e2a"
+        },
+        {
+          "path": "references/measurement-protocol.md",
+          "sha256": "b143cc27498949d3671df66e4b9cf4c7017b9bc6f1ae69727553fe59012cd43f"
+        },
+        {
+          "path": "references/optimization-patterns.md",
+          "sha256": "5585975b8e0bbf4097aa8bd3df29268bf51543d93c2d3fe535eb398f3579bb15"
+        },
+        {
+          "path": "references/sampling-profiler.md",
+          "sha256": "282e4180f0813243e95a0be349c4fc7d44136f04e7ceafff99c26ecc9beb7574"
+        },
+        {
+          "path": "scripts/annotate_source_lines.m",
+          "sha256": "c67d442e7f1d3389015061c25b405952c933c03b09565ceacf050f76e4f145dd"
+        },
+        {
+          "path": "scripts/assertSamplingProfiler.m",
+          "sha256": "806783ffc2faf418f5aacdb6c895bacffe88eda9a9ecdb9aad631c751d10f057"
+        },
+        {
+          "path": "scripts/compare_profiles.m",
+          "sha256": "8907958372dc95814cfe0c432e9618c5a94fb63c568dd9306ba5db90fc384fff"
+        },
+        {
+          "path": "scripts/filter_test_frames.m",
+          "sha256": "8a40b2938e41f277c3a880bfdc15372e4707cf7def4f458e73532273eb9f3c26"
+        },
+        {
+          "path": "scripts/find_hotspots.m",
+          "sha256": "344e0e411e1d20a1f46cb33e9fcb9ef93e7683f24c583e93378e41abaaac9b36"
+        },
+        {
+          "path": "scripts/make_ab_commands.m",
+          "sha256": "167d1513a74782ed55804e69ae2d97ee1d87b5b08e8eef11bdac3d6deb188e38"
+        },
+        {
+          "path": "scripts/print_hotspot_report.m",
+          "sha256": "8b1fdd474a88da43105fd90c49e69e43fff2b265a47c443bcb7fca2ba8ae80c9"
+        },
+        {
+          "path": "scripts/profile_function.m",
+          "sha256": "f56dc5a9c343e93ebd54a0a2737d3106adf9e6944546712a01708a8a5d88df9c"
+        },
+        {
+          "path": "scripts/profile_script.m",
+          "sha256": "ac25b406fa5d476a33c00a40439795d92c25dcaa7f21ae0186e062bfdb2313ab"
+        },
+        {
+          "path": "scripts/profile_test.m",
+          "sha256": "61fd46373a357987ee4c226989da1b0dccb7b33824e72e950c2bea234703f19d"
+        },
+        {
+          "path": "scripts/quick_profile.m",
+          "sha256": "ddb153f548c6017f9e22bf56d12e8878d4a8fcd3a4d7881fcc2c80875acd8bcc"
+        },
+        {
+          "path": "scripts/sampling_profiler.p",
+          "sha256": "680c8f02242d80e458229f72f7edca07da00da159cb52c5e5ceb8bed7234b173"
+        }
+      ]
+    }
+  ],
+  "helper_checks": [],
+  "matlab_mcp": "Not installed; native MATLAB -batch smoke tests are recorded separately.",
+  "status": "PASS"
+}

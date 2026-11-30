@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-28T09:56:51.576764+00:00",
+  "source_format": "markdown",
+  "source": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence\\equation_bank.md",
+  "source_files": [
+    "equation_bank.md"
+  ],
+  "source_sha256": "95091dc0bbf72b0f65395e558d2f99f6696d63178fac02d389495a6d6e9ffe1a",
+  "project_files": [
+    "equation_bank.md"
+  ],
+  "project_sha256": "95091dc0bbf72b0f65395e558d2f99f6696d63178fac02d389495a6d6e9ffe1a",
+  "output": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence\\equation_bank.docx",
+  "output_sha256": "0f4ff426878f4ba74ef8311657ceb03b8150cd48af0a6a49d633cf275e583e44",
+  "template": null,
+  "template_sha256": null,
+  "pandoc": {
+    "path": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.EXE",
+    "version": "pandoc 3.9"
+  },
+  "command": [
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.EXE",
+    "--from",
+    "markdown",
+    "--to",
+    "docx",
+    "--standalone",
+    "--citeproc",
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence\\equation_bank.md",
+    "--output",
+    "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence\\tmpc_353tx2.docx",
+    "--resource-path=C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence"
+  ],
+  "returncode": 0,
+  "duration_seconds": 0.312,
+  "warnings": [],
+  "allowed_warnings": [],
+  "warning_override": {
+    "patterns": [],
+    "reason": null
+  },
+  "reproduce": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\equations.py generate C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence\\equation_bank.md --output C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\paper\\full10_sixth_draft_20261128\\evidence\\equation_bank.docx --timeout 120"
+}

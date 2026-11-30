@@ -1,0 +1,77 @@
+{
+  "pdf": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\output\\pdf\\ai_usage_20261129\\Bapmcm26308942ai.pdf",
+  "bytes": 120284,
+  "sha256": "05996de10e35e3ab0e19e47a6641e94d19d29ad5dd3681c5333376ea6b84eb49",
+  "pages": [
+    {
+      "page": 1,
+      "text_characters": 866,
+      "preview": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\output\\pdf\\ai_usage_20261129\\qa\\page-1.png",
+      "planned_height_pt": 670.9
+    },
+    {
+      "page": 2,
+      "text_characters": 1008,
+      "preview": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\output\\pdf\\ai_usage_20261129\\qa\\page-2.png",
+      "planned_height_pt": 643.4
+    },
+    {
+      "page": 3,
+      "text_characters": 922,
+      "preview": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\output\\pdf\\ai_usage_20261129\\qa\\page-3.png",
+      "planned_height_pt": 602.4
+    }
+  ],
+  "filename_check": "Bapmcm26308942ai.pdf",
+  "size_limit_bytes": 20000000,
+  "factual_scope": "Team-led responsibilities as stated by user; broader AI assistance acknowledged by user and preserved in local records.",
+  "sources": [
+    "competition/ai_usage/B_20261126_preparation.json",
+    "competition/ai_usage/B_20261126_refinement.json",
+    "competition/paper/full10_final_draft_20261129/最终版修改说明.md",
+    "competition/paper/full10_final_draft_20261129/build_manifest.json",
+    "Codex chat 01a22188-6b67-7442-965a-54c76811371d (saved initial prompt and revision outputs)",
+    "User-provided template images 1-3 and platform image 4",
+    "Current user clarification: 使用过，按实际范围披露并突出队员主导",
+    "User model correction: Codex uses GPT-6.1 sol; Claude uses Opus 5.5. Model labels are supplied by the team.",
+    "User requested replacement of typical interaction examples; replacements summarize disclosed uses and are not verbatim chat transcripts."
+  ],
+  "visual_review": {
+    "status": "PASS",
+    "pages_inspected": [
+      1,
+      2,
+      3
+    ],
+    "checks": [
+      "Updated model labels",
+      "Three summarized examples with explicit transcript status",
+      "Chinese text and table wrapping",
+      "No clipping or overlap",
+      "Preserved broader AI assistance disclosure"
+    ]
+  },
+  "human_scientific_review": "not certified by this document build",
+  "desktop_copy": {
+    "path": "C:\\Users\\DELL\\Desktop\\Bapmcm26308942ai.pdf",
+    "sha256": "05996de10e35e3ab0e19e47a6641e94d19d29ad5dd3681c5333376ea6b84eb49",
+    "bytes": 120284
+  },
+  "used_embedded_fonts": [
+    "SimHei",
+    "SimSun-0"
+  ],
+  "revision": {
+    "models": {
+      "Codex": "GPT-6.1 sol",
+      "Claude": "Opus 5.5"
+    },
+    "model_source": "Explicit user correction",
+    "cases": [
+      "Three-question narrative connections",
+      "Chinese-to-English translation",
+      "Paper layout and PDF export"
+    ],
+    "previous_version": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\ai_usage\\statement_20261129\\revisions\\before_model_case_update\\Bapmcm26308942ai.pdf"
+  }
+}

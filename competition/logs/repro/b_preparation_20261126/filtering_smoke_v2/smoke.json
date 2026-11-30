@@ -1,0 +1,56 @@
+{
+  "causality_checks": [
+    {
+      "tau_s": 0,
+      "prefix_max_abs_change": 0.0,
+      "dimension": 686
+    },
+    {
+      "tau_s": 5,
+      "prefix_max_abs_change": 0.0,
+      "dimension": 686
+    },
+    {
+      "tau_s": 15,
+      "prefix_max_abs_change": 0.0,
+      "dimension": 686
+    }
+  ],
+  "horizon_s": 20,
+  "held_out_heat": "6C02059",
+  "training_heat_ids": [
+    "6B03206",
+    "6B03270",
+    "6B03271",
+    "6C02057",
+    "6C02058",
+    "6C02060",
+    "6C02107",
+    "6C02108"
+  ],
+  "metrics": [
+    {
+      "gas": "CO2",
+      "n": 1515,
+      "mae": 2.4381160787382714,
+      "rmse": 3.8548766212661216,
+      "r2": 0.6004399900683621,
+      "negative_before_map_fraction": 0.01782178217821782,
+      "observed_integral_m3": 9856.9725,
+      "predicted_integral_m3": 10366.495310312013
+    },
+    {
+      "gas": "CO",
+      "n": 1515,
+      "mae": 6.539521288443703,
+      "rmse": 9.683459874040738,
+      "r2": 0.7120806304715044,
+      "negative_before_map_fraction": 0.11815181518151815,
+      "observed_integral_m3": 20239.675,
+      "predicted_integral_m3": 22652.51554468507
+    }
+  ],
+  "extra_inputs_for_this_smoke": "none; pure optical filtered representation",
+  "code_sha256": "cd069b40cb2ac00525bcda5919396aee478d0b042922af1a631378f48fa8dfed",
+  "scope": "implementation check, not a final model result"
+}

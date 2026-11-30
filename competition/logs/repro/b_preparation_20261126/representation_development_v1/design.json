@@ -1,0 +1,27 @@
+{
+  "created_before_variant_results": true,
+  "motivation": "Poor baseline cross-heat performance and two observed wavelength grids; exploratory follow-up to nested_global_v1, not an untouched final test",
+  "variants": [
+    "log_spectrum",
+    "shape_brightness",
+    "shape_grid_experts",
+    "shape_oxygen_clock",
+    "oxygen_clock_only"
+  ],
+  "horizons_s": [
+    0.0,
+    20.0
+  ],
+  "components": [
+    4,
+    8,
+    12,
+    24
+  ],
+  "model_family": "PLS only; representation and observable-grid grouping ablations",
+  "grid_group_source": "actual input wavelength endpoints, not gas labels or future heat summaries",
+  "oxygen_clock_rule": "current elapsed time/cumulative oxygen and trailing 4/10s finite differences; first unavailable slope set zero",
+  "inner_cv": "up to three training-heat folds; grid experts use only same-grid training heats",
+  "negative_map": "same fixed max(0,raw) for every variant",
+  "code_sha256": "10bd1753ef4e8660e7a2b02cfd15ca38cc43c11ac6c922db819dcea6e42e2760"
+}

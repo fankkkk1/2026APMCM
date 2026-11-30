@@ -1,0 +1,145 @@
+{
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "seconds": 3.3737191000036546,
+  "verified_component_manifests": [
+    {
+      "directory": "second_prediction_numeric_v1",
+      "files": 46
+    },
+    {
+      "directory": "second_physics_numeric_v1",
+      "files": 297
+    },
+    {
+      "directory": "second_signal_numeric_v1",
+      "files": 191
+    }
+  ],
+  "bound_files": 571,
+  "summary_directory": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v2",
+  "summary_tables": [
+    {
+      "table": "representation_macro.csv",
+      "rows": 192,
+      "columns": 13
+    },
+    {
+      "table": "representation_paired_by_heat.csv",
+      "rows": 1920,
+      "columns": 19
+    },
+    {
+      "table": "representation_paired_macro.csv",
+      "rows": 192,
+      "columns": 11
+    },
+    {
+      "table": "representation_choices.csv",
+      "rows": 120,
+      "columns": 5
+    },
+    {
+      "table": "representation_choice_counts.csv",
+      "rows": 40,
+      "columns": 5
+    },
+    {
+      "table": "jitter_macro_relative.csv",
+      "rows": 80,
+      "columns": 16
+    },
+    {
+      "table": "gain_by_heat.csv",
+      "rows": 680,
+      "columns": 11
+    },
+    {
+      "table": "gain_macro.csv",
+      "rows": 68,
+      "columns": 10
+    },
+    {
+      "table": "gain_total_support.csv",
+      "rows": 4,
+      "columns": 4
+    },
+    {
+      "table": "natural_gain_by_heat.csv",
+      "rows": 40,
+      "columns": 13
+    },
+    {
+      "table": "natural_gain_totals.csv",
+      "rows": 4,
+      "columns": 8
+    },
+    {
+      "table": "physical_curvature_heat_envelope.csv",
+      "rows": 10,
+      "columns": 9
+    },
+    {
+      "table": "physical_curvature_knot_ranges.csv",
+      "rows": 60,
+      "columns": 7
+    },
+    {
+      "table": "physical_gaps_by_heat.csv",
+      "rows": 60,
+      "columns": 4
+    },
+    {
+      "table": "physical_gaps_macro.csv",
+      "rows": 6,
+      "columns": 5
+    },
+    {
+      "table": "lowrank_macro_metrics.csv",
+      "rows": 84,
+      "columns": 7
+    },
+    {
+      "table": "lowrank_by_heat.csv",
+      "rows": 840,
+      "columns": 7
+    },
+    {
+      "table": "lowrank_choice_counts.csv",
+      "rows": 20,
+      "columns": 4
+    },
+    {
+      "table": "sample_clock_description.csv",
+      "rows": 70,
+      "columns": 11
+    }
+  ],
+  "summary_tables_count": 19,
+  "summary_rows": 4490,
+  "optional_D_status": "pending_or_running at phase2_summary_v2 snapshot; no D results inferred",
+  "aggregation_boundaries": [
+    "Equal-heat means are distinct from pooled RMSE.",
+    "Gain recovery ratio is mean of casewise ratios after window-then-heat aggregation, not ratio of mean RMSE.",
+    "Paired representation reference uses the same study, H, evaluation, heat and gas.",
+    "Physical q_max refers to native 0.5s grid; lowrank rank remains projection dimension.",
+    "Recorded change times do not identify acquisition refresh rate or hardware synchronization."
+  ],
+  "prelabel": {
+    "status": "PASS",
+    "candidates": 10,
+    "prediction_rows": 14790,
+    "score_rows": 20,
+    "maximum_metric_absolute_difference": 8.003553375601768e-11,
+    "refit_performed": false,
+    "all_candidates_preserved": true,
+    "prediction_sha256": "e56a2c344442f3f3c401c0a8773849f28a2597f81d9cbe186dd25a0ebd153000",
+    "truth_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+    "old_QA_reviewed_at_utc": "2026-11-26T06:49:23.736072+00:00",
+    "old_manifest_frozen_at": "2026-11-26T15:11:58.895206+08:00",
+    "replacement_capture_at_utc": "2026-11-26T07:48:36.175183+00:00",
+    "provenance_scope": "Consistent local recorded provenance with pre-reveal frozen hash; not an externally notarized timestamp.",
+    "scientific_scope": "Limited one-heat historical prelabel evidence, scored after reveal without refit. No new untouched final test set; newly developed methods use ten heats for development and have no new blind test here."
+  },
+  "scope": "Pure completed ABC/E aggregation and historical prelabel numerical/provenance component. No D full result, report claims, figures or overall P2 accepted."
+}

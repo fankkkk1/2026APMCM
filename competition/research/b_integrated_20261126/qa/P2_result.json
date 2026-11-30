@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_incremental_P2_result_component",
+  "gate": "P2_result",
+  "status": "PASS_COMPONENT",
+  "overall_P2_status": "NOT_SIGNED",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-27T01:45:12.974329+00:00",
+  "scope": "Actual fixed150-roundten-heat LOHO, source-only commonH0domaintransfer, all-teninternalCV/finalmodel, oldanchors and eight savedsummarytables. Finalintegratedexplanation/PDF, publicwrapperruntime records and finalauthorfreeze are reviewed separately.",
+  "prerequisite": {
+    "path": "competition\\research\\b_integrated_20261126\\qa\\P1.json",
+    "sha256": "bec7553be234f5858c68b629485dec17d8252d88321b7bb0f5d6c7116feedc5b"
+  },
+  "source_snapshots": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\common.py",
+      "sha256": "f0a8dc583720529b1d0bcb2d784279ff88e090447f574217c0def1de2a6fa3a3"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\src\\summarize_integration.py",
+      "sha256": "70e616be20819491bd649aec948e201a078353b52bd478c132001688e696de62"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p2_result_v1\\checks.json",
+      "sha256": "cf739c20d08e4b367265696331c388248dc7b93bafaad0117a095d53cc770c99"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p2_result_v1\\author_entry_checks.json",
+      "sha256": "457fbaa8e0a4b672fd90742b786e79fd98c355ecf7dbf0234cd7b75ac1291cc4"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\check_P2_results.py",
+      "sha256": "593302e32ad50d9a5665b2f103fd7d77c7caa9a36f5154534b585538dc33aadc"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\run_P2_author_entry.py",
+      "sha256": "706579c86413c6a063377afe0398a41ebabbc66e8925f367de0c5be8c69e6fdb"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p2_result_v1\\per_heat_recomputed.csv",
+      "sha256": "77b80e64e5a78352be17e6ac7119edf4949d5e471ebf746a4cffd88ab0ed92e1"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\qa\\p2_result_v1\\macro_recomputed.csv",
+      "sha256": "46f785c58e8ac87362df84f822cf853b2161b0e66f9c6545b010c95f9420e9f1"
+    }
+  ],
+  "result_artifacts": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\choices.json",
+      "sha256": "253a20bbdc07890aac07a5c8ed75a57a11159407b0a71a744e7227305fe2ffdd"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\executed_integrated_q3.py",
+      "sha256": "84a3374053f18d67d1fb3a1580a7b56b7b57c56de685a947ea33a9806dae0435"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\inference_checks.json",
+      "sha256": "77441f96e3611ddcb5ad69c7af651be97e9e9d55fba6bcd086df41718dcf5b39"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\macro_metrics.csv",
+      "sha256": "492dfc2d6a073603239d8fd100ec53f96005676860e1034ec331665897bff2d7"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\new_heat_models.joblib",
+      "sha256": "6212c553f0dd0c816e2e65c17a1e75ec8b9da63d757f2d94974d1307a79a41b6"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\per_heat_metrics.csv",
+      "sha256": "3257f7147646338274f922344110c2cf6fa80a4767158d17dd2c7fa87ef211f1"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\replay.json",
+      "sha256": "131bd3c2838c37a48203c53afa198b5739459c7521bf15fb7cfa4b371f40d490"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\run.json",
+      "sha256": "8395f9b04c97f87a2f591747b31d1505fe31bdec99112688b7b45481af81330d"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\all_macro_metrics.csv",
+      "sha256": "6555584c2f46fe4cdb74226c4bc7d1a066583eea5a02da41e4a0c646d6f0f2af"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\inherited_integrity.json",
+      "sha256": "932eca32d7163f6d5eb4a89f396adcc57dfecd451b504c78da69b5c8eac566fb"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\paired_oxygen_comparison.csv",
+      "sha256": "32d7b88733696a065d6241ccb9d7e881b63ac3e4932bb2b2975eecc66e339798"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_metrics.csv",
+      "sha256": "4d78f9e1d40875c3ad247e24003a3e4cb161533a3fca8f25ec21bd3161071597"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\primary_per_heat.csv",
+      "sha256": "f828978fed028fe4fa9363492c61fd1b64ca16375a1a55392bef01cd57ba2707"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_apparent_delay_scenarios.csv",
+      "sha256": "a3adf96b884e66d9a25f2e76aedcb5d1a8d7138cca1ea73f7a1487d639263235"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_relationship_ranges.csv",
+      "sha256": "5d41945a15bb3c2e6711d702e8692d9b014bc15d055d8c9b143865b95ee85caf"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\q2_totals_by_heat.csv",
+      "sha256": "6ea7d677acedec4a33b81677a7ecf54899f255c85c0eed856b4a707fc33f189f"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\selected_inputs.csv",
+      "sha256": "b4d94f207f611cbaac722ca823bdaf133d209d3a34f57874e15daa466aec8eca"
+    },
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\summary_v1\\summary.json",
+      "sha256": "4b44ed5564a2b525116f7aaef87f9a13df8790e344c1b0624e7b37b7ebf57a36"
+    }
+  ],
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "actual_execution": {
+    "independent_author_entry": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_integrated_20261126\\src\\integrated_q3.py",
+      "full",
+      "--output",
+      "full_qc_v1"
+    ],
+    "exit_code": 0,
+    "replay_seconds_including_freeze_checks": 32.38219619999995,
+    "independent_raw_reconstruction_fit_and_checks_seconds": 29.69763500000022,
+    "direct_single_gas_fits": 336,
+    "max_iter": 150,
+    "note": "BothactualCLIreplayandseparatelyimplementedfull-fitting/referencechecksran; no fullfitwasinferredfromsavedmetricsalone."
+  },
+  "counts": {
+    "heats": 10,
+    "raw_frames": 13589,
+    "prediction_rows": 259780,
+    "per_heat_metric_rows": 400,
+    "macro_metric_rows": 60,
+    "source_only_selection_records": 13,
+    "old_anchor_prediction_rows": 81534,
+    "summary_csv_tables": 8,
+    "old_frozen_artifacts_checked": 2827
+  },
+  "final_selection": {
+    "outer_input_counts": {
+      "C_brightness5": 3,
+      "fusion_brightness6": 7
+    },
+    "all_ten_input": "C_brightness5",
+    "all_ten_trials": [
+      [
+        "C_brightness5",
+        0.9458035907073281,
+        5
+      ],
+      [
+        "fusion_brightness6",
+        0.9828572788679544,
+        6
+      ]
+    ],
+    "final_models_compared": [
+      "oxygen_CO2",
+      "oxygen_CO",
+      "contrasts6_CO2",
+      "contrasts6_CO",
+      "C_brightness5_CO2",
+      "C_brightness5_CO"
+    ],
+    "all_final_prediction_differences": 0
+  },
+  "confirmed": [
+    "Independentlyrebuiltalltenrawfeaturematriceswithcausalmedian/EMAandendpointq10;allfourbanksareexactlyequalfloat32totheauthorextractor.",
+    "Directindependent336single-gas150-roundfitsrecreatedalltenoutermodels,allinnerOOFselectionsteps,bothsource-onlydomainsandall-tenfinalCV/models. All259780rawpredictionsmatchwithmaximumdifference0;all13choicesandtriallossesmatch.",
+    "Domainfit,CVandscoreallusev>=60;targetheatsareabsentfromsources.AlltenfinalCVselects5dimensionsalthough7outerfoldsselect6and3select5;itdoesnotselectthefinalinputbyouterwinnercounts.",
+    "All400perheatand60macrorowsrecomputedwithnonnegativeclipping,equalheataggregationandmatchingwindowintegrals.Maskedtargetsarenotmisrepresentedastrainingremoval.",
+    "OldC/contrast6/6-dimensionalfusionfullH0anchorsrejoinedone-to-oneonall81534gasrows:truth,rawandclippedpredictionsallmaxdifference0.",
+    "Serializedsixgasmodelsagreewithindependentall-datafitsandtheCLIreplaybundlebypredictionequality.Finaltrainingaccuracywasnotcalculatedorofferedasvalidation.",
+    "All8summarytablesindependentlyreconstructed,includinginheritedQ2totals/correlationsandk_on/qearlyscenarios.k_onindependentlyrecomputedfromraw10searlyOLSandonsetevents.",
+    "Botholdmanifestfilesand462+2365listedartifactsareunchangedbefore/afterthereplayandafterindependentchecks;reviewerwroteonlynewQAandtheexplicitlyrequestedfull_qc_v1directory."
+  ],
+  "rework": {
+    "required": false,
+    "remaining": []
+  },
+  "limits": [
+    "Thetenheatsremainreuseddevelopmentdata;thisdoesnotestablishnewblind/external/deployedperformance.",
+    "InheritedQ1/Q2curvesand15scientificfigureswerenotredrawninthisincrement.Thefinalexplanationmustretaintheselimitsandseparatefixed5-dimensionalcandidate/selector/finalall-datafit.",
+    "Thisistheresultcomponent,notyetthefinalintegratedP2orformalcompetitionpaper/submissionacceptance."
+  ]
+}

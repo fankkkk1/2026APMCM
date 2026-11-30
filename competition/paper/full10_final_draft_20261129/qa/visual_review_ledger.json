@@ -1,0 +1,77 @@
+{
+  "status": "IN_PROGRESS",
+  "pdf_sha256": "e2f1fdaf3bef04ab65ae138f5b97a08d929e73ddf18ca1de22f0603ddf6ce4d8",
+  "reviewer": "Primary agent actual rendered-page inspection",
+  "entries": [
+    {
+      "pages": [
+        1
+      ],
+      "time_utc": "2026-11-29T03:53:54.186623+00:00",
+      "checks": "Anonymous summary/team header; full abstract/keywords fit; numbers and supplied units legible; information budgets, onset reversal, adverse transfer and reused-heat limitation retained.",
+      "result": "PASS"
+    },
+    {
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "time_utc": "2026-11-29T04:01:34.591267+00:00",
+      "checks": "Actual TOC fits one page; body starts3; device/information diagram arrows and source/target roles readable;10heat table and native notation/units preserved; no cropped headers or table rows.",
+      "result": "PASS"
+    },
+    {
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "time_utc": "2026-11-29T04:01:34.591267+00:00",
+      "checks": "Q1 repaired-node rule, perturbation heatmap numeric labels and symbols readable; surfaces show all10native grids/cap markers; no orphan line p7/8; spline/positive-integration formulas and Table3 readable. Large whitespace p8/10 results from keeping figure+caption intact, not blank pages. Fig2c legend proximity queued for independent assessment.",
+      "result": "PASS_WITH_NONBLOCKING_LAYOUT_NOTE"
+    },
+    {
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "time_utc": "2026-11-29T04:47:39.293644+00:00",
+      "checks": "Receiver windows/A5tail/oxygen parametric comparison/onset support and ranking reversal visible. Formulae9\u201319, Table4\u20138 and adverse horizon/stratum/transfer outcomes preserved. Figure13title/xlabel overlap independently confirmed and corrected in new MATLABsource; actual re-embedded manuscript pending. References1\u201310 legible with dates and URLs.",
+      "result": "PASS_EXCEPT_TWO_FIGURE_LAYOUT_FIXES_PENDING_REEXPORT"
+    },
+    {
+      "pages": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "time_utc": "2026-11-29T05:09:30.006168+00:00",
+      "checks": "AppendixA eight remaining heat displays and terminal totals complete; all boundary veto nodes, branch components, tail/stratum sensitivity, delivered oxygen settings and both onset constants visible. AppendixB software and fixed-writer safety details readable; 8ptConsolas starts clearly without margin crop. Newtwo-layout-source appendices pending freshPDF.",
+      "result": "PASS_INTERMEDIATE_IDENTITY"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "source": "第一批研究检查点.md",
+    "source_sha256": "d823b1e86a65b6a80c100d16384b5f190acd1becfd5bd73791fcc81c3f10065f",
+    "derived": "logs/B_research_checkpoint_checkpoint_v1.md",
+    "derived_sha256": "8591a58b1fb153e2a9a465423327a91082b7a0d0c7eb23a52b3f942a5fcfd9e5",
+    "command": [
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Lib\\site-packages\\pypandoc\\files\\pandoc.exe",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\logs\\B_research_checkpoint_checkpoint_v1.md",
+      "--standalone",
+      "--pdf-engine=E:\\texlive\\2023\\bin\\windows\\xelatex.exe",
+      "-H",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\logs\\typeset_header.tex",
+      "-V",
+      "mainfont=Calibri",
+      "-V",
+      "CJKmainfont=Microsoft YaHei",
+      "-V",
+      "geometry:margin=15mm",
+      "-V",
+      "papersize=a4",
+      "-V",
+      "fontsize=11pt",
+      "-o",
+      "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\research\\b_deep5h_20261126\\results\\reports\\B_research_checkpoint_checkpoint_v1.pdf"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "[WARNING] Missing character: There is no ∈ (U+2208) (U+2208) in font Calibri/OT:script=latn;langua\n",
+    "figures": 8,
+    "short_tables": 8,
+    "output": "results/reports/B_research_checkpoint_checkpoint_v1.pdf",
+    "output_sha256": "365520c17447c9bb330670b2d31e86efea469679107b196e8797c9531f39fe0e",
+    "pages": 9
+  }
+]

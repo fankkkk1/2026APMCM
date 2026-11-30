@@ -1,0 +1,212 @@
+{
+  "not_competition_evidence": true,
+  "status": "PASS",
+  "assessment": {
+    "replica_identical": true,
+    "population_risk": 1.0,
+    "retained_variance_ratio": 0.9999000099990001,
+    "topsis_before": [
+      0.49,
+      0.51
+    ],
+    "topsis_after": [
+      0.7161587820249575,
+      0.6187071892941719,
+      0.0
+    ],
+    "largest_illustrative_AHP_ratio": 198,
+    "scope": "Finite constructed population; no holdout study or all-implementation TOPSIS claim."
+  },
+  "confirmation": {
+    "cases": [
+      {
+        "case": "G10_rho0",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.945,
+          0.902,
+          0.951,
+          0.9485
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G10_rho0.5",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.43925,
+          0.9028333333333334,
+          0.9465,
+          0.94675
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G10_rho0.9",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.33025,
+          0.9003333333333333,
+          0.95,
+          0.9516666666666667
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G30_rho0",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.9473333333333334,
+          0.9335,
+          0.94825,
+          0.9493333333333334
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G30_rho0.5",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.44816666666666666,
+          0.9341666666666667,
+          0.94775,
+          0.9481666666666667
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G30_rho0.9",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.34008333333333335,
+          0.9348333333333333,
+          0.951,
+          0.9490833333333333
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G100_rho0",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.9530833333333333,
+          0.947,
+          0.9525,
+          0.95375
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G100_rho0.5",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.4559166666666667,
+          0.94825,
+          0.9535833333333333,
+          0.952
+        ],
+        "first_dataset_and_bootstraps_match": true
+      },
+      {
+        "case": "G100_rho0.9",
+        "n": 12000,
+        "all_saved_statistics_match": true,
+        "coverage": [
+          0.3541666666666667,
+          0.9461666666666667,
+          0.9511666666666667,
+          0.9514166666666667
+        ],
+        "first_dataset_and_bootstraps_match": true
+      }
+    ],
+    "elapsed_seconds": 916.7949672999966,
+    "scope": "All saved statistics recomputed; t/known-variance intervals reconstructed for every repetition; only first dataset/bootstrap per case regenerated."
+  },
+  "figure": {
+    "source": "cluster_main_run1: 2000 repetitions, not confirmation",
+    "csv_to_record_rows_match": true,
+    "png": {
+      "pixels": [
+        2127,
+        1040
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "mode": "RGB",
+      "physical_mm": [
+        180.08636017272033,
+        88.05350944035222
+      ]
+    },
+    "preview_96dpi": {
+      "pixels": [
+        681,
+        333
+      ],
+      "dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    "svg_attributes": {
+      "width": "179.917mm",
+      "height": "88.1944mm",
+      "viewBox": "0 0 510 250",
+      "version": "1.1"
+    },
+    "svg_element_counts": {
+      "svg": 1,
+      "title": 1,
+      "desc": 1,
+      "defs": 1,
+      "g": 176,
+      "path": 105,
+      "polyline": 226,
+      "circle": 10
+    },
+    "pdf_page_mm": [
+      179.91666666666666,
+      88.19444444444444
+    ],
+    "pdf_image_xobjects": 0,
+    "record_reviews_at_audit": {
+      "data_consistency": "not_checked",
+      "automated_precheck": "not_checked",
+      "final_size_visual": "not_checked",
+      "schematic_semantics": "not_checked",
+      "manuscript_embedding": "not_applicable_learning_report_no_formal_manuscript",
+      "records": []
+    },
+    "record_exports_at_audit": [],
+    "editable_SVG_text": false,
+    "v1_source_snapshot_matches": true
+  },
+  "sha256": {
+    "评价与降维方法学习.md": "de06811b1dd7b3b5f2ff7f44423d2a08ef7a00ba019b870782a34d010127d27e",
+    "experiments\\assessment_boundary_checks.py": "2b7b55231e646bd1a8dfd6123fddb485bc6248e2dd123660e37634171963b6b6",
+    "experiments\\results\\qa_assessment_boundary_run1\\results.json": "9244c93ec770c7d9f35c609fd9979ac17eb62dc52cacae0cba32a40919abb6a0",
+    "experiments\\cluster_coverage_study.py": "0aea09a16a5644d0f60fbd55a391af9946a8f775382b191d1667c36b739d81bd",
+    "experiments\\snapshots\\cluster_coverage_study_v1.py": "f9efe916a1b3d18209127ec9289891fbc9460f657fe81e73a67dc1fa839c682c",
+    "experiments\\覆盖率独立确认设计.md": "fa1c56f4f35a6600843e14351fe80e603c7f74c8194079985baa530ba714a37a",
+    "experiments\\results\\cluster_confirm_run1\\results.json": "65ecd2800882fdabe63c25717c9309d3e88acb7c2c5b6c7d4d29714522f1ed65",
+    "experiments\\plot_cluster_coverage.m": "1620fc888a7b5b60907740640475185c95124f5bdb581830de4a775f196e4d13",
+    "figures\\coverage_v2\\coverage_input.csv": "24874fdc1f702890e9d0bdba76832b43f54528139f5432098adbc06949065ca6",
+    "figures\\coverage_v2\\L001_cluster_coverage.png": "08cae51d9cbc0d5d9cfca2dc03cdee175ad1e296a4d8a257911eb5c7d67464f8",
+    "figures\\coverage_v2\\L001_cluster_coverage.svg": "afea04e25ed72f6d70ebaaf0e71c44f03748fc81970bdaab60c7edd19cd0f97b",
+    "figures\\coverage_v2\\L001_cluster_coverage.pdf": "1d29d8b077dcedd3b7f8944780bef96e26261478cace17543b56afd16d59e3be",
+    "figures\\coverage_v2\\L001_cluster_coverage.fig": "501f18c5b13d1e7be95feed776469dcaa33a01168b36edb57733796a0d1f57f7",
+    "figures\\coverage_v2\\L001.figure_record.json": "19ad8cf0e106d95415b6f47a41c64db133f85b52de5788ce7cd196272a989b06",
+    "figures\\coverage_v2\\caption.md": "054dcd92415b64cb673e4da461336967a6ed381c0757ec34773f1935b5fe53e8"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "record_type": "independent_M1_elapsed_time_baseline_contract_receipt",
+  "gate": "M1_F",
+  "status": "PASS",
+  "reviewer_task": "/root/b_m1_review",
+  "reviewed_at_utc": "2026-11-26T13:26:20.076945+00:00",
+  "scope": "仅审查 21:24 提出、早于 21:30 候选截止时间的 F 基线合同；不验收 F 实现、最小 P1、全量拟合、结果、图、最终报告或整体 P2。审查方仅写 qa。",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": {
+    "P0": [],
+    "P1": [],
+    "P2": []
+  },
+  "contract": {
+    "path": "competition/research/b_deep5h_20261126/时间基线补充合同.md",
+    "sha256": "cb5c7fade6471986bce0d8cfdfbc69cf89f294cad5808cdf5d5ca48561fdf1c4"
+  },
+  "preserved_snapshot": {
+    "path": "competition/research/b_deep5h_20261126/qa/M1_F_contract_snapshot.md",
+    "sha256": "cb5c7fade6471986bce0d8cfdfbc69cf89f294cad5808cdf5d5ca48561fdf1c4"
+  },
+  "accepted_old_manifest": {
+    "path": "competition/results/b_full10_20261126/delivery_manifest.json",
+    "sha256": "8875e4d08dbfea0e4fdf21d50b1da884bcb31b0647c3c30d0158463067a220ee"
+  },
+  "prior_numeric_components": [
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P2_phase1_numeric.json",
+      "sha256": "4262cf2c945b1c8308cf1346dc975e86c72eb988eb13027ed61fbb906df845d5"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/qa/P2_phase2_numeric.json",
+      "sha256": "8b0e8125677576cf3b3328854f213841102360d8c9dd0710b4fa270eb9285507"
+    }
+  ],
+  "comparison_sources": [
+    {
+      "path": "competition/research/b_deep5h_20261126/results/ablation_v1/macro_metrics.csv",
+      "sha256": "242cf36d605e7fd0bdea3beef9fced5589b35e350d5673cde437c25ead51522b"
+    },
+    {
+      "path": "competition/research/b_deep5h_20261126/results/ablation_v1/predictions.csv",
+      "sha256": "c2c506e03cf6968b400d5c118fd50f0216c1096db13381e4548120a3dbd1ce3f"
+    }
+  ],
+  "confirmed": [
+    "H0 时点已知从首帧起的经过时间 t，不需要终止时刻、全炉时长、最终累计氧或未来归一化进度。输入固定为 t/1000、C/1000 和按此顺序的 [C/1000,t/1000]；三个并列候选全部保留，不按测试分数挑赢家。",
+    "一维 t 与一维 C 属于同模型族、同维数对照；二维 C+t 可以检验此预算下给定 t 后的额外预测价值。两者均不证明时间或供氧的因果效应。",
+    "full H0 每模型每气体使用 13589 个目标，敏感性屏蔽后为 13446；common H0 的训练和接收目标同时限制 v>=60 s，计数为 12389/12246。两个支持不可混同，也不是同一拟合结果的事后截行。",
+    "十个整炉外层折仅使用其余九炉训练；两个气体保持原始标签，输出固定截非负。143 行尾段屏蔽仅改变评分，不参与训练或输入构造。",
+    "HGB 150 轮、7 叶、minleaf 50 以及其他全部固定参数必须与既有冻结设置一致。F 的输入和参数已固定，不必伪造内层调参；评分后不得再引入外层赢家。",
+    "逐炉指标、等炉 macro RMSE 和窗口体积必须使用相同时间/目标支持；只连接相邻 0.5 s 原生区间，不跨缺口积分。体积误差与点态误差分别解释。",
+    "C-only 复算必须与既有同支持 C-only 曲线在 1e-10 内一致；这是重放对照，不是新的独立重复。原 full H0/common H0 输出保留。",
+    "本补充明确发生在已查看开发结果后，不追认为预注册或新盲测。21:30 停止新增候选，不新增图，保留不利结果。"
+  ],
+  "expected_complete_counts": {
+    "protocols": 2,
+    "inputs": 3,
+    "heats": 10,
+    "gases": 2,
+    "evaluations": 2,
+    "two_output_outer_fits": 60,
+    "single_gas_estimators": 120,
+    "prediction_gas_rows": 155868,
+    "per_heat_metric_rows": 240,
+    "macro_metric_rows": 24
+  },
+  "P1_required": [
+    "四炉真实前缀以较小轮数调用同一 F 执行函数，保存实际参数、日志和源码哈希。",
+    "t/C 列及顺序与原始记录逐值核对；不得使用全炉终点归一化、隐藏的最终量或未知未来时间戳。",
+    "只突变外留炉的气体标签，核对特征、该折其他九炉训练数组及预测不变。训练标签改变可以合法地影响模型，不应误设为泄漏不变性要求。",
+    "独立拟合至少一个单气体 sklearn 模型并比较预测，同时检查整炉隔离及最早接收时刻的输入可用性。",
+    "全量 60 个双气体拟合前绑定 F 源码、common.py、冻结 HGB 依赖、原始索引及所需同支持基线哈希。"
+  ],
+  "not_accepted": [
+    "AuthorFcode",
+    "ActualFminimalorfullfits",
+    "Fempiricalperformance",
+    "Finalreportsorfigures",
+    "OverallP2"
+  ]
+}

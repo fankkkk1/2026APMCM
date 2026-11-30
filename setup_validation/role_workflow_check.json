@@ -1,0 +1,178 @@
+{
+  "scope": "Synthetic role environment smoke checks; no competition results or formal stage gates",
+  "software_installed_or_upgraded": false,
+  "commands": [
+    {
+      "label": "programming_dependencies",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\references\\roles\\编程手\\scripts\\check_env.py",
+        "--features",
+        "data",
+        "optimization",
+        "integer-optimization",
+        "statistics",
+        "machine-learning",
+        "time-series",
+        "graph",
+        "image",
+        "excel"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "docx_dependencies",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\check_env.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "docx_self_check",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\self_check.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "latex_diagnostics",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\latex\\scripts\\latex_paper.py",
+        "doctor",
+        "--engine",
+        "xelatex",
+        "--bibliography-backend",
+        "biber",
+        "--need-pandoc"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "matlab_workflow",
+      "command": [
+        "E:/Program Files/MATLAB/R2026b/bin/matlab.exe",
+        "-batch",
+        "addpath('setup_validation'); verify_role_matlab"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "native_equation_docx",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\equations.py",
+        "generate",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke.md",
+        "--output",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006.docx"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "conversion_binding",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\equations.py",
+        "verify-conversion",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006.docx"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "media_package_compatibility",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\normalize_docx_media.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006.docx",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.docx"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "ooxml_validation",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\.codex\\skills\\math-modeling\\tools\\docx\\scripts\\office\\validate.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.docx"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "word_pdf_export",
+      "command": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\competition\\tools\\export_docx.py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.docx",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.pdf"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "matlab_png": {
+    "pixels": [
+      1630,
+      981
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  "matlab": {
+    "status": "PASS",
+    "scope": "Synthetic environment verification only",
+    "version": "26.2.0.3386108 (R2026b)",
+    "products": [
+      "MATLAB",
+      "MATLAB Copilot"
+    ],
+    "optional_not_installed": [
+      "Optimization Toolbox",
+      "Statistics and Machine Learning Toolbox",
+      "Symbolic Math Toolbox",
+      "Global Optimization Toolbox",
+      "Econometrics Toolbox",
+      "Deep Learning Toolbox",
+      "Image Processing Toolbox",
+      "Parallel Computing Toolbox"
+    ],
+    "linear_solve": [
+      2,
+      3
+    ],
+    "linear_residual": 0,
+    "data_roundtrip": true,
+    "figure_engine": "MATLAB",
+    "font": "Helvetica",
+    "outputs": {
+      "svg": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\matlab_plot.svg",
+      "png": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\matlab_plot.png",
+      "grayscale": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\setup_validation\\artifacts\\roles\\_qa\\matlab_plot_grayscale.png"
+    }
+  },
+  "package_normalization": {
+    "source": "setup_validation\\artifacts\\roles\\role_smoke_20261117_195006.docx",
+    "output": "setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.docx",
+    "source_sha256": "6aeee45c52cf83b99b0fb145c8b4e0598d46547efa14098b14627ad996e235fc",
+    "output_sha256": "fe16ec8a1aab052cbbc27161551dcc675fc8756ccef4251bcab5c111ed72d9b3",
+    "added_defaults": [
+      {
+        "extension": "png",
+        "content_type": "image/png"
+      }
+    ],
+    "unchanged_other_parts_verified": true,
+    "source_conversion_manifest_preserved": true
+  },
+  "pdf_pages": 1,
+  "status": "PASS",
+  "docx": "setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.docx",
+  "pdf": "setup_validation\\artifacts\\roles\\role_smoke_20261117_195006_compatible.pdf",
+  "native_omml_equations": true,
+  "figure_source": "setup_validation/verify_role_matlab.m",
+  "data_roundtrip": true,
+  "checked_at": "2026-11-17T19:50:18.840574+08:00"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "key": "huber_extract",
+    "status": 200,
+    "text": "{\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"_meta\":{\"request_id\":\"76fe0add5d4242b89bb9873c78295a7d\"},\"content\":[{\"type\":\"text\",\"text\":\"extract_failed\\nUnable to extract content from the URL.\"}],\"isError\":true}}\n"
+  },
+  {
+    "key": "friedman_extract",
+    "status": 200,
+    "text": "{\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"_meta\":{\"request_id\":\"84ebce1c2ca84f72b6e10d83733d59da\"},\"content\":[{\"type\":\"text\",\"text\":\"extract_failed\\nUnable to extract content from the URL.\"}],\"isError\":true}}\n"
+  },
+  {
+    "key": "converter_extract",
+    "status": 200,
+    "text": "{\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"_meta\":{\"request_id\":\"106f4e68e2344818902ba96de1fe93b3\"},\"content\":[{\"type\":\"text\",\"text\":\"extract_failed\\nUnable to extract content from the URL.\"}],\"isError\":true}}\n"
+  }
+]

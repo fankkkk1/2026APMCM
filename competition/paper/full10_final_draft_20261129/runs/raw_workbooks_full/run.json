@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "reader": "Private existing Excel instance; read-only; macros/links/recalculation disabled",
+  "source_workbooks_unchanged": true,
+  "heats": [
+    {
+      "heat": "6B03205",
+      "attachment": 1,
+      "raw_path": "competition/data/raw/B_2026_updated_20261126/Attachment 1. Heat No. 6B03205.xlsb",
+      "raw_sha256": "8c73aaefadb9c8d8c3f83b193d9b4583dcfdfb239446c69b7eacd4120820783c",
+      "npz_path": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+      "npz_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 3033429,
+      "spectral_channels": 2047,
+      "frames": 1479
+    },
+    {
+      "heat": "6B03206",
+      "attachment": 2,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 2. Heat No. 6B03206.xlsb",
+      "raw_sha256": "6a0558bcf4d02316e805fd566d441a21ff14f8c151d09dffc5a786608cf84c46",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6B03206.npz",
+      "npz_sha256": "013cddcaf31d908a05763de561761097b202380e5189b99e665f1f967dd57511",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2688861,
+      "spectral_channels": 2047,
+      "frames": 1311
+    },
+    {
+      "heat": "6B03270",
+      "attachment": 3,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 3. Heat No. 6B03270.xlsb",
+      "raw_sha256": "f8e48e3dfa90b6b4031746781913e85cfe07c7ad5c69c049f027163a141b9a54",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6B03270.npz",
+      "npz_sha256": "05f459b57778b83d85d36908c1374671dfb4c8546838e9d84f4806dfa8325a4c",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2898063,
+      "spectral_channels": 2047,
+      "frames": 1413
+    },
+    {
+      "heat": "6B03271",
+      "attachment": 4,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 4. Heat No. 6B03271.xlsb",
+      "raw_sha256": "ecf62c1c46a0ef94a6151d86f66e7c44b2a6005337c7d84735debcffed7a619a",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6B03271.npz",
+      "npz_sha256": "3826cce5cafde86af21f6db83da875f95fa3d3ae2bed4a01163760f0600aceed",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2912420,
+      "spectral_channels": 2047,
+      "frames": 1420
+    },
+    {
+      "heat": "6C02057",
+      "attachment": 5,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 5. Heat No. 6C02057.xlsb",
+      "raw_sha256": "f8b4e18a408a61bf1fed4303f9554ae1d4aec0a643da076cc1ddffe89a1a5d59",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6C02057.npz",
+      "npz_sha256": "b6c3980f06e45a7999576da2210812c70df12c7a146de5c46ca975cc2a2ebb62",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 1589525,
+      "spectral_channels": 2047,
+      "frames": 775
+    },
+    {
+      "heat": "6C02058",
+      "attachment": 6,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 6. Heat No. 6C02058.xlsb",
+      "raw_sha256": "06da7f31ab390489a3efecd0b9047c4851ebfee12a09e86a284ba59fb178940e",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6C02058.npz",
+      "npz_sha256": "34b28653619bbe97c84bfcc9f92e98e0f3cd06936068be825960a991ee3da15f",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2754493,
+      "spectral_channels": 2047,
+      "frames": 1343
+    },
+    {
+      "heat": "6C02059",
+      "attachment": 7,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 7. Heat No. 6C02059.xlsb",
+      "raw_sha256": "c86b2a668c62e3089249e4e1b9ffd284351919c2a244c11ef86ed89ed5febba5",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6C02059.npz",
+      "npz_sha256": "7a773298ee4dd1f28e20088d884201a920eb2c744f3890642d3b4f9501383e77",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 3189305,
+      "spectral_channels": 2047,
+      "frames": 1555
+    },
+    {
+      "heat": "6C02060",
+      "attachment": 8,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 8. Heat No. 6C02060.xlsb",
+      "raw_sha256": "f135704ec92aa9418ae3d8c03b7c31ef4af27976b35fabf8430c5a8cdbfd0072",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6C02060.npz",
+      "npz_sha256": "f7bd7332994feb6463c223bf6cb27cedf780306d44399c6417347a56d75d76d1",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2816023,
+      "spectral_channels": 2047,
+      "frames": 1373
+    },
+    {
+      "heat": "6C02107",
+      "attachment": 9,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 9. Heat No. 6C02107.xlsb",
+      "raw_sha256": "30e817ac542c4ca852730c9c39ea72eea39199c7750acdb24fd5d8e9305cfb56",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6C02107.npz",
+      "npz_sha256": "517514c9560f5e19d39cf957c4afae29e6191facb35abd2d5f1dd3dbab424138",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2992409,
+      "spectral_channels": 2047,
+      "frames": 1459
+    },
+    {
+      "heat": "6C02108",
+      "attachment": 10,
+      "raw_path": "competition/data/raw/B_2026/Data/Attachment 10. Heat No. 6C02108.xlsb",
+      "raw_sha256": "06d915ba1c186da76b60a110bddf51b9a52944f623ad9e55eef02bc40cd4d90e",
+      "npz_path": "competition\\data\\derived\\B_2026\\heat_6C02108.npz",
+      "npz_sha256": "219c9a861443bc6f3ec5c50579d5daab66e5a5fdbc9b2a216506bb762b08dc8f",
+      "all_numeric_cells_equal": true,
+      "numeric_cells_checked": 2996511,
+      "spectral_channels": 2047,
+      "frames": 1461
+    }
+  ],
+  "total_numeric_cells_checked": 27871039,
+  "script_sha256": "55aff0c9e7ed389eae624a5379671797554446fd1886dbfc842bdce70d479e40",
+  "elapsed_s": 31.93462610000006,
+  "scope": "Input fidelity audit, not model validation."
+}

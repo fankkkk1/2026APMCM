@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "code_sha256": "7f62dc1d43c89725c23383c4f031d9ea71408722b18c95adb9d2a87d14fa3796",
+  "source_run_sha256": "34c3c9ffed6ead3d4ed1095573b41476e7be29c37c8380f53f20eee4e38ec1e8",
+  "predeclared_rule_sha256": "e2a7c5fa4220f00b61db4b74ee92aa3539085c5763bf968287a3e3d7c2fd457a",
+  "selection_input": "choices.json inner losses only; no outer target or outer score",
+  "scope": "nested selection inside fixed filter set; iterative overall research remains development",
+  "rule": {
+    "declared_at": "2026-11-26T01:22:56.356276+00:00",
+    "declared_before_full_filter_experiment": true,
+    "input_choices_file": "filtering_development_v1/choices.json",
+    "candidate_time_constants_s": [
+      0,
+      5,
+      15
+    ],
+    "candidate_PLS_components": [
+      4,
+      8,
+      12
+    ],
+    "per_outer_heat_and_H_rule": "select minimum recorded inner training-heat macro scaled MAE across all filter/component pairs; exact ties prefer fewer components then shorter filter constant",
+    "outer_labels_used_to_select": false,
+    "prediction_extraction": "use already fitted full-outer-train PLS prediction for the chosen filter and component pair",
+    "fixed_horizons_evaluated_separately": [
+      0,
+      20
+    ],
+    "scope": "Nested selection within this declared refinement set; overall iterative study remains development, not untouched final test"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS_AUTHOR_INFERENCE",
+  "required_input_keys": [
+    "time_s",
+    "oxygen_m3",
+    "wavelength_nm",
+    "intensity"
+  ],
+  "shape": [
+    1479,
+    2
+  ],
+  "prefix_max_differences": {
+    "oxygen": 0.0,
+    "contrasts6": 0.0,
+    "C_brightness5": 0.0
+  },
+  "selected": "C_brightness5"
+}

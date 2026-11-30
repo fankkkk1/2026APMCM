@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "B_PAPER_B_REF_Q2",
+  "question_ids": [
+    "Q2"
+  ],
+  "figure_kind": "developmental result comparison",
+  "research_question": "Does the early progress rule predict onset, and are local dynamic delays stable?",
+  "supported_claim": "The fixed-origin progress rule improves onset MAE, while fitted local delays depend on the trend model.",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "comparison",
+      "evidence_description": "Nine-heat leave-one-out onset MAE using only the first 10 s of oxygen to estimate early flow.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "fixed_table_selection"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "trend_model_sensitivity",
+      "evidence_description": "Local diagnostic delay under linear versus quadratic trend, for each heat and gas.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "transformation_ids": [
+        "fixed_table_selection"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1",
+      "path": "competition/logs/repro/b_refinement_20261126_1011/onset_local_v1/onset_macro.csv",
+      "sha256": "a93644743e9e2dee95882277a6d25eda253cc02870b89d1b1ad663114d06bb2e",
+      "source_reference": "Saved real-data developmental experiment",
+      "variables_and_units": {
+        "threshold_m3_s": "CO2 onset threshold, m3/s",
+        "mae_s": "Equal-heat timing MAE, s"
+      }
+    },
+    {
+      "source_id": "s2",
+      "path": "competition/logs/repro/b_refinement_20261126_1011/onset_local_v1/local_profile_summary.csv",
+      "sha256": "0d8e39152b71b6ebe39189a7b0f194edaaeacc13cfb5eb4ace1be0f84444bcbd",
+      "source_reference": "Saved real-data developmental experiment",
+      "variables_and_units": {
+        "best_tau_s": "Local diagnostic delay, s",
+        "trend_degree": "Linear=1 or quadratic=2 trend order"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "fixed_table_selection",
+      "inputs": [
+        "onset_local_v1/onset_macro.csv",
+        "onset_local_v1/local_profile_summary.csv"
+      ],
+      "script": "competition/src/b/refinement_figure_inputs.py",
+      "script_sha256": "0c27b2d1707663d592a53b396f19462b238680ac08cd674ea0b6a21524190ad0",
+      "run_record": "competition/logs/repro/b_refinement_20261126_1011/figure_input_preparation.json",
+      "parameters": {
+        "aggregation": "Existing per-heat or macro values, no new statistical intervals"
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "Filters and exact expected row counts asserted in source",
+      "output_path": [
+        "competition/results/b_refinement_20261126/Q2_onset.csv",
+        "competition/results/b_refinement_20261126/Q2_local_sensitivity.csv"
+      ],
+      "output_sha256": [
+        "b8caf78bb3b695cbb6102309d54a26396417590dbd59f4bb39df854690a8f89a",
+        "6c90ae7b341dfb7385c9c0f8de8271e4e03b72f3392b48518e50fc51560080a8"
+      ]
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "26.2.0.3386108 (R2026b)",
+    "script": "competition/src/b/plot_refinement_evidence.m",
+    "script_sha256": "bfa63d466ab0d940d56345ba25308555ab47faf67d4d18cdc0cc7e1fc95ddb6f",
+    "inputs": [
+      "competition/results/b_refinement_20261126/Q2_onset.csv",
+      "competition/results/b_refinement_20261126/Q2_local_sensitivity.csv"
+    ],
+    "run_record": "competition/logs/repro/b_refinement_20261126_1011/matlab_figures_v3.log",
+    "target_width_mm": 180,
+    "target_height_mm": 100,
+    "font_names": [
+      "Arial"
+    ],
+    "minimum_font_size_pt": 8,
+    "base_minimum_font_size_pt": 8,
+    "vector_canvas_note": "MATLAB outer bounds quantized to integer PDF points; actual dimensions saved per export",
+    "input_variables_and_units": {
+      "threshold_m3_s": "CO2 onset threshold, m3/s",
+      "mae_s": "Equal-heat onset timing MAE, s",
+      "linear_trend_tau_s": "Local diagnostic delay under linear trend, s",
+      "quadratic_trend_tau_s": "Local diagnostic delay under quadratic trend, s"
+    }
+  },
+  "exports": [
+    {
+      "format": "png",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q2.png",
+      "sha256": "6c93c24c8bb05b35c0733df5c19821bd56acd6c7912d20ae4b7bc7a754ed6f41",
+      "pixels": [
+        2126,
+        1182
+      ],
+      "raster_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "format": "svg",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q2.svg",
+      "sha256": "c0c66049b123f08c7db092f519d929010e8eeed6d14b083728372aa0952d0211"
+    },
+    {
+      "format": "pdf",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q2.pdf",
+      "sha256": "08207dfe5857cd483393a7aaa06e3a34957c5cb44296fba02151dfa72f5425ae"
+    },
+    {
+      "format": "fig",
+      "path": "competition/figures/b_refinement_20261126/B_REF_Q2.fig",
+      "sha256": "d225848c7263f314dba8fd539c122302ca08a8081d978651623d52c9e5525da2"
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition/figures/b_refinement_20261126/_qa/B_REF_Q2_grayscale.png",
+      "sha256": "d5f7092506610624d1ae10f190693023b4e6d90a3480f13e7ac164cc851e1463"
+    }
+  ],
+  "caption": {
+    "text": "Onset forecasting and local dynamic sensitivity. (a) Equal-heat onset MAE at a fixed 10 s origin. (b) Fitted local delays under linear and quadratic background trends; the diagonal denotes agreement. There are nine heats per gas. These local fits are retrospective diagnostics, and neither panel independently measures pure transport delay.",
+    "uncertainty_definition": "None; no confidence or prediction intervals drawn",
+    "sample_size_and_replication_unit": "Ten heats for Q1; nine labeled heats for Q2/Q3. Sampling rows are not independent heats.",
+    "statistical_method": "Descriptive fixed-protocol developmental comparison"
+  },
+  "manuscript_claims": [
+    {
+      "figure_number": 8,
+      "manuscript": "manuscript_v1.docx",
+      "embedded_width_cm": 16
+    }
+  ],
+  "conditions_and_limitations": [
+    "Only one heat has the high-flow regime.",
+    "Local estimates are in-sample diagnostics with unknown reaction and instrument contributions."
+  ],
+  "reviews": {
+    "data_consistency": "PASS for saved data selection; Q1 cleaning independently checked in qa/P1_figure_data.json",
+    "automated_precheck": "PASS at MATLAB export; dense-surface vector-output performance warning recorded separately",
+    "final_size_visual": "PENDING",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "PENDING",
+    "records": [
+      {
+        "check": "native_figure_values",
+        "status": "PASS",
+        "evidence": "competition/logs/repro/b_refinement_20261126_1011/native_figure_audit.json",
+        "aggregate_series": 19,
+        "aggregate_points": 141,
+        "aggregate_maximum_absolute_difference": 7.771561172376096e-16
+      },
+      {
+        "check": "standalone_color_and_grayscale",
+        "status": "PASS",
+        "reviewer": "Independent b_m1_review agent",
+        "evidence": "competition/logs/repro/b_refinement_20261126_1011/qa/figure_visual_receipt.json"
+      },
+      {
+        "check": "internal_report_180mm_embedding",
+        "status": "PASS",
+        "pdf": "competition/logs/repro/b_refinement_20261126_1011/analysis_refined_v8.pdf",
+        "pdf_sha256": "40171f6f7be2782ab9a2912d63fd96a6e1376929917a89c4a1d5a6e4929557ec",
+        "actual_pdf_page": 6,
+        "method": "AI primary and independent reviewer visual inspection; not final English-paper acceptance"
+      }
+    ],
+    "internal_analysis_embedding": "passed_v8"
+  },
+  "unresolved_issues": [
+    "Final embedded-page visual acceptance pending"
+  ],
+  "inherited_standalone_record": "competition/logs/repro/B_REF_Q2.json"
+}

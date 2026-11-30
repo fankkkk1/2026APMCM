@@ -1,0 +1,287 @@
+{
+  "checked_at": "2026-11-17T23:24:07.272243+08:00",
+  "interpreter": "C:\\Users\\DELL\\Documents\\ChatGPT\\2026APMCM\\.venv\\Scripts\\python.exe",
+  "group": "modeling",
+  "scope": "Pinned file integrity, skill metadata, licenses, and Python CLI help.",
+  "skills": [
+    {
+      "name": "scientific-critical-thinking",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\scientific-critical-thinking",
+      "status": "PASS",
+      "version": "1.5",
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+      "verified_file_count": 9,
+      "skill_md_sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4",
+      "declared_license": "MIT license",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4"
+        },
+        {
+          "path": "references/common_biases.md",
+          "sha256": "641e8e8e6dfadac1643ea8691b7d3e4e58cf013f134cd42c71301878096a5a39"
+        },
+        {
+          "path": "references/core_capabilities.md",
+          "sha256": "0f337b96aa2d7453433a17824368fbd0638b9469d4f90a5fd23f4167c9dee180"
+        },
+        {
+          "path": "references/evidence_hierarchy.md",
+          "sha256": "534fbe991ecfb2d162f755004dc528118ce74a78862917c2911595a522d76e6c"
+        },
+        {
+          "path": "references/experimental_design.md",
+          "sha256": "eca7e42025393984c07676f3d4bc354d217e5604dc2209c76215d31953a7c74c"
+        },
+        {
+          "path": "references/logical_fallacies.md",
+          "sha256": "becfc5bfac7b831dca67cc442cd0fcb42d8eea527a6fc2921c1b704e592ff593"
+        },
+        {
+          "path": "references/review_sources.md",
+          "sha256": "71e75106f36f3e69b28959ad1fec503ccdb21b7f5361ab230173e4812accbf62"
+        },
+        {
+          "path": "references/scientific_method.md",
+          "sha256": "5aa925b97c7a916f819dafc8b42a9c24e4bd3eb2836594e724f1e7f9ae75ea0f"
+        },
+        {
+          "path": "references/statistical_pitfalls.md",
+          "sha256": "0c43204a0a81110cfeb7c982fa4caa89f274bdcebf096e09e5adfccf31241cb9"
+        }
+      ]
+    },
+    {
+      "name": "scientific-brainstorming",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\scientific-brainstorming",
+      "status": "PASS",
+      "version": "1.4",
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+      "verified_file_count": 10,
+      "skill_md_sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9",
+      "declared_license": "MIT",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9"
+        },
+        {
+          "path": "references/brainstorming_methods.md",
+          "sha256": "2c3749f38c4a9ba0f310b04679b870cbf603d923aa30b82dd92720a7d2977632"
+        },
+        {
+          "path": "references/facilitation_workflows.md",
+          "sha256": "bfb2acc43472f4649b10f2c3db02180fa9c86636f375f82d8bc36b28075a5ccc"
+        },
+        {
+          "path": "references/idea_evaluation.md",
+          "sha256": "5a5fcb319cdcc151a9acd17e0e501d270e55f7a9fb6a829c87c43af5b5705d14"
+        },
+        {
+          "path": "references/responsible_ai.md",
+          "sha256": "d5b61b2555b72914d1e2cfb6e84496ce80fc2d24a3001c9eefa04cca336b9830"
+        },
+        {
+          "path": "references/sources.md",
+          "sha256": "ab4ab107ea4f94b21ce85aec6e63d3701e56a546c4840ccfd8dab5f2cdd52210"
+        },
+        {
+          "path": "scripts/_common.py",
+          "sha256": "271bc1a013d83dc1bab41dc3fd3d70bae3d6f7549db70c678debfc50251efe19"
+        },
+        {
+          "path": "scripts/evaluate_matrix.py",
+          "sha256": "ed38f33a7b35045217fe40b6b57ebb370c584891392899b74f4e4530e72f2215"
+        },
+        {
+          "path": "scripts/session_scaffold.py",
+          "sha256": "0af7b297a8f92f1c7456b7e14c717a017315b4a71b603ca5402434dee98db5ba"
+        },
+        {
+          "path": "scripts/validate_register.py",
+          "sha256": "765e57854efe9e28b4965d23b073eb67ffdc8cc0c7ac0b47d9240e4cc8ea1bd5"
+        }
+      ]
+    },
+    {
+      "name": "matlab-solve-optimization",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-solve-optimization",
+      "status": "PASS",
+      "version": "1.0",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 9,
+      "skill_md_sha256": "79b4d20ba4b7a13fc3584bbef0ed0ae001d951e2b210ead76cc46da041258d6c",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "79b4d20ba4b7a13fc3584bbef0ed0ae001d951e2b210ead76cc46da041258d6c"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "d8372e53a637e95421e5c9744ae27f6d2ca58782824e84509d733fb501af1ddf"
+        },
+        {
+          "path": "references/classify.md",
+          "sha256": "eef1c49e738a9ca6ec0d6c2f7f222d749f0cd327b02e38046260f9ccd6416f1e"
+        },
+        {
+          "path": "references/fcn2optimexpr-guide.md",
+          "sha256": "cc360101fcf36f9f1c17e8e9fcc5ee357960afa834f95997d52abbada744c832"
+        },
+        {
+          "path": "references/improving-results.md",
+          "sha256": "2b634a9058f7d70ff1840ece42de63694459930bfe7985a1fbb01b8cfd8d6011"
+        },
+        {
+          "path": "references/performance-levers.md",
+          "sha256": "c172ce1d0ad9fc82dfa80bd8a8d106207dc68ca89f295bea43fee2697b1e0e5d"
+        },
+        {
+          "path": "references/problem-based-guide.md",
+          "sha256": "e0ea254b317a22b1905bd6603cc076ed2896e194165a16b34ad4e0169d32ab4b"
+        },
+        {
+          "path": "references/solver-tuning.md",
+          "sha256": "f5200ca6661136f6793ab77ef0dc32a2cd99bda330e0f2bcbff9dcf669bdd654"
+        },
+        {
+          "path": "references/validation-checklist.md",
+          "sha256": "069acb9ef797ccc1d6814e61b0e452310518c8aa3cc118b08de71512a81f7d3c"
+        }
+      ]
+    },
+    {
+      "name": "matlab-use-symbolic-math",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-use-symbolic-math",
+      "status": "PASS",
+      "version": "1.0",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 12,
+      "skill_md_sha256": "1b7a33ab5888f384c4509ee01672772e5a57d7643e56cc7c20d00c50f88fc5a6",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1b7a33ab5888f384c4509ee01672772e5a57d7643e56cc7c20d00c50f88fc5a6"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "282893a7ac35177e2cf826e2aede303718212218e0c74a3be7f2742b9f620a62"
+        },
+        {
+          "path": "references/control-systems.md",
+          "sha256": "e098d83a36a532650b98615d60592854e2d9f2a548513af0cc121c4eccad0b24"
+        },
+        {
+          "path": "references/extract-pde-coefficients.md",
+          "sha256": "a7fe2d351a25a19b926698e97925e4c14fc169bfe9fff8edde7dfc640711b25b"
+        },
+        {
+          "path": "references/matlabFunction-patterns.md",
+          "sha256": "32cf8cd2ffdb1bbb9f6e5882a4207ccf0e25aad32ff99ae6a6c76b4b9eb2d332"
+        },
+        {
+          "path": "references/ode-solving.md",
+          "sha256": "f8e14d407d84573f4e0c2a6fe37008ea732958bcbdc8681f12568520a932892a"
+        },
+        {
+          "path": "references/plotting-and-display.md",
+          "sha256": "403c1b4c58c21abaadab62987d47764a7cc15153798bd3cc6528c11b3af71865"
+        },
+        {
+          "path": "references/rewrite-combine-expressions.md",
+          "sha256": "ee56e42ca3bd60333b3fd7b43e670695a11a2990d69ca3280d708b0e5769401f"
+        },
+        {
+          "path": "references/simplification-and-polynomials.md",
+          "sha256": "376f740074870131fec0fa74b4fe5a22eb3f2516c170132540fb79879843b04b"
+        },
+        {
+          "path": "references/symbolic-to-c-code.md",
+          "sha256": "fe3704c55f003a9f6bbfdee9c1f54577af208cba2a491b9bd88caab9a2bb779d"
+        },
+        {
+          "path": "references/symmatrix-workflow.md",
+          "sha256": "18b59fd966de92b65b8fe7322afa92d9dec198de2694fbe6eb94c2a017a55305"
+        },
+        {
+          "path": "references/symunit-workflow.md",
+          "sha256": "116f1b032f07422c818a2559e855fc3631f1b2cbaa68f9820af2b554ba243e3d"
+        }
+      ]
+    },
+    {
+      "name": "matlab-read-documentation",
+      "directory": "C:\\Users\\DELL\\.codex\\skills\\matlab-read-documentation",
+      "status": "PASS",
+      "version": "2.0",
+      "repository": "matlab/matlab-agentic-toolkit",
+      "commit": "b58be8124631cccb03a67aa79dcef1c9720243e2",
+      "verified_file_count": 8,
+      "skill_md_sha256": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3",
+      "declared_license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3"
+        },
+        {
+          "path": "manifest.yaml",
+          "sha256": "30a02bddd5985141455516e028a02d70e880373d9ca3be8d776a0cdaa181f018"
+        },
+        {
+          "path": "scripts/DocUtilities.p",
+          "sha256": "3c827be3a95eda28f87281d0158fd4d6860b8db1bc8ada77a5bddb04e5676a07"
+        },
+        {
+          "path": "scripts/extract_page_slugs.p",
+          "sha256": "f3632dc6cfab428ed53b4d359982317539799ebc60a7387b1e71f8e9ba3a4608"
+        },
+        {
+          "path": "scripts/fetch_doc_page.p",
+          "sha256": "f20a1dea5ae4b48d85dbfc10d08eb1c6c5456f3218d0e30a242a6e3dc486d5d2"
+        },
+        {
+          "path": "scripts/fetch_product_index.p",
+          "sha256": "d8e9cb4e6a71873af182536f062d7af501467ffa27bc12a776ef963fee55f6fe"
+        },
+        {
+          "path": "scripts/find_replacement.p",
+          "sha256": "87672ea3f18ab2f6285226bd4cabde6e36ba65aaca58991e27ae73ffb5ec9249"
+        },
+        {
+          "path": "scripts/get_local_function_list.p",
+          "sha256": "b992c44e0f92d6d6c5a715857a6e01a25c4fd2572edb37781f9f668086ebdc68"
+        }
+      ]
+    }
+  ],
+  "helper_checks": [
+    {
+      "skill": "scientific-brainstorming",
+      "script": "session_scaffold.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "skill": "scientific-brainstorming",
+      "script": "validate_register.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "skill": "scientific-brainstorming",
+      "script": "evaluate_matrix.py",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ],
+  "matlab_mcp": "Not installed; native MATLAB -batch smoke tests are recorded separately.",
+  "status": "PASS"
+}

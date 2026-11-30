@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "record_type": "figure_record",
+  "figure_id": "process_q1_gain_stress",
+  "question_ids": [
+    "q1"
+  ],
+  "figure_kind": "process",
+  "research_question": "How do gain separation and two-direction tests change response to narrow perturbations?",
+  "supported_claim": "Sensitivity depends on burst length/amplitude; original observations are perturbation references, not clean truth",
+  "panels": [
+    {
+      "panel_id": "a",
+      "evidence_role": "repair recall for six declared injection cases",
+      "evidence_description": "repair recall for six declared injection cases",
+      "source_ids": [
+        "input_1"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    },
+    {
+      "panel_id": "b",
+      "evidence_role": "recovery-RMSE / unprocessed-RMSE",
+      "evidence_description": "recovery-RMSE / unprocessed-RMSE",
+      "source_ids": [
+        "input_1"
+      ],
+      "transformation_ids": [
+        "saved_data_preparation",
+        "MATLAB_plot"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "input_1",
+      "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv",
+      "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+      "bytes": 105264,
+      "source_reference": "Saved study input; upstream provenance is bound in the preparation contract and study design/run files",
+      "variables_and_units": {
+        "column_order": [
+          "heat",
+          "case",
+          "method",
+          "repair_recall",
+          "incremental_recall",
+          "raw_threshold_recall",
+          "off_injection_new_repairs",
+          "rmse_recovery",
+          "rmse_unprocessed",
+          "relative_l2",
+          "recovery_rmse_ratio"
+        ],
+        "units": {
+          "heat": "Categorical identifier; not a numerical covariate by itself",
+          "case": "Categorical identifier; not a numerical covariate by itself",
+          "method": "Categorical identifier; not a numerical covariate by itself",
+          "repair_recall": "Dimensionless under the saved formula/scaling",
+          "incremental_recall": "Dimensionless under the saved formula/scaling",
+          "raw_threshold_recall": "Dimensionless under the saved formula/scaling",
+          "off_injection_new_repairs": "Count",
+          "rmse_recovery": "Recorded intensity",
+          "rmse_unprocessed": "Recorded intensity",
+          "relative_l2": "Dimensionless under the saved formula/scaling",
+          "recovery_rmse_ratio": "Dimensionless under the saved formula/scaling"
+        },
+        "ordering": "CSV row order preserved; MATLAB explicitly groups/sorts as recorded in its bound source"
+      }
+    }
+  ],
+  "transformations": [
+    {
+      "step_id": "saved_data_preparation",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\prepare_phase2_figures.py",
+      "script_sha256": "6a86958efd24d02dc2d32b4c08d43a93cf55ad39a0f77f402dd008a64075a23f",
+      "inputs": [
+        "phase2_gain.csv"
+      ],
+      "parameters": {
+        "summary": "phase2_summary_v3"
+      },
+      "random_seed": 2026112617,
+      "run_record": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+      "exclusions_and_counts": "Mean within heat over four matched windows, then equal mean over ten heats; ratio computed per window before averaging"
+    },
+    {
+      "step_id": "MATLAB_plot",
+      "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+      "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+      "inputs": [
+        "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv"
+      ],
+      "parameters": {
+        "width_mm": 160,
+        "height_mm": 100,
+        "dpi": 300
+      },
+      "random_seed": null,
+      "exclusions_and_counts": "No additional exclusion beyond the retained plotting code"
+    }
+  ],
+  "plotting": {
+    "backend": "MATLAB",
+    "matlab_version": "R2026b",
+    "script": "competition\\research\\b_deep5h_20261126\\src\\plot_phase2.m",
+    "script_sha256": "708297fbfd85ac845efe564363bed36e20e6e0aef33c6d53d15451b9935732b7",
+    "inputs": [
+      {
+        "path": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv",
+        "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+        "bytes": 105264
+      }
+    ],
+    "run_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\matlab_phase2_final_controls.log",
+      "sha256": "ee00ac449fbedb91da634f85987f7d603babcb564e63f762c5b838570300144e",
+      "bytes": 49
+    },
+    "target_width_mm": 160,
+    "target_height_mm": 100,
+    "font_names": [
+      "Arial"
+    ],
+    "planned_font_size_pt": 8,
+    "minimum_font_size_pt": 7.5
+  },
+  "exports": [
+    {
+      "format": "svg",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q1_gain_stress.svg",
+      "sha256": "e60e60f46688dfbc5d227e7b9800eeb859b131fd47099da1f6c514bf9e4c10e1",
+      "bytes": 68180
+    },
+    {
+      "format": "png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q1_gain_stress.png",
+      "sha256": "92f6eb25ee077df562e92c2c7cd28c02f03cbc9b9238a0798a7a81f84a330de7",
+      "bytes": 239675,
+      "pixels": [
+        1890,
+        1182
+      ],
+      "actual_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "target_width_mm": 160,
+      "target_height_mm": 100
+    },
+    {
+      "format": "pdf",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q1_gain_stress.pdf",
+      "sha256": "faebee97717cf0a5db5e37d337c5b68bfb0d1c1d94a6672a36872326f641287e",
+      "bytes": 33339,
+      "width_mm": 160.1611111111111,
+      "height_mm": 100.18888888888888,
+      "actual_font_sizes_pt": [
+        7.5,
+        7.500000476837158
+      ]
+    },
+    {
+      "format": "fig",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\process_q1_gain_stress.fig",
+      "sha256": "db6f14ff0bb032d4a788090aaca6440fa629d70fda7ce24944b17d078b50e990",
+      "bytes": 44456
+    },
+    {
+      "format": "grayscale_png",
+      "path": "competition\\research\\b_deep5h_20261126\\figures\\_qa\\process_q1_gain_stress_grayscale.png",
+      "sha256": "ab92e9f119ab0d86690f8ec0cc5a83ced9f3b04a0da7f260efac8bb56563fd67",
+      "bytes": 103991
+    }
+  ],
+  "caption": {
+    "text": "图3：共同注入节点上的十炉等权平均。左为最终修补召回，右为每窗口恢复RMSE除以未处理RMSE后再按炉汇总；格内显示两位小数。相干案例单独核对，不把其刻意保留造成的参考差异当作修补失败。",
+    "uncertainty_definition": "No inferential interval claimed; sensitivity/points retain their descriptive definitions",
+    "sample_size_and_replication_unit": "Forty recorded windows; six displayed perturbation cases; ratio computed per window before heat/macro averaging; original records are not clean truth",
+    "statistical_method": "Defined by saved inputs and MATLAB source; no significance annotation"
+  },
+  "manuscript_claims": [
+    {
+      "path": "五小时深化研究报告.md",
+      "figure_number": 3,
+      "claim": "Sensitivity depends on burst length/amplitude; original observations are perturbation references, not clean truth"
+    }
+  ],
+  "conditions_and_limitations": [
+    "Sensitivity depends on burst length/amplitude; original observations are perturbation references, not clean truth",
+    "Research addendum only; a later competition manuscript must recheck its own embedding and captions."
+  ],
+  "reviews": {
+    "data_consistency": "PASS_COMPONENT",
+    "automated_precheck": "PASS_EXPORT_CHECKS; separate from scientific/visual acceptance",
+    "automated_precheck_record": {
+      "path": "competition\\research\\b_deep5h_20261126\\logs\\repro\\export_warning_resolution.json",
+      "sha256": "44d7b760db8d53293b64557d9dc0a609ef53e014c9cc0fea1987a6e5289ee2bf",
+      "bytes": 10705
+    },
+    "final_size_visual": "PASS_COMPONENT",
+    "schematic_semantics": "not_applicable",
+    "manuscript_embedding": "PASS_RESEARCH_REPORT",
+    "caption_claim_alignment": "PASS_RESEARCH_REPORT",
+    "records": [
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_figures_standalone.json",
+          "sha256": "748e2e46f4d22816d34f87762e2fef7055ee524875a44a6dd554be96ed3d480d",
+          "bytes": 14791
+        },
+        "review": {
+          "figure_id": "process_q1_gain_stress",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 100.18888888888888,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Original-recorded-reference perturbation stress; mean of casewise ratios, commonAeval, no clean-noise/false-positive interpretation. Both heatmaps numerical labels checked.",
+          "manuscript_embedding": "NOT_REVIEWED",
+          "final_caption_claim_alignment": "PENDING_FINAL_REPORT"
+        }
+      },
+      {
+        "receipt": {
+          "path": "competition\\research\\b_deep5h_20261126\\qa\\P2_final_report_component.json",
+          "sha256": "7f99914983e049c1917788606bc6bfd6ec1739d2166f866b0570c73e712d34f2",
+          "bytes": 19200
+        },
+        "review": {
+          "figure_id": "process_q1_gain_stress",
+          "data_consistency": "PASS",
+          "standalone_color": "PASS",
+          "standalone_grayscale": "PASS",
+          "final_width_pdf150_review": "PASS",
+          "actual_pdf_width_mm": 160.1611111111111,
+          "actual_pdf_height_mm": 100.18888888888888,
+          "actual_pdf_font_sizes_pt": [
+            7.5
+          ],
+          "scientific_scope": "Original-recorded-reference perturbation stress; mean of casewise ratios, commonAeval, no clean-noise/false-positive interpretation. Both heatmaps numerical labels checked.",
+          "manuscript_embedding": "PASS_RESEARCH_REPORT",
+          "final_caption_claim_alignment": "PASS_RESEARCH_REPORT",
+          "research_report_page": 4,
+          "actual_embedded_width_mm": 160.00038664076064,
+          "embedding_review": "Actual exported PNG pixels equal PDF image; viewed final-size rendered page, readable and unclipped; caption agrees with statistical scope."
+        }
+      }
+    ]
+  },
+  "unresolved_issues": [],
+  "upstream_preparation_contract": {
+    "path": "competition\\research\\b_deep5h_20261126\\logs\\figure_contracts_phase2_clock.json",
+    "sha256": "493b4f106ac2707d3d1c928251e1f4652f3ad9e94bec5b7b979e11450eada313",
+    "bytes": 10645
+  },
+  "upstream_original_sources": [
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\gain_by_heat.csv",
+      "sha256": "eed8aff1a73e7198229f61ec04a9f3da4c79a5181ecc89949e55a87871c7b0c0",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_gain.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\lowrank_by_heat.csv",
+      "sha256": "fed67a7f0b4c220bceb7ed1b8644876ae3c97b75f6185d1ba1ff98501d4c9133",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_lowrank.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\representation_macro.csv",
+      "sha256": "a441ebe050fd37f25ebed88780b41695788d08908d77484472b758b9591f8135",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_representations.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\jitter_macro_relative.csv",
+      "sha256": "2a15826bbebfe35fb0facfed7136fc77e97e3ec82eabe3d653e6cd4f6d482653",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_jitter.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_profiles.csv",
+      "sha256": "cf3b28f373e76231949e830fc5a07f0f76c05414a12241fe7a8ccb6aed34330e",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_profiles.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_choices.csv",
+      "sha256": "8b7a79085c654799059ad627a562ccedfd9642987a6fa29cf2bc5e7dd803e739",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_choices.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\phase2_summary_v3\\clock_alignment_paired.csv",
+      "sha256": "d0c212b23d7d7fdf41ee84c126c5dd64833a265bf193a0faf6ba10e3b5cc74a7",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_clock_paired.csv"
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\physical_curvature_v1\\metrics.csv",
+      "sha256": "48dd578934f570491cfb56e4e92a3a737fa7e9af71ee1f856d2c5219646b900c",
+      "output": "competition\\research\\b_deep5h_20261126\\figure_inputs\\phase2_curvature.csv"
+    }
+  ],
+  "scope_exclusions": [
+    "Future submission-manuscript embedding is outside the research addendum acceptance"
+  ]
+}

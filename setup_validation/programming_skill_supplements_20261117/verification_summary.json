@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-17T23:18:12.425603+08:00",
+  "installed_skills": [
+    "python-testing-patterns",
+    "python-performance-optimization",
+    "matlab-review-code",
+    "matlab-debug-code",
+    "matlab-write-tests",
+    "matlab-optimize-performance"
+  ],
+  "upstream_files_verified": 36,
+  "python_basic_runtime_checks": 3,
+  "matlab_smoke_checks": 4,
+  "matlab_parameterized_tests_passed": 3,
+  "sampling_profile_samples": 259,
+  "existing_basic_skills_verified": 6,
+  "previous_modeling_supplements_verified": 5,
+  "environment_checks_passed": 14,
+  "imported_modules": 88,
+  "matlab_mcp": "Not installed or tested; native -batch workflows verified",
+  "optional_packages_installed": false
+}

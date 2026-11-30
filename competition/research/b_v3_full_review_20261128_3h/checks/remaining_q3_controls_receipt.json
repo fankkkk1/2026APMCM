@@ -1,0 +1,34 @@
+{
+  "status": "PASS_SAVED_CONTROL_RESCORING",
+  "created_utc": "2026-11-28T02:57:11.405244+00:00",
+  "input_sources": [
+    {
+      "path": "competition\\research\\b_integrated_20261126\\results\\full_v1\\predictions.csv",
+      "sha256": "a4d650c65a262fa3b1090b0a2f1fc6739845b5012121c20b23bced175090888c",
+      "selected_rows": 135890
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\ablation_v1\\predictions.csv",
+      "sha256": "c2c506e03cf6968b400d5c118fd50f0216c1096db13381e4548120a3dbd1ce3f",
+      "selected_rows": 250180
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\time_baseline_v1\\predictions.csv",
+      "sha256": "b04c52dc393be551561d32992178296b1b97359fe72e343c6e37503055ee5964",
+      "selected_rows": 81534
+    },
+    {
+      "path": "competition\\research\\b_deep5h_20261126\\results\\clock_hgb_full_v1\\predictions.csv",
+      "sha256": "a20359b066d619606798bec93e559650ac95471a2cc4f4c928257bbdc9c2a47b",
+      "selected_rows": 64710
+    }
+  ],
+  "paper_number_records_checked": 42,
+  "per_heat_groups": 420,
+  "max_paper_number_rounding_difference": 4.960676314169632e-11,
+  "max_raw_truth_difference": 0.0,
+  "max_forecast_origin_difference": 0.0,
+  "max_nonnegative_clipping_difference": 0.0,
+  "model_refits": 0,
+  "scope": "Legacy control and clock-HGB arithmetic from saved outputs and current raw labels; fixed companion controls are kept distinct from final optical fusion and from physical-delay identification."
+}

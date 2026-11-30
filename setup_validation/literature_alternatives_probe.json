@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-11-17T21:37:16.314479+08:00",
+  "scope": "Read-only candidate-service connectivity checks; no active provider switched",
+  "query": "robust optimization vehicle routing",
+  "results": [
+    {
+      "source": "crossref",
+      "endpoint": "https://api.crossref.org/works",
+      "authenticated": false,
+      "http_status": 200,
+      "rate_headers": {
+        "x-rate-limit-limit": "1",
+        "x-rate-limit-interval": "1s"
+      },
+      "records": [
+        {
+          "title": [
+            "Optimization methods for the robust vehicle routing problem"
+          ],
+          "doi": "10.70675/8cd6d8b9z5573z4767za4faz4325be665dfc",
+          "authors_present": true
+        },
+        {
+          "title": [
+            "Robust Vehicle Routing Problems"
+          ],
+          "doi": "10.1007/978-3-030-54621-2_787-1",
+          "authors_present": true
+        },
+        {
+          "title": [
+            "Robust Vehicle Routing"
+          ],
+          "doi": "10.1287/educ.1100.0078",
+          "authors_present": true
+        }
+      ]
+    },
+    {
+      "source": "semantic_scholar",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "authenticated": false,
+      "http_status": 429,
+      "rate_headers": {},
+      "error_excerpt": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+    },
+    {
+      "source": "arxiv",
+      "endpoint": "https://export.arxiv.org/api/query",
+      "authenticated": false,
+      "http_status": 200,
+      "rate_headers": {},
+      "records": [
+        {
+          "title": "PSO-Optimized Hopfield Neural Network-Based Multipath Routing for Mobile Ad-hoc Networks",
+          "id": "http://arxiv.org/abs/1712.07019v1"
+        },
+        {
+          "title": "Robust Feasible Route Construction through Collaborative Partition Optimization",
+          "id": "http://arxiv.org/abs/2607.03694v1"
+        },
+        {
+          "title": "Robust optimization of a broad class of heterogeneous vehicle routing problems under demand uncertainty",
+          "id": "http://arxiv.org/abs/1810.04348v2"
+        }
+      ]
+    }
+  ]
+}

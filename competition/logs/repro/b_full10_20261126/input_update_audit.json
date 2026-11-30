@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "captured_at": "2026-11-26T07:48:36.175183+00:00",
+  "raw_source": "C:\\Users\\DELL\\xwechat_files\\wxid_zljaywzaonhf22_c9f7\\msg\\file\\2026-11\\附件1.炉号-6B03205.xlsb",
+  "raw_snapshot": "competition/data/raw/B_2026_updated_20261126/Attachment 1. Heat No. 6B03205.xlsb",
+  "raw_sha256": "8c73aaefadb9c8d8c3f83b193d9b4583dcfdfb239446c69b7eacd4120820783c",
+  "script_sha256": "3676ba1348fd0e6c67b47b2ca3db8bf62e290f6c83e8dad3aa65cde8c2d475e9",
+  "excel_version": "16.0",
+  "heat": "6B03205",
+  "rows": 1479,
+  "channels": 2047,
+  "time_end_s": 739.0,
+  "header_first": "序列",
+  "header_last3": [
+    "累积耗氧量",
+    "CO2浓度",
+    "CO浓度"
+  ],
+  "differences_from_prior": {
+    "sequence": {
+      "old_shape": [
+        1479
+      ],
+      "new_shape": [
+        1479
+      ],
+      "same_shape": true,
+      "changed_elements": 0,
+      "max_abs_difference": 0.0
+    },
+    "time_s": {
+      "old_shape": [
+        1479
+      ],
+      "new_shape": [
+        1479
+      ],
+      "same_shape": true,
+      "changed_elements": 0,
+      "max_abs_difference": 0.0
+    },
+    "wavelength_nm": {
+      "old_shape": [
+        2047
+      ],
+      "new_shape": [
+        2047
+      ],
+      "same_shape": true,
+      "changed_elements": 0,
+      "max_abs_difference": 0.0
+    },
+    "intensity": {
+      "old_shape": [
+        1479,
+        2047
+      ],
+      "new_shape": [
+        1479,
+        2047
+      ],
+      "same_shape": true,
+      "changed_elements": 0,
+      "max_abs_difference": 0.0
+    },
+    "oxygen_m3": {
+      "old_shape": [
+        1479
+      ],
+      "new_shape": [
+        1479
+      ],
+      "same_shape": true,
+      "changed_elements": 0,
+      "max_abs_difference": 0.0
+    },
+    "co2_m3_s": {
+      "old_shape": [
+        1479
+      ],
+      "new_shape": [
+        1479
+      ],
+      "same_shape": true,
+      "changed_elements": 1479,
+      "max_abs_difference": 21.74
+    },
+    "co_m3_s": {
+      "old_shape": [
+        1479
+      ],
+      "new_shape": [
+        1479
+      ],
+      "same_shape": true,
+      "changed_elements": 1384,
+      "max_abs_difference": 59.04
+    }
+  },
+  "statistics": {
+    "oxygen_m3": {
+      "min": 2.17,
+      "max": 3393.5,
+      "nonzero": 1479,
+      "unique": 700,
+      "first10": [
+        2.17,
+        2.17,
+        4.46,
+        4.46,
+        4.46,
+        6.82,
+        6.82,
+        9.18,
+        9.18,
+        11.5
+      ],
+      "last10": [
+        3376.11,
+        3376.11,
+        3380.41,
+        3380.41,
+        3384.79,
+        3384.79,
+        3389.16,
+        3389.16,
+        3389.16,
+        3393.5
+      ],
+      "first_nonzero_time_s": 0.0
+    },
+    "co2_m3_s": {
+      "min": 0.06,
+      "max": 21.74,
+      "nonzero": 1479,
+      "unique": 366,
+      "first10": [
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.07,
+        0.07
+      ],
+      "last10": [
+        16.59,
+        16.26,
+        16.26,
+        16.26,
+        16.2,
+        16.2,
+        15.6,
+        15.6,
+        15.57,
+        15.57
+      ],
+      "first_nonzero_time_s": 0.0
+    },
+    "co_m3_s": {
+      "min": 0.0,
+      "max": 59.04,
+      "nonzero": 1384,
+      "unique": 402,
+      "first10": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "last10": [
+        13.78,
+        12.88,
+        12.88,
+        12.88,
+        12.47,
+        12.47,
+        11.31,
+        11.31,
+        11.3,
+        11.3
+      ],
+      "first_nonzero_time_s": 47.5
+    }
+  },
+  "new_heat_npz": "competition/data/derived/B_2026_updated_20261126/heat_6B03205.npz",
+  "new_heat_npz_sha256": "fff99e824e9e822666a7b959d58d95454e82e01e49f0c313d199a770f1c6ba06",
+  "index_path": "competition/data/derived/B_2026_updated_20261126/index.json",
+  "all10_gas_labels_available": true
+}

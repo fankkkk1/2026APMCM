@@ -1,0 +1,55 @@
+{
+  "status": "PASS_mechanical_only",
+  "source_rows_verified": 36,
+  "plotted_rows_verified": 36,
+  "data_absolute_tolerance": 1e-15,
+  "png": {
+    "pixels": [
+      2127,
+      1040
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mm": [
+      180.08636017272033,
+      88.05350944035222
+    ],
+    "note": "Nominal300dpi; pHYs integer rounding gives299.9994"
+  },
+  "svg": {
+    "mm": [
+      179.917,
+      88.1944
+    ],
+    "image_elements": 0,
+    "text_elements": 0,
+    "text_editability": "outlined glyphs; edit native FIG or MATLAB source"
+  },
+  "pdf": {
+    "mm": [
+      179.91666666666666,
+      88.19444444444444
+    ],
+    "image_count": 0,
+    "fonts": [
+      {
+        "name": "/ArialMT",
+        "subtype": "/Type0"
+      },
+      {
+        "name": "/mwb_cmmi10",
+        "subtype": "/Type0"
+      }
+    ]
+  },
+  "target_mm": [
+    180.0,
+    88.0
+  ],
+  "physical_size_tolerance_mm": 0.36,
+  "automated_graphics_precheck": [],
+  "visual_acceptance": "not_established_by_this_script",
+  "formal_manuscript_embedding": "not_applicable"
+}
